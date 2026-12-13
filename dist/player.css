@@ -22,3 +22,18 @@ body.night{background:#132331;color:#e8e7da}
 .chart i{display:block;background:#42977a;border-radius:6px;width:22px;margin:6px auto}
 @media(max-width:760px){header{font-size:17px}header svg{width:29px;margin-right:4px}.tools{font-size:13px}.tools button,.learn button{min-height:42px;padding:0 7px;margin:2px}.learn{font-size:14px;gap:1px}.learn span{display:none}#auto,#visual{margin:2px}#visual{font-size:12px}#panel{padding:8px}#panel button{padding:0 9px}#timer{margin-left:5px}.copy{padding-top:16px}h1{margin-top:88px}aside{right:0;width:133px}}
 @media(max-width:350px){header svg{display:none}.tools button{padding:0 4px}}
+aside{bottom:50%;transform:translateY(50%);-webkit-transform:translateY(50%)}
+#stage{height:auto}
+#length{font-size:15px;font-weight:normal}
+a{color:inherit}
+h1.long{font-size:32px}
+.listen .copy{width:100%;padding-right:5%;text-align:center}
+.listen section{margin-left:auto;margin-right:auto}
+@media(max-width:760px){
+ aside{bottom:auto;transform:none;-webkit-transform:none;top:6px}
+ .listen h1{margin-top:16px}
+ #length{display:block;line-height:20px;font-size:13px}
+ h1.long{font-size:22px}
+ .right{padding:0 7px}
+}
+@media(min-width:761px) and (max-width:1000px){h1.long{font-size:26px}}

@@ -1,10 +1,10 @@
-// A single reusable canvas. Render once on lesson changes, never in an animation loop.
+// Build-time Three.js models used by render.py.
 (function(T){
  var renderer,cam,world;
  window.drawLesson=function(id){
   if(!renderer){
    renderer=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true});
-   renderer.setSize(504,432,false);document.getElementById('art').appendChild(renderer.domElement);
+   renderer.setSize(350,300,false);document.getElementById('art').appendChild(renderer.domElement);
    cam=new T.OrthographicCamera(-3.5,3.5,3,-3,.1,50);cam.position.set(0,1.5,12);cam.lookAt(0,0,0)
   }
   if(world)world.traverse(function(o){if(o.isMesh){o.geometry.dispose();o.material.dispose()}});
@@ -25,12 +25,6 @@
   function face(y,z){
    for(var s=-1;s<=1;s+=2){ball(dark,s*.47,y,z,.09,.135,.08);ball(pink,s*.77,y-.23,z-.11,.18,.1,.08)}
    ball(dark,0,y-.16,z+.05,.105,.075,.08)
-  }
-  ball(id==2?0x496492:0xffd576,0,-.18,-2,2.8,2.8,.18);
-  ball(green,.1,-2.25,-.6,3.2,.8,1.5);
-  ball(0x68b388,-1.6,-2.5,-.3,2,.85,1.8);
-  for(var s=-1;s<=1;s+=2){
-   ball(cream,s*2,1.36,-1,.65,.19,.24);ball(cream,s*2,1.49,-1,.33,.28,.24)
   }
   if(id==0||id==3||id==8){
    var fur=id==0?cream:id==3?0xffa44e:0xd99d63;
