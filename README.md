@@ -69,3 +69,9 @@ python tools/library/browser_test.py
 - 美音主讲由 Piper [Lessac medium](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/lessac/medium) 合成。
 - 美音第二角色 p311、英音 p225 和 p226、澳音 p374 和 p326、印度英语 p248 和 p251 由 Piper [VCTK medium](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/vctk/medium) 合成。训练素材来自 Yamagishi, Junichi, Veaux, Christophe, & MacDonald, Kirsten (2019), [CSTR VCTK Corpus 0.92](https://doi.org/10.7488/ds/2645), University of Edinburgh, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本项目提供合成并转码的 MP3，未收录原始录音。
 - Three.js MIT 授权见 tools/THREE-LICENSE.txt。
+
+## 学习任务与离线包
+
+[分龄练习建议](dist/guide.html)提供指认物品、听辨方位、提取数字和追踪变更的示例入口，对照剑桥英语公开题型和牛津词表。课程为自编，未按官方大纲逐课校准。词表级别只作为备课提示。
+
+运行 `python tools/library/offline.py /tmp/momo-bundles` 生成完整包和四个单口音包。单口音包保留该口音的 102 节课和 36 道听力题，原样打包 MP3，锁定播放器口音。解压后打开 index.html。前 12 节美音在 dist 根目录，其他口音在 p225、p374、p248。其余课程在 dist/library 下对应口音目录（美音为 us），小测在 dist/checks。网页按所选课程和口音加载，播放设备无需安装语音模型。

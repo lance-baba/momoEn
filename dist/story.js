@@ -153,11 +153,13 @@ function icon(name,x,y,size){
   box(-40,-26,80,52,white);
   for(j=0;j<4;j++)disc(j%2?37:-37,j<2?-22:22,8,white);
   path('#d8e6fc',5,[-34,18,29,18,34,8])
- }else if(name=='blanket'||name=='towel'||name=='napkin'){
-  var col=name=='blanket'?red:name=='towel'?blue:white;
+ }else if(name=='blanket'){
+  c.scale(.47,.65);blanket(0,0,194,89,.43,1,0,0)
+ }else if(name=='towel'||name=='napkin'){
+  var col=name=='towel'?blue:white;
   box(-36,-41,72,82,col);
   if(name=='napkin')path('#bddcd8',0,[-36,-41,36,41,-36,41]);
-  else for(j=-30;j<=30;j+=12){box(j,41,3,7,col);if(name=='blanket'){box(j,-41,3,82,pink);box(-36,j,72,3,pink)}}
+  else for(j=-30;j<=30;j+=12){box(j,41,3,7,col);}
   if(name=='towel'){box(-36,21,72,5,white);box(-36,30,72,3,white)}
  }else if(name=='starfish'){
   var pts=[];for(j=0;j<10;j++){var ang=j*.628-1.57,r=j%2?21:48;pts.push(r*Math.cos(ang),r*Math.sin(ang))}
@@ -178,6 +180,69 @@ function icon(name,x,y,size){
   if(img.naturalWidth)c.drawImage(img,-50,-50,100,100)
  }
  c.restore()
+}
+// Sample the two hems of a single cloth. Folds, stitching and tassels follow
+// the same wave, with separately anchored corners for picking it up.
+function blanket(x,y,w,h,air,phase,left,right){
+ var front=[],back=[],j,u,fold,tilt,sag;
+ for(j=0;j<=24;j++){
+  u=j/24;
+  fold=Math.sin(7*u-phase)*air;
+  tilt=(u-.5)*air*18;
+  sag=left*Math.pow(1-u,3)+right*Math.pow(u,3);
+  var mid=y+fold*21+tilt-sag+2*Math.sin(13*u+phase);
+  back.push(x+(u-.5)*w*.83,mid-h*.48+6*air*Math.sin(6*u-phase+.8));
+  front.push(x+(u-.5)*w,mid+h*.52+4*fold)
+ }
+ function band(a,b,color){
+  var pts=[],i;
+  for(i=0;i<front.length;i+=2)pts.push(back[i]+a*(front[i]-back[i]),back[i+1]+a*(front[i+1]-back[i+1]));
+  for(i=front.length-2;i>=0;i-=2)pts.push(back[i]+b*(front[i]-back[i]),back[i+1]+b*(front[i+1]-back[i+1]));
+  path(color,0,pts)
+ }
+ band(0,1.06,'#a63350');band(0,1,'#e94961');
+ band(.06,.13,'#fff2cc');band(.82,.91,'#fff2cc');band(.74,.77,'#ffb384');
+ for(j=0;j<=48;j+=2){
+  var fx=front[j],fy=front[j+1],dx=(j/48-.5)*9-air*6;
+  path(j%4?white:'#ffb384',2.7,[fx,fy,fx+dx,fy+8+2*Math.sin(j+phase)]);
+  if(j%8==4){
+   var cx=(fx+back[j])/2,cy=(fy+back[j+1])/2-2;
+   for(var petal=0;petal<5;petal++)disc(cx+5*Math.cos(petal*1.257),cy+4*Math.sin(petal*1.257),3.7,white);
+   disc(cx,cy,3,gold)
+  }
+ }
+}
+function picnic(n,p,t){
+ var air=n==2?p:n>=3&&n<=5?1:n==6?1-p:0;
+ var x=n==2?180-44*p:n>=3&&n<=5?136+84*(n-3+p)/3:n==6?220-60*p:n>=7&&n<=8?160:180;
+ var y=236-161*air,phase=(n+t)*6.283;
+ var width=n==1?74+153*p:n==6?191:n>=7&&n<=8?191:227-air*36;
+ var l=n==7?p:n==8?1:n==9?1-p:0,r=n==8?p:n==9?1-p:0;
+ var bx=n==3?89+35*p:n==4?124-35*p:89,sx=n==5?273-136*Math.sin(p*Math.PI):273;
+ oval(x,247,105-34*air,19-9*air,'#609f61');
+ if(n>=2&&n<=5||n==10){
+  for(var j=0;j<3;j++){
+   var wx=-65+((t*390+j*123)%415),wy=38+j*46;
+   path('#f8ffff',2.8,[wx,wy,wx+33,wy+4,wx+54,wy,wx+59,wy-7,wx+55,wy-11,wx+48,wy-10])
+  }
+ }
+ if(n==4||n==5)icon('chair',182,197,99);
+ if(n==6||n==7)icon('pillow',304,236,72);
+ if(n==0){
+  icon('basket',176,206,86);icon('apple',165,167-9*p,43);icon('banana',201,172,42)
+ }
+ if(n==0){icon('bunny',86,191,100);return}
+ if(n==1||n==6||n>=7&&n<=8){
+  if(n!=6)icon('sheep',n==1?210+65*p:276,182-19*r,82);
+  if(n==7||n==8)icon('bunny',59,191-30*l,87)
+ }
+ if(n==9)x=160+20*p;
+ blanket(x,y,width,55+21*air,air,air?phase:0,l*73,r*73);
+ if(n>=2&&n<=5||n>=9){
+  icon('bunny',bx,193-(n==3?45*Math.sin(t*Math.PI):0),91);
+  icon('sheep',sx,191-(n==5?13*Math.abs(Math.sin(t*12.566)):0),88)
+ }
+ if(n==11){icon('basket',180,210,79);icon('apple',163,179,32);icon('banana',195,173,36)}
 }
 function vignette(id,n,p,t){
  var x,y,j,bounce=Math.sin(p*Math.PI);
@@ -207,18 +272,7 @@ function vignette(id,n,p,t){
   if(n==10)icon('sheep',155,201,91);
   return true
  }
- if(id==38){
-  x=n<2?180:n==2?180-75*p:n<6?105+150*((n-3)+p)/3:n==6?255-47*p:208;
-  y=n<2?240:n==2?240-152*p:n<6?88-28*bounce:n==6?88+152*p:240;
-  if(n==4||n==5)icon('chair',176,196,91);
-  if(n==6||n==7)icon('pillow',291,226,76);
-  c.save();c.translate(x,y);c.rotate(n>=2&&n<=6?.22*Math.sin(t*6.28):0);
-  box(-79,-19,158,38,red);for(j=-3;j<=3;j++)box(j*21-4,-19,8,38,'#ffad84');
-  box(-79,-6,158,9,'#ffe3be');c.restore();
-  icon('bunny',n==3?67+64*p:116,197-15*bounce,95);
-  if(n!=0&&n!=3)icon('sheep',n==5?98+156*p:261,193,90);
-  return true
- }
+ if(id==38){picnic(n,p,t);return true}
  if(id==36){
   box(103,51,184,181,white);
   if(n==9||n==10){

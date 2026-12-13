@@ -69,7 +69,9 @@ function jump(by){
 el('back').onclick=function(){jump(-1)};el('forward').onclick=function(){jump(1)};
 
 var labels=['美音','英音','澳音','印度英语'],folders=['','p225/','p374/','p248/'],modes=['通勤','睡前','运动'];
-state.accent=state.accent||0;
+var fixedVoice=document.querySelector('main').getAttribute('data-voice');
+state.accent=fixedVoice===null?(state.accent||0):Number(fixedVoice);
+if(fixedVoice!==null)el('accent').disabled=true;
 state.days=state.days||{};
 state.votes=state.votes||{};
 state.abilities=state.abilities||[1,1,1,1];state.level=state.abilities[group(i)];
@@ -198,7 +200,7 @@ function select(k,run,planned,from){
  fetchText(k);
  a.src=k<12?folders[state.accent]+k+'.mp3':'library/'+(folders[state.accent]||'us/')+catalog[k][1]+'.mp3';
  speed();showLength();
- el('accent').textContent=labels[state.accent]+' ▾';
+ el('accent').textContent=labels[state.accent]+(fixedVoice===null?' ▾':'');
  for(var j=0;j<4;j++)ages[j].className=j==g?'on':'';
  var cards=el('courses');
  if(planned&&cards.contains(document.activeElement)){
@@ -356,4 +358,9 @@ document.onkeydown=function(e){
  else active.click()
 };
 window.addEventListener('pagehide',remember);
-autoLabel();select(i,true,false,state.resume[i]||0);if(innerWidth>innerHeight)playerFocus()
+// Guide links enter a specific exercise regardless of the previous resume point.
+var exercise={'#blanket':[20,49],'#picnic':[38,0],'#coins':[53,0],'#platform':[72,0]}[location.hash];
+autoLabel();
+if(exercise)select(exercise[0],true,false,exercise[1]);
+else select(i,true,false,state.resume[i]||0);
+if(innerWidth>innerHeight)playerFocus()
