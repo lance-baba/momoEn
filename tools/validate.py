@@ -7,8 +7,8 @@ def data(name):
 
 courses=data('lessons')
 banks=data('marks')
-assert len(courses)==12 and len(banks)==4
-for folder,bank in zip(['','p225','p374','p248'],banks):
+assert len(courses)==12 and len(banks)==1
+for folder,bank in zip([''],banks):
     assert len(bank)==len(courses)
     for i,marks in enumerate(bank):
         lesson=courses[i]

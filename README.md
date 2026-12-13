@@ -1,13 +1,13 @@
 # 小耳朵英语 · momoEn
 
-四个年龄段共 102 课。每课提供美音、英音、澳音、印度英语四条预先合成的录音，共 408 条。使用静态服务器托管 dist，或把整个 dist 复制到设备上，在支持本地文件的浏览器中打开 index.html。无需构建、账号或密钥。
+四个年龄段共 102 课。只提供美式英语，共 102 条课程录音和 36 条小测录音。使用静态服务器托管 dist，或把整个 dist 复制到设备上，在支持本地文件的浏览器中打开 index.html。无需构建、账号或密钥。
 
 ## 播放
 
 - 浏览器允许时自动播放。若浏览器限制播放，请按确定键。方向键选择，上一句和下一句按时间轴定位。每个年龄组分别记住最近课程，重新打开时尝试从最近一句开始。定位依赖浏览器和服务器的媒体跳转支持。
 - 首屏读取目录和原先的短课数据。新增课文、时间轴、图标及 MP3 按课加载。播放器保留最近四课的新增文本。只听模式不会重绘画面。
 - 原速通勤、1.12 倍运动、0.88 倍睡前。睡前模式默认听 20 分钟。“只听一轮”从当前课开头开始，每课播放一次。短时选项为 2、5、10 或 15 分钟，也可以选择 30 分钟。实际播放时间达到目标后在句尾暂停。
-- 按年龄分起步、进阶、挑战。每组前三课用短篇热身。其余课程按组内句长、词汇负担、四口音原速每分钟词数中位数、听力任务难度的相对排名加权排序，权重分别为 31%、25%、17%、27%。低龄找图练习排在对应认识课之后。具体数值见 tools/library/order.csv。智能选课根据难度反馈在前后三课内推荐，优先考虑未评价的内容。难度是估计值。未反馈时按顺序播放。进度和自评只保存在当前浏览器，不能作为正式能力测试。
+- 按年龄分起步、进阶、挑战。每组前三课用短篇热身。其余课程保留原有阶段以兼容小测与进度，阶段内按句长、词汇负担、美音每分钟词数、听力任务难度的相对排名加权排序，权重分别为 31%、25%、17%、27%。低龄找图练习排在对应认识课之后。具体数值见 tools/library/order.csv。智能选课根据难度反馈在前后三课内推荐，优先考虑未评价的内容。难度是估计值。未反馈时按顺序播放。进度和自评只保存在当前浏览器，不能作为正式能力测试。
 - Three.js r128 在制作阶段生成原始课程素材。播放时由 Canvas 组合预制图片和简单动作。标准模式每秒最多约 12 帧，低配设备和旧安卓约 6 帧。睡前和减少动态效果模式只显示关键帧。未在真实老电视上测速。
 
 ## 电视操作
@@ -26,14 +26,14 @@
 
 [研究和分龄建议](dist/guide.html)。低龄以亲子指认和动作为主，4–6 岁加入短故事与位置指令，7–12 岁加入四十个国家的地图旅行和校园推理题，13 岁以上有三十段情景对话与复盘。年龄只用于导航，不能据此推定 CEFR 等级。
 
-下表按单口音原速音频时间轴计算。每个年龄组中英文句子忽略大小写、空格和标点后相同的，只保留第一次出现的时长。包含自然句间停顿。练习中刻意复用句型和词汇，时长不代表相同长度的自由对话。不同口音和循环次数不累加。
+下表按美音原速音频时间轴计算。每个年龄组中英文句子忽略大小写、空格和标点后相同的，只保留第一次出现的时长。包含自然句间停顿。练习中刻意复用句型和词汇，时长不代表相同长度的自由对话。复习和循环次数不累加。
 
-| 年龄 | 课数 | 分句 | 去重后句数 | 美音 | 英音 | 澳音 | 印度英语 |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| 0–3 | 23 | 1136 | 1127 | 35:56 | 43:04 | 46:10 | 45:04 |
-| 4–6 | 23 | 896 | 896 | 33:37 | 37:21 | 40:49 | 40:28 |
-| 7–12 | 23 | 746 | 746 | 35:07 | 37:38 | 40:23 | 40:47 |
-| 13+ | 33 | 728 | 723 | 37:35 | 39:52 | 41:21 | 41:29 |
+| 年龄 | 课数 | 分句 | 去重后句数 | 去重后时长 |
+|---|---:|---:|---:|---:|
+| 0–3 | 23 | 1136 | 1127 | 35:56 |
+| 4–6 | 23 | 896 | 896 | 33:37 |
+| 7–12 | 23 | 746 | 746 | 35:07 |
+| 13+ | 33 | 728 | 723 | 38:41 |
 
 ## 维护
 
@@ -43,13 +43,8 @@
 
 ```sh
 python tools/library/build.py us /path/to/en_US-lessac-medium.onnx
-for voice in p225 p374 p248; do
-  python tools/library/build.py "$voice" /path/to/en_GB-vctk-medium.onnx
-done
-for voice in us p225 p374 p248; do
-  python tools/library/voice.py "$voice" /path/to/en_US-lessac-medium.onnx /path/to/en_GB-vctk-medium.onnx
-  python tools/library/voice.py "$voice" /path/to/en_US-lessac-medium.onnx /path/to/en_GB-vctk-medium.onnx --extra
-done
+python tools/library/voice.py us /path/to/en_US-lessac-medium.onnx /path/to/en_GB-vctk-medium.onnx
+python tools/library/voice.py us /path/to/en_US-lessac-medium.onnx /path/to/en_GB-vctk-medium.onnx --extra
 python tools/library/voice.py --join
 python tools/library/pack.py
 python tools/library/checks.py
@@ -67,11 +62,13 @@ python tools/library/browser_test.py
 原创练习文本，合成语音未经母语者逐句校对。地区标签按训练说话人划分，不代表标准口音认证。
 
 - 美音主讲由 Piper [Lessac medium](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/lessac/medium) 合成。
-- 美音第二角色 p311、英音 p225 和 p226、澳音 p374 和 p326、印度英语 p248 和 p251 由 Piper [VCTK medium](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/vctk/medium) 合成。训练素材来自 Yamagishi, Junichi, Veaux, Christophe, & MacDonald, Kirsten (2019), [CSTR VCTK Corpus 0.92](https://doi.org/10.7488/ds/2645), University of Edinburgh, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本项目提供合成并转码的 MP3，未收录原始录音。
+- 美音第二角色 p311 由 Piper [VCTK medium](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/vctk/medium) 合成。训练素材来自 Yamagishi, Junichi, Veaux, Christophe, & MacDonald, Kirsten (2019), [CSTR VCTK Corpus 0.92](https://doi.org/10.7488/ds/2645), University of Edinburgh, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本项目提供合成并转码的 MP3，未收录原始录音。
 - Three.js MIT 授权见 tools/THREE-LICENSE.txt。
 
 ## 学习任务与离线包
 
 [分龄练习建议](dist/guide.html)提供指认物品、听辨方位、提取数字和追踪变更的示例入口，对照剑桥英语公开题型和牛津词表。课程为自编，未按官方大纲逐课校准。词表级别只作为备课提示。
 
-运行 `python tools/library/offline.py /tmp/momo-bundles` 生成完整包和四个单口音包。单口音包保留该口音的 102 节课和 36 道听力题，原样打包 MP3，锁定播放器口音。解压后打开 index.html。前 12 节美音在 dist 根目录，其他口音在 p225、p374、p248。其余课程在 dist/library 下对应口音目录（美音为 us），小测在 dist/checks。网页按所选课程和口音加载，播放设备无需安装语音模型。
+[逐课听力目标](tools/library/targets.csv)按固定课程 ID 记录所练任务、重点词、阶段、本课句序和另一场景的课程及句序。句序从 1 开始计数。牛津 3000/5000 栏只列相同拼写的候选等级，多义词可能有多个等级，未精确匹配的变形或专名保留空白。更新后运行 pack.py，校验两句出自不同课程且都含该词。练一练会直接定位原录音，返回后从原位置继续。
+
+运行 `python tools/library/offline.py /tmp/momo-bundles` 生成 momoEn-US.zip。解压后打开 index.html。前 12 节录音在 dist 根目录，其余在 dist/library/us，小测在 dist/checks。网页按需加载，播放设备无需安装语音模型。

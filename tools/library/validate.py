@@ -25,4 +25,4 @@ if __name__=='__main__':
  with concurrent.futures.ThreadPoolExecutor(2) as pool:
   duration=sum(pool.map(validate,tracks))
  print('Verified',len(tracks),'tracks,',round(duration),'seconds')
- if '--partial' not in sys.argv:assert len(tracks)==360
+ if '--partial' not in sys.argv:assert len(tracks)==90

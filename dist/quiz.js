@@ -18,7 +18,7 @@
  function question(){
   answered=false;
   var id=round*3+index,item=questions[id];
-  el('quizStep').textContent=stages[stage]+' · '+labels[state.accent]+' · '+(index+1)+' / 3';
+  el('quizStep').textContent=stages[stage]+' · 美音 · '+(index+1)+' / 3';
   el('prompt').textContent=item[0];
   el('explain').textContent=group(lesson)==0?'家长读选项，孩子可用动作回应。':'听完选择答案，可以反复听。';
   next.hidden=true;choices.innerHTML='';
@@ -43,7 +43,7 @@
   })(answers[j]);
   el('listenAgain').hidden=false;el('listenAgain').textContent='▶ 再听一次';
   el('listenAgain').focus();
-  sample.src='checks/'+id+'-'+state.accent+'.mp3';replay()
+  sample.src='checks/'+id+'-0.mp3';replay()
  }
  function result(){
   sample.pause();

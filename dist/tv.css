@@ -61,3 +61,11 @@ h1{margin-top:10px}
  main{padding-top:8px}
  nav{margin:8px 0}
 }
+#panel div:not(.chart){white-space:pre-line;line-height:1.6}#panel small{display:block;font-size:1.1em}#panel p{margin:8px 0}
+#panel.review{position:fixed;z-index:8;top:0;left:0;right:0;bottom:0;margin:0;padding:9vh 4vw;background:rgba(14,38,34,.7);overflow:auto;border-radius:0}
+.review section{display:block;max-width:760px;padding:26px 12px;margin:0 auto;background:#fffaf0;border-radius:22px;font-size:19px}
+.night .review section{background:#233746}
+#panel.review button{font-size:17px;min-height:48px;padding:0 12px}
+#panel.review p{font-size:16px;margin:12px 0}
+#panel.review div{padding:14px 8px 0}
+@media(max-width:760px){#panel.review{padding:4vh 3vw}.review section{padding:16px 8px;font-size:16px}#panel.review button{font-size:15px;min-height:40px}}

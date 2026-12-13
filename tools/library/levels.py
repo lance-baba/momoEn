@@ -3,6 +3,7 @@ import re
 from collections import Counter
 from statistics import mean,median
 from math import log2
+from practice import targets
 
 # Task demands are editorial priors. Higher scores require holding more clues in mind.
 def task(g,idx):
@@ -37,11 +38,13 @@ def grade(catalog,groups,lessons):
   ordered=[]
   while main:
    choices=[k for k in main if g or int(catalog[k][1][2:])<10 or k-10 in ordered]
-   pick=min(choices,key=lambda k:(scores[k],k))
+   # Preserve prerequisites, quiz membership and saved stage results.
+   pick=min(choices,key=lambda k:(int(targets[k]['stage']),scores[k],k))
    ordered.append(pick);main.remove(pick)
   q[3:]=ordered
   for pos,k in enumerate(q):
    stage=0 if pos<len(q)//3 else 1 if pos<2*len(q)//3 else 2
+   assert int(targets[k]["stage"])==stage+1
    catalog[k].extend([stage,round(3*pos/(len(q)-1),3)])
    reports.append([g,pos+1,stage+1,k,catalog[k][0],*[round(x,2) for x in features[k]]])
  return reports

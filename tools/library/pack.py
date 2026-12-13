@@ -1,8 +1,9 @@
 """Keep audio metadata separate from the small, immediately usable catalog."""
 import json,sys,hashlib,re,csv
 from levels import grade
+from practice import practice
 from pathlib import Path
-voices=['us','p225','p374','p248']
+voices=['us']
 dist=Path('dist')
 root=dist/'library'
 preview='--preview' in sys.argv
@@ -13,10 +14,11 @@ def compact(x):
 old=readjs('lessons.js')
 timings=readjs('marks.js')
 all_lessons=old.copy()
+us_tracks=timings[0].copy()
 groups=[list(range(g*3,g*3+3)) for g in range(4)]
 catalog=[[lesson[0],None,[b[i][-1] for b in timings],len(lesson)-1,i//3] for i,lesson in enumerate(old)]
 seen=[set() for g in groups]
-unique=[[0]*4 for g in groups]
+unique=[[0]*len(voices) for g in groups]
 def count(g,lesson,bank):
  for n,row in enumerate(lesson[1:]):
   key=re.sub(r'[^a-z0-9]','',row[1].lower())
@@ -41,6 +43,7 @@ for src in sorted(Path('tools/library/data').glob('*.json')):
   assert (preview or code==sha) and len(marks)==len(lesson) and marks[0]==0 and (root/v/(name+'.mp3')).stat().st_size>10000,name
   assert all(.5<b-a<12 for a,b in zip(marks,marks[1:])),(name,v)
   tracks.append(marks)
+ us_tracks.append(tracks[0])
  groups[g].append(k)
  catalog.append([lesson[0],name,[s[-1] for s in tracks],len(lesson)-1,g])
  count(g,lesson,tracks)
@@ -48,9 +51,11 @@ for src in sorted(Path('tools/library/data').glob('*.json')):
 report=grade(catalog,groups,all_lessons)
 with open('tools/library/order.csv','w',newline='') as f:
  writer=csv.writer(f,lineterminator='\n')
- writer.writerow(['group','position','stage','stable_id','lesson','words_per_line','lexical_load','median_wpm','task'])
+ writer.writerow(['group','position','stage','stable_id','lesson','words_per_line','lexical_load','us_wpm','task'])
  writer.writerows(report)
 for g,ids in enumerate(groups):
- print(g,len(ids),sum(catalog[k][3] for k in ids),len(seen[g]),[round(sum(catalog[k][2][j] for k in ids)) for j in range(4)],[round(v) for v in unique[g]])
+ print(g,len(ids),sum(catalog[k][3] for k in ids),len(seen[g]),[round(sum(catalog[k][2][j] for k in ids)) for j in range(len(voices))],[round(v) for v in unique[g]])
  if not preview:assert min(unique[g])>=1800
 (dist/'catalog.js').write_text('var catalog='+compact(catalog)+',groups='+compact(groups)+';')
+
+(dist/'practice.js').write_text('var tasks='+compact(practice(all_lessons,us_tracks))+';')

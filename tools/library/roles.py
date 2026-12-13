@@ -2,7 +2,7 @@
 # Positions at which a new caption continues the previous speaker (1-based).
 CONTINUE={0:{5},1:{7},2:{3,7},3:{4},4:{7},7:{5},8:{3},9:{4},
           14:{4},18:{9},23:{5},24:{5}}
-PARTNER={'us':'p311','p225':'p226','p374':'p326','p248':'p251'}
+PARTNER={'us':'p311'}
 STARTERS={
  4:'111212112221',
  6:'121121211211',

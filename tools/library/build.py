@@ -8,6 +8,7 @@ def options(fn=ort.SessionOptions):
  o=fn();o.intra_op_num_threads=1;o.inter_op_num_threads=1;return o
 ort.SessionOptions=options
 voice=sys.argv[1]
+assert voice=='us'
 model=sys.argv[2]
 v=PiperVoice.load(model)
 sr=v.config.sample_rate
@@ -16,7 +17,7 @@ out.mkdir(exist_ok=True)
 def produce(src):
  data=json.loads(src.read_text())
  g=int(src.stem[0])
- config=SynthesisConfig(speaker_id=None if voice=='us' else v.config.speaker_id_map[voice],
+ config=SynthesisConfig(speaker_id=None,
      length_scale=[1.13,1.08,1.035,1][g],noise_scale=.4,noise_w_scale=.52)
  target=out/(src.stem+'.mp3')
  m=out/(src.stem+'.json')

@@ -1,6 +1,6 @@
 """Render the short foundation lessons and the two-role conversations offline.
-Run per accent: python tools/library/voice.py us lessac.onnx vctk.onnx
-Then run with --join to merge the four foundation timelines.
+Run: python tools/library/voice.py us lessac.onnx vctk.onnx
+Then run with --join to export the US foundation timeline.
 """
 from pathlib import Path
 import hashlib,json,sys,subprocess
@@ -22,8 +22,9 @@ def options(fn=ort.SessionOptions):
 ort.SessionOptions=options
 accent,lessac,vctk=sys.argv[1:4]
 multi=PiperVoice.load(vctk)
-main=PiperVoice.load(lessac) if accent=='us' else multi
-if accent=='us':multi.config.espeak_voice='en-us'
+assert accent=='us'
+main=PiperVoice.load(lessac)
+multi.config.espeak_voice='en-us'
 sr=main.config.sample_rate
 assert sr==multi.config.sample_rate==22050
 def speak(text,role,scale):
@@ -49,12 +50,12 @@ def render(rows,roles,g,path):
   q=text.endswith('?')
   scale=[1.095,1.045,1.01,1][g]
   if role in [1,2]:
-   scale*=.963 if len(text.split())>6 else .985
-   gap=.135 if nextrole==role else (.255 if q else .195)
+   scale*=1.08 if len(text.split())>6 else 1.015
+   gap=.10 if nextrole==role else (.22 if q else .16)
    if nextrole==0:gap=.48
   elif cue.startswith('talk:'):
-   scale*=1.025
-   gap=.53 if q else .26
+   scale*=1.095
+   gap=.68 if q else .23
    if n==0:gap=.42
   else:
    gap=[.39,.315,.24,.215][g]+(.105 if q else 0)
@@ -90,7 +91,7 @@ if '--dialogues' not in sys.argv:
  bank=[]
  for i,lesson in enumerate(old):
   rows=lesson[1:];roles=list(map(int,STARTERS.get(i,'0'*len(rows))))
-  bank.append(render(rows,roles,i//3,(dist if accent=='us' else dist/accent)/f'{i}.mp3'))
+  bank.append(render(rows,roles,i//3,dist/f'{i}.mp3'))
  (scratch/(accent+'.json')).write_text(json.dumps(bank))
 if '--starters' not in sys.argv:
  for src in sorted(Path('tools/library/data').glob('3-*.json')):

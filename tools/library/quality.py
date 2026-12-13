@@ -32,4 +32,4 @@ def verify_clip(path):
  assert len(data)>14000 and len(set(data))>80,path
 with concurrent.futures.ThreadPoolExecutor(2) as pool:
  list(pool.map(verify_clip,[root/f'checks/{j}-{v}.mp3' for j in range(len(tests)) for v in range(len(PARTNER))]))
-print('102 lessons, 35 dialogues, 36 checks and 144 listening clips verified.')
+print('102 lessons, 35 dialogues, 36 checks and 36 listening clips verified.')
