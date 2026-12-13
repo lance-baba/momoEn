@@ -53,9 +53,18 @@ with open('tools/library/order.csv','w',newline='') as f:
  writer=csv.writer(f,lineterminator='\n')
  writer.writerow(['group','position','stage','stable_id','lesson','words_per_line','lexical_load','us_wpm','task'])
  writer.writerows(report)
+from series.catalog import expand
+tasks=practice(all_lessons,us_tracks)
+expand(root,catalog,groups,all_lessons,us_tracks,tasks,count,preview)
+with open('tools/library/series.csv','w',newline='') as f:
+ writer=csv.writer(f,lineterminator='\n')
+ writer.writerow(['group','position','id','title','stage','seconds','aim','focus','partner'])
+ for g,ids in enumerate(groups):
+  for pos,k in enumerate(ids):
+   writer.writerow([g,pos+1,k,catalog[k][0],catalog[k][5]+1,catalog[k][2][0],*tasks[k][:2],tasks[k][3][0]])
 for g,ids in enumerate(groups):
  print(g,len(ids),sum(catalog[k][3] for k in ids),len(seen[g]),[round(sum(catalog[k][2][j] for k in ids)) for j in range(len(voices))],[round(v) for v in unique[g]])
- if not preview:assert min(unique[g])>=1800
+ if not preview:assert min(unique[g])>=18000
 (dist/'catalog.js').write_text('var catalog='+compact(catalog)+',groups='+compact(groups)+';')
 
-(dist/'practice.js').write_text('var tasks='+compact(practice(all_lessons,us_tracks))+';')
+(dist/'practice.js').write_text('var tasks='+compact(tasks)+';')

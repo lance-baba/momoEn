@@ -53,7 +53,7 @@
   var target=advance?stageStart(g,stage+1):miss!=null?miss:stageStart(g,stage);
   choices.innerHTML='';el('listenAgain').hidden=true;
   el('prompt').textContent='答对 '+points+' / 3 题';
-  el('explain').textContent=advance?'可以试试下一阶段。':miss!=null?'建议回听刚才没听清的那一课。':'本组挑战完成，可以换一种口音再练。';
+  el('explain').textContent=advance?'可以试试下一阶段。':miss!=null?'建议回听刚才没听清的那一课。':'本组挑战完成，可以关掉字幕再练。';
   next.textContent=miss==null&&stage==2?'返回课程':'听「'+catalog[target][0]+'」';
   next.onclick=function(){
    if(miss==null&&stage==2){close(true);return}

@@ -16,6 +16,7 @@ var places={
 var byLesson={};
 for(var place in places)for(var m=0;m<places[place].length;m++)byLesson[places[place][m]]=place;
 function locationFor(id,key,n){
+ if(id>=102)return key.split(':')[1];
  if(id==0&&n<=4)return 'morning';
  if(key=='train')return 'station';
  if(key=='rain'||key=='umbrella')return 'rain';
@@ -422,6 +423,79 @@ function roll(name,x,y,z,t){
   }
  }
 }
+// Reuse the current backdrop and cached sprites. Only the foreground changes.
+function lab(parts,t){
+ var a=parts[2],b=parts[3],act=parts[4],role=+parts[5];
+ var p=t*t*(3-2*t),hop=Math.sin(t*Math.PI),sx=94,sy=163,x=263,y=163,size=108,z=108;
+ var first=Math.sin(Math.min(1,t*2)*Math.PI),second=Math.sin(Math.max(0,2*t-1)*Math.PI);
+ if(act=='talk'){
+  speaker(62,208,role==1,1,t);speaker(298,208,role==2,-1,t);
+  var pos=role==1?62:298;
+  disc(pos,104,19,green);label('···',pos,110,22,white);
+  oval(180,225,65,9,'rgba(0,0,0,.12)');
+  icon(a,180,155-6*hop,120);
+  if(parts[6]){box(96,37,168,38,ink);label(parts[6],180,62,16,white)}
+  return
+ }
+ if(act=='clue'||act=='ask'||act=='check'){
+  var color=act=='check'?green:act=='ask'?'#ab512c':ink;
+  box(41,48,278,200,color);box(47,54,266,188,white);
+  icon(a,132,149-4*hop,127);
+  disc(248,145,42+3*hop,color);
+  if(act=='check')path(white,8,[227,143,242,158,271,129]);
+  else label(act=='ask'?'?':parts[6]||'…',248,159,40,white);
+  if(parts[7])label(parts[7],180,227,17,color);
+  return
+ }
+ if(act=='tap'){sy-=28*first;y-=28*second}
+ if(act=='bye'){sy-=20*first;x+=157*Math.max(0,2*p-1)}
+ if(act=='one'){size+=18*hop;z-=24*p}
+ if(act=='up'){sy-=72*p;y+=65*p}
+ if(act=='move')sx+=49*hop;
+ if(act=='big'||act=='grow'){var factor=act=='big'?1:p;size+=49*factor;z-=54*factor}
+ if(act=='low')y=226;
+ if(act=='high')y=155-83*p;
+ if(act=='side'||act=='two'){sy-=9*first;y-=9*second}
+ if(act=='near'||act=='arrive')x-=65*p;
+ if(act=='drive')x=306-147*p;
+ if(act=='roll'){
+  icon('basket',277,193,124);
+  x=275-109*p;y=159-77*hop+66*p;z=68
+ }
+ if(act=='shake'){sy+=13*first*Math.sin(38*t);y+=13*second*Math.sin(38*t)}
+ if(act=='jump')sy-=60*hop;
+ if(act=='fall'||act=='drift'){y=65+161*p;x+=24*Math.sin(6.28*t)}
+ if(act=='spin'){sx+=43*Math.sin(6.28*t);sy+=24*Math.cos(6.28*t);y=85}
+ if(act=='appear'&&t<.47)z=0;
+ if(act=='gone')z*=1-Math.min(1,1.9*p);
+ if(act=='hide'){if(parts[7]=='cards')size=0;else z=0}
+ if(act=='bag'||act=='box'||act=='pop'){y=act=='pop'?189-84*p:180;x=234;z=80}
+ if(act=='frame'||act=='small'||act=='paper'){
+  box(178,62,162,175,wood);box(185,69,148,161,white);x=259;
+  z=act=='small'?66:act=='paper'?0:113
+ }
+ if(act=='bed'||act=='sleep'){box(43,202,275,24,wood);box(38,190,284,19,white);if(act=='sleep')label('Z z',99,86-30*p,25,white)}
+ if(act=='shadow'||act=='shade')oval(x,228,act=='shade'?37+47*p:56,14,ink);
+ if(act=='wobble'||act=='edge'){x=act=='edge'?281:241;box(179,218,108,12,wood);box(226,227,11,35,wood)}
+ if(act=='camera'||act=='snap'){box(119,158,56,36,ink);disc(147,176,14,white);disc(147,176,10,blue)}
+ if(size>1){
+  c.save();c.translate(sx,sy);if(act=='bow')c.rotate(hop*.62);
+  icon(a,0,0,size);c.restore()
+ }else label('?',sx,181,60,green);
+ if(act=='two'){icon(b,x,105,76);icon(b,x,205,76);return}
+ if(z>1){
+  c.save();c.translate(x,y);
+  if(act=='spin'||act=='roll')c.rotate(6.28*p);
+  if(act=='wobble'||act=='edge')c.rotate(.32*Math.sin(t*15));
+  if(act=='drive'||act=='arrive')roll(b,0,0,z,t);else icon(b,0,0,z);
+  c.restore()
+ }
+ if(act=='bag')icon('bag',x,229,85);
+ if(act=='box'||act=='pop'){box(x-58,188,116,63,wood);box(x-8,188,16,63,gold)}
+ if(act=='snap'&&t>.43&&t<.6)disc(147,176,24,white);
+ if(act=='roll'&&t<.22)icon('basket',277,193,124);
+ if(act=='share')path(white,4,[x,y-45,x,y+45])
+}
 function activity(id,key,t,cue){
  var a=key.split(':'),kind=a[0],first=a[1],r=+a[2],n=+a[3],second=a[4];
  var p=Math.min(t*1.55,1);p=p*p*(3-2*p);
@@ -493,6 +567,7 @@ function activity(id,key,t,cue){
 }
 
 function draw(id,k,t,cue){
+ if(id>=102){lab(k.split(':'),t);return}
  if(id>=12){activity(id,k,t,cue);return}
  var u=Math.min(1,t*1.4),p=u*u*(3-2*u),bounce=Math.sin(t*Math.PI),beat=Math.abs(Math.sin(t*2*Math.PI)),j,x,y,s;
  var night=id==2,wet=k=='rain'||k=='clear';
@@ -634,6 +709,8 @@ function clearStage(){
 window.invalidateStory=function(){lastFrame='';if(c)clearStage()};
 window.storyFrame=function(id,k,t,cue){
  if(!c||!bg||resize&&!fit())return;
+ // Avoid repeated draws for still cards and repeated media clock ticks.
+ if(id>=102&&/^(hide|big|low|frame|paper|bed|camera|box|bag|share|small|shadow)$/.test(k.split(':')[4]))t=.76;
  var frame=id+'-'+cue+'-'+k+'-'+Math.round(t*1000);
  if(lastFrame==frame)return;
  var name=locationFor(id,k,cue);

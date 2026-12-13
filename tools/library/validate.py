@@ -4,15 +4,21 @@ import json,hashlib,subprocess,sys,concurrent.futures
 root=Path('dist/library')
 def validate(m):
  audio=m.with_suffix('.mp3')
- words=json.loads((Path('tools/library/data')/m.name).read_text())[1:]
  sha,marks=json.loads(m.read_text())
- assert sha==hashlib.sha256(json.dumps([r[1] for r in words]).encode()).hexdigest(),m
+ if m.stem.startswith('s'):
+  _,data,times=json.loads('['+(root/(m.stem+'.js')).read_text().split('(',1)[1][:-2]+']')
+  words=data[1:]
+  assert marks==times[0],m
+ else:
+  words=json.loads((Path('tools/library/data')/m.name).read_text())[1:]
+  assert sha==hashlib.sha256(json.dumps([r[1] for r in words]).encode()).hexdigest(),m
  assert len(marks)==len(words)+1 and marks[0]==0
  for (key,en,cn),start,end in zip(words,marks,marks[1:]):
   kind,icon,*rest=key.split(':')
-  assert kind in ['flag','play','game','tile','pair','talk']
+  assert kind in ['flag','play','game','tile','pair','talk','lab']
   assert en.strip() and cn.strip()
   icons=[icon]
+  if kind=='lab':icons=rest[:2]
   if kind in ['game','tile']:icons.append(rest[-1])
   if kind in ['play','pair'] and len(rest)>1:icons.append(rest[0])
   for name in icons:assert (root/'icons'/(name+'.png')).is_file(),name
@@ -25,4 +31,4 @@ if __name__=='__main__':
  with concurrent.futures.ThreadPoolExecutor(2) as pool:
   duration=sum(pool.map(validate,tracks))
  print('Verified',len(tracks),'tracks,',round(duration),'seconds')
- if '--partial' not in sys.argv:assert len(tracks)==90
+ if '--partial' not in sys.argv:assert len(tracks)==514
