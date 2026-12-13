@@ -24,7 +24,7 @@ function showPath(){
 }
 for(var s=0;s<3;s++)(function(t){
  buttons[t].onclick=function(){
-  note('');select(stageStart(group(i),t),true);el('play').focus()
+  note('');select(stageStart(group(i),t),true);playerFocus()
  }
 })(s);
 function position(k){return queue(k).indexOf(k)}
@@ -139,9 +139,10 @@ el('mode').onclick=function(){menu('mode',modes,mode,function(k){
  speed();showLength();if(k==1){timer(20);el('timer').textContent='20 分钟后停'}else timer(0);paint()
 },'通勤正常连播 · 睡前降速暗屏，20 分钟停 · 运动加速，大播放键')};
 function syncStory(){
- var bank=timings[state.accent][i],time=a.currentTime,n=0;
+ var bank=timings[state.accent][i],time=a.currentTime,n=Math.max(0,current);
  if(!bank||!lessons[i])return;
  if(resumeAt&&bank[resumeAt])time=bank[resumeAt];
+ while(n>0&&time<bank[n])n--;
  while(n<bank.length-2&&time>=bank[n+1])n++;
  var row=lessons[i][1+n];
  if(current!=n){
@@ -156,28 +157,30 @@ function syncStory(){
  }
  if(!state.off&&!document.hidden&&window.storyFrame){
   var t=Math.min(.999,Math.max(0,(time-bank[n])/(bank[n+1]-bank[n])));
-  storyFrame(i,row[0],window.storyRate&&mode!=1?t:.76)
+  storyFrame(i,row[0],window.storyRate&&mode!=1?t:.76,n)
  }
 }
 function paint(){
  clearInterval(frameTimer);frameTimer=0;
  el('visual').textContent=state.off?'纯听 · 开':'画面 · 开';
  document.querySelector('aside').style.display=state.off?'none':'';
+ document.querySelector('main').className=state.off?'audioOnly':'';
  document.querySelector('article').className=state.off?'listen':'';
  syncStory();
- if(!a.paused&&!document.hidden&&!state.off&&mode!=1&&window.storyRate)
+ if(!a.paused&&a.readyState>=3&&!document.hidden&&!state.off&&mode!=1&&window.storyRate)
   frameTimer=setInterval(syncStory,Math.round(1000/window.storyRate))
 }
 document.addEventListener('visibilitychange',paint);
 function start(){var r=a.play();if(r&&r.catch)r.catch(function(e){if(e.name!='AbortError')el('play').textContent=e.name=='NotAllowedError'?'▶ 开始听':'▶ 重试'})}
 function renderPage(num){
+ resetMap();
  var q=queue(i),pages=Math.ceil(q.length/6),root=el('courses');
  page=(num+pages)%pages;root.innerHTML='';
  for(var j=page*6;j<Math.min(q.length,(page+1)*6);j++)(function(n){
   var k=q[n],b=document.createElement('button'),d=Math.round(catalog[k][2][state.accent]);
   b.innerHTML='<b>'+(n<9?'0':'')+(n+1)+'</b><span>'+catalog[k][0]+'</span><small>'+stages[level(k)]+'<br>'+Math.floor(d/60)+':'+('0'+d%60).slice(-2)+'</small>';
   if(k==i)b.className='on';
-  b.onclick=function(){note('');select(k,true,false,0);el('play').focus()};
+  b.onclick=function(){note('');select(k,true,false,0);playerFocus()};
   root.appendChild(b)
  })(j);
  el('page').textContent=(page+1)+' / '+pages
@@ -191,14 +194,16 @@ function select(k,run,planned,from){
  var g=group(k);i=k;state.lesson=k;state.recent[g]=k;state.level=state.abilities[g];save();last=0;
  showPath();el('title').textContent=catalog[k][0];el('en').textContent='';el('cn').textContent='';
  el('fill').style.width='0%';
- var context=el('stage').getContext('2d');if(context)context.clearRect(0,0,360,300);
  if(window.invalidateStory)window.invalidateStory();
  fetchText(k);
  a.src=k<12?folders[state.accent]+k+'.mp3':'library/'+(folders[state.accent]||'us/')+catalog[k][1]+'.mp3';
  speed();showLength();
  el('accent').textContent=labels[state.accent]+' ▾';
  for(var j=0;j<4;j++)ages[j].className=j==g?'on':'';
- renderPage(Math.floor(position(k)/6));
+ var cards=el('courses');
+ if(planned&&cards.contains(document.activeElement)){
+  for(j=0;j<cards.children.length;j++)cards.children[j].className=queue(i)[page*6+j]==i?'on':''
+ }else renderPage(Math.floor(position(k)/6));
  if(run)start();else el('play').textContent='▶ 开始听';
  paint()
 }
@@ -277,22 +282,78 @@ function subtitles(){
 }
 el('caption').onclick=function(){state.subtitle=((state.subtitle||0)+1)%3;save();subtitles()};
 subtitles();
-document.onkeydown=function(e){
- var k=e.keyCode,active=document.activeElement;
- if(k==27&&!el('quiz').hidden){el('exitQuiz').click();return}
- if(k==27&&showing){closePanel();return}
- if(active===document.body&&(k==13||k==23||k==66)){e.preventDefault();el('play').click();return}
- if(k==23||k==66){e.preventDefault();active.click();return}
- if(k<37||k>40)return;e.preventDefault();
- var all=document.querySelectorAll(el('quiz').hidden?'main button,main a':'#quiz button:not([disabled])'),r=active.getBoundingClientRect(),best=Infinity,target;
- for(var j=0;j<all.length;j++){
-  var b=all[j],s=b.getBoundingClientRect();if(!s.width||b===active)continue;
-  var x=s.left+s.width/2-r.left-r.width/2,y=s.top+s.height/2-r.top-r.height/2;
-  var along=[-x,-y,x,y][k-37],across=Math.abs(k%2?y:x);
-  if(along<5||(k%2&&across>28))continue;
-  var cost=along+across*2;if(cost<best){best=cost;target=b}
+// Group by visual row. Use horizontal centres only within adjacent rows.
+function playerFocus(){
+ el('play').focus();
+ if(window.innerWidth>window.innerHeight)window.scrollTo(0,0)
+}
+el('browse').onclick=function(){
+ (el('courses').querySelector('.on')||el('courses').firstChild).focus();
+ el('path').scrollIntoView(true)
+};
+var focusMap;
+function resetMap(){focusMap=null}
+window.addEventListener('resize',resetMap);
+document.addEventListener('click',resetMap,true);
+function remoteMove(k){
+ var quiz=!el('quiz').hidden,root=quiz?el('quiz'):showing?panel:document.querySelector('main');
+ var active=document.activeElement,rows=[],row,here,j;
+ if(focusMap&&focusMap.root===root&&focusMap.current===active){
+  rows=focusMap.rows;here=focusMap.item
+ }else{
+  var all=root.querySelectorAll('button:not([disabled]),a');
+  for(j=0;j<all.length;j++){
+   var b=all[j],r=b.getBoundingClientRect();if(!r.width)continue;
+   var y=(r.top+r.bottom)/2;
+   if(!row||Math.abs(row.y-y)>Math.min(r.height,row.height)*.55){
+    row={y:y,height:r.height,items:[]};rows.push(row)
+   }
+   var item={node:b,x:(r.left+r.right)/2,index:rows.length-1};
+   row.items.push(item);if(b===active)here=item
+  }
  }
- if(target)target.focus()
+ if(!rows.length)return;
+ if(!here){(quiz||showing?rows[0].items[0].node:el('play')).focus();return}
+ var horizontal=k==37||k==39,sign=k<=38?-1:1;
+ row=rows[here.index+(horizontal?0:sign)];if(!row)return;
+ var best=Infinity,target;
+ for(j=0;j<row.items.length;j++){
+  var dx=row.items[j].x-here.x;
+  if(horizontal&&dx*sign<=0)continue;
+  if(Math.abs(dx)<best){best=Math.abs(dx);target=row.items[j]}
+ }
+ if(!target)return;
+ focusMap={root:root,rows:rows,current:target.node,item:target};
+ target=target.node;target.focus();
+ if(!quiz){
+  var rect=target.getBoundingClientRect(),pad=Math.round(innerHeight*.08);
+  if(rect.bottom>innerHeight-pad)window.scrollBy(0,rect.bottom-innerHeight+pad);
+  else if(rect.top<pad)window.scrollBy(0,rect.top-pad)
+ }
+}
+var lastMove=0;
+document.onkeydown=function(e){
+ var k=e.keyCode,active=document.activeElement,quiz=!el('quiz').hidden;
+ var back=k==27||k==4||k==461||k==10009||k==8||e.key=='BrowserBack';
+ var ok=k==13||k==23||k==66||e.key=='Select';
+ var media=k==179||e.key=='MediaPlayPause'||e.key=='MediaPlay'||e.key=='MediaPause'||k==176||k==177||e.key=='MediaTrackNext'||e.key=='MediaTrackPrevious';
+ if(k>=19&&k<=22)k=[38,40,37,39][k-19];
+ if(k>=37&&k<=40){
+  e.preventDefault();var now=Date.now();if(e.repeat&&now-lastMove<115)return;
+  lastMove=now;remoteMove(k);return
+ }
+ if(back&&!quiz&&!showing&&active===el('play')&&!window.pageYOffset)return;
+ if(!ok&&!back&&!media)return;
+ e.preventDefault();if(e.repeat)return;
+ if(back){
+  if(quiz)el('exitQuiz').click();else if(showing)closePanel();else playerFocus();
+ }else if(media){
+  if(quiz)return;
+  if(k==176||e.key=='MediaTrackNext')step(1);
+  else if(k==177||e.key=='MediaTrackPrevious')step(-1);
+  else if(e.key=='MediaPlay')start();else if(e.key=='MediaPause')a.pause();else el('play').click()
+ }else if(active===document.body)(quiz?el('listenAgain'):showing?panel.querySelector('button'):el('play')).click();
+ else active.click()
 };
 window.addEventListener('pagehide',remember);
-autoLabel();select(i,true,false,state.resume[i]||0);if(window.innerWidth>760)el('play').focus()
+autoLabel();select(i,true,false,state.resume[i]||0);if(innerWidth>innerHeight)playerFocus()

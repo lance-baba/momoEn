@@ -1,0 +1,63 @@
+aside{position:relative;top:auto;right:auto;bottom:auto;transform:none;-webkit-transform:none;width:100%;height:50vh;max-width:none;background:#bee4e0}
+#stage,#scene{position:absolute;left:0;top:0;width:100%;height:100%}
+.night aside{opacity:.55}
+.remote{display:none}
+button:focus,a:focus{position:relative;z-index:1;outline:3px solid #ff8e26;outline-offset:2px;box-shadow:0 0 0 2px #17392e}
+#title{width:auto;min-height:0}
+h1{margin-top:10px}
+@media (orientation:landscape){
+ main{width:49%;max-width:none;margin:0 0 0 auto;padding:3vh 2vw 5vh;font-size:1.38vw}
+ main.audioOnly{width:82%;max-width:1100px;margin:auto}
+ article{position:static;overflow:visible;border-radius:2vw}
+ aside{position:fixed;top:0;left:0;width:51%;height:100%}
+ header{font-size:1.85vw;line-height:6vh}
+ header svg{width:2.9vw;height:3vw;margin-right:.6vw}
+ .tools,.learn,.right,#visual,#caption,#auto,#length,#path button,.pager button,.seek button,main p,#notice,#courses small{font-size:1.24vw}
+ main button,.tools button,.right,#path button,.pager button,.seek button{min-height:5.9vh;padding:0 .8vw;border-radius:1vw}
+ .tools button{margin:0 0 0 .6vw}
+ nav{margin:2.6vh 0}
+ nav button{height:7.6vh;font-size:1.35vw;padding:0}
+ nav span{display:inline;font-size:inherit}
+ .copy,.listen .copy{width:100%;padding:3.6vh 2vw 2vh}
+ #title,.listen #title{font-size:1.34vw;line-height:1.4}
+ h1,.listen h1{font-size:3vw;line-height:1.16;margin:2.2vh 0 .7vh;min-height:7vw}
+ h1.long{font-size:2.07vw}
+ #cn{font-size:1.77vw;min-height:4.7vw;line-height:1.35}
+ section,.seek{margin:1.7vh 0 0;max-width:none}
+ section button{height:8.5vh;font-size:1.55vw}
+ #play,.sport #play{font-size:1.88vw;height:9.5vh}
+ .sport #play{height:11vh}
+ .seek button{font-size:1.38vw}
+ .remote{display:block;text-align:right;font-size:1.11vw;color:#45665c;margin-top:1vh;line-height:6vh}
+ .night .remote{color:#c6d6df}
+ #browse{float:left;color:inherit;font-size:1.3vw}
+ .learn{margin:2vh 0 0;justify-content:space-between;gap:0}
+ .learn button,#visual,#auto,#caption{padding:0 .52vw;margin:.6vh 0;min-height:6.5vh}
+ h2{font-size:1.48vw;line-height:6vh;margin:2.4vh 0}
+ #length{display:inline}
+ #groupTitle{font-size:inherit}
+ #path{gap:0}
+ #path button{margin-right:.8vw;flex:none}
+ #path #test{min-width:0;margin-right:0}
+ footer{display:-webkit-flex;display:flex;margin-top:2vh}
+ footer button{width:49%;font-size:1.32vw;padding:.82vw;margin-bottom:1.4vh}
+ footer b{padding:.5vw;margin-right:.5vw}
+ #courses small{min-width:0;font-size:1.1vw}
+ #panel button{font-size:1.3vw}
+}
+@media (orientation:landscape) and (max-aspect-ratio:3/2){
+ .copy{padding-top:5vh}
+ h1,.listen h1{margin-top:4vh}
+ #cn{min-height:8vh}
+ .tools button{margin-left:2px}
+}
+@media (orientation:landscape) and (max-width:900px){
+ main button,.tools button,.right,#path button,.pager button,.seek button{border-radius:8px}
+ .learn button,#visual,#auto,#caption{font-size:1.36vw;padding:0 .38vw}
+ .remote{font-size:1.22vw}
+}
+@media (orientation:portrait){
+ .copy{width:100%;padding:16px}
+ main{padding-top:8px}
+ nav{margin:8px 0}
+}

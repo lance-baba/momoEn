@@ -96,6 +96,35 @@ with sync_playwright() as p:
     }))''')
     old=page(1280,'Android 6.0')
     assert old.evaluate('storyRate==6')
+    for w,h in [(640,360),(960,540),(1024,768),(1920,1080),(1280,720)]:
+        old.set_viewport_size({'width':w,'height':h})
+        old.wait_for_timeout(180)
+        assert old.evaluate('''()=>{
+          const r=el("stage").getBoundingClientRect();
+          return r.width*r.height>=innerWidth*innerHeight*.5 &&
+            Math.max(el("stage").width,el("stage").height)<=420 &&
+            el('browse').getBoundingClientRect().bottom<innerHeight &&
+            document.body.scrollWidth<=innerWidth
+        }'''),(w,h)
+    old.screenshot(path='/tmp/tv-home.png')
+    def press(key,expected):
+        old.keyboard.press(key)
+        assert old.evaluate('document.activeElement.id')==expected, key
+    press('ArrowLeft','prev')
+    press('ArrowRight','play')
+    old.keyboard.press('ArrowDown')
+    press('ArrowDown','browse')
+    old.keyboard.press('Enter')
+    assert old.evaluate("el('courses').contains(document.activeElement)")
+    old.evaluate('step(1,true);a.pause()')
+    assert old.evaluate("el('courses').contains(document.activeElement)")
+    press('Escape','play')
+    old.evaluate("el('mode').click()")
+    old.keyboard.press('ArrowRight')
+    assert old.evaluate("panel.contains(document.activeElement)")
+    press('Escape','mode')
+    press('Escape','play')
+    old.evaluate("select(0,false)")
     old.keyboard.press('Enter');old.wait_for_function('a.currentTime>.5')
     old.click('#visual');assert old.evaluate('!frameTimer&&!a.paused')
     old.wait_for_function('current==1',timeout=4000)
