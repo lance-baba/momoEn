@@ -1,0 +1,118 @@
+[
+ "资料共享",
+ [
+  "talk:book:0",
+  "Someone is trying to share class notes. Listen for two different options.",
+  "有人想要分享课堂笔记。留意两个不同的选择。"
+ ],
+ [
+  "talk:book:1",
+  "Did you receive the notes I sent after yesterday's lecture?",
+  "你收到我昨天课后发的笔记了吗？"
+ ],
+ [
+  "talk:book:2",
+  "I got your message, but there was nothing attached to it.",
+  "收到消息了，但里面没有附件。"
+ ],
+ [
+  "talk:book:1",
+  "That's odd. I included pictures of all the diagrams.",
+  "奇怪，我把所有示意图的照片都放进去了。"
+ ],
+ [
+  "talk:book:2",
+  "Maybe the large email attachment went over the file size limit.",
+  "也许邮件附件太大，超过了文件大小限制。"
+ ],
+ [
+  "talk:book:1",
+  "I could split it into several smaller messages.",
+  "我可以把它拆成几封小一点的邮件。"
+ ],
+ [
+  "talk:book:2",
+  "That might get confusing if people read them out of order.",
+  "如果大家没按顺序看，可能会有点乱。"
+ ],
+ [
+  "talk:book:1",
+  "How about putting everything into a shared folder instead?",
+  "要不把所有内容放进共享文件夹吧？"
+ ],
+ [
+  "talk:book:2",
+  "That way we can all refer to the same version.",
+  "这样大家都能参考同一个版本。"
+ ],
+ [
+  "talk:book:1",
+  "I'll name each file after the topic it covers.",
+  "我会按每份文件的主题给它命名。"
+ ],
+ [
+  "talk:book:2",
+  "Don't forget to give everyone read access before you send the link.",
+  "发链接之前别忘记给所有人阅读权限。"
+ ],
+ [
+  "talk:book:1",
+  "I'll ask one person to try it before I tell the whole class.",
+  "通知全班之前，我先找个人试一下。"
+ ],
+ [
+  "talk:book:2",
+  "Great. I'll check the diagrams against my own notes tonight.",
+  "好，我今晚会对照自己的笔记核对示意图。"
+ ],
+ [
+  "talk:book:3",
+  "How would you describe the main purpose of the conversation at the study room?",
+  "你会怎样描述自习室这段对话的主要目的？"
+ ],
+ [
+  "talk:book:4",
+  "The aim was to share class notes, even though something had changed.",
+  "尽管出现了变动，目的仍然是分享课堂笔记。"
+ ],
+ [
+  "talk:book:3",
+  "Which detail explains why a large email attachment was no longer the best choice?",
+  "哪个细节解释了为什么很大的邮件附件不再是最佳选择？"
+ ],
+ [
+  "talk:book:4",
+  "It all came down to a file size limit.",
+  "关键在于文件大小限制。"
+ ],
+ [
+  "talk:book:3",
+  "Think back to the alternative they discussed at the study room.",
+  "回想一下他们在自习室讨论的替代方案。"
+ ],
+ [
+  "talk:book:4",
+  "That alternative was a shared folder.",
+  "替代方案就是共享文件夹。"
+ ],
+ [
+  "talk:book:3",
+  "If you were taking a message, would you write a large email attachment or a shared folder?",
+  "假如你要记录口信，你会写很大的邮件附件还是共享文件夹？"
+ ],
+ [
+  "talk:book:4",
+  "Make sure the final message says a shared folder.",
+  "最终的口信要写清楚共享文件夹。"
+ ],
+ [
+  "talk:book:3",
+  "Add a short note asking the person to give everyone read access.",
+  "再添一句简短的话，请对方给所有人阅读权限。"
+ ],
+ [
+  "talk:book:4",
+  "Can you read that message aloud as if you were still at the study room?",
+  "你能像还在自习室那样大声念出这条消息吗？"
+ ]
+]

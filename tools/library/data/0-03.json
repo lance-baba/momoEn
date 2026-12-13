@@ -1,0 +1,353 @@
+[
+ "穿衣小游戏",
+ [
+  "tile:hat:0:3:scarf",
+  "What's that little picture?",
+  "那张小图是什么？"
+ ],
+ [
+  "tile:hat:5:0:scarf",
+  "Put it on your head.",
+  "把它戴在头上。"
+ ],
+ [
+  "tile:hat:1:9:scarf",
+  "Wave to the hat.",
+  "向帽子挥挥手。"
+ ],
+ [
+  "tile:hat:1:2:scarf",
+  "The hat slides to the left.",
+  "帽子滑向左边。"
+ ],
+ [
+  "tile:hat:2:5:scarf",
+  "Is the hat on this side?",
+  "帽子在这边吗？"
+ ],
+ [
+  "tile:hat:3:1:scarf",
+  "The hat is right here.",
+  "帽子就在这里。"
+ ],
+ [
+  "tile:hat:4:7:scarf",
+  "Let's count the hat and the scarf.",
+  "我们来数数帽子和围巾。"
+ ],
+ [
+  "tile:sock:0:4:mitten",
+  "It's a sock.",
+  "是袜子。"
+ ],
+ [
+  "tile:sock:5:0:mitten",
+  "Wiggle your toes inside.",
+  "在里面动动脚趾。"
+ ],
+ [
+  "tile:sock:1:0:mitten",
+  "The sock goes up.",
+  "袜子往上了。"
+ ],
+ [
+  "tile:sock:1:3:mitten",
+  "Now the sock goes right.",
+  "现在袜子向右移。"
+ ],
+ [
+  "tile:sock:2:6:mitten",
+  "Point to the sock, not the mitten.",
+  "指指袜子，别指连指手套。"
+ ],
+ [
+  "tile:sock:3:2:mitten",
+  "We found the sock together.",
+  "我们一起找到了袜子。"
+ ],
+ [
+  "tile:sock:4:8:mitten",
+  "One sock and one mitten.",
+  "一个袜子，一个连指手套。"
+ ],
+ [
+  "tile:shoe:0:5:dress",
+  "Show me the shoe.",
+  "给我指指鞋子。"
+ ],
+ [
+  "tile:shoe:5:0:dress",
+  "Tap it on the floor.",
+  "用它点点地板。"
+ ],
+ [
+  "tile:shoe:1:1:dress",
+  "Watch the shoe come down.",
+  "看鞋子往下。"
+ ],
+ [
+  "tile:shoe:1:4:dress",
+  "The shoe is hiding.",
+  "鞋子躲起来了。"
+ ],
+ [
+  "tile:shoe:2:7:dress",
+  "I see a dress and a shoe.",
+  "我看到连衣裙和鞋子。"
+ ],
+ [
+  "tile:shoe:3:3:dress",
+  "Hello again, little shoe.",
+  "又见面了，小小的鞋子。"
+ ],
+ [
+  "tile:shoe:4:9:dress",
+  "Goodbye, shoe. Goodbye, dress.",
+  "再见，鞋子。再见，连衣裙。"
+ ],
+ [
+  "tile:boot:0:6:bag",
+  "Here comes the boot.",
+  "靴子来了。"
+ ],
+ [
+  "tile:boot:5:0:bag",
+  "Splash in a puddle.",
+  "踩踩水坑。"
+ ],
+ [
+  "tile:boot:1:2:bag",
+  "The boot slides to the left.",
+  "靴子滑向左边。"
+ ],
+ [
+  "tile:boot:1:5:bag",
+  "Where did the boot go?",
+  "靴子去哪儿了？"
+ ],
+ [
+  "tile:boot:2:8:bag",
+  "Show me the boot first.",
+  "先指指靴子。"
+ ],
+ [
+  "tile:boot:3:4:bag",
+  "One boot, all by itself.",
+  "只有一个靴子。"
+ ],
+ [
+  "tile:boot:4:0:bag",
+  "The boot and the bag are together.",
+  "靴子和包在一起。"
+ ],
+ [
+  "tile:coat:0:7:hat",
+  "I spy a coat.",
+  "我发现一个外套。"
+ ],
+ [
+  "tile:coat:5:0:hat",
+  "Zip it all the way up.",
+  "把拉链拉到顶。"
+ ],
+ [
+  "tile:coat:1:3:hat",
+  "Now the coat goes right.",
+  "现在外套向右移。"
+ ],
+ [
+  "tile:coat:1:6:hat",
+  "There's the coat again!",
+  "外套又出现了！"
+ ],
+ [
+  "tile:coat:2:9:hat",
+  "Can you name the coat?",
+  "你会说外套的名字吗？"
+ ],
+ [
+  "tile:coat:3:5:hat",
+  "Look closely at the coat.",
+  "仔细看看外套。"
+ ],
+ [
+  "tile:coat:4:1:hat",
+  "Here's the coat beside the hat.",
+  "外套就在帽子旁边。"
+ ],
+ [
+  "tile:shirt:0:8:sock",
+  "Let's find the shirt.",
+  "我们找找衬衫。"
+ ],
+ [
+  "tile:shirt:5:0:sock",
+  "Find a little button.",
+  "找找小纽扣。"
+ ],
+ [
+  "tile:shirt:1:4:sock",
+  "The shirt is hiding.",
+  "衬衫躲起来了。"
+ ],
+ [
+  "tile:shirt:1:7:sock",
+  "The shirt is getting bigger.",
+  "衬衫变大了。"
+ ],
+ [
+  "tile:shirt:2:0:sock",
+  "Is this the shirt or the sock?",
+  "这是衬衫还是袜子？"
+ ],
+ [
+  "tile:shirt:3:6:sock",
+  "I like this shirt.",
+  "我喜欢这个衬衫。"
+ ],
+ [
+  "tile:shirt:4:2:sock",
+  "The shirt is above the sock.",
+  "衬衫在袜子上面。"
+ ],
+ [
+  "tile:scarf:0:9:shoe",
+  "Look, a scarf!",
+  "看，围巾！"
+ ],
+ [
+  "tile:scarf:5:0:shoe",
+  "Feel the soft fabric.",
+  "摸摸柔软的布料。"
+ ],
+ [
+  "tile:scarf:1:5:shoe",
+  "Where did the scarf go?",
+  "围巾去哪儿了？"
+ ],
+ [
+  "tile:scarf:1:8:shoe",
+  "What a tiny scarf!",
+  "多小的围巾呀！"
+ ],
+ [
+  "tile:scarf:2:1:shoe",
+  "Can you find the scarf next to the shoe?",
+  "能在鞋子旁边找到围巾吗？"
+ ],
+ [
+  "tile:scarf:3:7:shoe",
+  "Here's our little scarf.",
+  "我们的围巾在这里。"
+ ],
+ [
+  "tile:scarf:4:3:shoe",
+  "The scarf is below the shoe.",
+  "围巾在鞋子下面。"
+ ],
+ [
+  "tile:mitten:0:0:boot",
+  "Can you see the mitten?",
+  "你看到连指手套了吗？"
+ ],
+ [
+  "tile:mitten:5:0:boot",
+  "Find the thumb.",
+  "找找拇指的位置。"
+ ],
+ [
+  "tile:mitten:1:6:boot",
+  "There's the mitten again!",
+  "连指手套又出现了！"
+ ],
+ [
+  "tile:mitten:1:9:boot",
+  "Wave to the mitten.",
+  "向连指手套挥挥手。"
+ ],
+ [
+  "tile:mitten:2:2:boot",
+  "Which one is the mitten?",
+  "哪个是连指手套？"
+ ],
+ [
+  "tile:mitten:3:8:boot",
+  "You spotted the mitten!",
+  "你发现了连指手套！"
+ ],
+ [
+  "tile:mitten:4:4:boot",
+  "The mitten comes before the boot.",
+  "连指手套排在靴子前面。"
+ ],
+ [
+  "tile:dress:0:1:coat",
+  "There's a dress!",
+  "有个连衣裙！"
+ ],
+ [
+  "tile:dress:5:0:coat",
+  "Give it a little twirl.",
+  "穿着它转个圈。"
+ ],
+ [
+  "tile:dress:1:7:coat",
+  "The dress is getting bigger.",
+  "连衣裙变大了。"
+ ],
+ [
+  "tile:dress:1:0:coat",
+  "The dress goes up.",
+  "连衣裙往上了。"
+ ],
+ [
+  "tile:dress:2:3:coat",
+  "Do you remember the dress?",
+  "还记得连衣裙吗？"
+ ],
+ [
+  "tile:dress:3:9:coat",
+  "Let's say it together. dress!",
+  "一起说，连衣裙！"
+ ],
+ [
+  "tile:dress:4:5:coat",
+  "The dress comes after the coat.",
+  "连衣裙排在外套后面。"
+ ],
+ [
+  "tile:bag:0:2:shirt",
+  "Say hello to the bag.",
+  "和包打个招呼。"
+ ],
+ [
+  "tile:bag:5:0:shirt",
+  "Look inside the pocket.",
+  "看看口袋里面。"
+ ],
+ [
+  "tile:bag:1:8:shirt",
+  "What a tiny bag!",
+  "多小的包呀！"
+ ],
+ [
+  "tile:bag:1:1:shirt",
+  "Watch the bag come down.",
+  "看包往下。"
+ ],
+ [
+  "tile:bag:2:4:shirt",
+  "Let's pick the bag this time.",
+  "这次选包吧。"
+ ],
+ [
+  "tile:bag:3:0:shirt",
+  "Yes, that's the bag!",
+  "对，那是包！"
+ ],
+ [
+  "tile:bag:4:6:shirt",
+  "First the bag, then the shirt.",
+  "先是包，再是衬衫。"
+ ]
+]

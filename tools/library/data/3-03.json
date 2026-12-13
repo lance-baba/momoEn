@@ -1,0 +1,118 @@
+[
+ "咖啡店的预约",
+ [
+  "talk:cup:0",
+  "Someone is trying to reserve a table for six. Listen for two different options.",
+  "有人想要为六人订桌。留意两个不同的选择。"
+ ],
+ [
+  "talk:cup:1",
+  "I'm calling about a table I booked for Saturday afternoon.",
+  "我想问一下我订的周六下午的桌子。"
+ ],
+ [
+  "talk:cup:2",
+  "Was that the table for six on the outdoor terrace?",
+  "是露台上那张六人桌吗？"
+ ],
+ [
+  "talk:cup:1",
+  "That's right. I've just seen the weather forecast.",
+  "是的，我刚看了天气预报。"
+ ],
+ [
+  "talk:cup:2",
+  "They're expecting heavy rain right around lunchtime.",
+  "预计午饭前后会下大雨。"
+ ],
+ [
+  "talk:cup:1",
+  "We could move you inside, but the main room is full.",
+  "可以帮你们搬进屋，不过大厅已经满了。"
+ ],
+ [
+  "talk:cup:2",
+  "Is the little room at the back available?",
+  "后面的小房间还有空吗？"
+ ],
+ [
+  "talk:cup:1",
+  "It is, as long as you don't mind sharing it with another group.",
+  "有的，只要你们不介意和另一组人共用。"
+ ],
+ [
+  "talk:cup:2",
+  "We're meeting to discuss a book, so it might get lively.",
+  "我们要办读书讨论会，可能会很热闹。"
+ ],
+ [
+  "talk:cup:1",
+  "The other group is a knitting club. They're quite chatty too.",
+  "另一组是编织社，他们也挺能聊的。"
+ ],
+ [
+  "talk:cup:2",
+  "In that case, the back room sounds just right.",
+  "那样的话，后面的房间正合适。"
+ ],
+ [
+  "talk:cup:1",
+  "Could you confirm the booking by phone on Friday morning?",
+  "周五上午能再来个电话确认预订吗？"
+ ],
+ [
+  "talk:cup:2",
+  "Certainly. I'll put a reminder on my calendar now.",
+  "当然，我现在就往日历里加个提醒。"
+ ],
+ [
+  "talk:cup:3",
+  "How would you describe the main purpose of the conversation at the café?",
+  "你会怎样描述咖啡馆这段对话的主要目的？"
+ ],
+ [
+  "talk:cup:4",
+  "The aim was to reserve a table for six, even though something had changed.",
+  "尽管出现了变动，目的仍然是为六人订桌。"
+ ],
+ [
+  "talk:cup:3",
+  "Which detail explains why the outdoor terrace was no longer the best choice?",
+  "哪个细节解释了为什么露台不再是最佳选择？"
+ ],
+ [
+  "talk:cup:4",
+  "It all came down to a forecast of heavy rain.",
+  "关键在于大雨预报。"
+ ],
+ [
+  "talk:cup:3",
+  "Think back to the alternative they discussed at the café.",
+  "回想一下他们在咖啡馆讨论的替代方案。"
+ ],
+ [
+  "talk:cup:4",
+  "That alternative was the back room.",
+  "替代方案就是后面的房间。"
+ ],
+ [
+  "talk:cup:3",
+  "If you were taking a message, would you write the outdoor terrace or the back room?",
+  "假如你要记录口信，你会写露台还是后面的房间？"
+ ],
+ [
+  "talk:cup:4",
+  "Make sure the final message says the back room.",
+  "最终的口信要写清楚后面的房间。"
+ ],
+ [
+  "talk:cup:3",
+  "Add a short note asking the person to confirm the booking by phone.",
+  "再添一句简短的话，请对方打电话确认预订。"
+ ],
+ [
+  "talk:cup:4",
+  "Can you read that message aloud as if you were still at the café?",
+  "你能像还在咖啡馆那样大声念出这条消息吗？"
+ ]
+]

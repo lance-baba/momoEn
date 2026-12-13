@@ -1,0 +1,118 @@
+[
+ "周末搬家",
+ [
+  "talk:chair:0",
+  "Picture yourself at the apartment building, trying to move a heavy desk.",
+  "想象自预约一个时段在公寓楼，想要搬一张沉重的书桌。"
+ ],
+ [
+  "talk:chair:1",
+  "I'm moving out on Saturday and I need to move a heavy desk.",
+  "我周六搬家，要搬一张很重的书桌。"
+ ],
+ [
+  "talk:chair:2",
+  "Have you measured the opening of the main elevator?",
+  "你量过主电梯的门宽吗？"
+ ],
+ [
+  "talk:chair:1",
+  "I did, and the doorway is too narrow by a few inches.",
+  "量过了，门口还差几英寸宽。"
+ ],
+ [
+  "talk:chair:2",
+  "Can you take the legs off the desk?",
+  "桌腿能拆下来吗？"
+ ],
+ [
+  "talk:chair:1",
+  "They're part of the frame, so I'd rather leave them alone.",
+  "桌腿是框架的一部分，我不太想拆。"
+ ],
+ [
+  "talk:chair:2",
+  "The service elevator at the back has a much wider door.",
+  "后面的货梯门宽多了。"
+ ],
+ [
+  "talk:chair:1",
+  "Can anybody use it, or do I need permission?",
+  "谁都能用，还是需要先获得许可？"
+ ],
+ [
+  "talk:chair:2",
+  "Residents can use it, but they have to book a time slot.",
+  "住户可以用，但要预约时段。"
+ ],
+ [
+  "talk:chair:1",
+  "Is there anything available between nine and eleven?",
+  "九点到十一点之间还有空吗？"
+ ],
+ [
+  "talk:chair:2",
+  "I can give you half an hour starting at ten.",
+  "十点开始有半小时可以给你。"
+ ],
+ [
+  "talk:chair:1",
+  "That's all I need. I'll have everything ready downstairs by then.",
+  "够用了，到时我会在楼下把一切准备好。"
+ ],
+ [
+  "talk:chair:2",
+  "I'll put your apartment number on the schedule.",
+  "我把你的公寓号写进安排表里。"
+ ],
+ [
+  "talk:chair:3",
+  "Think about the sequence of events at the apartment building.",
+  "想想公寓楼发生的事情的先后顺序。"
+ ],
+ [
+  "talk:chair:4",
+  "At first, everyone was expecting the main elevator.",
+  "起初，大家预期的是主电梯。"
+ ],
+ [
+  "talk:chair:3",
+  "Then someone mentioned a narrow doorway. What happened next?",
+  "接着有人提到门口太窄。下一步发生了什么？"
+ ],
+ [
+  "talk:chair:4",
+  "They discussed the service elevator as a way to solve the problem.",
+  "他们讨论了货梯这个解决办法。"
+ ],
+ [
+  "talk:chair:3",
+  "Was the main elevator still part of the final arrangement?",
+  "最后的安排里还包括主电梯吗？"
+ ],
+ [
+  "talk:chair:4",
+  "No, the important thing to remember now is the service elevator.",
+  "没有，现在要记住的是货梯。"
+ ],
+ [
+  "talk:chair:3",
+  "What would you say if someone asked how to move a heavy desk?",
+  "如果有人问该怎样搬一张沉重的书桌，你会怎么说？"
+ ],
+ [
+  "talk:chair:4",
+  "First mention the change from the main elevator to the service elevator.",
+  "先提到从主电梯变成货梯。"
+ ],
+ [
+  "talk:chair:3",
+  "Finish by explaining why it's useful to book a time slot.",
+  "最后说明为什么预约一个时段有帮助。"
+ ],
+ [
+  "talk:chair:4",
+  "Now tell the story of what happened at the apartment building in your own words.",
+  "现在用自预约一个时段的话讲讲公寓楼的经历。"
+ ]
+]

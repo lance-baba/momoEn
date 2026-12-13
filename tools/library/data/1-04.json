@@ -1,0 +1,63 @@
+[
+ "神奇画笔",
+ [
+  "play:frog:0",
+  "Frog gets a new paintbrush.",
+  "青蛙得到一支新画笔。"
+ ],
+ [
+  "play:bowl:1",
+  "First comes a picture of a bowl.",
+  "先画了一幅碗的画。"
+ ],
+ [
+  "play:frog:bowl:2",
+  "Frog adds a little bit of blue.",
+  "青蛙添了一点蓝色。"
+ ],
+ [
+  "play:bowl:3",
+  "The bowl jumps off the page!",
+  "碗从画纸上跳了出来！"
+ ],
+ [
+  "play:dog:4",
+  "Dog can't believe it.",
+  "小狗简直不敢相信。"
+ ],
+ [
+  "play:dog:pan:0",
+  "Can you draw a pan for me?",
+  "能帮我画一个平底锅吗？"
+ ],
+ [
+  "play:frog:1",
+  "Frog dips the brush in yellow paint.",
+  "青蛙把画笔蘸进黄色颜料里。"
+ ],
+ [
+  "play:pan:2",
+  "Here comes a bright yellow pan.",
+  "一个亮黄色的平底锅出现了。"
+ ],
+ [
+  "play:dog:pan:3",
+  "Dog gives the picture a little shake.",
+  "小狗轻轻晃晃画。"
+ ],
+ [
+  "play:bowl:pan:4",
+  "Now the bowl and the pan are dancing!",
+  "现在碗和平底锅一起跳舞啦！"
+ ],
+ [
+  "play:frog:dog:0",
+  "Frog and Dog dance along.",
+  "青蛙和小狗也跟着跳。"
+ ],
+ [
+  "play:frog:1",
+  "What should Frog paint next?",
+  "青蛙接下来应该画什么呢？"
+ ]
+]

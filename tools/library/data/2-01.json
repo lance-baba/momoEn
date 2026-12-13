@@ -1,0 +1,178 @@
+[
+ "水果店 · 找零钱",
+ [
+  "pair:apple:car:0",
+  "At the fruit stand, Mia has four coins.",
+  "在水果摊前，米娅有4枚硬币。"
+ ],
+ [
+  "pair:apple:car:1",
+  "The apple costs three coins today.",
+  "今天苹果卖3枚硬币。"
+ ],
+ [
+  "pair:apple:car:2",
+  "How much will Mia have left after buying the apple?",
+  "买下苹果后，米娅还剩多少钱？"
+ ],
+ [
+  "pair:apple:car:3",
+  "Take three away from four and you get one.",
+  "用4减去3，得到1。"
+ ],
+ [
+  "pair:apple:car:4",
+  "That's enough for Mia to save one coin for tomorrow.",
+  "这样米娅可以给明天留1枚硬币。"
+ ],
+ [
+  "pair:pear:boat:0",
+  "At the fruit stand, Ben has six coins.",
+  "在水果摊前，本有6枚硬币。"
+ ],
+ [
+  "pair:pear:boat:1",
+  "The pear costs four coins today.",
+  "今天梨卖4枚硬币。"
+ ],
+ [
+  "pair:pear:boat:2",
+  "How much will Ben have left after buying the pear?",
+  "买下梨后，本还剩多少钱？"
+ ],
+ [
+  "pair:pear:boat:3",
+  "Take four away from six and you get two.",
+  "用6减去4，得到2。"
+ ],
+ [
+  "pair:pear:boat:4",
+  "That's enough for Ben to save two coins for tomorrow.",
+  "这样本可以给明天留2枚硬币。"
+ ],
+ [
+  "pair:banana:plane:0",
+  "At the fruit stand, Lily has eight coins.",
+  "在水果摊前，莉莉有8枚硬币。"
+ ],
+ [
+  "pair:banana:plane:1",
+  "The banana costs five coins today.",
+  "今天香蕉卖5枚硬币。"
+ ],
+ [
+  "pair:banana:plane:2",
+  "How much will Lily have left after buying the banana?",
+  "买下香蕉后，莉莉还剩多少钱？"
+ ],
+ [
+  "pair:banana:plane:3",
+  "Take five away from eight and you get three.",
+  "用8减去5，得到3。"
+ ],
+ [
+  "pair:banana:plane:4",
+  "That's enough for Lily to save three coins for tomorrow.",
+  "这样莉莉可以给明天留3枚硬币。"
+ ],
+ [
+  "pair:orange:block:0",
+  "At the fruit stand, Jack has seven coins.",
+  "在水果摊前，杰克有7枚硬币。"
+ ],
+ [
+  "pair:orange:block:1",
+  "The orange costs six coins today.",
+  "今天橙子卖6枚硬币。"
+ ],
+ [
+  "pair:orange:block:2",
+  "How much will Jack have left after buying the orange?",
+  "买下橙子后，杰克还剩多少钱？"
+ ],
+ [
+  "pair:orange:block:3",
+  "Take six away from seven and you get one.",
+  "用7减去6，得到1。"
+ ],
+ [
+  "pair:orange:block:4",
+  "That's enough for Jack to save one coin for tomorrow.",
+  "这样杰克可以给明天留1枚硬币。"
+ ],
+ [
+  "pair:lemon:doll:0",
+  "At the fruit stand, Zoe has nine coins.",
+  "在水果摊前，佐伊有9枚硬币。"
+ ],
+ [
+  "pair:lemon:doll:1",
+  "The lemon costs seven coins today.",
+  "今天柠檬卖7枚硬币。"
+ ],
+ [
+  "pair:lemon:doll:2",
+  "How much will Zoe have left after buying the lemon?",
+  "买下柠檬后，佐伊还剩多少钱？"
+ ],
+ [
+  "pair:lemon:doll:3",
+  "Take seven away from nine and you get two.",
+  "用9减去7，得到2。"
+ ],
+ [
+  "pair:lemon:doll:4",
+  "That's enough for Zoe to save two coins for tomorrow.",
+  "这样佐伊可以给明天留2枚硬币。"
+ ],
+ [
+  "pair:peach:bear:0",
+  "At the fruit stand, Leo has six coins.",
+  "在水果摊前，利奥有6枚硬币。"
+ ],
+ [
+  "pair:peach:bear:1",
+  "The peach costs three coins today.",
+  "今天桃子卖3枚硬币。"
+ ],
+ [
+  "pair:peach:bear:2",
+  "How much will Leo have left after buying the peach?",
+  "买下桃子后，利奥还剩多少钱？"
+ ],
+ [
+  "pair:peach:bear:3",
+  "Take three away from six and you get three.",
+  "用6减去3，得到3。"
+ ],
+ [
+  "pair:peach:bear:4",
+  "That's enough for Leo to save three coins for tomorrow.",
+  "这样利奥可以给明天留3枚硬币。"
+ ],
+ [
+  "pair:melon:ball:0",
+  "At the fruit stand, Ruby has five coins.",
+  "在水果摊前，露比有5枚硬币。"
+ ],
+ [
+  "pair:melon:ball:1",
+  "The melon costs four coins today.",
+  "今天甜瓜卖4枚硬币。"
+ ],
+ [
+  "pair:melon:ball:2",
+  "How much will Ruby have left after buying the melon?",
+  "买下甜瓜后，露比还剩多少钱？"
+ ],
+ [
+  "pair:melon:ball:3",
+  "Take four away from five and you get one.",
+  "用5减去4，得到1。"
+ ],
+ [
+  "pair:melon:ball:4",
+  "That's enough for Ruby to save one coin for tomorrow.",
+  "这样露比可以给明天留1枚硬币。"
+ ]
+]

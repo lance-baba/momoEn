@@ -1,0 +1,118 @@
+[
+ "做报告的设备",
+ [
+  "talk:lamp:0",
+  "Here's a conversation at the lecture hall. Listen for a specific request.",
+  "下面是发生在报告厅的对话，注意听具体请求。"
+ ],
+ [
+  "talk:lamp:1",
+  "I've connected my laptop, but the ceiling projector isn't showing anything.",
+  "我连上了电脑，可是吊装投影仪什么都没显示。"
+ ],
+ [
+  "talk:lamp:2",
+  "Did you select the correct input on the control panel?",
+  "你在控制面板上选对输入源了吗？"
+ ],
+ [
+  "talk:lamp:1",
+  "Yes, and the technician thinks we have a faulty cable.",
+  "选对了，技术人员认为有根线缆坏了。"
+ ],
+ [
+  "talk:lamp:2",
+  "They're sending a replacement over from the other building.",
+  "他们会从另一栋楼送个替换件过来。"
+ ],
+ [
+  "talk:lamp:1",
+  "My research presentation starts in less than twenty minutes.",
+  "不到二十分钟我就要展示研究成果了。"
+ ],
+ [
+  "talk:lamp:2",
+  "We can set up a portable screen at the front as a backup.",
+  "我们可以在前面放一台便携式显示屏备用。"
+ ],
+ [
+  "talk:lamp:1",
+  "Will the people sitting in the back be able to read the graphs?",
+  "坐在后面的人能看清图表吗？"
+ ],
+ [
+  "talk:lamp:2",
+  "Let's move the chairs closer and leave the last two rows empty.",
+  "我们把椅子往前挪，最后两排空出来。"
+ ],
+ [
+  "talk:lamp:1",
+  "I'd like to test the slides in advance, especially the video clip.",
+  "我想提前测试幻灯片，特别是视频片段。"
+ ],
+ [
+  "talk:lamp:2",
+  "Go ahead. I'll stand at the back and check the sound.",
+  "开始吧，我去后面听听声音。"
+ ],
+ [
+  "talk:lamp:1",
+  "The picture looks clear on this screen. How does it sound?",
+  "这个屏幕上的画面很清楚，声音怎么样？"
+ ],
+ [
+  "talk:lamp:2",
+  "I can hear every word, so let's stick with this setup.",
+  "每个字都听得清，就用这套设备吧。"
+ ],
+ [
+  "talk:lamp:3",
+  "Which two possibilities did you hear while listening to the conversation at the lecture hall?",
+  "刚才报告厅的对话中提到了哪两种可能？"
+ ],
+ [
+  "talk:lamp:4",
+  "You heard both the ceiling projector and a portable screen.",
+  "你听到了吊装投影仪和便携式显示屏。"
+ ],
+ [
+  "talk:lamp:3",
+  "Only one of those choices will help the person present a research project now.",
+  "现在只有其中一个选择能帮当事人展示研究项目。"
+ ],
+ [
+  "talk:lamp:4",
+  "Was it the first suggestion, the ceiling projector?",
+  "是最先提到的吊装投影仪吗？"
+ ],
+ [
+  "talk:lamp:3",
+  "No, the new arrangement is a portable screen.",
+  "不是，新的安排是便携式显示屏。"
+ ],
+ [
+  "talk:lamp:4",
+  "Listen again in your mind for the cause of the change at the lecture hall.",
+  "在脑海中回想一下报告厅那次变化的原因。"
+ ],
+ [
+  "talk:lamp:3",
+  "Did you catch the part about a faulty cable?",
+  "你听到关于一根故障线缆的部分了吗？"
+ ],
+ [
+  "talk:lamp:4",
+  "Now imagine the conversation at the lecture hall has just ended.",
+  "现在想象一下，报告厅的对话刚刚结束。"
+ ],
+ [
+  "talk:lamp:3",
+  "What action is still needed? Remember to test the slides in advance.",
+  "还有什么事要做？记得提前测试幻灯片。"
+ ],
+ [
+  "talk:lamp:4",
+  "Try saying that last reminder politely to someone at the lecture hall.",
+  "试着向报告厅的人礼貌地说出最后那个提醒。"
+ ]
+]

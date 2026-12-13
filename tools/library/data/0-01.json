@@ -1,0 +1,353 @@
+[
+ "水果篮",
+ [
+  "tile:apple:0:1:lemon",
+  "There's an apple!",
+  "有个苹果！"
+ ],
+ [
+  "tile:apple:5:0:lemon",
+  "Take a crunchy bite.",
+  "脆脆地咬一口。"
+ ],
+ [
+  "tile:apple:1:5:lemon",
+  "Where did the apple go?",
+  "苹果去哪儿了？"
+ ],
+ [
+  "tile:apple:1:8:lemon",
+  "What a tiny apple!",
+  "多小的苹果呀！"
+ ],
+ [
+  "tile:apple:2:9:lemon",
+  "Can you name the apple?",
+  "你会说苹果的名字吗？"
+ ],
+ [
+  "tile:apple:3:3:lemon",
+  "Hello again, little apple.",
+  "又见面了，小小的苹果。"
+ ],
+ [
+  "tile:apple:4:7:lemon",
+  "Let's count the apple and the lemon.",
+  "我们来数数苹果和柠檬。"
+ ],
+ [
+  "tile:pear:0:2:peach",
+  "Say hello to the pear.",
+  "和梨打个招呼。"
+ ],
+ [
+  "tile:pear:5:0:peach",
+  "Feel the round bottom.",
+  "摸摸圆圆的底部。"
+ ],
+ [
+  "tile:pear:1:6:peach",
+  "There's the pear again!",
+  "梨又出现了！"
+ ],
+ [
+  "tile:pear:1:9:peach",
+  "Wave to the pear.",
+  "向梨挥挥手。"
+ ],
+ [
+  "tile:pear:2:0:peach",
+  "Is this the pear or the peach?",
+  "这是梨还是桃子？"
+ ],
+ [
+  "tile:pear:3:4:peach",
+  "One pear, all by itself.",
+  "只有一个梨。"
+ ],
+ [
+  "tile:pear:4:8:peach",
+  "One pear and one peach.",
+  "一个梨，一个桃子。"
+ ],
+ [
+  "tile:banana:0:3:melon",
+  "What's that little picture?",
+  "那张小图是什么？"
+ ],
+ [
+  "tile:banana:5:0:melon",
+  "Peel it from the top.",
+  "从上面剥开。"
+ ],
+ [
+  "tile:banana:1:7:melon",
+  "The banana is getting bigger.",
+  "香蕉变大了。"
+ ],
+ [
+  "tile:banana:1:0:melon",
+  "The banana goes up.",
+  "香蕉往上了。"
+ ],
+ [
+  "tile:banana:2:1:melon",
+  "Can you find the banana next to the melon?",
+  "能在甜瓜旁边找到香蕉吗？"
+ ],
+ [
+  "tile:banana:3:5:melon",
+  "Look closely at the banana.",
+  "仔细看看香蕉。"
+ ],
+ [
+  "tile:banana:4:9:melon",
+  "Goodbye, banana. Goodbye, melon.",
+  "再见，香蕉。再见，甜瓜。"
+ ],
+ [
+  "tile:orange:0:4:strawberry",
+  "It's an orange.",
+  "是橙子。"
+ ],
+ [
+  "tile:orange:5:0:strawberry",
+  "Smell that fresh juice.",
+  "闻闻新鲜的果汁。"
+ ],
+ [
+  "tile:orange:1:8:strawberry",
+  "What a tiny orange!",
+  "多小的橙子呀！"
+ ],
+ [
+  "tile:orange:1:1:strawberry",
+  "Watch the orange come down.",
+  "看橙子往下。"
+ ],
+ [
+  "tile:orange:2:2:strawberry",
+  "Which one is the orange?",
+  "哪个是橙子？"
+ ],
+ [
+  "tile:orange:3:6:strawberry",
+  "I like this orange.",
+  "我喜欢这个橙子。"
+ ],
+ [
+  "tile:orange:4:0:strawberry",
+  "The orange and the strawberry are together.",
+  "橙子和草莓在一起。"
+ ],
+ [
+  "tile:lemon:0:5:cherry",
+  "Show me the lemon.",
+  "给我指指柠檬。"
+ ],
+ [
+  "tile:lemon:5:0:cherry",
+  "Make a sour face.",
+  "做个酸酸的表情。"
+ ],
+ [
+  "tile:lemon:1:9:cherry",
+  "Wave to the lemon.",
+  "向柠檬挥挥手。"
+ ],
+ [
+  "tile:lemon:1:2:cherry",
+  "The lemon slides to the left.",
+  "柠檬滑向左边。"
+ ],
+ [
+  "tile:lemon:2:3:cherry",
+  "Do you remember the lemon?",
+  "还记得柠檬吗？"
+ ],
+ [
+  "tile:lemon:3:7:cherry",
+  "Here's our little lemon.",
+  "我们的柠檬在这里。"
+ ],
+ [
+  "tile:lemon:4:1:cherry",
+  "Here's the lemon beside the cherry.",
+  "柠檬就在樱桃旁边。"
+ ],
+ [
+  "tile:peach:0:6:pineapple",
+  "Here comes the peach.",
+  "桃子来了。"
+ ],
+ [
+  "tile:peach:5:0:pineapple",
+  "Feel the fuzzy skin.",
+  "摸摸毛茸茸的果皮。"
+ ],
+ [
+  "tile:peach:1:0:pineapple",
+  "The peach goes up.",
+  "桃子往上了。"
+ ],
+ [
+  "tile:peach:1:3:pineapple",
+  "Now the peach goes right.",
+  "现在桃子向右移。"
+ ],
+ [
+  "tile:peach:2:4:pineapple",
+  "Let's pick the peach this time.",
+  "这次选桃子吧。"
+ ],
+ [
+  "tile:peach:3:8:pineapple",
+  "You spotted the peach!",
+  "你发现了桃子！"
+ ],
+ [
+  "tile:peach:4:2:pineapple",
+  "The peach is above the pineapple.",
+  "桃子在菠萝上面。"
+ ],
+ [
+  "tile:melon:0:7:apple",
+  "I spy a melon.",
+  "我发现一个甜瓜。"
+ ],
+ [
+  "tile:melon:5:0:apple",
+  "Tap the big melon.",
+  "拍拍大甜瓜。"
+ ],
+ [
+  "tile:melon:1:1:apple",
+  "Watch the melon come down.",
+  "看甜瓜往下。"
+ ],
+ [
+  "tile:melon:1:4:apple",
+  "The melon is hiding.",
+  "甜瓜躲起来了。"
+ ],
+ [
+  "tile:melon:2:5:apple",
+  "Is the melon on this side?",
+  "甜瓜在这边吗？"
+ ],
+ [
+  "tile:melon:3:9:apple",
+  "Let's say it together. melon!",
+  "一起说，甜瓜！"
+ ],
+ [
+  "tile:melon:4:3:apple",
+  "The melon is below the apple.",
+  "甜瓜在苹果下面。"
+ ],
+ [
+  "tile:strawberry:0:8:pear",
+  "Let's find the strawberry.",
+  "我们找找草莓。"
+ ],
+ [
+  "tile:strawberry:5:0:pear",
+  "Find the tiny seeds.",
+  "找找小小的籽。"
+ ],
+ [
+  "tile:strawberry:1:2:pear",
+  "The strawberry slides to the left.",
+  "草莓滑向左边。"
+ ],
+ [
+  "tile:strawberry:1:5:pear",
+  "Where did the strawberry go?",
+  "草莓去哪儿了？"
+ ],
+ [
+  "tile:strawberry:2:6:pear",
+  "Point to the strawberry, not the pear.",
+  "指指草莓，别指梨。"
+ ],
+ [
+  "tile:strawberry:3:0:pear",
+  "Yes, that's the strawberry!",
+  "对，那是草莓！"
+ ],
+ [
+  "tile:strawberry:4:4:pear",
+  "The strawberry comes before the pear.",
+  "草莓排在梨前面。"
+ ],
+ [
+  "tile:cherry:0:9:banana",
+  "Look, a cherry!",
+  "看，樱桃！"
+ ],
+ [
+  "tile:cherry:5:0:banana",
+  "Look at the long stem.",
+  "看看长长的梗。"
+ ],
+ [
+  "tile:cherry:1:3:banana",
+  "Now the cherry goes right.",
+  "现在樱桃向右移。"
+ ],
+ [
+  "tile:cherry:1:6:banana",
+  "There's the cherry again!",
+  "樱桃又出现了！"
+ ],
+ [
+  "tile:cherry:2:7:banana",
+  "I see a banana and a cherry.",
+  "我看到香蕉和樱桃。"
+ ],
+ [
+  "tile:cherry:3:1:banana",
+  "The cherry is right here.",
+  "樱桃就在这里。"
+ ],
+ [
+  "tile:cherry:4:5:banana",
+  "The cherry comes after the banana.",
+  "樱桃排在香蕉后面。"
+ ],
+ [
+  "tile:pineapple:0:0:orange",
+  "Can you see the pineapple?",
+  "你看到菠萝了吗？"
+ ],
+ [
+  "tile:pineapple:5:0:orange",
+  "Point to the spiky leaves.",
+  "指指尖尖的叶子。"
+ ],
+ [
+  "tile:pineapple:1:4:orange",
+  "The pineapple is hiding.",
+  "菠萝躲起来了。"
+ ],
+ [
+  "tile:pineapple:1:7:orange",
+  "The pineapple is getting bigger.",
+  "菠萝变大了。"
+ ],
+ [
+  "tile:pineapple:2:8:orange",
+  "Show me the pineapple first.",
+  "先指指菠萝。"
+ ],
+ [
+  "tile:pineapple:3:2:orange",
+  "We found the pineapple together.",
+  "我们一起找到了菠萝。"
+ ],
+ [
+  "tile:pineapple:4:6:orange",
+  "First the pineapple, then the orange.",
+  "先是菠萝，再是橙子。"
+ ]
+]

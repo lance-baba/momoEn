@@ -1,0 +1,203 @@
+[
+ "看天空 · 听音找图",
+ [
+  "tile:sun:2:8:snowflake",
+  "Show me the sun first.",
+  "先指指太阳。"
+ ],
+ [
+  "tile:cloud:2:1:windmill",
+  "Can you find the cloud next to the windmill?",
+  "能在风车旁边找到云朵吗？"
+ ],
+ [
+  "tile:snowflake:2:4:star",
+  "Let's pick the snowflake this time.",
+  "这次选雪花吧。"
+ ],
+ [
+  "tile:windmill:2:7:raindrop",
+  "I see a raindrop and a windmill.",
+  "我看到雨滴和风车。"
+ ],
+ [
+  "tile:star:2:0:balloon",
+  "Is this the star or the balloon?",
+  "这是星星还是气球？"
+ ],
+ [
+  "tile:raindrop:2:3:moon",
+  "Do you remember the raindrop?",
+  "还记得雨滴吗？"
+ ],
+ [
+  "tile:balloon:2:6:rainbow",
+  "Point to the balloon, not the rainbow.",
+  "指指气球，别指彩虹。"
+ ],
+ [
+  "tile:moon:2:9:snowman",
+  "Can you name the moon?",
+  "你会说月亮的名字吗？"
+ ],
+ [
+  "tile:rainbow:2:2:sun",
+  "Which one is the rainbow?",
+  "哪个是彩虹？"
+ ],
+ [
+  "tile:snowman:2:5:cloud",
+  "Is the snowman on this side?",
+  "雪人在这边吗？"
+ ],
+ [
+  "tile:moon:3:1:snowman",
+  "The moon is right here.",
+  "月亮就在这里。"
+ ],
+ [
+  "tile:rainbow:3:4:sun",
+  "One rainbow, all by itself.",
+  "只有一个彩虹。"
+ ],
+ [
+  "tile:snowman:3:7:cloud",
+  "Here's our little snowman.",
+  "我们的雪人在这里。"
+ ],
+ [
+  "tile:sun:3:0:snowflake",
+  "Yes, that's the sun!",
+  "对，那是太阳！"
+ ],
+ [
+  "tile:cloud:3:3:windmill",
+  "Hello again, little cloud.",
+  "又见面了，小小的云朵。"
+ ],
+ [
+  "tile:snowflake:3:6:star",
+  "I like this snowflake.",
+  "我喜欢这个雪花。"
+ ],
+ [
+  "tile:windmill:3:9:raindrop",
+  "Let's say it together. windmill!",
+  "一起说，风车！"
+ ],
+ [
+  "tile:star:3:2:balloon",
+  "We found the star together.",
+  "我们一起找到了星星。"
+ ],
+ [
+  "tile:raindrop:3:5:moon",
+  "Look closely at the raindrop.",
+  "仔细看看雨滴。"
+ ],
+ [
+  "tile:balloon:3:8:rainbow",
+  "You spotted the balloon!",
+  "你发现了气球！"
+ ],
+ [
+  "tile:star:1:8:balloon",
+  "What a tiny star!",
+  "多小的星星呀！"
+ ],
+ [
+  "tile:raindrop:1:1:moon",
+  "Watch the raindrop come down.",
+  "看雨滴往下。"
+ ],
+ [
+  "tile:balloon:1:4:rainbow",
+  "The balloon is hiding.",
+  "气球躲起来了。"
+ ],
+ [
+  "tile:moon:1:7:snowman",
+  "The moon is getting bigger.",
+  "月亮变大了。"
+ ],
+ [
+  "tile:rainbow:1:0:sun",
+  "The rainbow goes up.",
+  "彩虹往上了。"
+ ],
+ [
+  "tile:snowman:1:3:cloud",
+  "Now the snowman goes right.",
+  "现在雪人向右移。"
+ ],
+ [
+  "tile:sun:1:6:snowflake",
+  "There's the sun again!",
+  "太阳又出现了！"
+ ],
+ [
+  "tile:cloud:1:9:windmill",
+  "Wave to the cloud.",
+  "向云朵挥挥手。"
+ ],
+ [
+  "tile:snowflake:1:2:star",
+  "The snowflake slides to the left.",
+  "雪花滑向左边。"
+ ],
+ [
+  "tile:windmill:1:5:raindrop",
+  "Where did the windmill go?",
+  "风车去哪儿了？"
+ ],
+ [
+  "tile:cloud:4:5:windmill",
+  "The cloud comes after the windmill.",
+  "云朵排在风车后面。"
+ ],
+ [
+  "tile:snowflake:4:8:star",
+  "One snowflake and one star.",
+  "一个雪花，一个星星。"
+ ],
+ [
+  "tile:windmill:4:1:raindrop",
+  "Here's the windmill beside the raindrop.",
+  "风车就在雨滴旁边。"
+ ],
+ [
+  "tile:star:4:4:balloon",
+  "The star comes before the balloon.",
+  "星星排在气球前面。"
+ ],
+ [
+  "tile:raindrop:4:7:moon",
+  "Let's count the raindrop and the moon.",
+  "我们来数数雨滴和月亮。"
+ ],
+ [
+  "tile:balloon:4:0:rainbow",
+  "The balloon and the rainbow are together.",
+  "气球和彩虹在一起。"
+ ],
+ [
+  "tile:moon:4:3:snowman",
+  "The moon is below the snowman.",
+  "月亮在雪人下面。"
+ ],
+ [
+  "tile:rainbow:4:6:sun",
+  "First the rainbow, then the sun.",
+  "先是彩虹，再是太阳。"
+ ],
+ [
+  "tile:snowman:4:9:cloud",
+  "Goodbye, snowman. Goodbye, cloud.",
+  "再见，雪人。再见，云朵。"
+ ],
+ [
+  "tile:sun:4:2:snowflake",
+  "The sun is above the snowflake.",
+  "太阳在雪花上面。"
+ ]
+]

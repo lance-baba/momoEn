@@ -1,0 +1,80 @@
+"""Run from repository root. Playwright uses in-memory local routes; no external service."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+from urllib.parse import urlparse
+import mimetypes
+files=Path('dist').resolve()
+errors=[]
+def serve(route):
+    path=(files/urlparse(route.request.url).path.lstrip('/')).resolve()
+    if path==files:path=files/'index.html'
+    if files not in path.parents or not path.is_file():
+        errors.append(str(path));route.abort();return
+    data=path.read_bytes()
+    hdr={'Accept-Ranges':'bytes','Content-Type':mimetypes.guess_type(path)[0] or 'application/octet-stream'}
+    start=route.request.headers.get('range')
+    if start:
+        offset=int(start.split('=')[1].split('-')[0])
+        hdr['Content-Range']=f'bytes {offset}-{len(data)-1}/{len(data)}'
+        route.fulfill(status=206,body=data[offset:],headers=hdr)
+    else:route.fulfill(body=data,headers=hdr)
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+    def page(w,ua):
+        t=b.new_page(user_agent=ua,viewport={'width':w,'height':750})
+        t.route('**/*',serve)
+        t.on('pageerror',lambda err:errors.append(str(err)))
+        t.goto('http://localhost:3000/')
+        return t
+    t=page(1280,'Chromium')
+    t.wait_for_timeout(500)
+    print(t.evaluate('[catalog.length,groups.map(function(g){return g.length}),i,storyRate]'))
+    t.screenshot(path='/tmp/momo-main.png',full_page=True)
+    t.click('#courses button:nth-child(4)')
+    t.wait_for_function('i==12 && current==0 && !a.paused',timeout=5000)
+    t.click('#play');t.click('#forward')
+    t.wait_for_function('current==1')
+    t.wait_for_timeout(400)
+    t.screenshot(path='/tmp/momo-extra.png',full_page=True)
+    t.reload();t.wait_for_timeout(500)
+    if t.evaluate('a.paused'):t.click('#play')
+    t.wait_for_function('i==12&&current==1',timeout=5000)
+    t.click('#play')
+    for index in range(4):
+        t.click('#accent');t.locator('#panel button').nth(index).click()
+        t.click('#play')
+        t.wait_for_function('a.currentTime>1 && !a.paused',timeout=5000)
+        print(t.evaluate('[i,state.accent,current,a.currentTime]'))
+        t.click('#play')
+    t.click('#later');assert t.evaluate('page==1')
+    t.click('#earlier');assert t.evaluate('page==0')
+    t.click('#timer');t.locator('#panel button').nth(2).click()
+    assert t.evaluate('goal==30')
+    t.evaluate('remaining=.15');t.wait_for_function('finished&&a.paused',timeout=6500)
+    t.click('#timer');t.locator('#panel button').first.click()
+    assert t.evaluate('rounds==23')
+    t.wait_for_function('Number.isFinite(a.duration)&&!a.paused')
+    t.evaluate('a.currentTime=a.duration-.4')
+    t.wait_for_function('i==13 && !a.paused && rounds==22',timeout=5500)
+    t.click('#play')
+    for k in [1,2,3]:
+        t.locator('nav button').nth(k).click()
+        t.click('#courses button:nth-child(4)')
+        t.wait_for_function('current>=0&&i>=12&&a.currentTime>.25',timeout=6000)
+        print(t.evaluate('[i,group(i),el("en").innerText]'))
+        t.click('#play')
+    for w in [320,375,768,1280]:
+        t.set_viewport_size({'width':w,'height':750})
+        t.evaluate('scrollTo(0,0)')
+        if w==375:t.screenshot(path='/tmp/momo-mobile.png',full_page=True)
+        assert t.evaluate('document.body.scrollWidth<=innerWidth')
+    assert t.evaluate('queue(i).length==33')
+    t.click('#easy');t.wait_for_function('group(i)==3&&current>=0')
+    old=page(1280,'Android 6.0')
+    assert old.evaluate('storyRate==6')
+    old.keyboard.press('Enter');old.wait_for_function('a.currentTime>.5')
+    old.click('#visual');assert old.evaluate('!frameTimer&&!a.paused')
+    old.wait_for_function('current==1',timeout=4000)
+    print('Errors',errors)
+    assert not errors
+    b.close()

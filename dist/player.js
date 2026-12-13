@@ -1,13 +1,59 @@
 function el(id){return document.getElementById(id)}
-var a=el('audio'),ages=document.querySelectorAll('nav button'),list=document.querySelectorAll('footer button'),panel=el('panel');
+var a=el('audio'),ages=document.querySelectorAll('nav button'),panel=el('panel');
 var state={},one=false,mode=0,showing='',last=0,current=-1,frameTimer=0,goal=0,remaining=0,rounds=0,finished=false;
 try{state=JSON.parse(localStorage.momo||'{}');if(state.lesson==null)state.lesson=Number(localStorage.lesson)}catch(e){}
-var i=lessons[state.lesson]?Number(state.lesson):0;
+var i=catalog[state.lesson]?Number(state.lesson):0,page=0;
+var pending={},cache=[],resumeAt=0;
+state.resume=state.resume||{};
+state.recent=state.recent||[0,3,6,9];
+function group(k){return catalog[k][4]}
+function queue(k){return groups[group(k)]}
+function position(k){return queue(k).indexOf(k)}
+function registerLesson(k,rows,bank){
+ delete pending[k];
+ if(!lessons[k])cache.push(k);
+ lessons[k]=rows;
+ for(var j=0;j<4;j++)timings[j][k]=bank[j];
+ if(cache.length>4){
+  var old=cache.shift();
+  if(old==i)cache.push(old);else{
+   delete lessons[old];
+   for(j=0;j<4;j++)delete timings[j][old]
+  }
+ }
+ if(k==i){current=-1;restore();paint()}
+}
+function fetchText(k){
+ if(lessons[k]||pending[k])return;
+ var tag=document.createElement('script');pending[k]=true;
+ tag.src='library/'+catalog[k][1]+'.js';
+ tag.onload=function(){tag.parentNode.removeChild(tag)};
+ tag.onerror=function(){delete pending[k];tag.parentNode.removeChild(tag);if(k==i)note('字幕加载失败，重新选择本课可重试')};
+ document.body.appendChild(tag)
+}
+function restore(){
+ if(!resumeAt||!timings[state.accent][i]||a.readyState<1)return;
+ var m=timings[state.accent][i];
+ try{a.currentTime=m[Math.min(resumeAt,m.length-2)];resumeAt=0;last=a.currentTime}catch(e){}
+}
+a.onloadedmetadata=restore;
+function remember(){
+ if(current>=0&&!resumeAt&&!a.ended)state.resume[i]=current;
+ save()
+}
+function jump(by){
+ var m=timings[state.accent][i];if(!m)return;
+ if(a.readyState<1){resumeAt=Math.min(m.length-2,Math.max(0,current+by));a.preload='auto';a.load();return}
+ var n=Math.min(m.length-2,Math.max(0,current+by));
+ a.currentTime=m[n];last=m[n];syncStory();remember()
+}
+el('back').onclick=function(){jump(-1)};el('forward').onclick=function(){jump(1)};
+
 var labels=['美音','英音','澳音','印度英语'],folders=['','p225/','p374/','p248/'],modes=['通勤','睡前','运动'];
 state.accent=state.accent||0;
 state.days=state.days||{};
 state.votes=state.votes||{};
-state.levels=state.levels||[1,4,7,10];state.level=state.levels[Math.floor(i/3)];
+state.abilities=state.abilities||[1,1,1,1];state.level=state.abilities[group(i)];
 function save(){try{localStorage.momo=JSON.stringify(state)}catch(e){}}
 function note(s){el('notice').textContent=s}
 function day(offset){
@@ -23,7 +69,7 @@ function progress(){
   var n=state.days[day(j)]||0;
   html+='<div>'+duration(n)+'<i style="height:'+Math.max(2,Math.round(60*n/max))+'px"></i>'+(j?day(j).split('-')[2]+'日':'今天')+'</div>'
  }
- return '累计听了 '+duration(total)+' · 自评听懂 '+known+' / 12 课<div class="chart">'+html+'</div><p>近七天听力时长 · 数据只保存在这台设备</p>'
+ return '累计听了 '+duration(total)+' · 自评听懂 '+known+' / '+catalog.length+' 课<div class="chart">'+html+'</div><p>近七天听力时长 · 数据只保存在这台设备</p>'
 }
 function duration(s){return s>=60?Math.floor(s/60)+'分'+Math.floor(s%60)+'秒':Math.floor(s)+'秒'}
 function closePanel(){panel.hidden=true;panel.innerHTML='';if(showing)el(showing).focus();showing=''}
@@ -41,11 +87,11 @@ function menu(id,names,selected,change,hint){
 }
 el('stats').onclick=function(){menu('stats',[])};
 el('accent').onclick=function(){menu('accent',labels,state.accent,function(k){
- state.accent=k;select(i,!a.paused)
+ state.accent=k;select(i,!a.paused,true,Math.max(0,current))
 },'按说话人地区区分 · 合成语音')};
 function timer(min){
- goal=min;remaining=Math.max(0,min*60);rounds=min==-1?3:0;
- el('timer').textContent=rounds?'仅听一轮':min?min+' 分钟复听':'练习时长';
+ goal=min;remaining=Math.max(0,min*60);rounds=min==-1?queue(i).length:0;
+ el('timer').textContent=rounds?'仅听一轮':min?min+' 分钟':'练习时长';
  if(min)one=false;
  el('repeat').textContent=one?'单课循环':'列表循环'
 }
@@ -53,17 +99,20 @@ function finish(){
  finished=true;timer(0);a.pause();save();note('这次练习完成啦，休息一下吧。')
 }
 function groupLength(){
- var j=i-i%3,bank=timings[state.accent],sum=0;
- for(var n=j;n<j+3;n++)sum+=bank[n][bank[n].length-1];
+ var q=queue(i),sum=0;
+ for(var n=0;n<q.length;n++)sum+=catalog[q[n]][2][state.accent];
  return duration(Math.round(sum/([1,.88,1.12][mode])))
 }
-function showLength(){el('length').textContent='一轮约 '+groupLength()}
+function showLength(){
+ el('groupTitle').textContent=queue(i).length+' 课';
+ el('length').textContent='共约 '+groupLength()
+}
 el('timer').onclick=function(){
- var g=Math.floor(i/3),mins=[2,5,10,15][g];
- menu('timer',['只听一轮',mins+' 分钟复听','取消计划'],-2,function(k){
-  timer([-1,mins,0][k]);note(k==2?'已取消计划':k?'本组循环复听，听完当前句再停':'从第一课开始，每课听一次');
-  if(k!=2)select(i-i%3,true,true)
- },['建议家长陪听，2 岁以下请关画面，跟孩子面对面做动作。','可以和孩子一起指认物品、模仿对话。','试着先听懂故事，再用自己的话复述。','先听大意，再听细节，最后尝试跟读。'][g]+' 本组 3 课共 36 句，一轮约 '+groupLength()+'。时长可选，无需打卡达标。')
+ var g=group(i),mins=[2,5,10,15][g];
+ menu('timer',['只听一轮',mins+' 分钟','30 分钟','取消计划'],-2,function(k){
+  timer([-1,mins,30,0][k]);note(k==3?'已取消计划':k?'按实际播放计时，听完当前句再停':'从本课开始，每课听一次');
+  if(k==0)select(i,true,true,0);else if(k!=3&&a.paused)start()
+ },['家长陪听，2 岁以下建议关画面，面对面做动作。','试着听指令找图、模仿动作。','听完后，试着说出地图上的城市或题目的答案。','先听对话，再回答复盘问题。'][g]+' 本组 '+queue(i).length+' 课，当前语速约 '+groupLength()+'。时长可选。')
 };
 function speed(){try{a.playbackRate=[1,.88,1.12][mode]}catch(e){}}
 el('mode').onclick=function(){menu('mode',modes,mode,function(k){
@@ -72,11 +121,14 @@ el('mode').onclick=function(){menu('mode',modes,mode,function(k){
 },'通勤正常连播 · 睡前降速暗屏，20 分钟停 · 运动加速，大播放键')};
 function syncStory(){
  var bank=timings[state.accent][i],time=a.currentTime,n=0;
+ if(!bank||!lessons[i])return;
+ if(resumeAt&&bank[resumeAt])time=bank[resumeAt];
  while(n<bank.length-2&&time>=bank[n+1])n++;
  var row=lessons[i][1+n];
  if(current!=n){
   current=n;
-  el('title').textContent=lessons[i][0]+'　'+(n+1)+' / '+(bank.length-1);
+  el('title').textContent=lessons[i][0]+' · '+(n+1)+' / '+(bank.length-1);
+  el('fill').style.width=((n+1)/(bank.length-1)*100)+'%';
   el('en').textContent=row[1];el('cn').textContent=row[2];
   el('en').className=row[1].length>38?'long':''
  }
@@ -96,33 +148,64 @@ function paint(){
 }
 document.addEventListener('visibilitychange',paint);
 function start(){var r=a.play();if(r&&r.catch)r.catch(function(e){if(e.name!='AbortError')el('play').textContent=e.name=='NotAllowedError'?'▶ 开始听':'▶ 重试'})}
-function select(k,run,planned){
- if(!planned&&goal&&(rounds||Math.floor(i/3)!=Math.floor(k/3))){timer(0);note('已切换课程，原练习计划已结束')}
- current=-1;
- var g=Math.floor(k/3);i=k;state.lesson=k;save();last=0;
- a.src=folders[state.accent]+k+'.mp3';speed();showLength();syncStory();
+function renderPage(num){
+ var q=queue(i),pages=Math.ceil(q.length/6),root=el('courses');
+ page=(num+pages)%pages;root.innerHTML='';
+ for(var j=page*6;j<Math.min(q.length,(page+1)*6);j++)(function(n){
+  var k=q[n],b=document.createElement('button'),d=Math.round(catalog[k][2][state.accent]);
+  b.innerHTML='<b>'+(n<9?'0':'')+(n+1)+'</b><span>'+catalog[k][0]+'</span><small>'+Math.floor(d/60)+':'+('0'+d%60).slice(-2)+'</small>';
+  if(k==i)b.className='on';
+  b.onclick=function(){note('');select(k,true,false,0);el('play').focus()};
+  root.appendChild(b)
+ })(j);
+ el('page').textContent=(page+1)+' / '+pages
+}
+el('earlier').onclick=function(){renderPage(page-1);el('courses').firstChild.focus()};
+el('later').onclick=function(){renderPage(page+1);el('courses').firstChild.focus()};
+function select(k,run,planned,from){
+ if(!planned&&goal&&(rounds||group(i)!=group(k))){timer(0);note('已切换课程，原练习计划已结束')}
+ if(k!=i)remember();
+ current=-1;resumeAt=from||0;
+ var g=group(k);i=k;state.lesson=k;state.recent[g]=k;state.level=state.abilities[g];save();last=0;
+ el('title').textContent=catalog[k][0];el('en').textContent='';el('cn').textContent='';
+ el('fill').style.width='0%';
+ var context=el('stage').getContext('2d');if(context)context.clearRect(0,0,360,300);
+ if(window.invalidateStory)window.invalidateStory();
+ fetchText(k);
+ a.src=k<12?folders[state.accent]+k+'.mp3':'library/'+(folders[state.accent]||'us/')+catalog[k][1]+'.mp3';
+ speed();showLength();
  el('accent').textContent=labels[state.accent]+' ▾';
  for(var j=0;j<4;j++)ages[j].className=j==g?'on':'';
- for(j=0;j<3;j++){list[j].innerHTML='<b>0'+(j+1)+'</b>'+lessons[g*3+j][0];list[j].className=j==k%3?'on':''}
+ renderPage(Math.floor(position(k)/6));
  if(run)start();else el('play').textContent='▶ 开始听';
  paint()
 }
-function step(n,planned){select(i-i%3+(i%3+3+n)%3,true,planned)}
-// Online logistic ability estimate. Keep recommendations within the selected age group.
+function step(n,planned){
+ var q=queue(i);select(q[(position(i)+q.length+n)%q.length],true,planned)
+}
+function difficulty(k){
+ var base=group(k);
+ if(k<12)return position(k)*.45;
+ var index=position(k)-3;
+ if(base==0)return 1.1+index*.075;
+ if(base==1)return 1+index*.055+(index%2)*.55;
+ if(base==2)return 1+index*.07;
+ return 1+index*.05
+}
 function vote(score){
- var p=1/(1+Math.exp(i-state.level));
- state.level=Math.min(i-i%3+3,Math.max(i-i%3-1,state.level+2*(score-p)));
- state.levels[Math.floor(i/3)]=state.level;state.votes[i]=score;save();
+ var p=1/(1+Math.exp(difficulty(i)-state.level));
+ state.level=Math.min(4,Math.max(-1,state.level+1.6*(score-p)));
+ state.abilities[group(i)]=state.level;state.votes[i]=score;save();
  if(!state.manual){
-  var k=recommend();note('根据你的反馈，推荐「'+lessons[k][0]+'」');select(k,true)
+  var k=recommend();select(k,true);note('根据你的反馈，推荐「'+catalog[k][0]+'」')
  }else note('已记录本课反馈')
 }
 function recommend(){
- var base=i-i%3,best=-Infinity,k=base;
- for(var j=base;j<base+3;j++){
-  var probability=1/(1+Math.exp(j-state.level));
-  var score=-Math.abs(probability-.7)-(j==i ? .26 : 0)-(state.votes[j]===1?.09:0);
-  if(score>best){best=score;k=j}
+ var q=queue(i),best=-Infinity,k=q[0];
+ for(var j=0;j<q.length;j++){
+  var candidate=q[j],probability=1/(1+Math.exp(difficulty(candidate)-state.level));
+  var score=-Math.abs(probability-.7)-(candidate==i ? 1 : 0)-(state.votes[candidate]!=null ? .11 : 0);
+  if(score>best){best=score;k=candidate}
  }
  return k
 }
@@ -130,8 +213,7 @@ el('hard').onclick=function(){vote(0)};el('fit').onclick=function(){vote(.7)};el
 function autoLabel(){el('auto').textContent='智能选课 · '+(state.manual?'关':'开')}
 el('auto').onclick=function(){state.manual=!state.manual;save();autoLabel();note(state.manual?'按课程顺序播放':'点击难度反馈，自动匹配同龄组下一课')};
 for(var j=0;j<4;j++)(function(k){
- ages[k].onclick=function(){state.level=state.levels[k];note('');select(k*3,true)};
- if(k<3)list[k].onclick=function(){note('');select(i-i%3+k,true)}
+ ages[k].onclick=function(){var next=state.recent[k];note('');select(next,true,false,state.resume[next]||0)}
 })(j);
 a.ontimeupdate=function(){
  var prev=last,delta=a.currentTime-last;last=a.currentTime;
@@ -139,15 +221,15 @@ a.ontimeupdate=function(){
  if(delta>0&&delta<2&&!a.seeking){
   if(goal>0){
    remaining-=delta/(a.playbackRate||1);
-   if(remaining<=0)for(var j=1;j<marks.length;j++)if(prev<marks[j]-.21&&last>=marks[j]-.21){finish();break}
+   if(marks&&remaining<=0)for(var j=1;j<marks.length;j++)if(prev<marks[j]-.21&&last>=marks[j]-.21){finish();break}
   }
   var key=day(0);state.days[key]=(state.days[key]||0)+delta/(a.playbackRate||1);
-  if(Math.floor(last/5)!=Math.floor((last-delta)/5))save()
+  if(Math.floor(last/5)!=Math.floor((last-delta)/5))remember()
  }
  if(!frameTimer||a.paused||a.seeking)syncStory()
 };
 a.onended=function(){
- save();if(finished)return;
+ state.resume[i]=0;save();if(finished)return;
  if((rounds&&!--rounds)||(goal>0&&remaining<=0)){finish();return}
  note('');step(one?0:1,true)
 };
@@ -155,7 +237,7 @@ a.onseeked=syncStory;
 a.onplaying=paint;
 a.onwaiting=function(){clearInterval(frameTimer);frameTimer=0};
 a.onplay=function(){finished=false;if(el('notice').textContent.indexOf('这次练习完成')===0)note('');el('play').textContent='Ⅱ 暂停';speed()};
-a.onpause=function(){clearInterval(frameTimer);frameTimer=0;save();el('play').textContent='▶ 继续听'};
+a.onpause=function(){clearInterval(frameTimer);frameTimer=0;remember();if(a.paused)el('play').textContent='▶ 继续听'};
 a.onerror=function(){note('音频暂时无法播放，请重试或换个口音');el('play').textContent='▶ 重试'};
 el('play').onclick=function(){if(a.paused){if(a.error)a.load();start()}else a.pause()};
 el('prev').onclick=function(){step(-1)};el('next').onclick=function(){step(1)};
@@ -167,7 +249,7 @@ document.onkeydown=function(e){
  if(active===document.body&&(k==13||k==23||k==66)){e.preventDefault();el('play').click();return}
  if(k==23||k==66){active.click();return}
  if(k<37||k>40)return;e.preventDefault();
- var all=document.querySelectorAll('button'),r=active.getBoundingClientRect(),best=Infinity,target;
+ var all=document.querySelectorAll('button,a'),r=active.getBoundingClientRect(),best=Infinity,target;
  for(var j=0;j<all.length;j++){
   var b=all[j],s=b.getBoundingClientRect();if(!s.width||b===active)continue;
   var x=s.left+s.width/2-r.left-r.width/2,y=s.top+s.height/2-r.top-r.height/2;
@@ -177,5 +259,5 @@ document.onkeydown=function(e){
  }
  if(target)target.focus()
 };
-window.addEventListener('pagehide',save);
-autoLabel();select(i,true);if(window.innerWidth>760)el('play').focus()
+window.addEventListener('pagehide',remember);
+autoLabel();select(i,true,false,state.resume[i]||0);if(window.innerWidth>760)el('play').focus()

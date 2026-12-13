@@ -1,0 +1,118 @@
+[
+ "把会议提前",
+ [
+  "talk:clock:0",
+  "Imagine you need to meet a new client. What might get in the way?",
+  "想象你要会见新客户。可能会遇到什么阻碍？"
+ ],
+ [
+  "talk:clock:1",
+  "Have you got a minute to go over Thursday's schedule?",
+  "能花一分钟过一下周四的日程吗？"
+ ],
+ [
+  "talk:clock:2",
+  "Is this about the meeting with our new client?",
+  "是要说和新客户的会面吗？"
+ ],
+ [
+  "talk:clock:1",
+  "Yes. Their flight home has been moved forward by four hours.",
+  "是的，他们返程的航班提前了四小时。"
+ ],
+ [
+  "talk:clock:2",
+  "So Thursday afternoon is out of the question.",
+  "那周四下午肯定不行了。"
+ ],
+ [
+  "talk:clock:1",
+  "Could we bring the meeting forward to Thursday morning?",
+  "能把会面提前到周四上午吗？"
+ ],
+ [
+  "talk:clock:2",
+  "I'm running a training session until half past nine.",
+  "我要主持培训到九点半。"
+ ],
+ [
+  "talk:clock:1",
+  "Would ten give you enough time to get across town?",
+  "十点的话，你有时间从城那边赶过来吗？"
+ ],
+ [
+  "talk:clock:2",
+  "Not really, unless I join the first part online.",
+  "不太够，除非我先线上参加前半段。"
+ ],
+ [
+  "talk:clock:1",
+  "Let's start at ten thirty and keep it to an hour.",
+  "那就十点半开始，控制在一小时内。"
+ ],
+ [
+  "talk:clock:2",
+  "I'll check that the conference room is free.",
+  "我去确认一下会议室有没有空。"
+ ],
+ [
+  "talk:clock:1",
+  "Once you know, could you send a revised invitation?",
+  "确认后，你能发一份更新后的邀请吗？"
+ ],
+ [
+  "talk:clock:2",
+  "Of course. I'll include a link for anyone joining remotely.",
+  "当然，我会附上远程参会的链接。"
+ ],
+ [
+  "talk:clock:3",
+  "Let's check the details of that conversation at the office.",
+  "来核对一下刚才在办公室听到的细节。"
+ ],
+ [
+  "talk:clock:4",
+  "If you wrote down Thursday afternoon, would your notes still be accurate?",
+  "如果你记下的是周四下午，现在还准确吗？"
+ ],
+ [
+  "talk:clock:3",
+  "No, you'd need to cross that out and write Thursday morning.",
+  "不准确，你需要划掉它，写上周四上午。"
+ ],
+ [
+  "talk:clock:4",
+  "What reason would you give for changing your notes?",
+  "你会怎样解释修改笔记的原因？"
+ ],
+ [
+  "talk:clock:3",
+  "The detail to listen for was a change to the client's flight.",
+  "要留意的细节是客户航班有变。"
+ ],
+ [
+  "talk:clock:4",
+  "Suppose your friend also wants to meet a new client.",
+  "假设你的朋友也想会见新客户。"
+ ],
+ [
+  "talk:clock:3",
+  "Would you recommend Thursday afternoon or Thursday morning in this situation?",
+  "这种情况下，你会建议周四下午还是周四上午？"
+ ],
+ [
+  "talk:clock:4",
+  "Start by telling your friend about Thursday morning.",
+  "先告诉朋友关于周四上午的消息。"
+ ],
+ [
+  "talk:clock:3",
+  "Then remind your friend to send a revised invitation.",
+  "接着提醒朋友发送更新后的邀请。"
+ ],
+ [
+  "talk:clock:4",
+  "Can you put those two ideas together in a single message about the office?",
+  "能把这两点合成一条关于办公室的消息吗？"
+ ]
+]

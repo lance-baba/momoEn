@@ -1,0 +1,203 @@
+[
+ "厨房里 · 听音找图",
+ [
+  "tile:cup:2:6:bottle",
+  "Point to the cup, not the bottle.",
+  "指指杯子，别指瓶子。"
+ ],
+ [
+  "tile:plate:2:9:basket",
+  "Can you name the plate?",
+  "你会说盘子的名字吗？"
+ ],
+ [
+  "tile:bottle:2:2:bowl",
+  "Which one is the bottle?",
+  "哪个是瓶子？"
+ ],
+ [
+  "tile:basket:2:5:pan",
+  "Is the basket on this side?",
+  "篮子在这边吗？"
+ ],
+ [
+  "tile:bowl:2:8:napkin",
+  "Show me the bowl first.",
+  "先指指碗。"
+ ],
+ [
+  "tile:pan:2:1:spoon",
+  "Can you find the pan next to the spoon?",
+  "能在勺子旁边找到平底锅吗？"
+ ],
+ [
+  "tile:napkin:2:4:pot",
+  "Let's pick the napkin this time.",
+  "这次选餐巾吧。"
+ ],
+ [
+  "tile:spoon:2:7:lid",
+  "I see a lid and a spoon.",
+  "我看到盖子和勺子。"
+ ],
+ [
+  "tile:pot:2:0:cup",
+  "Is this the pot or the cup?",
+  "这是锅还是杯子？"
+ ],
+ [
+  "tile:lid:2:3:plate",
+  "Do you remember the lid?",
+  "还记得盖子吗？"
+ ],
+ [
+  "tile:spoon:3:5:lid",
+  "Look closely at the spoon.",
+  "仔细看看勺子。"
+ ],
+ [
+  "tile:pot:3:8:cup",
+  "You spotted the pot!",
+  "你发现了锅！"
+ ],
+ [
+  "tile:lid:3:1:plate",
+  "The lid is right here.",
+  "盖子就在这里。"
+ ],
+ [
+  "tile:cup:3:4:bottle",
+  "One cup, all by itself.",
+  "只有一个杯子。"
+ ],
+ [
+  "tile:plate:3:7:basket",
+  "Here's our little plate.",
+  "我们的盘子在这里。"
+ ],
+ [
+  "tile:bottle:3:0:bowl",
+  "Yes, that's the bottle!",
+  "对，那是瓶子！"
+ ],
+ [
+  "tile:basket:3:3:pan",
+  "Hello again, little basket.",
+  "又见面了，小小的篮子。"
+ ],
+ [
+  "tile:bowl:3:6:napkin",
+  "I like this bowl.",
+  "我喜欢这个碗。"
+ ],
+ [
+  "tile:pan:3:9:spoon",
+  "Let's say it together. pan!",
+  "一起说，平底锅！"
+ ],
+ [
+  "tile:napkin:3:2:pot",
+  "We found the napkin together.",
+  "我们一起找到了餐巾。"
+ ],
+ [
+  "tile:bowl:1:0:napkin",
+  "The bowl goes up.",
+  "碗往上了。"
+ ],
+ [
+  "tile:pan:1:3:spoon",
+  "Now the pan goes right.",
+  "现在平底锅向右移。"
+ ],
+ [
+  "tile:napkin:1:6:pot",
+  "There's the napkin again!",
+  "餐巾又出现了！"
+ ],
+ [
+  "tile:spoon:1:9:lid",
+  "Wave to the spoon.",
+  "向勺子挥挥手。"
+ ],
+ [
+  "tile:pot:1:2:cup",
+  "The pot slides to the left.",
+  "锅滑向左边。"
+ ],
+ [
+  "tile:lid:1:5:plate",
+  "Where did the lid go?",
+  "盖子去哪儿了？"
+ ],
+ [
+  "tile:cup:1:8:bottle",
+  "What a tiny cup!",
+  "多小的杯子呀！"
+ ],
+ [
+  "tile:plate:1:1:basket",
+  "Watch the plate come down.",
+  "看盘子往下。"
+ ],
+ [
+  "tile:bottle:1:4:bowl",
+  "The bottle is hiding.",
+  "瓶子躲起来了。"
+ ],
+ [
+  "tile:basket:1:7:pan",
+  "The basket is getting bigger.",
+  "篮子变大了。"
+ ],
+ [
+  "tile:plate:4:5:basket",
+  "The plate comes after the basket.",
+  "盘子排在篮子后面。"
+ ],
+ [
+  "tile:bottle:4:8:bowl",
+  "One bottle and one bowl.",
+  "一个瓶子，一个碗。"
+ ],
+ [
+  "tile:basket:4:1:pan",
+  "Here's the basket beside the pan.",
+  "篮子就在平底锅旁边。"
+ ],
+ [
+  "tile:bowl:4:4:napkin",
+  "The bowl comes before the napkin.",
+  "碗排在餐巾前面。"
+ ],
+ [
+  "tile:pan:4:7:spoon",
+  "Let's count the pan and the spoon.",
+  "我们来数数平底锅和勺子。"
+ ],
+ [
+  "tile:napkin:4:0:pot",
+  "The napkin and the pot are together.",
+  "餐巾和锅在一起。"
+ ],
+ [
+  "tile:spoon:4:3:lid",
+  "The spoon is below the lid.",
+  "勺子在盖子下面。"
+ ],
+ [
+  "tile:pot:4:6:cup",
+  "First the pot, then the cup.",
+  "先是锅，再是杯子。"
+ ],
+ [
+  "tile:lid:4:9:plate",
+  "Goodbye, lid. Goodbye, plate.",
+  "再见，盖子。再见，盘子。"
+ ],
+ [
+  "tile:cup:4:2:bottle",
+  "The cup is above the bottle.",
+  "杯子在瓶子上面。"
+ ]
+]

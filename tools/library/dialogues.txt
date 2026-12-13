@@ -1,0 +1,421 @@
+train|换站台|the station|车站|catch the express train|赶上快车|platform six|六号站台|platform nine|九号站台|a signal problem|信号故障|check the departure board|查看发车显示屏
+Excuse me, is this the line for the express to Brighton?|打扰一下，这是等去布莱顿快车的队伍吗？
+It was, but they've just made an announcement.|原来是，不过刚才广播通知了变动。
+I couldn't hear a word of it over the noise.|太吵了，我一个字都没听清。
+There's a signal problem further down the line.|前方线路有信号故障。
+They're sending our train to a different platform.|我们的列车要换站台了。
+My ticket says platform six. Is that still right?|票上写着六号站台，现在还对吗？
+No, we need to get over to platform nine.|不对了，我们要去九号站台。
+Is there enough time to go around by the lifts?|还有时间绕过去坐电梯吗？
+We've got twelve minutes, so we should be fine.|还有十二分钟，应该来得及。
+I'll check the departure board on the way.|路上我再看看发车显示屏。
+Good idea. The last train changed platforms twice.|好主意，上一班车换了两次站台。
+Would you mind keeping an eye out for my stop?|能麻烦你帮我留意一下我要下的站吗？
+Of course. I'm getting off there too.|当然，我也在那站下。
+
+bag|行李去哪了|the airport|机场|collect a suitcase|领取行李箱|belt three|三号转盘|the oversized luggage desk|超大行李柜台|a loose strap|一条松开的带子|show the baggage receipt|出示行李凭证
+Everyone else seems to have picked up their luggage.|其他人好像都已经拿到行李了。
+Have you checked both ends of belt three?|三号转盘两端都看过了吗？
+Twice, actually. Mine's a small green case with wheels.|其实看了两遍。我的箱子是绿色的小拉杆箱。
+Did it have anything hanging off the side?|侧面挂了什么东西吗？
+There was a shoulder strap, but I tucked it away.|有一根肩带，不过我收起来了。
+Sometimes a loose strap can get caught in the belt.|有时松开的带子会卡进转盘。
+We move those bags to the oversized luggage desk.|那样的箱子我们会移到超大行李柜台。
+Even if they're small enough to carry on board?|哪怕小到能随身带上飞机也一样吗？
+Yes, it's about the shape as much as the size.|对，形状和大小都要考虑。
+What do I need to take with me?|我得带什么过去？
+Just show the baggage receipt they gave you at check-in.|出示办理值机时给你的行李凭证就行。
+Here it is, stuck to the back of my passport.|找到了，贴在护照背面呢。
+Great. I'll call ahead and let them know you're coming.|好的，我先打电话告诉他们你要过去。
+
+bed|换一间安静的房间|the hotel|酒店|get a quiet room|住进安静的房间|a room facing the square|朝广场的房间|a room overlooking the courtyard|朝内院的房间|a late concert|一场很晚结束的音乐会|leave the key at reception|把钥匙交给前台
+How are you finding the room so far?|目前觉得房间怎么样？
+The view is lovely, but I have an early start tomorrow.|风景很好，但我明天得早起。
+I didn't realize there was a stage right under my window.|我原先没发现窗户正下方有个舞台。
+There's a late concert in the square this evening.|今晚广场上有音乐会，会开到很晚。
+Could I move to the other side of the building?|能换到楼的另一侧吗？
+Let me see if we've got anything facing away from the square.|我看看有没有不朝广场的房间。
+There's a smaller room overlooking the courtyard.|还有一间小一点的，窗外是内院。
+Does it still have a desk and a reading lamp?|里面还有书桌和阅读灯吗？
+Yes, and it's on the same floor as your current room.|有的，而且跟你现在的房间在同一层。
+That sounds perfect. Do I have to move straight away?|听起来正合适。我得马上搬吗？
+Take your time, but please leave the key at reception before dinner.|不着急，不过请在晚饭前把钥匙交给前台。
+Thanks. I'll move my bags before I head out.|谢谢，我出门前就把行李搬过去。
+
+cup|咖啡店的预约|the café|咖啡馆|reserve a table for six|为六人订桌|the outdoor terrace|露台|the back room|后面的房间|a forecast of heavy rain|大雨预报|confirm the booking by phone|打电话确认预订
+I'm calling about a table I booked for Saturday afternoon.|我想问一下我订的周六下午的桌子。
+Was that the table for six on the outdoor terrace?|是露台上那张六人桌吗？
+That's right. I've just seen the weather forecast.|是的，我刚看了天气预报。
+They're expecting heavy rain right around lunchtime.|预计午饭前后会下大雨。
+We could move you inside, but the main room is full.|可以帮你们搬进屋，不过大厅已经满了。
+Is the little room at the back available?|后面的小房间还有空吗？
+It is, as long as you don't mind sharing it with another group.|有的，只要你们不介意和另一组人共用。
+We're meeting to discuss a book, so it might get lively.|我们要办读书讨论会，可能会很热闹。
+The other group is a knitting club. They're quite chatty too.|另一组是编织社，他们也挺能聊的。
+In that case, the back room sounds just right.|那样的话，后面的房间正合适。
+Could you confirm the booking by phone on Friday morning?|周五上午能再来个电话确认预订吗？
+Certainly. I'll put a reminder on my calendar now.|当然，我现在就往日历里加个提醒。
+
+bike|借车游湖|the rental shop|租车店|cycle around the lake|骑车环湖|the lakeside path|湖边小道|the upper trail|上面的步道|a damaged footbridge|一座受损的人行桥|return the bike before sunset|日落前还车
+Do you have a map of the cycle routes around here?|有附近的骑行路线图吗？
+Sure. How far are you hoping to go today?|有啊，你今天打算骑多远？
+I'd like to go all the way around the lake if possible.|如果可以，我想绕湖一周。
+Normally I'd suggest the lakeside path for beginners.|平时我会建议初学者走湖边小道。
+Is there a reason I shouldn't take it today?|今天有什么原因不适合走那条路吗？
+A storm damaged the footbridge near the old mill.|暴风雨损坏了老磨坊附近的人行桥。
+Take the upper trail instead and follow the blue signs.|改走上面的步道，沿着蓝色标志走。
+Does that add much distance to the ride?|这样会多骑很远吗？
+Only two miles, but the first hill is quite steep.|只多两英里，不过第一段坡很陡。
+I might walk the bike up that part.|那一段我可能会推车上去。
+Just make sure you return the bike before sunset.|记得日落前把车还回来就好。
+I'll leave early so I have time to stop for photos.|我会早点出发，留出拍照的时间。
+
+book|借书续期|the library|图书馆|finish a novel|读完小说|another two weeks|再借两周|three extra days|多借三天|a waiting list|等候借阅的名单|return the book on Friday|周五归还这本书
+I'm halfway through this novel and it's due tomorrow.|这本小说我才读了一半，明天就到期了。
+Have you tried renewing it online?|试过在网上续借吗？
+I have, but the button seems to have disappeared.|试了，不过那个按钮好像不见了。
+That usually means someone else has requested the book.|那一般表示别人已经预约了这本书。
+I was hoping to keep it for another two weeks.|我本来想再借两周。
+I'm afraid there's a waiting list for this particular title.|这本书恐怕已经有人排队等着借了。
+Could I keep it just until the end of the week?|我能借到这周末吗？
+I can give you three extra days if you return the book on Friday.|如果你周五还书，我可以让你多借三天。
+Does it have to be back before the desk closes?|必须在服务台关门之前还吗？
+No, you can use the book drop by the side entrance.|不用，可以放进侧门旁的还书箱。
+That's a relief. I work late on Fridays.|那就放心了，我周五下班晚。
+You might also like the audio edition for your commute.|通勤时你或许也会喜欢它的有声版。
+
+clock|把会议提前|the office|办公室|meet a new client|会见新客户|Thursday afternoon|周四下午|Thursday morning|周四上午|a change to the client's flight|客户航班有变|send a revised invitation|发送更新后的邀请
+Have you got a minute to go over Thursday's schedule?|能花一分钟过一下周四的日程吗？
+Is this about the meeting with our new client?|是要说和新客户的会面吗？
+Yes. Their flight home has been moved forward by four hours.|是的，他们返程的航班提前了四小时。
+So Thursday afternoon is out of the question.|那周四下午肯定不行了。
+Could we bring the meeting forward to Thursday morning?|能把会面提前到周四上午吗？
+I'm running a training session until half past nine.|我要主持培训到九点半。
+Would ten give you enough time to get across town?|十点的话，你有时间从城那边赶过来吗？
+Not really, unless I join the first part online.|不太够，除非我先线上参加前半段。
+Let's start at ten thirty and keep it to an hour.|那就十点半开始，控制在一小时内。
+I'll check that the conference room is free.|我去确认一下会议室有没有空。
+Once you know, could you send a revised invitation?|确认后，你能发一份更新后的邀请吗？
+Of course. I'll include a link for anyone joining remotely.|当然，我会附上远程参会的链接。
+
+shirt|网购换货|the clothing store|服装店|exchange a shirt|换一件衬衫|a medium blue shirt|中码蓝衬衫|a large green shirt|大码绿衬衫|a tight collar|领口太紧|keep the original receipt|保留原始收据
+I bought this blue shirt online, but the collar feels tight.|我在网上买了这件蓝衬衫，但是领口有点紧。
+Would you like a refund or a different size?|你想退款还是换个尺码？
+I'd rather exchange it if you have a large in stock.|有大码现货的话，我更想换货。
+Let me check the label. This one's a medium.|我看看标签，这件是中码。
+We've sold out of blue in the larger sizes.|大码蓝色已经卖完了。
+What about the green one in the window?|橱窗里那件绿色的呢？
+That's the same design, and we do have a large.|款式一样，绿色确实有大码。
+Could I try it on before you process the exchange?|办换货之前，我能试穿一下吗？
+Certainly. The fitting rooms are just behind you.|当然，试衣间就在你身后。
+This feels much better, even with the top button done up.|这件舒服多了，就算扣上最上面的扣子也一样。
+Please keep the original receipt along with the new one.|请把原收据和新收据一起保留。
+Will do. Thanks for making that so easy.|好的，谢谢你让换货这么方便。
+
+car|取车时间有变|the garage|修车厂|pick up the car|取车|noon today|今天中午|tomorrow morning|明天上午|a delayed delivery|送货延迟|wait for a text message|等短信通知
+Hi, I'm checking whether my car will be ready by noon today.|你好，我想确认车今天中午前能不能修好。
+I was just about to give you a call.|我正要给你打电话。
+We've finished the inspection, but we're still waiting for a part.|检查已经完成，但还在等一个零件。
+I thought the delivery was due first thing this morning.|我以为今天一早就应该送到了。
+So did we. The supplier says the van was delayed.|我们也这么想，供货商说送货车晚了。
+Do you think I could collect it on my way home tonight?|我晚上回家路上能取车吗？
+I'd rather promise you tomorrow morning than keep you waiting tonight.|我宁愿约明早，也不想让你今晚白等。
+Fair enough. I'll arrange a ride to work.|有道理，我会安排搭车上班。
+Please wait for a text message before you set off.|出发之前请先等短信通知。
+Could you send it to the number I'm calling from?|能发到我现在用的这个号码上吗？
+Yes, that's the one I have on file.|可以，我们登记的就是这个号码。
+Thanks for letting me know what's going on.|谢谢你告诉我现在的情况。
+
+flower|花束送到哪里|the flower shop|花店|send a birthday bouquet|送生日花束|the office entrance|办公室入口|the front desk of the hotel|酒店前台|an unexpected business trip|临时出差|add a handwritten card|加一张手写卡片
+I placed an order yesterday for my sister's birthday.|我昨天为妹妹的生日下了一个订单。
+Do you need to change the flowers or the delivery time?|你需要更换花材还是修改送达时间？
+Actually, it's the address that's changed.|其实是地址变了。
+She had to leave town on an unexpected business trip.|她临时要出差，离开了本地。
+We were going to deliver the bouquet to her office entrance.|原计划是把花束送到她办公室入口。
+Could you send it to the front desk of her hotel instead?|能改送到她住的酒店前台吗？
+As long as it's within our delivery area, that should be fine.|只要在配送范围内就可以。
+It's the little hotel opposite the convention center.|是会展中心对面那家小酒店。
+We deliver there every day. Would you like to include a message?|我们每天都去那儿配送。要附上留言吗？
+Please add a handwritten card wishing her luck with the presentation.|请加张手写卡片，祝她演讲顺利。
+Do you want us to mention her birthday as well?|也要提到她的生日吗？
+Absolutely. Put that at the top in big letters!|当然，把生日祝福用大字写在最上面！
+
+drum|排练室的钥匙|the music school|音乐学校|rehearse with the band|和乐队排练|the downstairs studio|楼下的录音室|the room above the hall|礼堂上方的房间|a broken lock|门锁坏了|collect the spare key|领取备用钥匙
+I thought we had the downstairs studio until eight.|我记得楼下的录音室可以用到八点。
+We do, but I can't get the door open.|是的，但我打不开门。
+Are you sure you're using the right key?|你确定没有用错钥匙吗？
+The caretaker tried his as well. The lock is broken.|管理员也试了他的钥匙，锁坏了。
+Is there anywhere else we can rehearse with the band?|还有其他地方能让我们乐队排练吗？
+The room above the hall is free after the choir leaves.|合唱团离开后，礼堂上方的房间就空了。
+Do we have to carry the drums all the way upstairs?|我们得把鼓一路搬上楼吗？
+No, there's a set up there already.|不用，楼上已经有一套了。
+I'll let the others know where to meet.|我去通知其他人在哪儿集合。
+Could you collect the spare key from the office first?|你能先去办公室领取备用钥匙吗？
+Sure. Will someone be there when we finish?|可以，我们结束时还有人在吗？
+Just drop it through the letterbox on your way out.|离开时从信箱口投进去就行。
+
+basket|替换购物清单|the grocery store|杂货店|buy ingredients for dinner|买晚餐食材|fresh tomatoes|新鲜番茄|canned tomatoes|罐装番茄|an empty produce shelf|果蔬货架空了|check the label for added salt|查看标签上是否有额外添加的盐
+I'm in the grocery store, and I can't find any fresh tomatoes.|我在杂货店，一点新鲜番茄也找不到。
+Have you looked next to the cucumbers by the entrance?|找过入口处黄瓜旁边了吗？
+I have. The whole produce shelf is empty.|找过了，整排果蔬货架都是空的。
+That's unusual. We only need them for the sauce.|真少见。我们只用它们来做酱汁。
+Would canned tomatoes work just as well?|罐装番茄是不是也可以？
+Actually, they might work better if they're already chopped.|如果已经切碎了，说不定更好用。
+There's a large can with herbs and a small one without.|有加香草的大罐，还有不加香草的小罐。
+Let's get two small ones and use the basil from our garden.|买两个小罐吧，用自家花园里的罗勒。
+Should I pick up anything else while I'm here?|既然来了，还要顺便买什么吗？
+Just check the label for added salt before you put them in the basket.|放进篮子前，看看标签上有没有额外添加的盐。
+These look fine. I'll be home in twenty minutes.|这些看起来可以。我二十分钟后到家。
+Great, I'll start chopping the onions.|好，我开始切洋葱。
+
+plane|航班改签|the airline counter|航空公司柜台|get home tonight|今晚回家|a direct flight|直飞航班|a connection through Denver|经丹佛转机|a cancellation|航班取消|ask for both boarding passes|索取两张登机牌
+My direct flight just disappeared from the screen.|我的直飞航班刚从屏幕上消失了。
+I'm sorry, we've had a cancellation because of the weather.|很抱歉，天气原因导致航班取消。
+Is there any way I can still get home tonight?|还有什么办法能让我今晚到家吗？
+There's a connection through Denver that gets in just before midnight.|可以经丹佛转机，午夜前一点到达。
+How much time would I have between flights?|两班飞机之间有多少时间？
+About an hour and forty minutes if the first one leaves on time.|第一班准点起飞的话，大约一小时四十分钟。
+Would I have to collect my bag in Denver?|我得在丹佛取行李吗？
+No, we'll send it straight through to your final destination.|不用，我们会把行李直接送到终点。
+That sounds manageable. Please go ahead and change the booking.|听起来来得及，麻烦帮我改签吧。
+When you check in, ask for both boarding passes.|值机时，记得要两张登机牌。
+Is there an extra charge for making this change?|这次改签要额外收费吗？
+Not in this case, since we canceled your original flight.|这种情况不用，因为是我们取消了原航班。
+
+umbrella|户外电影之夜|the community center|社区中心|watch a film together|一起看电影|the lawn outside|室外草坪|the sports hall|体育馆|strong winds|大风|bring a folding chair|带一把折叠椅
+Are we still showing the film on the lawn outside tonight?|今晚还在室外草坪放电影吗？
+The rain has stopped, but the wind hasn't died down.|雨停了，可风还没小。
+Could we tie the screen to the fence to keep it steady?|能把银幕固定在围栏上吗？
+The strong winds would make that too risky.|风太大了，那样太冒险。
+How about moving everything into the sports hall?|把东西都搬进体育馆怎么样？
+The basketball team finishes at seven, so that should work.|篮球队七点结束，应该可行。
+Will there be enough seats for all the families who signed up?|报名的家庭都有座位吗？
+Probably not. I'll ask everyone to bring a folding chair.|可能不够，我请大家带把折叠椅。
+Should we still sell tickets at the gate?|还在大门口卖票吗？
+Let's set up a table just inside the main entrance.|在正门里面摆张桌子吧。
+I'll put up a sign so nobody waits out in the cold.|我会挂个指示牌，免得有人在寒风中等。
+Thanks. I'll go and test the sound system.|谢谢，我去试试音响系统。
+
+clock|课程时间冲突|the language school|语言学校|join a conversation class|参加口语班|the evening group|晚间班|the lunchtime group|午间班|a new work schedule|新的工作时间表|attend a trial lesson|参加试听课
+I'd like to talk about changing my conversation class.|我想商量一下换口语班的事。
+Is the evening group moving too quickly for you?|晚间班的进度对你来说太快了吗？
+Not at all. I really like the teacher and the other students.|完全不是，我很喜欢老师和同学。
+It's my new work schedule that's causing a problem.|问题是我的工作时间变了。
+Do you get a long enough break in the middle of the day?|你中午休息时间够长吗？
+I have an hour and a half on Tuesdays and Thursdays.|周二和周四有一个半小时。
+Our lunchtime group meets on those days for forty minutes.|我们的午间班就在这两天上课，每次四十分钟。
+Are they using the same book as my current group?|他们用的教材和现在这个班一样吗？
+Yes, although they're one unit ahead of you.|一样，不过他们比你快一个单元。
+Could I attend a trial lesson before I decide?|我能先试听一节课再决定吗？
+Absolutely. Come along next Tuesday and see how it feels.|当然，下周二来感受一下吧。
+I'll read the next unit over the weekend to catch up.|我周末会读一下下个单元，赶上进度。
+
+box|错过快递|the post office|邮局|collect a parcel|领取包裹|home delivery|送货上门|pickup at the counter|到柜台自取|a missed delivery|错过派送|bring photo identification|携带带照片的身份证件
+I found this card under my door when I got home.|我回家时在门下发现了这张卡片。
+It looks like you missed a delivery this morning.|看来你错过了今天上午的派送。
+Can I arrange another home delivery for the weekend?|能再安排一次周末送货上门吗？
+The next available slot is actually Monday afternoon.|下一个可预约时段其实是周一下午。
+That's too late. The parcel contains a gift for Sunday.|那太迟了，包裹里有一份周日要送的礼物。
+In that case, I'd suggest pickup at the counter.|这样的话，我建议到柜台自取。
+Is the parcel already here at this branch?|包裹已经到这个网点了吗？
+It should be back here once the driver finishes the route.|司机跑完这趟应该就会送回来。
+What time do you open tomorrow morning?|你们明天早上几点开门？
+We open at eight. Please bring photo identification and this card.|八点。请带上有照片的身份证件和这张卡片。
+Will a passport be accepted as proof of identity?|护照能用来证明身份吗？
+Yes, as long as the name matches the one on the parcel.|可以，只要姓名和包裹上的一致。
+
+ball|球场重新预约|the recreation center|文体中心|play tennis with a friend|和朋友打网球|an outdoor court|室外球场|an indoor court|室内球场|a wet playing surface|场地湿滑|wear shoes with clean soles|穿鞋底干净的鞋
+We've booked an outdoor court for the next hour.|我们预订了接下来一小时的室外球场。
+I'm afraid the playing surface is still wet from the rain.|恐怕下过雨之后场地还是湿的。
+It looks pretty dry from where I'm standing.|从我站的地方看，地面挺干的。
+There's a large puddle at the far end behind the net.|球网后面远处还有一大摊积水。
+Would it be possible to use an indoor court instead?|能改用室内球场吗？
+Someone has just canceled, so you're in luck.|刚有人取消，你们运气很好。
+Do we need to pay the difference in price?|需要补差价吗？
+Not today. We're moving you because of the conditions outside.|今天不用，是因为室外场地状况才给你们换的。
+Can we go straight in with our bags?|我们可以带包直接进去吗？
+Please use the lockers and wear shoes with clean soles.|请使用储物柜，并穿鞋底干净的鞋。
+I'll let my friend know to meet me indoors.|我通知朋友到室内来找我。
+You'll find the entrance next to the swimming pool.|入口就在游泳池旁边。
+
+bus|绕行的公交车|the bus stop|公交站|reach the museum|前往博物馆|the number eight bus|八路公交车|the number twelve bus|十二路公交车|road repairs|道路施工|get off by the market|在市场旁下车
+Does the number eight bus still go past the museum?|八路车还经过博物馆吗？
+Usually it does, but there are road repairs on King Street.|平时经过，不过国王街正在修路。
+I noticed the temporary signs. How long is the diversion?|我看到临时标牌了。绕行要持续多久？
+They expect to finish the work by the end of next week.|预计下周末之前完工。
+What's the easiest way to get there today, then?|那今天怎么去最方便？
+Take the number twelve bus and get off by the market.|坐十二路车，在市场旁下车。
+Is the museum within walking distance from there?|从那里步行能到博物馆吗？
+Yes, just walk through the market and cross at the lights.|可以，穿过市场，在红绿灯处过马路就行。
+I'm meeting someone at the main entrance at ten.|我约了人十点在正门见面。
+You should have plenty of time if you catch this one.|你要是赶上这班，时间很充裕。
+Is that the right bus coming around the corner now?|现在拐过来的就是那班车吗？
+That's the one. Have your pass ready.|就是它，准备好乘车卡吧。
+
+book|书店取书|the bookshop|书店|buy a travel guide|买一本旅行指南|the latest edition|最新版|a secondhand copy|一本二手书|a printing delay|印刷延误|download the updated map|下载更新后的地图
+I'm looking for the latest edition of this travel guide.|我在找这本旅行指南的最新版。
+We were expecting it this week, but there's been a printing delay.|我们本来预计这周到货，不过印刷耽搁了。
+Do you know how long it might be before it arrives?|知道还要多久才能到吗？
+The publisher hasn't given us a new date yet.|出版社还没给我们新的日期。
+I leave on Saturday, so I can't really wait.|我周六就出发，实在等不了。
+We do have a secondhand copy from last year.|我们倒是有一本去年的二手书。
+Are the walking routes still accurate in that one?|那本书里的步行路线还准确吗？
+Most of them are. The main change is near the river.|大部分准确，主要变化在河边。
+You can download the updated map from the publisher's website.|可以从出版社网站下载更新后的地图。
+That would solve my problem. How much is the used copy?|这就解决问题了。二手书多少钱？
+It's half the original price, and the pages are in good condition.|原价的一半，书页也很完好。
+I'll take it and put the money I saved toward lunch.|我要这本，省下的钱用来吃午饭。
+
+chair|周末搬家|the apartment building|公寓楼|move a heavy desk|搬一张沉重的书桌|the main elevator|主电梯|the service elevator|货梯|a narrow doorway|门口太窄|book a time slot|预约一个时段
+I'm moving out on Saturday and I need to move a heavy desk.|我周六搬家，要搬一张很重的书桌。
+Have you measured the opening of the main elevator?|你量过主电梯的门宽吗？
+I did, and the doorway is too narrow by a few inches.|量过了，门口还差几英寸宽。
+Can you take the legs off the desk?|桌腿能拆下来吗？
+They're part of the frame, so I'd rather leave them alone.|桌腿是框架的一部分，我不太想拆。
+The service elevator at the back has a much wider door.|后面的货梯门宽多了。
+Can anybody use it, or do I need permission?|谁都能用，还是需要先获得许可？
+Residents can use it, but they have to book a time slot.|住户可以用，但要预约时段。
+Is there anything available between nine and eleven?|九点到十一点之间还有空吗？
+I can give you half an hour starting at ten.|十点开始有半小时可以给你。
+That's all I need. I'll have everything ready downstairs by then.|够用了，到时我会在楼下把一切准备好。
+I'll put your apartment number on the schedule.|我把你的公寓号写进安排表里。
+
+plane|座位调整|the boarding gate|登机口|sit with the family|和家人坐在一起|two window seats|两个靠窗座位|a pair of aisle seats|两个靠过道的座位|a smaller aircraft|一架较小的飞机|print new boarding passes|打印新的登机牌
+I checked in yesterday, but our seat numbers have changed overnight.|我昨天办了值机，可是一夜之间座位号变了。
+We're using a smaller aircraft than we originally planned.|我们换了一架比原计划小的飞机。
+We had two window seats, one behind the other.|原来我们有两个前后相邻的靠窗座位。
+I can see that, but those rows don't exist on this plane.|我看到了，不过这架飞机上没有那几排。
+Our daughter is nervous about flying on her own.|女儿一个人坐飞机会紧张。
+I can offer you a pair of aisle seats across from each other.|我能给你们两个隔着过道相对的座位。
+Would we be close enough to talk without disturbing other people?|那样说话会不会打扰其他乘客？
+Yes, you'd be in the same row with just the aisle between you.|不会，你们在同一排，中间只隔着过道。
+That's better than sitting at opposite ends of the cabin.|这总比坐在客舱两头好。
+We'll need to print new boarding passes to reflect the change.|这次变更需要打印新的登机牌。
+Can you do that here or should we go back to the counter?|这里可以办还是要回到柜台？
+I can do it here while we're waiting for boarding to start.|现在等候登机，我在这里就能办。
+
+pot|烹饪课分组|the cooking studio|烹饪教室|learn to make pasta|学习制作意面|the advanced workshop|进阶工作坊|the introductory session|入门课|a lack of experience|经验不足|bring an apron|带一条围裙
+I booked the advanced workshop because I cook most nights at home.|我几乎每晚在家做饭，所以报了进阶工作坊。
+Have you ever made fresh pasta from scratch before?|你以前从头开始做过新鲜意面吗？
+Only once, and the dough kept sticking to the counter.|只有一次，面团总是粘在台面上。
+The advanced group starts with filled pasta and complicated shapes.|进阶班一开始就做带馅的意面和复杂造型。
+My lack of experience might slow everybody down.|我的经验不足可能拖慢大家的进度。
+You might enjoy the introductory session more.|你可能会更喜欢入门课。
+Will we still have time to make our own sauce?|那还有时间自己做酱汁吗？
+Yes, you make the sauce while the dough rests.|有，面团静置的时候你们做酱汁。
+That sounds like a much better fit for me.|听起来更适合我。
+Please bring an apron and a container for anything you want to take home.|请带一条围裙和一个装食物回家的容器。
+Should I also bring my own rolling pin?|还要带自己的擀面杖吗？
+We've got plenty of those, so you can leave yours at home.|我们有很多擀面杖，你的可以放在家里。
+
+lamp|做报告的设备|the lecture hall|报告厅|present a research project|展示研究项目|the ceiling projector|吊装投影仪|a portable screen|便携式显示屏|a faulty cable|一根故障线缆|test the slides in advance|提前测试幻灯片
+I've connected my laptop, but the ceiling projector isn't showing anything.|我连上了电脑，可是吊装投影仪什么都没显示。
+Did you select the correct input on the control panel?|你在控制面板上选对输入源了吗？
+Yes, and the technician thinks we have a faulty cable.|选对了，技术人员认为有根线缆坏了。
+They're sending a replacement over from the other building.|他们会从另一栋楼送个替换件过来。
+My research presentation starts in less than twenty minutes.|不到二十分钟我就要展示研究成果了。
+We can set up a portable screen at the front as a backup.|我们可以在前面放一台便携式显示屏备用。
+Will the people sitting in the back be able to read the graphs?|坐在后面的人能看清图表吗？
+Let's move the chairs closer and leave the last two rows empty.|我们把椅子往前挪，最后两排空出来。
+I'd like to test the slides in advance, especially the video clip.|我想提前测试幻灯片，特别是视频片段。
+Go ahead. I'll stand at the back and check the sound.|开始吧，我去后面听听声音。
+The picture looks clear on this screen. How does it sound?|这个屏幕上的画面很清楚，声音怎么样？
+I can hear every word, so let's stick with this setup.|每个字都听得清，就用这套设备吧。
+
+tree|志愿活动集合|the park entrance|公园入口|join the cleanup crew|参加清洁志愿活动|the riverside gate|河边大门|the visitor center|游客中心|a flooded footpath|步道被淹|wear waterproof boots|穿防水靴
+I signed up to help with the park cleanup this weekend.|我报名参加了这周末的公园清洁活动。
+Did you get the message about the new meeting point?|你收到集合点变更的消息了吗？
+The email I have says to meet by the riverside gate.|我收到的邮件说在河边大门集合。
+That was before the heavy rain flooded the footpath.|那是在大雨淹没步道之前。
+We're asking everyone to meet at the visitor center instead.|现在请大家改到游客中心集合。
+Will we still be working along the river this time?|这次我们还会在河边干活吗？
+No, we're staying on higher ground and clearing the picnic area.|不会，我们会留在高处，清理野餐区。
+Do I need to bring my own gloves and trash bags?|我要自带手套和垃圾袋吗？
+We'll supply those, but please wear waterproof boots.|那些我们会提供，不过请穿防水靴。
+How long should I expect the morning session to last?|上午的活动预计要持续多久？
+About two hours, including a break for hot drinks.|大约两小时，包括中途喝热饮休息。
+I'll bring a reusable cup so we don't create more rubbish.|我会带个可重复使用的杯子，免得产生更多垃圾。
+
+clock|录音采访改期|the radio studio|电台录音室|record an interview|录制采访|a live broadcast|现场直播|a recorded segment|一段预录节目|a time difference|时差|send the questions beforehand|事先发送采访问题
+Have we heard back from the scientist we invited onto the show?|邀请来上节目的那位科学家回复了吗？
+Yes, she's happy to talk about her latest work on ocean currents.|回复了，她很乐意聊聊关于洋流的最新研究。
+Can she join us for a live broadcast on Monday morning?|她能参加周一上午的现场直播吗？
+There's a time difference we hadn't taken into account.|有一个我们没考虑到的时差问题。
+When we're on air, it'll be the middle of the night for her.|我们播出时，她那边正好是半夜。
+Could we use a recorded segment and introduce it live?|能不能用预录片段，再由我们现场介绍？
+That would work. She has an hour free on Friday afternoon.|可以，她周五下午有一小时空闲。
+Let's record then and leave ourselves enough time to edit it.|那就那时候录，留足时间剪辑。
+She asked if we could send the questions beforehand.|她问能不能提前发采访问题。
+I'll put together a short list and keep the language simple.|我会整理一份简短的清单，措辞尽量简单。
+Remember that a lot of our listeners are still at school.|记住，我们很多听众还在上学。
+I'll ask her to explain the main idea using an everyday example.|我会请她用日常例子解释核心概念。
+
+bag|露营装备|the outdoor shop|户外用品店|prepare for a camping trip|为露营做准备|a large tent|一顶大帐篷|two smaller tents|两顶小帐篷|a strict weight limit|严格的重量限制|divide the equipment evenly|平均分配装备
+We're planning a camping trip for four people next month.|我们下个月计划四个人去露营。
+Will you be driving to the campsite or hiking in?|你们是开车到营地还是徒步进去？
+We have to carry everything for the last six miles.|最后六英里需要自己背全部装备。
+In that case, this large tent might be a bit heavy.|这样的话，这顶大帐篷可能有点重。
+There's a strict weight limit on what each of us wants to carry.|我们对每个人愿意背的重量有严格限制。
+Have you considered taking two smaller tents instead?|考虑过改带两顶小帐篷吗？
+Wouldn't that mean carrying twice as many poles?|那不是得带两倍数量的帐篷杆吗？
+These models use lighter materials and fewer parts.|这几个型号用料更轻，零件也更少。
+That would make it easier to divide the equipment evenly.|那样就更容易平均分配装备了。
+You can try packing one into this backpack to see how it fits.|可以试着把一顶装进这个背包，看看是否合适。
+There's still enough room for food and a warm jacket.|还有足够空间放食物和一件保暖外套。
+Let's go with the smaller ones and practice setting them up.|就选小的吧，我们练习一下怎么搭。
+
+lamp|社区展览布置|the art gallery|画廊|display a collection of photographs|展出一组照片|the wall by the window|窗边的墙面|the central partition|中间的隔墙|reflections on the glass|玻璃反光|adjust the lighting|调整灯光
+I like how the photographs look on the wall by the window.|我喜欢照片挂在窗边墙上的样子。
+They look great now, but have you seen them in the afternoon?|现在看很好，不过你下午来看过吗？
+I haven't been here after lunch. What changes then?|我午饭后没来过，那时有什么不同？
+Sunlight hits the frames and causes reflections on the glass.|阳光照到相框上，玻璃会反光。
+That would make it hard to see the darker photographs.|那样就很难看清色调较暗的照片。
+Why don't we move the whole collection to the central partition?|不如把整组作品移到中间的隔墙上？
+Is it wide enough to hold all eight frames in a single row?|宽度够把八个相框都排成一行吗？
+We could hang them in two rows of four instead.|我们可以改挂成两排，每排四个。
+I like that. It'll make the pairs easier to compare.|这个办法好，这样更容易成对比较。
+Once they're up, we'll need to adjust the lighting.|挂好以后，还得调整灯光。
+Can you hold this frame while I mark the position?|我标位置时你能扶住这个相框吗？
+Of course. Let's start in the middle and work our way out.|当然，我们从中间开始，逐渐向两边挂。
+
+ship|渡轮看海|the harbor|港口|visit the island|去岛上游玩|the early sailing|早班船|the midday ferry|中午的渡轮|thick fog|浓雾|check the return timetable|核对返程时刻表
+We're booked on the early sailing to the island.|我们订了去岛上的早班船。
+Has anyone told you about the thick fog in the channel?|有人告诉你们航道上有浓雾吗？
+We saw it from the bus, but it looked like it was clearing.|我们在公交车上看到了，但看着好像正在散去。
+It is near the harbor, but visibility is poor further out.|港口附近确实在散，但再往外能见度很差。
+Does that mean the early sailing has been called off?|这么说早班船取消了吗？
+Yes, we can transfer your booking to the midday ferry.|是的，我们可以把预订改到中午的渡轮。
+Would that still give us enough time to walk to the lighthouse?|这样还有足够时间步行去灯塔吗？
+You should have about four hours on the island.|你们在岛上应该有大约四小时。
+We'll have a quick lunch on board to save some time.|我们在船上简单吃个午饭，节省点时间。
+Be sure to check the return timetable when you arrive.|到达后一定要核对返程时刻表。
+Does it sometimes change during the day?|有时会在当天临时改变吗？
+Yes, especially when the weather has affected the morning service.|是的，特别是天气已经影响到上午班次的时候。
+
+book|资料共享|the study room|自习室|share class notes|分享课堂笔记|a large email attachment|很大的邮件附件|a shared folder|共享文件夹|a file size limit|文件大小限制|give everyone read access|给所有人阅读权限
+Did you receive the notes I sent after yesterday's lecture?|你收到我昨天课后发的笔记了吗？
+I got your message, but there was nothing attached to it.|收到消息了，但里面没有附件。
+That's odd. I included pictures of all the diagrams.|奇怪，我把所有示意图的照片都放进去了。
+Maybe the large email attachment went over the file size limit.|也许邮件附件太大，超过了文件大小限制。
+I could split it into several smaller messages.|我可以把它拆成几封小一点的邮件。
+That might get confusing if people read them out of order.|如果大家没按顺序看，可能会有点乱。
+How about putting everything into a shared folder instead?|要不把所有内容放进共享文件夹吧？
+That way we can all refer to the same version.|这样大家都能参考同一个版本。
+I'll name each file after the topic it covers.|我会按每份文件的主题给它命名。
+Don't forget to give everyone read access before you send the link.|发链接之前别忘记给所有人阅读权限。
+I'll ask one person to try it before I tell the whole class.|通知全班之前，我先找个人试一下。
+Great. I'll check the diagrams against my own notes tonight.|好，我今晚会对照自己的笔记核对示意图。
+
+basket|蛋糕预订|the bakery|面包店|order a cake for a party|给聚会订蛋糕|one large cake|一个大蛋糕|a box of individual cakes|一盒小蛋糕|limited fridge space|冰箱空间有限|write down the pickup time|记下取货时间
+I'd like to order one large cake for a party on Sunday.|我想为周日的聚会订一个大蛋糕。
+How many guests are you expecting to come along?|预计会有多少位客人参加？
+About twenty, although a few people haven't replied yet.|大约二十人，不过有几个人还没回复。
+This one would serve twenty easily, but it needs to stay cold.|这款够二十个人吃，不过需要一直冷藏。
+We have very limited fridge space at the venue.|场地的冰箱空间很有限。
+In that case, a box of individual cakes might be more practical.|这样的话，一盒小蛋糕可能更实用。
+Can we choose a mixture of chocolate and lemon flavors?|可以巧克力味和柠檬味各选一些吗？
+Certainly. We'll pack the two flavors in separate layers.|当然，我们会把两种口味分层装好。
+Could we collect them just before the party starts?|我们能在聚会开始前再来取吗？
+Yes, but please write down the pickup time on this form.|可以，不过请在这张表上写下取货时间。
+I'll put down two o'clock in case there's traffic.|我填两点吧，免得路上堵车。
+We'll have them boxed and ready when you arrive.|你到的时候我们会把蛋糕装好备齐。

@@ -1,0 +1,178 @@
+[
+ "记忆挑战 · 动物徽章",
+ [
+  "pair:cat:rainbow:0",
+  "Ruby designs a badge with a cat on the front.",
+  "露比设计了一枚正面有小猫的徽章。"
+ ],
+ [
+  "pair:cat:rainbow:1",
+  "On the back there's a rainbow and the number three.",
+  "背面有彩虹和数字3。"
+ ],
+ [
+  "pair:cat:rainbow:2",
+  "Close your eyes and picture both sides of the badge that Ruby made.",
+  "闭上眼，想象露比做的徽章的两面。"
+ ],
+ [
+  "pair:cat:rainbow:3",
+  "Was the cat on the same side as the number three?",
+  "小猫和数字3在同一面吗？"
+ ],
+ [
+  "pair:cat:rainbow:4",
+  "No, the number was next to the rainbow, opposite the cat.",
+  "不，数字在彩虹旁边，和小猫分处两面。"
+ ],
+ [
+  "pair:dog:raindrop:0",
+  "Max designs a badge with a dog on the front.",
+  "麦克斯设计了一枚正面有小狗的徽章。"
+ ],
+ [
+  "pair:dog:raindrop:1",
+  "On the back there's a raindrop and the number four.",
+  "背面有雨滴和数字4。"
+ ],
+ [
+  "pair:dog:raindrop:2",
+  "Close your eyes and picture both sides of the badge that Max made.",
+  "闭上眼，想象麦克斯做的徽章的两面。"
+ ],
+ [
+  "pair:dog:raindrop:3",
+  "Was the dog on the same side as the number four?",
+  "小狗和数字4在同一面吗？"
+ ],
+ [
+  "pair:dog:raindrop:4",
+  "No, the number was next to the raindrop, opposite the dog.",
+  "不，数字在雨滴旁边，和小狗分处两面。"
+ ],
+ [
+  "pair:bunny:snowflake:0",
+  "Amy designs a badge with a bunny on the front.",
+  "艾米设计了一枚正面有小兔的徽章。"
+ ],
+ [
+  "pair:bunny:snowflake:1",
+  "On the back there's a snowflake and the number five.",
+  "背面有雪花和数字5。"
+ ],
+ [
+  "pair:bunny:snowflake:2",
+  "Close your eyes and picture both sides of the badge that Amy made.",
+  "闭上眼，想象艾米做的徽章的两面。"
+ ],
+ [
+  "pair:bunny:snowflake:3",
+  "Was the bunny on the same side as the number five?",
+  "小兔和数字5在同一面吗？"
+ ],
+ [
+  "pair:bunny:snowflake:4",
+  "No, the number was next to the snowflake, opposite the bunny.",
+  "不，数字在雪花旁边，和小兔分处两面。"
+ ],
+ [
+  "pair:duck:snowman:0",
+  "Sam designs a badge with a duck on the front.",
+  "山姆设计了一枚正面有小鸭的徽章。"
+ ],
+ [
+  "pair:duck:snowman:1",
+  "On the back there's a snowman and the number six.",
+  "背面有雪人和数字6。"
+ ],
+ [
+  "pair:duck:snowman:2",
+  "Close your eyes and picture both sides of the badge that Sam made.",
+  "闭上眼，想象山姆做的徽章的两面。"
+ ],
+ [
+  "pair:duck:snowman:3",
+  "Was the duck on the same side as the number six?",
+  "小鸭和数字6在同一面吗？"
+ ],
+ [
+  "pair:duck:snowman:4",
+  "No, the number was next to the snowman, opposite the duck.",
+  "不，数字在雪人旁边，和小鸭分处两面。"
+ ],
+ [
+  "pair:pig:balloon:0",
+  "Mia designs a badge with a pig on the front.",
+  "米娅设计了一枚正面有小猪的徽章。"
+ ],
+ [
+  "pair:pig:balloon:1",
+  "On the back there's a balloon and the number seven.",
+  "背面有气球和数字7。"
+ ],
+ [
+  "pair:pig:balloon:2",
+  "Close your eyes and picture both sides of the badge that Mia made.",
+  "闭上眼，想象米娅做的徽章的两面。"
+ ],
+ [
+  "pair:pig:balloon:3",
+  "Was the pig on the same side as the number seven?",
+  "小猪和数字7在同一面吗？"
+ ],
+ [
+  "pair:pig:balloon:4",
+  "No, the number was next to the balloon, opposite the pig.",
+  "不，数字在气球旁边，和小猪分处两面。"
+ ],
+ [
+  "pair:cow:windmill:0",
+  "Ben designs a badge with a cow on the front.",
+  "本设计了一枚正面有奶牛的徽章。"
+ ],
+ [
+  "pair:cow:windmill:1",
+  "On the back there's a windmill and the number eight.",
+  "背面有风车和数字8。"
+ ],
+ [
+  "pair:cow:windmill:2",
+  "Close your eyes and picture both sides of the badge that Ben made.",
+  "闭上眼，想象本做的徽章的两面。"
+ ],
+ [
+  "pair:cow:windmill:3",
+  "Was the cow on the same side as the number eight?",
+  "奶牛和数字8在同一面吗？"
+ ],
+ [
+  "pair:cow:windmill:4",
+  "No, the number was next to the windmill, opposite the cow.",
+  "不，数字在风车旁边，和奶牛分处两面。"
+ ],
+ [
+  "pair:sheep:sun:0",
+  "Lily designs a badge with a sheep on the front.",
+  "莉莉设计了一枚正面有绵羊的徽章。"
+ ],
+ [
+  "pair:sheep:sun:1",
+  "On the back there's a sun and the number nine.",
+  "背面有太阳和数字9。"
+ ],
+ [
+  "pair:sheep:sun:2",
+  "Close your eyes and picture both sides of the badge that Lily made.",
+  "闭上眼，想象莉莉做的徽章的两面。"
+ ],
+ [
+  "pair:sheep:sun:3",
+  "Was the sheep on the same side as the number nine?",
+  "绵羊和数字9在同一面吗？"
+ ],
+ [
+  "pair:sheep:sun:4",
+  "No, the number was next to the sun, opposite the sheep.",
+  "不，数字在太阳旁边，和绵羊分处两面。"
+ ]
+]

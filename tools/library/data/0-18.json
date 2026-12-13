@@ -1,0 +1,203 @@
+[
+ "身边的小物 · 听音找图",
+ [
+  "tile:book:2:5:pillow",
+  "Is the book on this side?",
+  "书在这边吗？"
+ ],
+ [
+  "tile:chair:2:8:towel",
+  "Show me the chair first.",
+  "先指指椅子。"
+ ],
+ [
+  "tile:pillow:2:1:lamp",
+  "Can you find the pillow next to the lamp?",
+  "能在灯旁边找到枕头吗？"
+ ],
+ [
+  "tile:towel:2:4:bed",
+  "Let's pick the towel this time.",
+  "这次选毛巾吧。"
+ ],
+ [
+  "tile:lamp:2:7:brush",
+  "I see a brush and a lamp.",
+  "我看到刷子和灯。"
+ ],
+ [
+  "tile:bed:2:0:clock",
+  "Is this the bed or the clock?",
+  "这是床还是钟？"
+ ],
+ [
+  "tile:brush:2:3:table",
+  "Do you remember the brush?",
+  "还记得刷子吗？"
+ ],
+ [
+  "tile:clock:2:6:blanket",
+  "Point to the clock, not the blanket.",
+  "指指钟，别指毯子。"
+ ],
+ [
+  "tile:table:2:9:book",
+  "Can you name the table?",
+  "你会说桌子的名字吗？"
+ ],
+ [
+  "tile:blanket:2:2:chair",
+  "Which one is the blanket?",
+  "哪个是毯子？"
+ ],
+ [
+  "tile:clock:3:7:blanket",
+  "Here's our little clock.",
+  "我们的钟在这里。"
+ ],
+ [
+  "tile:table:3:0:book",
+  "Yes, that's the table!",
+  "对，那是桌子！"
+ ],
+ [
+  "tile:blanket:3:3:chair",
+  "Hello again, little blanket.",
+  "又见面了，小小的毯子。"
+ ],
+ [
+  "tile:book:3:6:pillow",
+  "I like this book.",
+  "我喜欢这个书。"
+ ],
+ [
+  "tile:chair:3:9:towel",
+  "Let's say it together. chair!",
+  "一起说，椅子！"
+ ],
+ [
+  "tile:pillow:3:2:lamp",
+  "We found the pillow together.",
+  "我们一起找到了枕头。"
+ ],
+ [
+  "tile:towel:3:5:bed",
+  "Look closely at the towel.",
+  "仔细看看毛巾。"
+ ],
+ [
+  "tile:lamp:3:8:brush",
+  "You spotted the lamp!",
+  "你发现了灯！"
+ ],
+ [
+  "tile:bed:3:1:clock",
+  "The bed is right here.",
+  "床就在这里。"
+ ],
+ [
+  "tile:brush:3:4:table",
+  "One brush, all by itself.",
+  "只有一个刷子。"
+ ],
+ [
+  "tile:lamp:1:6:brush",
+  "There's the lamp again!",
+  "灯又出现了！"
+ ],
+ [
+  "tile:bed:1:9:clock",
+  "Wave to the bed.",
+  "向床挥挥手。"
+ ],
+ [
+  "tile:brush:1:2:table",
+  "The brush slides to the left.",
+  "刷子滑向左边。"
+ ],
+ [
+  "tile:clock:1:5:blanket",
+  "Where did the clock go?",
+  "钟去哪儿了？"
+ ],
+ [
+  "tile:table:1:8:book",
+  "What a tiny table!",
+  "多小的桌子呀！"
+ ],
+ [
+  "tile:blanket:1:1:chair",
+  "Watch the blanket come down.",
+  "看毯子往下。"
+ ],
+ [
+  "tile:book:1:4:pillow",
+  "The book is hiding.",
+  "书躲起来了。"
+ ],
+ [
+  "tile:chair:1:7:towel",
+  "The chair is getting bigger.",
+  "椅子变大了。"
+ ],
+ [
+  "tile:pillow:1:0:lamp",
+  "The pillow goes up.",
+  "枕头往上了。"
+ ],
+ [
+  "tile:towel:1:3:bed",
+  "Now the towel goes right.",
+  "现在毛巾向右移。"
+ ],
+ [
+  "tile:chair:4:0:towel",
+  "The chair and the towel are together.",
+  "椅子和毛巾在一起。"
+ ],
+ [
+  "tile:pillow:4:3:lamp",
+  "The pillow is below the lamp.",
+  "枕头在灯下面。"
+ ],
+ [
+  "tile:towel:4:6:bed",
+  "First the towel, then the bed.",
+  "先是毛巾，再是床。"
+ ],
+ [
+  "tile:lamp:4:9:brush",
+  "Goodbye, lamp. Goodbye, brush.",
+  "再见，灯。再见，刷子。"
+ ],
+ [
+  "tile:bed:4:2:clock",
+  "The bed is above the clock.",
+  "床在钟上面。"
+ ],
+ [
+  "tile:brush:4:5:table",
+  "The brush comes after the table.",
+  "刷子排在桌子后面。"
+ ],
+ [
+  "tile:clock:4:8:blanket",
+  "One clock and one blanket.",
+  "一个钟，一个毯子。"
+ ],
+ [
+  "tile:table:4:1:book",
+  "Here's the table beside the book.",
+  "桌子就在书旁边。"
+ ],
+ [
+  "tile:blanket:4:4:chair",
+  "The blanket comes before the chair.",
+  "毯子排在椅子前面。"
+ ],
+ [
+  "tile:book:4:7:pillow",
+  "Let's count the book and the pillow.",
+  "我们来数数书和枕头。"
+ ]
+]

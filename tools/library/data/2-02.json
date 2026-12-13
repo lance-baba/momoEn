@@ -1,0 +1,183 @@
+[
+ "地图旅行 · 印度等四国",
+ [
+  "flag:IN:0:New Delhi",
+  "We're flying to India on our imaginary plane.",
+  "我们要坐想象中的飞机去印度。"
+ ],
+ [
+  "flag:IN:1:New Delhi",
+  "Try looking in Asia to find India.",
+  "试着在亚洲寻找印度。"
+ ],
+ [
+  "flag:IN:2:New Delhi",
+  "Our first stop is New Delhi, the capital city of India.",
+  "第一站是印度的首都新德里。"
+ ],
+ [
+  "flag:IN:3:New Delhi",
+  "Put a pin next to New Delhi to mark our visit.",
+  "在新德里旁边插个图钉，标记我们来过。"
+ ],
+ [
+  "flag:IN:4:India",
+  "The Taj Mahal stands beside a river in Agra.",
+  "泰姬陵坐落在阿格拉的河边。"
+ ],
+ [
+  "flag:IN:5:New Delhi",
+  "Its white marble changes color in different light.",
+  "白色大理石在不同光线下呈现不同颜色。"
+ ],
+ [
+  "flag:IN:4:New Delhi",
+  "What picture would you draw to remind you of India?",
+  "你会画什么来帮助自己记住印度？"
+ ],
+ [
+  "flag:IN:5:New Delhi",
+  "Which city is the capital of India, Stockholm or New Delhi?",
+  "印度的首都是斯德哥尔摩还是新德里？"
+ ],
+ [
+  "flag:IN:6:New Delhi",
+  "Our answer is India, the country with New Delhi as its capital.",
+  "答案是印度，它的首都是新德里。"
+ ],
+ [
+  "flag:NP:0:Kathmandu",
+  "Open your atlas and look for Nepal.",
+  "打开地图册，找找尼泊尔。"
+ ],
+ [
+  "flag:NP:1:Kathmandu",
+  "You'll find Nepal in Asia.",
+  "你可以在亚洲找到尼泊尔。"
+ ],
+ [
+  "flag:NP:2:Kathmandu",
+  "If you're heading for the capital, you'll be going to Kathmandu.",
+  "要去首都，你就得去加德满都。"
+ ],
+ [
+  "flag:NP:3:Kathmandu",
+  "Draw a circle around Kathmandu with your finger.",
+  "用手指绕着加德满都画一个圈。"
+ ],
+ [
+  "flag:NP:4:Nepal",
+  "Some of the world's highest peaks are in Nepal.",
+  "世界上一些最高的山峰位于尼泊尔。"
+ ],
+ [
+  "flag:NP:5:Kathmandu",
+  "Its national flag looks like two triangles joined together.",
+  "国旗像两个连在一起的三角形。"
+ ],
+ [
+  "flag:NP:4:Kathmandu",
+  "Choose a fact about Nepal to share with a friend.",
+  "挑一个关于尼泊尔的知识和朋友分享。"
+ ],
+ [
+  "flag:NP:5:Kathmandu",
+  "Is Kathmandu the capital of Nepal or Finland?",
+  "加德满都是尼泊尔还是芬兰的首都？"
+ ],
+ [
+  "flag:NP:6:Kathmandu",
+  "Remember the pair, Nepal and its capital, Kathmandu.",
+  "记住这一对，尼泊尔和它的首都加德满都。"
+ ],
+ [
+  "flag:CN:0:Beijing",
+  "Can you spot China on a world map?",
+  "你能在世界地图上找到中国吗？"
+ ],
+ [
+  "flag:CN:1:Beijing",
+  "We're in the part of the world called Asia, visiting China.",
+  "我们正在亚洲的中国旅行。"
+ ],
+ [
+  "flag:CN:2:Beijing",
+  "The capital of China is Beijing.",
+  "中国的首都是北京。"
+ ],
+ [
+  "flag:CN:3:Beijing",
+  "Let's write Beijing on the back of our postcard.",
+  "把北京写在明信片背面吧。"
+ ],
+ [
+  "flag:CN:4:China",
+  "Giant pandas eat mostly bamboo.",
+  "大熊猫主要吃竹子。"
+ ],
+ [
+  "flag:CN:5:Beijing",
+  "Wild pandas live in mountain forests in China.",
+  "野生大熊猫生活在中国的山林里。"
+ ],
+ [
+  "flag:CN:4:Beijing",
+  "Which of those details about China surprised you?",
+  "中国的哪些细节让你感到意外？"
+ ],
+ [
+  "flag:CN:5:Beijing",
+  "Where would you find Beijing, in China or in Iceland?",
+  "你会在中国还是冰岛找到北京？"
+ ],
+ [
+  "flag:CN:6:Beijing",
+  "Keep Beijing on your card for China.",
+  "把北京留在你为中国做的卡片上。"
+ ],
+ [
+  "flag:MN:0:Ulaanbaatar",
+  "Our next postcard comes from Mongolia.",
+  "下一张明信片来自蒙古国。"
+ ],
+ [
+  "flag:MN:1:Ulaanbaatar",
+  "Which continent is Mongolia in? It's in Asia.",
+  "蒙古国在哪个大洲？在亚洲。"
+ ],
+ [
+  "flag:MN:2:Ulaanbaatar",
+  "Can you name the capital of Mongolia? It's Ulaanbaatar.",
+  "你能说出蒙古国的首都吗？是乌兰巴托。"
+ ],
+ [
+  "flag:MN:3:Ulaanbaatar",
+  "I wonder what it would be like to live in Ulaanbaatar.",
+  "我很好奇住在乌兰巴托会是什么感觉。"
+ ],
+ [
+  "flag:MN:4:Mongolia",
+  "Much of Mongolia is covered in wide grasslands.",
+  "蒙古国有大片草原。"
+ ],
+ [
+  "flag:MN:5:Ulaanbaatar",
+  "Some families move with their animals to find fresh grass.",
+  "有些家庭带着牲畜迁徙，寻找新鲜牧草。"
+ ],
+ [
+  "flag:MN:4:Ulaanbaatar",
+  "Imagine sending a postcard home from Mongolia.",
+  "想象从蒙古国给家里寄明信片。"
+ ],
+ [
+  "flag:MN:5:Ulaanbaatar",
+  "Does Ulaanbaatar belong on the map of Egypt or Mongolia?",
+  "乌兰巴托应该标在埃及还是蒙古国的地图上？"
+ ],
+ [
+  "flag:MN:6:Ulaanbaatar",
+  "Ulaanbaatar goes with Mongolia on our map.",
+  "在地图上乌兰巴托与蒙古国配对。"
+ ]
+]

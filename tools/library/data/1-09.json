@@ -1,0 +1,373 @@
+[
+ "听指令 · 消失起步",
+ [
+  "game:worm:4:8:penguin",
+  "Try to remember the worm and the penguin.",
+  "试着记住蚯蚓和企鹅。"
+ ],
+ [
+  "game:napkin:4:9:clock",
+  "Did the napkin go away or did the clock?",
+  "消失的是餐巾还是钟呢？"
+ ],
+ [
+  "game:bus:4:0:cloud",
+  "What happens when the bus goes away?",
+  "公交车离开时发生了什么？"
+ ],
+ [
+  "game:crab:4:1:cow",
+  "Only the cow stays behind.",
+  "只剩下奶牛了。"
+ ],
+ [
+  "game:table:4:2:strawberry",
+  "Watch the table disappear.",
+  "看桌子消失。"
+ ],
+ [
+  "game:snowflake:4:3:bear",
+  "Keep looking at the bear as the snowflake fades.",
+  "雪花渐渐消失时，继续看着小熊。"
+ ],
+ [
+  "game:frog:4:4:sock",
+  "Can you remember the picture next to the sock?",
+  "还记得袜子旁边的图吗？"
+ ],
+ [
+  "game:apple:4:5:bee",
+  "Wave goodbye to the apple on the left.",
+  "挥手和左边的苹果再见。"
+ ],
+ [
+  "game:drum:4:6:pan",
+  "The pan is still here, but where's the drum?",
+  "平底锅还在这里，鼓去哪儿了？"
+ ],
+ [
+  "game:coat:4:7:ship",
+  "The coat is getting harder to see.",
+  "外套越来越看不清了。"
+ ],
+ [
+  "game:ladybug:5:9:fish",
+  "Find the ladybug on the other side.",
+  "找找另一边的瓢虫。"
+ ],
+ [
+  "game:basket:5:0:lamp",
+  "Look for a second basket.",
+  "再找一个篮子。"
+ ],
+ [
+  "game:truck:5:1:rainbow",
+  "How many trucks can you see?",
+  "你看到多少卡车？"
+ ],
+ [
+  "game:seal:5:2:sheep",
+  "One seal here and another one there.",
+  "这里一个海豹，那里还有一个。"
+ ],
+ [
+  "game:bed:5:3:cherry",
+  "Can you point to two beds?",
+  "你能指出两个床吗？"
+ ],
+ [
+  "game:snowman:5:4:ball",
+  "Give each snowman a little wave.",
+  "向每个雪人挥挥手。"
+ ],
+ [
+  "game:bird:5:5:shoe",
+  "Do these two birds look the same?",
+  "这两个小鸟看起来一样吗？"
+ ],
+ [
+  "game:pear:5:6:butterfly",
+  "Touch the air in front of each pear.",
+  "在每个梨前面隔空点一下。"
+ ],
+ [
+  "game:train:5:7:bottle",
+  "Let's count the trains from left to right.",
+  "我们从左到右数数小火车。"
+ ],
+ [
+  "game:shirt:5:8:helicopter",
+  "One, two, a pair of shirts!",
+  "一、二，一对衬衫！"
+ ],
+ [
+  "game:rock:6:0:whale",
+  "Two rocks and a whale make three pictures.",
+  "两个石头和一个鲸鱼，一共三张图。"
+ ],
+ [
+  "game:cup:6:1:chair",
+  "Find the chair between the two cups.",
+  "找出两个杯子中间的椅子。"
+ ],
+ [
+  "game:bike:6:2:raindrop",
+  "What's in the middle of the bikes?",
+  "两个自行车中间有什么？"
+ ],
+ [
+  "game:turtle:6:3:chick",
+  "Point to the chick in the middle.",
+  "指指中间的小鸡。"
+ ],
+ [
+  "game:pillow:6:4:pineapple",
+  "Which picture only appears once, the pillow or the pineapple?",
+  "哪个只出现了一次，枕头还是菠萝？"
+ ],
+ [
+  "game:balloon:6:5:kite",
+  "Count the balloons, then count the kite.",
+  "数数气球，再数数风筝。"
+ ],
+ [
+  "game:cat:6:6:boot",
+  "Skip the cats and show me the boot.",
+  "跳过小猫，指给我看靴子。"
+ ],
+ [
+  "game:banana:6:7:snail",
+  "The snail has a banana on each side.",
+  "蜗牛两边各有一个香蕉。"
+ ],
+ [
+  "game:car:6:8:lid",
+  "Can you see a car at both ends?",
+  "两头都能看到小汽车吗？"
+ ],
+ [
+  "game:scarf:6:9:scooter",
+  "Start at the scooter and look both ways.",
+  "从滑板车开始，向两边看。"
+ ],
+ [
+  "game:mushroom:7:1:crab",
+  "When the crab appears, tap your knees.",
+  "螃蟹出现时拍拍膝盖。"
+ ],
+ [
+  "game:spoon:7:2:table",
+  "Say the name of the spoon out loud.",
+  "大声说出勺子的名字。"
+ ],
+ [
+  "game:taxi:7:3:snowflake",
+  "Wait for the snowflake, then nod your head.",
+  "等雪花出现后点点头。"
+ ],
+ [
+  "game:starfish:7:4:frog",
+  "Can you say starfish in a tiny voice?",
+  "能小声说出海星的英文吗？"
+ ],
+ [
+  "game:blanket:7:5:apple",
+  "When you see the apple, give me a smile.",
+  "看到苹果时，对我笑一笑。"
+ ],
+ [
+  "game:windmill:7:6:drum",
+  "Raise one hand for the windmill and two for the drum.",
+  "看到风车举一只手，看到鼓举两只。"
+ ],
+ [
+  "game:dog:7:7:coat",
+  "Take a little bow when you see the coat.",
+  "看见外套的时候鞠个躬。"
+ ],
+ [
+  "game:orange:7:8:worm",
+  "Say hello to the orange and blow the worm a kiss.",
+  "和橙子打招呼，再给蚯蚓一个飞吻。"
+ ],
+ [
+  "game:boat:7:9:napkin",
+  "Say boat first and napkin next.",
+  "先说小船，再说餐巾。"
+ ],
+ [
+  "game:mitten:7:0:bus",
+  "Clap once when you see the mitten.",
+  "看见连指手套时拍一下手。"
+ ],
+ [
+  "game:tree:8:2:seal",
+  "Can you guess what's behind the tree?",
+  "你能猜到树后面有什么吗？"
+ ],
+ [
+  "game:bowl:8:3:bed",
+  "Which picture is in front of the bed?",
+  "哪张图在床前面？"
+ ],
+ [
+  "game:van:8:4:snowman",
+  "Peek around the side of the van.",
+  "从面包车旁边悄悄瞧一瞧。"
+ ],
+ [
+  "game:dolphin:8:5:bird",
+  "The dolphin covers part of the bird.",
+  "海豚挡住了小鸟的一部分。"
+ ],
+ [
+  "game:brush:8:6:pear",
+  "Is there a pear hiding back there?",
+  "是不是有个梨藏在后面？"
+ ],
+ [
+  "game:sun:8:7:train",
+  "Look at the edge of the train behind the sun.",
+  "看看太阳后面小火车的边缘。"
+ ],
+ [
+  "game:bunny:8:8:shirt",
+  "What can you see over the top of the bunny?",
+  "从小兔上方能看到什么？"
+ ],
+ [
+  "game:lemon:8:9:ladybug",
+  "Show me the lemon in front.",
+  "指指前面的柠檬。"
+ ],
+ [
+  "game:plane:8:0:basket",
+  "The basket is hiding behind the plane.",
+  "篮子藏在飞机后面。"
+ ],
+ [
+  "game:dress:8:1:truck",
+  "I can see part of a truck behind the dress.",
+  "我能看到连衣裙后面露出了一部分卡车。"
+ ],
+ [
+  "game:leaf:9:3:turtle",
+  "Which came first, the leaf or the turtle?",
+  "哪个先出现，叶子还是海龟？"
+ ],
+ [
+  "game:plate:9:4:pillow",
+  "Wait until you can see both the plate and the pillow.",
+  "等到盘子和枕头都出现。"
+ ],
+ [
+  "game:tractor:9:5:balloon",
+  "Point to the picture that comes after the tractor.",
+  "指指拖拉机后面出现的图。"
+ ],
+ [
+  "game:shark:9:6:cat",
+  "What popped up just before the cat?",
+  "小猫出现之前冒出了什么？"
+ ],
+ [
+  "game:towel:9:7:banana",
+  "Let's name both pictures, starting with the towel.",
+  "从毛巾开始说出两张图的名字。"
+ ],
+ [
+  "game:moon:9:8:car",
+  "Now say the names in reverse, car first.",
+  "这次倒过来说，先说小汽车。"
+ ],
+ [
+  "game:duck:9:9:scarf",
+  "Say goodbye to the duck and the scarf.",
+  "和小鸭、围巾说再见吧。"
+ ],
+ [
+  "game:peach:9:0:rock",
+  "Listen carefully. I want the rock.",
+  "仔细听，我想要石头。"
+ ],
+ [
+  "game:block:9:1:cup",
+  "Can you spot the block without any help?",
+  "你能自己找到积木吗？"
+ ],
+ [
+  "game:bag:9:2:bike",
+  "Show me the bag, then close your eyes.",
+  "指指包，然后闭上眼睛。"
+ ],
+ [
+  "game:flower:0:4:starfish",
+  "Point to the flower before the starfish.",
+  "先指花，再指海星。"
+ ],
+ [
+  "game:pot:0:5:blanket",
+  "Start with the blanket this time.",
+  "这次从毯子开始。"
+ ],
+ [
+  "game:rocket:0:6:windmill",
+  "The windmill is closer to my right hand.",
+  "风车离我的右手更近。"
+ ],
+ [
+  "game:shell:0:7:dog",
+  "Can you show me both the shell and the dog?",
+  "你能把贝壳和小狗都指给我看吗？"
+ ],
+ [
+  "game:book:0:8:orange",
+  "I can see a book on one side.",
+  "我在一边看见了书。"
+ ],
+ [
+  "game:star:0:9:boat",
+  "Which side is the boat on?",
+  "小船在哪一边？"
+ ],
+ [
+  "game:pig:0:0:mitten",
+  "Can you find the pig on the left?",
+  "你能找到左边的小猪吗？"
+ ],
+ [
+  "game:melon:0:1:mushroom",
+  "Look to the right of the melon.",
+  "看看甜瓜的右边。"
+ ],
+ [
+  "game:doll:0:2:spoon",
+  "There's a spoon next to the doll.",
+  "娃娃旁边有个勺子。"
+ ],
+ [
+  "game:hat:0:3:taxi",
+  "What do you see beside the taxi?",
+  "出租车旁边有什么？"
+ ],
+ [
+  "game:bee:1:5:dolphin",
+  "Point to the dolphin and look up.",
+  "指着海豚再往上看。"
+ ],
+ [
+  "game:pan:1:6:brush",
+  "Which is higher, the brush or the pan?",
+  "刷子和平底锅，哪个更高？"
+ ],
+ [
+  "game:ship:1:7:sun",
+  "Can you spot the ship at the top?",
+  "能找到最上面的大船吗？"
+ ],
+ [
+  "game:penguin:1:8:bunny",
+  "Slide your finger down to the bunny.",
+  "手指向下滑到小兔。"
+ ]
+]

@@ -1,0 +1,203 @@
+[
+ "小动物来啦 · 听音找图",
+ [
+  "tile:cat:2:1:sheep",
+  "Can you find the cat next to the sheep?",
+  "能在绵羊旁边找到小猫吗？"
+ ],
+ [
+  "tile:duck:2:4:bird",
+  "Let's pick the duck this time.",
+  "这次选小鸭吧。"
+ ],
+ [
+  "tile:sheep:2:7:bunny",
+  "I see a bunny and a sheep.",
+  "我看到小兔和绵羊。"
+ ],
+ [
+  "tile:bird:2:0:cow",
+  "Is this the bird or the cow?",
+  "这是小鸟还是奶牛？"
+ ],
+ [
+  "tile:bunny:2:3:frog",
+  "Do you remember the bunny?",
+  "还记得小兔吗？"
+ ],
+ [
+  "tile:cow:2:6:dog",
+  "Point to the cow, not the dog.",
+  "指指奶牛，别指小狗。"
+ ],
+ [
+  "tile:frog:2:9:pig",
+  "Can you name the frog?",
+  "你会说青蛙的名字吗？"
+ ],
+ [
+  "tile:dog:2:2:chick",
+  "Which one is the dog?",
+  "哪个是小狗？"
+ ],
+ [
+  "tile:pig:2:5:cat",
+  "Is the pig on this side?",
+  "小猪在这边吗？"
+ ],
+ [
+  "tile:chick:2:8:duck",
+  "Show me the chick first.",
+  "先指指小鸡。"
+ ],
+ [
+  "tile:dog:3:5:chick",
+  "Look closely at the dog.",
+  "仔细看看小狗。"
+ ],
+ [
+  "tile:pig:3:8:cat",
+  "You spotted the pig!",
+  "你发现了小猪！"
+ ],
+ [
+  "tile:chick:3:1:duck",
+  "The chick is right here.",
+  "小鸡就在这里。"
+ ],
+ [
+  "tile:cat:3:4:sheep",
+  "One cat, all by itself.",
+  "只有一个小猫。"
+ ],
+ [
+  "tile:duck:3:7:bird",
+  "Here's our little duck.",
+  "我们的小鸭在这里。"
+ ],
+ [
+  "tile:sheep:3:0:bunny",
+  "Yes, that's the sheep!",
+  "对，那是绵羊！"
+ ],
+ [
+  "tile:bird:3:3:cow",
+  "Hello again, little bird.",
+  "又见面了，小小的小鸟。"
+ ],
+ [
+  "tile:bunny:3:6:frog",
+  "I like this bunny.",
+  "我喜欢这个小兔。"
+ ],
+ [
+  "tile:cow:3:9:dog",
+  "Let's say it together. cow!",
+  "一起说，奶牛！"
+ ],
+ [
+  "tile:frog:3:2:pig",
+  "We found the frog together.",
+  "我们一起找到了青蛙。"
+ ],
+ [
+  "tile:bunny:1:0:frog",
+  "The bunny goes up.",
+  "小兔往上了。"
+ ],
+ [
+  "tile:cow:1:3:dog",
+  "Now the cow goes right.",
+  "现在奶牛向右移。"
+ ],
+ [
+  "tile:frog:1:6:pig",
+  "There's the frog again!",
+  "青蛙又出现了！"
+ ],
+ [
+  "tile:dog:1:9:chick",
+  "Wave to the dog.",
+  "向小狗挥挥手。"
+ ],
+ [
+  "tile:pig:1:2:cat",
+  "The pig slides to the left.",
+  "小猪滑向左边。"
+ ],
+ [
+  "tile:chick:1:5:duck",
+  "Where did the chick go?",
+  "小鸡去哪儿了？"
+ ],
+ [
+  "tile:cat:1:8:sheep",
+  "What a tiny cat!",
+  "多小的小猫呀！"
+ ],
+ [
+  "tile:duck:1:1:bird",
+  "Watch the duck come down.",
+  "看小鸭往下。"
+ ],
+ [
+  "tile:sheep:1:4:bunny",
+  "The sheep is hiding.",
+  "绵羊躲起来了。"
+ ],
+ [
+  "tile:bird:1:7:cow",
+  "The bird is getting bigger.",
+  "小鸟变大了。"
+ ],
+ [
+  "tile:duck:4:0:bird",
+  "The duck and the bird are together.",
+  "小鸭和小鸟在一起。"
+ ],
+ [
+  "tile:sheep:4:3:bunny",
+  "The sheep is below the bunny.",
+  "绵羊在小兔下面。"
+ ],
+ [
+  "tile:bird:4:6:cow",
+  "First the bird, then the cow.",
+  "先是小鸟，再是奶牛。"
+ ],
+ [
+  "tile:bunny:4:9:frog",
+  "Goodbye, bunny. Goodbye, frog.",
+  "再见，小兔。再见，青蛙。"
+ ],
+ [
+  "tile:cow:4:2:dog",
+  "The cow is above the dog.",
+  "奶牛在小狗上面。"
+ ],
+ [
+  "tile:frog:4:5:pig",
+  "The frog comes after the pig.",
+  "青蛙排在小猪后面。"
+ ],
+ [
+  "tile:dog:4:8:chick",
+  "One dog and one chick.",
+  "一个小狗，一个小鸡。"
+ ],
+ [
+  "tile:pig:4:1:cat",
+  "Here's the pig beside the cat.",
+  "小猪就在小猫旁边。"
+ ],
+ [
+  "tile:chick:4:4:duck",
+  "The chick comes before the duck.",
+  "小鸡排在小鸭前面。"
+ ],
+ [
+  "tile:cat:4:7:sheep",
+  "Let's count the cat and the sheep.",
+  "我们来数数小猫和绵羊。"
+ ]
+]

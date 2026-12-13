@@ -1,0 +1,178 @@
+[
+ "给家里画地图",
+ [
+  "pair:book:pig:0",
+  "Leo draws a book on a map of the house.",
+  "利奥在家里的地图上画了书。"
+ ],
+ [
+  "pair:book:pig:1",
+  "A picture of a pig goes above the book.",
+  "小猪的图片放在书的上方。"
+ ],
+ [
+  "pair:book:pig:2",
+  "Pretend you're standing on the picture of the pig.",
+  "假装你正站在小猪的图片上。"
+ ],
+ [
+  "pair:book:pig:3",
+  "Which way should you move to reach the book on the map?",
+  "朝哪个方向走才能到地图上的书？"
+ ],
+ [
+  "pair:book:pig:4",
+  "Move down from the pig and you'll find the book.",
+  "从小猪向下移动，就能找到书。"
+ ],
+ [
+  "pair:clock:cow:0",
+  "Ruby draws a clock on a map of the house.",
+  "露比在家里的地图上画了钟。"
+ ],
+ [
+  "pair:clock:cow:1",
+  "A picture of a cow goes below the clock.",
+  "奶牛的图片放在钟的下方。"
+ ],
+ [
+  "pair:clock:cow:2",
+  "Pretend you're standing on the picture of the cow.",
+  "假装你正站在奶牛的图片上。"
+ ],
+ [
+  "pair:clock:cow:3",
+  "Which way should you move to reach the clock on the map?",
+  "朝哪个方向走才能到地图上的钟？"
+ ],
+ [
+  "pair:clock:cow:4",
+  "Move up from the cow and you'll find the clock.",
+  "从奶牛向上移动，就能找到钟。"
+ ],
+ [
+  "pair:lamp:sheep:0",
+  "Max draws a lamp on a map of the house.",
+  "麦克斯在家里的地图上画了灯。"
+ ],
+ [
+  "pair:lamp:sheep:1",
+  "A picture of a sheep goes to the left of the lamp.",
+  "绵羊的图片放在灯的左边。"
+ ],
+ [
+  "pair:lamp:sheep:2",
+  "Pretend you're standing on the picture of the sheep.",
+  "假装你正站在绵羊的图片上。"
+ ],
+ [
+  "pair:lamp:sheep:3",
+  "Which way should you move to reach the lamp on the map?",
+  "朝哪个方向走才能到地图上的灯？"
+ ],
+ [
+  "pair:lamp:sheep:4",
+  "Move right from the sheep and you'll find the lamp.",
+  "从绵羊向右移动，就能找到灯。"
+ ],
+ [
+  "pair:chair:chick:0",
+  "Amy draws a chair on a map of the house.",
+  "艾米在家里的地图上画了椅子。"
+ ],
+ [
+  "pair:chair:chick:1",
+  "A picture of a chick goes to the right of the chair.",
+  "小鸡的图片放在椅子的右边。"
+ ],
+ [
+  "pair:chair:chick:2",
+  "Pretend you're standing on the picture of the chick.",
+  "假装你正站在小鸡的图片上。"
+ ],
+ [
+  "pair:chair:chick:3",
+  "Which way should you move to reach the chair on the map?",
+  "朝哪个方向走才能到地图上的椅子？"
+ ],
+ [
+  "pair:chair:chick:4",
+  "Move left from the chick and you'll find the chair.",
+  "从小鸡向左移动，就能找到椅子。"
+ ],
+ [
+  "pair:table:frog:0",
+  "Sam draws a table on a map of the house.",
+  "山姆在家里的地图上画了桌子。"
+ ],
+ [
+  "pair:table:frog:1",
+  "A picture of a frog goes above the table.",
+  "青蛙的图片放在桌子的上方。"
+ ],
+ [
+  "pair:table:frog:2",
+  "Pretend you're standing on the picture of the frog.",
+  "假装你正站在青蛙的图片上。"
+ ],
+ [
+  "pair:table:frog:3",
+  "Which way should you move to reach the table on the map?",
+  "朝哪个方向走才能到地图上的桌子？"
+ ],
+ [
+  "pair:table:frog:4",
+  "Move down from the frog and you'll find the table.",
+  "从青蛙向下移动，就能找到桌子。"
+ ],
+ [
+  "pair:bed:bird:0",
+  "Mia draws a bed on a map of the house.",
+  "米娅在家里的地图上画了床。"
+ ],
+ [
+  "pair:bed:bird:1",
+  "A picture of a bird goes below the bed.",
+  "小鸟的图片放在床的下方。"
+ ],
+ [
+  "pair:bed:bird:2",
+  "Pretend you're standing on the picture of the bird.",
+  "假装你正站在小鸟的图片上。"
+ ],
+ [
+  "pair:bed:bird:3",
+  "Which way should you move to reach the bed on the map?",
+  "朝哪个方向走才能到地图上的床？"
+ ],
+ [
+  "pair:bed:bird:4",
+  "Move up from the bird and you'll find the bed.",
+  "从小鸟向上移动，就能找到床。"
+ ],
+ [
+  "pair:pillow:cat:0",
+  "Ben draws a pillow on a map of the house.",
+  "本在家里的地图上画了枕头。"
+ ],
+ [
+  "pair:pillow:cat:1",
+  "A picture of a cat goes to the left of the pillow.",
+  "小猫的图片放在枕头的左边。"
+ ],
+ [
+  "pair:pillow:cat:2",
+  "Pretend you're standing on the picture of the cat.",
+  "假装你正站在小猫的图片上。"
+ ],
+ [
+  "pair:pillow:cat:3",
+  "Which way should you move to reach the pillow on the map?",
+  "朝哪个方向走才能到地图上的枕头？"
+ ],
+ [
+  "pair:pillow:cat:4",
+  "Move right from the cat and you'll find the pillow.",
+  "从小猫向右移动，就能找到枕头。"
+ ]
+]

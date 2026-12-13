@@ -1,0 +1,183 @@
+[
+ "地图旅行 · 巴西等四国",
+ [
+  "flag:BR:0:Brasilia",
+  "Our next postcard comes from Brazil.",
+  "下一张明信片来自巴西。"
+ ],
+ [
+  "flag:BR:1:Brasilia",
+  "Which continent is Brazil in? It's in South America.",
+  "巴西在哪个大洲？在南美洲。"
+ ],
+ [
+  "flag:BR:2:Brasilia",
+  "Can you name the capital of Brazil? It's Brasilia.",
+  "你能说出巴西的首都吗？是巴西利亚。"
+ ],
+ [
+  "flag:BR:3:Brasilia",
+  "I wonder what it would be like to live in Brasilia.",
+  "我很好奇住在巴西利亚会是什么感觉。"
+ ],
+ [
+  "flag:BR:4:Brazil",
+  "Much of the Amazon rainforest lies in Brazil.",
+  "亚马孙雨林很大一部分位于巴西。"
+ ],
+ [
+  "flag:BR:5:Brasilia",
+  "Rain falls often and tall trees grow close together.",
+  "这里经常下雨，高大的树木紧密生长。"
+ ],
+ [
+  "flag:BR:4:Brasilia",
+  "Imagine sending a postcard home from Brazil.",
+  "想象从巴西给家里寄明信片。"
+ ],
+ [
+  "flag:BR:5:Brasilia",
+  "Does Brasilia belong on the map of Nepal or Brazil?",
+  "巴西利亚应该标在尼泊尔还是巴西的地图上？"
+ ],
+ [
+  "flag:BR:6:Brasilia",
+  "Brasilia goes with Brazil on our map.",
+  "在地图上巴西利亚与巴西配对。"
+ ],
+ [
+  "flag:AR:0:Buenos Aires",
+  "Today our map club is exploring Argentina.",
+  "今天我们的地图社要探索阿根廷。"
+ ],
+ [
+  "flag:AR:1:Buenos Aires",
+  "Argentina is part of South America.",
+  "阿根廷属于南美洲。"
+ ],
+ [
+  "flag:AR:2:Buenos Aires",
+  "Look for the star that marks Buenos Aires, the capital.",
+  "找找标出首都布宜诺斯艾利斯的星号。"
+ ],
+ [
+  "flag:AR:3:Buenos Aires",
+  "Try saying the name of the city slowly. Buenos Aires.",
+  "试着慢慢说出这个城市的名字，布宜诺斯艾利斯。"
+ ],
+ [
+  "flag:AR:4:Argentina",
+  "Argentina stretches a long way from north to south.",
+  "阿根廷从北到南跨度很大。"
+ ],
+ [
+  "flag:AR:5:Buenos Aires",
+  "The far south is much colder than the north.",
+  "最南端比北部冷得多。"
+ ],
+ [
+  "flag:AR:4:Buenos Aires",
+  "Think of one thing you'd like to see in Argentina.",
+  "想想到了阿根廷你想看什么。"
+ ],
+ [
+  "flag:AR:5:Buenos Aires",
+  "Should we put our star beside Buenos Aires or Beijing for Argentina?",
+  "要标出阿根廷的首都，星号该放在布宜诺斯艾利斯还是北京旁边？"
+ ],
+ [
+  "flag:AR:6:Buenos Aires",
+  "That's right. Buenos Aires is in Argentina, and Beijing is in China.",
+  "没错，布宜诺斯艾利斯在阿根廷，北京在中国。"
+ ],
+ [
+  "flag:CL:0:Santiago",
+  "We're flying to Chile on our imaginary plane.",
+  "我们要坐想象中的飞机去智利。"
+ ],
+ [
+  "flag:CL:1:Santiago",
+  "Try looking in South America to find Chile.",
+  "试着在南美洲寻找智利。"
+ ],
+ [
+  "flag:CL:2:Santiago",
+  "Our first stop is Santiago, the capital city of Chile.",
+  "第一站是智利的首都圣地亚哥。"
+ ],
+ [
+  "flag:CL:3:Santiago",
+  "Put a pin next to Santiago to mark our visit.",
+  "在圣地亚哥旁边插个图钉，标记我们来过。"
+ ],
+ [
+  "flag:CL:4:Chile",
+  "Chile is a long, narrow country beside the Pacific Ocean.",
+  "智利是太平洋边一个狭长的国家。"
+ ],
+ [
+  "flag:CL:5:Santiago",
+  "One of the world's driest deserts is in its north.",
+  "世界上最干旱的沙漠之一位于其北部。"
+ ],
+ [
+  "flag:CL:4:Santiago",
+  "What picture would you draw to remind you of Chile?",
+  "你会画什么来帮助自己记住智利？"
+ ],
+ [
+  "flag:CL:5:Santiago",
+  "Which city is the capital of Chile, Ulaanbaatar or Santiago?",
+  "智利的首都是乌兰巴托还是圣地亚哥？"
+ ],
+ [
+  "flag:CL:6:Santiago",
+  "Our answer is Chile, the country with Santiago as its capital.",
+  "答案是智利，它的首都是圣地亚哥。"
+ ],
+ [
+  "flag:PE:0:Lima",
+  "Open your atlas and look for Peru.",
+  "打开地图册，找找秘鲁。"
+ ],
+ [
+  "flag:PE:1:Lima",
+  "You'll find Peru in South America.",
+  "你可以在南美洲找到秘鲁。"
+ ],
+ [
+  "flag:PE:2:Lima",
+  "If you're heading for the capital, you'll be going to Lima.",
+  "要去首都，你就得去利马。"
+ ],
+ [
+  "flag:PE:3:Lima",
+  "Draw a circle around Lima with your finger.",
+  "用手指绕着利马画一个圈。"
+ ],
+ [
+  "flag:PE:4:Peru",
+  "The ancient city of Machu Picchu sits high in the Andes.",
+  "马丘比丘古城高踞安第斯山中。"
+ ],
+ [
+  "flag:PE:5:Lima",
+  "Stone steps connect its terraces.",
+  "石阶把一层层台地连起来。"
+ ],
+ [
+  "flag:PE:4:Lima",
+  "Choose a fact about Peru to share with a friend.",
+  "挑一个关于秘鲁的知识和朋友分享。"
+ ],
+ [
+  "flag:PE:5:Lima",
+  "Is Lima the capital of Peru or France?",
+  "利马是秘鲁还是法国的首都？"
+ ],
+ [
+  "flag:PE:6:Lima",
+  "Remember the pair, Peru and its capital, Lima.",
+  "记住这一对，秘鲁和它的首都利马。"
+ ]
+]

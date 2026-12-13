@@ -1,0 +1,118 @@
+[
+ "排练室的钥匙",
+ [
+  "talk:drum:0",
+  "You're at the music school. Listen for a change of plan.",
+  "你在音乐学校。留意计划有什么变化。"
+ ],
+ [
+  "talk:drum:1",
+  "I thought we had the downstairs studio until eight.",
+  "我记得楼下的录音室可以用到八点。"
+ ],
+ [
+  "talk:drum:2",
+  "We do, but I can't get the door open.",
+  "是的，但我打不开门。"
+ ],
+ [
+  "talk:drum:1",
+  "Are you sure you're using the right key?",
+  "你确定没有用错钥匙吗？"
+ ],
+ [
+  "talk:drum:2",
+  "The caretaker tried his as well. The lock is broken.",
+  "管理员也试了他的钥匙，锁坏了。"
+ ],
+ [
+  "talk:drum:1",
+  "Is there anywhere else we can rehearse with the band?",
+  "还有其他地方能让我们乐队排练吗？"
+ ],
+ [
+  "talk:drum:2",
+  "The room above the hall is free after the choir leaves.",
+  "合唱团离开后，礼堂上方的房间就空了。"
+ ],
+ [
+  "talk:drum:1",
+  "Do we have to carry the drums all the way upstairs?",
+  "我们得把鼓一路搬上楼吗？"
+ ],
+ [
+  "talk:drum:2",
+  "No, there's a set up there already.",
+  "不用，楼上已经有一套了。"
+ ],
+ [
+  "talk:drum:1",
+  "I'll let the others know where to meet.",
+  "我去通知其他人在哪儿集合。"
+ ],
+ [
+  "talk:drum:2",
+  "Could you collect the spare key from the office first?",
+  "你能先去办公室领取备用钥匙吗？"
+ ],
+ [
+  "talk:drum:1",
+  "Sure. Will someone be there when we finish?",
+  "可以，我们结束时还有人在吗？"
+ ],
+ [
+  "talk:drum:2",
+  "Just drop it through the letterbox on your way out.",
+  "离开时从信箱口投进去就行。"
+ ],
+ [
+  "talk:drum:3",
+  "What did the person originally expect at the music school?",
+  "当事人原来在音乐学校有什么预期？"
+ ],
+ [
+  "talk:drum:4",
+  "The original plan was the downstairs studio.",
+  "最初的计划是楼下的录音室。"
+ ],
+ [
+  "talk:drum:3",
+  "What made it hard to rehearse with the band as planned?",
+  "为什么没法按计划和乐队排练？"
+ ],
+ [
+  "talk:drum:4",
+  "The problem was a broken lock.",
+  "问题是门锁坏了。"
+ ],
+ [
+  "talk:drum:3",
+  "Which option did they settle on, the downstairs studio or the room above the hall?",
+  "他们最后选了楼下的录音室还是礼堂上方的房间？"
+ ],
+ [
+  "talk:drum:4",
+  "They decided on the room above the hall instead of the downstairs studio.",
+  "他们选择了礼堂上方的房间，放弃了楼下的录音室。"
+ ],
+ [
+  "talk:drum:3",
+  "There's one more detail to remember before you rehearse with the band.",
+  "要和乐队排练之前，还要记住一个细节。"
+ ],
+ [
+  "talk:drum:4",
+  "Don't forget to collect the spare key.",
+  "别忘了领取备用钥匙。"
+ ],
+ [
+  "talk:drum:3",
+  "Try explaining the change to a friend, starting with a broken lock.",
+  "试着从门锁坏了说起，向朋友解释这次变化。"
+ ],
+ [
+  "talk:drum:4",
+  "See if you can do it without mentioning the room above the hall until the very end.",
+  "试试看能不能到最后才提到礼堂上方的房间。"
+ ]
+]

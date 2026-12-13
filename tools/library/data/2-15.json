@@ -1,0 +1,178 @@
+[
+ "日历谜题 · 星期几",
+ [
+  "pair:sun:butterfly:0",
+  "On Monday, Max drew a sun.",
+  "星期一，麦克斯画了太阳。"
+ ],
+ [
+  "pair:sun:butterfly:1",
+  "Exactly two days later, Max drew a butterfly.",
+  "刚好过了2天，麦克斯画了蝴蝶。"
+ ],
+ [
+  "pair:sun:butterfly:2",
+  "Start with the day of the sun and count forward.",
+  "从画太阳的那天开始往后数。"
+ ],
+ [
+  "pair:sun:butterfly:3",
+  "Which day of the week belongs under the picture of the butterfly?",
+  "应该在蝴蝶的图片下写星期几？"
+ ],
+ [
+  "pair:sun:butterfly:4",
+  "The butterfly goes under Wednesday on the calendar.",
+  "蝴蝶应该放在日历上星期三的位置。"
+ ],
+ [
+  "pair:moon:snail:0",
+  "On Tuesday, Amy drew a moon.",
+  "星期二，艾米画了月亮。"
+ ],
+ [
+  "pair:moon:snail:1",
+  "Exactly three days later, Amy drew a snail.",
+  "刚好过了3天，艾米画了蜗牛。"
+ ],
+ [
+  "pair:moon:snail:2",
+  "Start with the day of the moon and count forward.",
+  "从画月亮的那天开始往后数。"
+ ],
+ [
+  "pair:moon:snail:3",
+  "Which day of the week belongs under the picture of the snail?",
+  "应该在蜗牛的图片下写星期几？"
+ ],
+ [
+  "pair:moon:snail:4",
+  "The snail goes under Friday on the calendar.",
+  "蜗牛应该放在日历上星期五的位置。"
+ ],
+ [
+  "pair:star:worm:0",
+  "On Wednesday, Sam drew a star.",
+  "星期三，山姆画了星星。"
+ ],
+ [
+  "pair:star:worm:1",
+  "Exactly four days later, Sam drew a worm.",
+  "刚好过了4天，山姆画了蚯蚓。"
+ ],
+ [
+  "pair:star:worm:2",
+  "Start with the day of the star and count forward.",
+  "从画星星的那天开始往后数。"
+ ],
+ [
+  "pair:star:worm:3",
+  "Which day of the week belongs under the picture of the worm?",
+  "应该在蚯蚓的图片下写星期几？"
+ ],
+ [
+  "pair:star:worm:4",
+  "The worm goes under Sunday on the calendar.",
+  "蚯蚓应该放在日历上星期日的位置。"
+ ],
+ [
+  "pair:cloud:ladybug:0",
+  "On Thursday, Mia drew a cloud.",
+  "星期四，米娅画了云朵。"
+ ],
+ [
+  "pair:cloud:ladybug:1",
+  "Exactly two days later, Mia drew a ladybug.",
+  "刚好过了2天，米娅画了瓢虫。"
+ ],
+ [
+  "pair:cloud:ladybug:2",
+  "Start with the day of the cloud and count forward.",
+  "从画云朵的那天开始往后数。"
+ ],
+ [
+  "pair:cloud:ladybug:3",
+  "Which day of the week belongs under the picture of the ladybug?",
+  "应该在瓢虫的图片下写星期几？"
+ ],
+ [
+  "pair:cloud:ladybug:4",
+  "The ladybug goes under Saturday on the calendar.",
+  "瓢虫应该放在日历上星期六的位置。"
+ ],
+ [
+  "pair:rainbow:rock:0",
+  "On Friday, Ben drew a rainbow.",
+  "星期五，本画了彩虹。"
+ ],
+ [
+  "pair:rainbow:rock:1",
+  "Exactly three days later, Ben drew a rock.",
+  "刚好过了3天，本画了石头。"
+ ],
+ [
+  "pair:rainbow:rock:2",
+  "Start with the day of the rainbow and count forward.",
+  "从画彩虹的那天开始往后数。"
+ ],
+ [
+  "pair:rainbow:rock:3",
+  "Which day of the week belongs under the picture of the rock?",
+  "应该在石头的图片下写星期几？"
+ ],
+ [
+  "pair:rainbow:rock:4",
+  "The rock goes under Monday on the calendar.",
+  "石头应该放在日历上星期一的位置。"
+ ],
+ [
+  "pair:raindrop:mushroom:0",
+  "On Saturday, Lily drew a raindrop.",
+  "星期六，莉莉画了雨滴。"
+ ],
+ [
+  "pair:raindrop:mushroom:1",
+  "Exactly four days later, Lily drew a mushroom.",
+  "刚好过了4天，莉莉画了蘑菇。"
+ ],
+ [
+  "pair:raindrop:mushroom:2",
+  "Start with the day of the raindrop and count forward.",
+  "从画雨滴的那天开始往后数。"
+ ],
+ [
+  "pair:raindrop:mushroom:3",
+  "Which day of the week belongs under the picture of the mushroom?",
+  "应该在蘑菇的图片下写星期几？"
+ ],
+ [
+  "pair:raindrop:mushroom:4",
+  "The mushroom goes under Wednesday on the calendar.",
+  "蘑菇应该放在日历上星期三的位置。"
+ ],
+ [
+  "pair:snowflake:tree:0",
+  "On Sunday, Jack drew a snowflake.",
+  "星期日，杰克画了雪花。"
+ ],
+ [
+  "pair:snowflake:tree:1",
+  "Exactly two days later, Jack drew a tree.",
+  "刚好过了2天，杰克画了树。"
+ ],
+ [
+  "pair:snowflake:tree:2",
+  "Start with the day of the snowflake and count forward.",
+  "从画雪花的那天开始往后数。"
+ ],
+ [
+  "pair:snowflake:tree:3",
+  "Which day of the week belongs under the picture of the tree?",
+  "应该在树的图片下写星期几？"
+ ],
+ [
+  "pair:snowflake:tree:4",
+  "The tree goes under Tuesday on the calendar.",
+  "树应该放在日历上星期二的位置。"
+ ]
+]

@@ -1,0 +1,123 @@
+[
+ "行李去哪了",
+ [
+  "talk:bag:0",
+  "Imagine you need to collect a suitcase. What might get in the way?",
+  "想象你要领取行李箱。可能会遇到什么阻碍？"
+ ],
+ [
+  "talk:bag:1",
+  "Everyone else seems to have picked up their luggage.",
+  "其他人好像都已经拿到行李了。"
+ ],
+ [
+  "talk:bag:2",
+  "Have you checked both ends of belt three?",
+  "三号转盘两端都看过了吗？"
+ ],
+ [
+  "talk:bag:1",
+  "Twice, actually. Mine's a small green case with wheels.",
+  "其实看了两遍。我的箱子是绿色的小拉杆箱。"
+ ],
+ [
+  "talk:bag:2",
+  "Did it have anything hanging off the side?",
+  "侧面挂了什么东西吗？"
+ ],
+ [
+  "talk:bag:1",
+  "There was a shoulder strap, but I tucked it away.",
+  "有一根肩带，不过我收起来了。"
+ ],
+ [
+  "talk:bag:2",
+  "Sometimes a loose strap can get caught in the belt.",
+  "有时松开的带子会卡进转盘。"
+ ],
+ [
+  "talk:bag:1",
+  "We move those bags to the oversized luggage desk.",
+  "那样的箱子我们会移到超大行李柜台。"
+ ],
+ [
+  "talk:bag:2",
+  "Even if they're small enough to carry on board?",
+  "哪怕小到能随身带上飞机也一样吗？"
+ ],
+ [
+  "talk:bag:1",
+  "Yes, it's about the shape as much as the size.",
+  "对，形状和大小都要考虑。"
+ ],
+ [
+  "talk:bag:2",
+  "What do I need to take with me?",
+  "我得带什么过去？"
+ ],
+ [
+  "talk:bag:1",
+  "Just show the baggage receipt they gave you at check-in.",
+  "出示办理值机时给你的行李凭证就行。"
+ ],
+ [
+  "talk:bag:2",
+  "Here it is, stuck to the back of my passport.",
+  "找到了，贴在护照背面呢。"
+ ],
+ [
+  "talk:bag:1",
+  "Great. I'll call ahead and let them know you're coming.",
+  "好的，我先打电话告诉他们你要过去。"
+ ],
+ [
+  "talk:bag:3",
+  "Let's check the details of that conversation at the airport.",
+  "来核对一下刚才在机场听到的细节。"
+ ],
+ [
+  "talk:bag:4",
+  "If you wrote down belt three, would your notes still be accurate?",
+  "如果你记下的是三号转盘，现在还准确吗？"
+ ],
+ [
+  "talk:bag:3",
+  "No, you'd need to cross that out and write the oversized luggage desk.",
+  "不准确，你需要划掉它，写上超大行李柜台。"
+ ],
+ [
+  "talk:bag:4",
+  "What reason would you give for changing your notes?",
+  "你会怎样解释修改笔记的原因？"
+ ],
+ [
+  "talk:bag:3",
+  "The detail to listen for was a loose strap.",
+  "要留意的细节是一条松开的带子。"
+ ],
+ [
+  "talk:bag:4",
+  "Suppose your friend also wants to collect a suitcase.",
+  "假设你的朋友也想领取行李箱。"
+ ],
+ [
+  "talk:bag:3",
+  "Would you recommend belt three or the oversized luggage desk in this situation?",
+  "这种情况下，你会建议三号转盘还是超大行李柜台？"
+ ],
+ [
+  "talk:bag:4",
+  "Start by telling your friend about the oversized luggage desk.",
+  "先告诉朋友关于超大行李柜台的消息。"
+ ],
+ [
+  "talk:bag:3",
+  "Then remind your friend to show the baggage receipt.",
+  "接着提醒朋友出示行李凭证。"
+ ],
+ [
+  "talk:bag:4",
+  "Can you put those two ideas together in a single message about the airport?",
+  "能把这两点合成一条关于机场的消息吗？"
+ ]
+]

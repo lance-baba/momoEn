@@ -1,0 +1,178 @@
+[
+ "失物招领 · 辨认物品",
+ [
+  "pair:ball:coat:0",
+  "Ben left a ball somewhere at school.",
+  "本把球落在学校里了。"
+ ],
+ [
+  "pair:ball:coat:1",
+  "The last place Ben remembers is the music room.",
+  "本记得最后去过的地方是音乐室。"
+ ],
+ [
+  "pair:ball:coat:2",
+  "There's a coat at the front desk, but no ball.",
+  "前台有外套，却没有球。"
+ ],
+ [
+  "pair:ball:coat:3",
+  "Would you send Ben to the front desk or back to the music room?",
+  "你会让本去前台还是回到音乐室？"
+ ],
+ [
+  "pair:ball:coat:4",
+  "Let's help Ben look in the last place we heard about before the desk.",
+  "我们帮本回到提到前台之前说的那个地方找找。"
+ ],
+ [
+  "pair:kite:shirt:0",
+  "Lily left a kite somewhere at school.",
+  "莉莉把风筝落在学校里了。"
+ ],
+ [
+  "pair:kite:shirt:1",
+  "The last place Lily remembers is the playground.",
+  "莉莉记得最后去过的地方是操场。"
+ ],
+ [
+  "pair:kite:shirt:2",
+  "There's a shirt at the front desk, but no kite.",
+  "前台有衬衫，却没有风筝。"
+ ],
+ [
+  "pair:kite:shirt:3",
+  "Would you send Lily to the front desk or back to the playground?",
+  "你会让莉莉去前台还是回到操场？"
+ ],
+ [
+  "pair:kite:shirt:4",
+  "Let's help Lily look in the last place we heard about before the desk.",
+  "我们帮莉莉回到提到前台之前说的那个地方找找。"
+ ],
+ [
+  "pair:drum:scarf:0",
+  "Jack left a drum somewhere at school.",
+  "杰克把鼓落在学校里了。"
+ ],
+ [
+  "pair:drum:scarf:1",
+  "The last place Jack remembers is the library.",
+  "杰克记得最后去过的地方是图书馆。"
+ ],
+ [
+  "pair:drum:scarf:2",
+  "There's a scarf at the front desk, but no drum.",
+  "前台有围巾，却没有鼓。"
+ ],
+ [
+  "pair:drum:scarf:3",
+  "Would you send Jack to the front desk or back to the library?",
+  "你会让杰克去前台还是回到图书馆？"
+ ],
+ [
+  "pair:drum:scarf:4",
+  "Let's help Jack look in the last place we heard about before the desk.",
+  "我们帮杰克回到提到前台之前说的那个地方找找。"
+ ],
+ [
+  "pair:train:mitten:0",
+  "Zoe left a train somewhere at school.",
+  "佐伊把小火车落在学校里了。"
+ ],
+ [
+  "pair:train:mitten:1",
+  "The last place Zoe remembers is the art room.",
+  "佐伊记得最后去过的地方是美术室。"
+ ],
+ [
+  "pair:train:mitten:2",
+  "There's a mitten at the front desk, but no train.",
+  "前台有连指手套，却没有小火车。"
+ ],
+ [
+  "pair:train:mitten:3",
+  "Would you send Zoe to the front desk or back to the art room?",
+  "你会让佐伊去前台还是回到美术室？"
+ ],
+ [
+  "pair:train:mitten:4",
+  "Let's help Zoe look in the last place we heard about before the desk.",
+  "我们帮佐伊回到提到前台之前说的那个地方找找。"
+ ],
+ [
+  "pair:car:dress:0",
+  "Leo left a car somewhere at school.",
+  "利奥把小汽车落在学校里了。"
+ ],
+ [
+  "pair:car:dress:1",
+  "The last place Leo remembers is the garden.",
+  "利奥记得最后去过的地方是花园。"
+ ],
+ [
+  "pair:car:dress:2",
+  "There's a dress at the front desk, but no car.",
+  "前台有连衣裙，却没有小汽车。"
+ ],
+ [
+  "pair:car:dress:3",
+  "Would you send Leo to the front desk or back to the garden?",
+  "你会让利奥去前台还是回到花园？"
+ ],
+ [
+  "pair:car:dress:4",
+  "Let's help Leo look in the last place we heard about before the desk.",
+  "我们帮利奥回到提到前台之前说的那个地方找找。"
+ ],
+ [
+  "pair:boat:bag:0",
+  "Ruby left a boat somewhere at school.",
+  "露比把小船落在学校里了。"
+ ],
+ [
+  "pair:boat:bag:1",
+  "The last place Ruby remembers is the gym.",
+  "露比记得最后去过的地方是体育馆。"
+ ],
+ [
+  "pair:boat:bag:2",
+  "There's a bag at the front desk, but no boat.",
+  "前台有包，却没有小船。"
+ ],
+ [
+  "pair:boat:bag:3",
+  "Would you send Ruby to the front desk or back to the gym?",
+  "你会让露比去前台还是回到体育馆？"
+ ],
+ [
+  "pair:boat:bag:4",
+  "Let's help Ruby look in the last place we heard about before the desk.",
+  "我们帮露比回到提到前台之前说的那个地方找找。"
+ ],
+ [
+  "pair:plane:hat:0",
+  "Max left a plane somewhere at school.",
+  "麦克斯把飞机落在学校里了。"
+ ],
+ [
+  "pair:plane:hat:1",
+  "The last place Max remembers is the cafeteria.",
+  "麦克斯记得最后去过的地方是食堂。"
+ ],
+ [
+  "pair:plane:hat:2",
+  "There's a hat at the front desk, but no plane.",
+  "前台有帽子，却没有飞机。"
+ ],
+ [
+  "pair:plane:hat:3",
+  "Would you send Max to the front desk or back to the cafeteria?",
+  "你会让麦克斯去前台还是回到食堂？"
+ ],
+ [
+  "pair:plane:hat:4",
+  "Let's help Max look in the last place we heard about before the desk.",
+  "我们帮麦克斯回到提到前台之前说的那个地方找找。"
+ ]
+]

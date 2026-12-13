@@ -1,0 +1,48 @@
+"""Keep audio metadata separate from the small, immediately usable catalog."""
+import json,sys,hashlib,shutil,re
+from pathlib import Path
+voices=['us','p225','p374','p248']
+dist=Path('dist')
+root=dist/'library'
+preview='--preview' in sys.argv
+def readjs(name):
+ return json.loads((dist/name).read_text().split('=',1)[1])
+def compact(x):
+ return json.dumps(x,ensure_ascii=False,separators=(',',':'))
+old=readjs('lessons.js')
+timings=readjs('marks.js')
+groups=[list(range(g*3,g*3+3)) for g in range(4)]
+catalog=[[lesson[0],None,[b[i][-1] for b in timings],len(lesson)-1,i//3] for i,lesson in enumerate(old)]
+seen=[set() for g in groups]
+unique=[[0]*4 for g in groups]
+def count(g,lesson,bank):
+ for n,row in enumerate(lesson[1:]):
+  key=re.sub(r'[^a-z0-9]','',row[1].lower())
+  if key in seen[g]:continue
+  seen[g].add(key)
+  for j,track in enumerate(bank):
+   unique[g][j]+=track[n+1]-track[n]
+for n,c in enumerate(old):
+ count(n//3,c,[b[n] for b in timings])
+for src in sorted(Path('tools/library/data').glob('*.json')):
+ name=src.stem
+ g=int(name[0])
+ k=len(catalog)
+ lesson=json.loads(src.read_text())
+ sha=hashlib.sha256(json.dumps([r[1] for r in lesson[1:]]).encode()).hexdigest()
+ tracks=[]
+ for v in voices:
+  m=root/v/(name+'.json')
+  if preview and not m.exists():tracks.append(tracks[0] if tracks else [round(n*2.7,2) for n in range(len(lesson))]);continue
+  code,marks=json.loads(m.read_text())
+  assert code==sha and len(marks)==len(lesson) and marks[0]==0 and (root/v/(name+'.mp3')).stat().st_size>10000,name
+  assert all(.5<b-a<12 for a,b in zip(marks,marks[1:])),(name,v)
+  tracks.append(marks)
+ groups[g].append(k)
+ catalog.append([lesson[0],name,[s[-1] for s in tracks],len(lesson)-1,g])
+ count(g,lesson,tracks)
+ (root/(name+'.js')).write_text('registerLesson('+str(k)+','+compact(lesson)+','+compact(tracks)+');')
+for g,ids in enumerate(groups):
+ print(g,len(ids),sum(catalog[k][3] for k in ids),len(seen[g]),[round(sum(catalog[k][2][j] for k in ids)) for j in range(4)],[round(v) for v in unique[g]])
+ if not preview:assert min(unique[g])>=1800
+(dist/'catalog.js').write_text('var catalog='+compact(catalog)+',groups='+compact(groups)+';')

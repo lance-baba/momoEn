@@ -1,0 +1,178 @@
+[
+ "玩具城 · 认车票",
+ [
+  "pair:bus:car:0",
+  "Imagine a toy town where you can travel by giant bus.",
+  "想象在玩具城里，你能坐着巨大的公交车旅行。"
+ ],
+ [
+  "pair:bus:car:1",
+  "A ticket for the bus has the number two on it.",
+  "公交车的票上写着数字2。"
+ ],
+ [
+  "pair:bus:car:2",
+  "The ticket with a picture of a car has the number one.",
+  "画着小汽车的票上写着数字1。"
+ ],
+ [
+  "pair:bus:car:3",
+  "Which ticket should Zoe choose for the ride on the bus?",
+  "要乘坐公交车，佐伊该选哪张票？"
+ ],
+ [
+  "pair:bus:car:4",
+  "Choose number two, the even number on the bus ticket.",
+  "选2，也就是公交车票上的偶数。"
+ ],
+ [
+  "pair:truck:boat:0",
+  "Imagine a toy town where you can travel by giant truck.",
+  "想象在玩具城里，你能坐着巨大的卡车旅行。"
+ ],
+ [
+  "pair:truck:boat:1",
+  "A ticket for the truck has the number four on it.",
+  "卡车的票上写着数字4。"
+ ],
+ [
+  "pair:truck:boat:2",
+  "The ticket with a picture of a boat has the number three.",
+  "画着小船的票上写着数字3。"
+ ],
+ [
+  "pair:truck:boat:3",
+  "Which ticket should Leo choose for the ride on the truck?",
+  "要乘坐卡车，利奥该选哪张票？"
+ ],
+ [
+  "pair:truck:boat:4",
+  "Choose number four, the even number on the truck ticket.",
+  "选4，也就是卡车票上的偶数。"
+ ],
+ [
+  "pair:bike:plane:0",
+  "Imagine a toy town where you can travel by giant bike.",
+  "想象在玩具城里，你能坐着巨大的自行车旅行。"
+ ],
+ [
+  "pair:bike:plane:1",
+  "A ticket for the bike has the number six on it.",
+  "自行车的票上写着数字6。"
+ ],
+ [
+  "pair:bike:plane:2",
+  "The ticket with a picture of a plane has the number five.",
+  "画着飞机的票上写着数字5。"
+ ],
+ [
+  "pair:bike:plane:3",
+  "Which ticket should Ruby choose for the ride on the bike?",
+  "要乘坐自行车，露比该选哪张票？"
+ ],
+ [
+  "pair:bike:plane:4",
+  "Choose number six, the even number on the bike ticket.",
+  "选6，也就是自行车票上的偶数。"
+ ],
+ [
+  "pair:taxi:block:0",
+  "Imagine a toy town where you can travel by giant taxi.",
+  "想象在玩具城里，你能坐着巨大的出租车旅行。"
+ ],
+ [
+  "pair:taxi:block:1",
+  "A ticket for the taxi has the number eight on it.",
+  "出租车的票上写着数字8。"
+ ],
+ [
+  "pair:taxi:block:2",
+  "The ticket with a picture of a block has the number seven.",
+  "画着积木的票上写着数字7。"
+ ],
+ [
+  "pair:taxi:block:3",
+  "Which ticket should Max choose for the ride on the taxi?",
+  "要乘坐出租车，麦克斯该选哪张票？"
+ ],
+ [
+  "pair:taxi:block:4",
+  "Choose number eight, the even number on the taxi ticket.",
+  "选8，也就是出租车票上的偶数。"
+ ],
+ [
+  "pair:van:doll:0",
+  "Imagine a toy town where you can travel by giant van.",
+  "想象在玩具城里，你能坐着巨大的面包车旅行。"
+ ],
+ [
+  "pair:van:doll:1",
+  "A ticket for the van has the number ten on it.",
+  "面包车的票上写着数字10。"
+ ],
+ [
+  "pair:van:doll:2",
+  "The ticket with a picture of a doll has the number nine.",
+  "画着娃娃的票上写着数字9。"
+ ],
+ [
+  "pair:van:doll:3",
+  "Which ticket should Amy choose for the ride on the van?",
+  "要乘坐面包车，艾米该选哪张票？"
+ ],
+ [
+  "pair:van:doll:4",
+  "Choose number ten, the even number on the van ticket.",
+  "选10，也就是面包车票上的偶数。"
+ ],
+ [
+  "pair:tractor:bear:0",
+  "Imagine a toy town where you can travel by giant tractor.",
+  "想象在玩具城里，你能坐着巨大的拖拉机旅行。"
+ ],
+ [
+  "pair:tractor:bear:1",
+  "A ticket for the tractor has the number twelve on it.",
+  "拖拉机的票上写着数字12。"
+ ],
+ [
+  "pair:tractor:bear:2",
+  "The ticket with a picture of a bear has the number eleven.",
+  "画着小熊的票上写着数字11。"
+ ],
+ [
+  "pair:tractor:bear:3",
+  "Which ticket should Sam choose for the ride on the tractor?",
+  "要乘坐拖拉机，山姆该选哪张票？"
+ ],
+ [
+  "pair:tractor:bear:4",
+  "Choose number twelve, the even number on the tractor ticket.",
+  "选12，也就是拖拉机票上的偶数。"
+ ],
+ [
+  "pair:rocket:ball:0",
+  "Imagine a toy town where you can travel by giant rocket.",
+  "想象在玩具城里，你能坐着巨大的火箭旅行。"
+ ],
+ [
+  "pair:rocket:ball:1",
+  "A ticket for the rocket has the number fourteen on it.",
+  "火箭的票上写着数字14。"
+ ],
+ [
+  "pair:rocket:ball:2",
+  "The ticket with a picture of a ball has the number thirteen.",
+  "画着球的票上写着数字13。"
+ ],
+ [
+  "pair:rocket:ball:3",
+  "Which ticket should Mia choose for the ride on the rocket?",
+  "要乘坐火箭，米娅该选哪张票？"
+ ],
+ [
+  "pair:rocket:ball:4",
+  "Choose number fourteen, the even number on the rocket ticket.",
+  "选14，也就是火箭票上的偶数。"
+ ]
+]

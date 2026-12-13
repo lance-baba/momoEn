@@ -1,0 +1,63 @@
+[
+ "搭一座桥",
+ [
+  "play:duck:pig:0",
+  "Duck and Pig come to a little stream.",
+  "小鸭和小猪来到小溪边。"
+ ],
+ [
+  "play:lid:1",
+  "A lid is on the other side.",
+  "盖子在对岸。"
+ ],
+ [
+  "play:cup:2",
+  "A cup is on this side.",
+  "杯子在这边。"
+ ],
+ [
+  "play:duck:3",
+  "How can Duck get across without getting wet?",
+  "小鸭怎样才能不弄湿身体就过去呢？"
+ ],
+ [
+  "play:pig:4",
+  "Pig finds a long, flat piece of wood.",
+  "小猪找到了一块又长又平的木板。"
+ ],
+ [
+  "play:duck:pig:0",
+  "Together they make a bridge.",
+  "它们一起搭了一座桥。"
+ ],
+ [
+  "play:duck:1",
+  "Duck crosses slowly, one step at a time.",
+  "小鸭一步一步慢慢走过去。"
+ ],
+ [
+  "play:duck:lid:2",
+  "Duck reaches the lid with dry feet.",
+  "小鸭走到盖子旁边，脚还是干的。"
+ ],
+ [
+  "play:pig:3",
+  "Now Pig tries the new bridge.",
+  "现在小猪也来试试新桥。"
+ ],
+ [
+  "play:pig:lid:4",
+  "Pig crosses to the side with the lid.",
+  "小猪走到有盖子的那一边。"
+ ],
+ [
+  "play:cup:0",
+  "Where did they leave the cup?",
+  "它们把杯子留在哪儿了？"
+ ],
+ [
+  "play:duck:pig:1",
+  "They look back across the stream.",
+  "它们回头望向小溪对岸。"
+ ]
+]

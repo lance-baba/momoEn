@@ -1,0 +1,63 @@
+[
+ "睡前的声音",
+ [
+  "play:chick:0",
+  "Chick is almost asleep.",
+  "小鸡快睡着了。"
+ ],
+ [
+  "play:bird:1",
+  "Bird is reading by the window.",
+  "小鸟在窗边看书。"
+ ],
+ [
+  "play:brush:2",
+  "Something taps against the glass.",
+  "有什么东西在轻敲玻璃。"
+ ],
+ [
+  "play:chick:brush:3",
+  "Chick dreams about a brush.",
+  "小鸡梦见了刷子。"
+ ],
+ [
+  "play:clock:4",
+  "Something rolls across the floor.",
+  "有东西从地板上滚过。"
+ ],
+ [
+  "play:chick:clock:0",
+  "In the dream, a clock rolls past.",
+  "梦里，钟滚了过去。"
+ ],
+ [
+  "play:bird:1",
+  "Bird hears the sound again.",
+  "小鸟又听到了那个声音。"
+ ],
+ [
+  "play:bird:2",
+  "It's just the rain and a little ball.",
+  "原来只是雨声和一个小球。"
+ ],
+ [
+  "play:chick:3",
+  "Chick opens one sleepy eye.",
+  "小鸡睡眼惺忪地睁开一只眼。"
+ ],
+ [
+  "play:chick:bird:4",
+  "Bird tells Chick about the rain.",
+  "小鸟告诉小鸡外面下雨了。"
+ ],
+ [
+  "play:brush:clock:0",
+  "Good night, brush. Good night, clock.",
+  "晚安，刷子。晚安，钟。"
+ ],
+ [
+  "play:chick:1",
+  "Chick drifts back to sleep.",
+  "小鸡又睡着了。"
+ ]
+]

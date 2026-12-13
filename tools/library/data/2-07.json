@@ -1,0 +1,178 @@
+[
+ "厨房时间 · 倒推时刻",
+ [
+  "pair:cup:table:0",
+  "It's one o'clock and Jack is on kitchen duty.",
+  "现在是1点，今天杰克在厨房值日。"
+ ],
+ [
+  "pair:cup:table:1",
+  "It takes three minutes to wash and dry the cup.",
+  "洗净擦干杯子需要3分钟。"
+ ],
+ [
+  "pair:cup:table:2",
+  "Putting the table away takes another one minute.",
+  "收好桌子还需要1分钟。"
+ ],
+ [
+  "pair:cup:table:3",
+  "How many minutes after one will the two jobs be done?",
+  "两件事做完时是1点几分？"
+ ],
+ [
+  "pair:cup:table:4",
+  "Add the times together and Jack finishes at four past one.",
+  "把时间相加，杰克会在1点4分完成。"
+ ],
+ [
+  "pair:spoon:bed:0",
+  "It's two o'clock and Zoe is on kitchen duty.",
+  "现在是2点，今天佐伊在厨房值日。"
+ ],
+ [
+  "pair:spoon:bed:1",
+  "It takes four minutes to wash and dry the spoon.",
+  "洗净擦干勺子需要4分钟。"
+ ],
+ [
+  "pair:spoon:bed:2",
+  "Putting the bed away takes another two minutes.",
+  "收好床还需要2分钟。"
+ ],
+ [
+  "pair:spoon:bed:3",
+  "How many minutes after two will the two jobs be done?",
+  "两件事做完时是2点几分？"
+ ],
+ [
+  "pair:spoon:bed:4",
+  "Add the times together and Zoe finishes at six past two.",
+  "把时间相加，佐伊会在2点6分完成。"
+ ],
+ [
+  "pair:bowl:pillow:0",
+  "It's three o'clock and Leo is on kitchen duty.",
+  "现在是3点，今天利奥在厨房值日。"
+ ],
+ [
+  "pair:bowl:pillow:1",
+  "It takes five minutes to wash and dry the bowl.",
+  "洗净擦干碗需要5分钟。"
+ ],
+ [
+  "pair:bowl:pillow:2",
+  "Putting the pillow away takes another three minutes.",
+  "收好枕头还需要3分钟。"
+ ],
+ [
+  "pair:bowl:pillow:3",
+  "How many minutes after three will the two jobs be done?",
+  "两件事做完时是3点几分？"
+ ],
+ [
+  "pair:bowl:pillow:4",
+  "Add the times together and Leo finishes at eight past three.",
+  "把时间相加，利奥会在3点8分完成。"
+ ],
+ [
+  "pair:plate:blanket:0",
+  "It's four o'clock and Ruby is on kitchen duty.",
+  "现在是4点，今天露比在厨房值日。"
+ ],
+ [
+  "pair:plate:blanket:1",
+  "It takes six minutes to wash and dry the plate.",
+  "洗净擦干盘子需要6分钟。"
+ ],
+ [
+  "pair:plate:blanket:2",
+  "Putting the blanket away takes another one minute.",
+  "收好毯子还需要1分钟。"
+ ],
+ [
+  "pair:plate:blanket:3",
+  "How many minutes after four will the two jobs be done?",
+  "两件事做完时是4点几分？"
+ ],
+ [
+  "pair:plate:blanket:4",
+  "Add the times together and Ruby finishes at seven past four.",
+  "把时间相加，露比会在4点7分完成。"
+ ],
+ [
+  "pair:pot:brush:0",
+  "It's five o'clock and Max is on kitchen duty.",
+  "现在是5点，今天麦克斯在厨房值日。"
+ ],
+ [
+  "pair:pot:brush:1",
+  "It takes seven minutes to wash and dry the pot.",
+  "洗净擦干锅需要7分钟。"
+ ],
+ [
+  "pair:pot:brush:2",
+  "Putting the brush away takes another two minutes.",
+  "收好刷子还需要2分钟。"
+ ],
+ [
+  "pair:pot:brush:3",
+  "How many minutes after five will the two jobs be done?",
+  "两件事做完时是5点几分？"
+ ],
+ [
+  "pair:pot:brush:4",
+  "Add the times together and Max finishes at nine past five.",
+  "把时间相加，麦克斯会在5点9分完成。"
+ ],
+ [
+  "pair:pan:towel:0",
+  "It's six o'clock and Amy is on kitchen duty.",
+  "现在是6点，今天艾米在厨房值日。"
+ ],
+ [
+  "pair:pan:towel:1",
+  "It takes three minutes to wash and dry the pan.",
+  "洗净擦干平底锅需要3分钟。"
+ ],
+ [
+  "pair:pan:towel:2",
+  "Putting the towel away takes another three minutes.",
+  "收好毛巾还需要3分钟。"
+ ],
+ [
+  "pair:pan:towel:3",
+  "How many minutes after six will the two jobs be done?",
+  "两件事做完时是6点几分？"
+ ],
+ [
+  "pair:pan:towel:4",
+  "Add the times together and Amy finishes at six past six.",
+  "把时间相加，艾米会在6点6分完成。"
+ ],
+ [
+  "pair:bottle:book:0",
+  "It's seven o'clock and Sam is on kitchen duty.",
+  "现在是7点，今天山姆在厨房值日。"
+ ],
+ [
+  "pair:bottle:book:1",
+  "It takes four minutes to wash and dry the bottle.",
+  "洗净擦干瓶子需要4分钟。"
+ ],
+ [
+  "pair:bottle:book:2",
+  "Putting the book away takes another one minute.",
+  "收好书还需要1分钟。"
+ ],
+ [
+  "pair:bottle:book:3",
+  "How many minutes after seven will the two jobs be done?",
+  "两件事做完时是7点几分？"
+ ],
+ [
+  "pair:bottle:book:4",
+  "Add the times together and Sam finishes at five past seven.",
+  "把时间相加，山姆会在7点5分完成。"
+ ]
+]

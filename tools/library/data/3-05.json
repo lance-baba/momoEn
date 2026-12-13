@@ -1,0 +1,118 @@
+[
+ "借书续期",
+ [
+  "talk:book:0",
+  "You're at the library. Listen for a change of plan.",
+  "你在图书馆。留意计划有什么变化。"
+ ],
+ [
+  "talk:book:1",
+  "I'm halfway through this novel and it's due tomorrow.",
+  "这本小说我才读了一半，明天就到期了。"
+ ],
+ [
+  "talk:book:2",
+  "Have you tried renewing it online?",
+  "试过在网上续借吗？"
+ ],
+ [
+  "talk:book:1",
+  "I have, but the button seems to have disappeared.",
+  "试了，不过那个按钮好像不见了。"
+ ],
+ [
+  "talk:book:2",
+  "That usually means someone else has requested the book.",
+  "那一般表示别人已经预约了这本书。"
+ ],
+ [
+  "talk:book:1",
+  "I was hoping to keep it for another two weeks.",
+  "我本来想再借两周。"
+ ],
+ [
+  "talk:book:2",
+  "I'm afraid there's a waiting list for this particular title.",
+  "这本书恐怕已经有人排队等着借了。"
+ ],
+ [
+  "talk:book:1",
+  "Could I keep it just until the end of the week?",
+  "我能借到这周末吗？"
+ ],
+ [
+  "talk:book:2",
+  "I can give you three extra days if you return the book on Friday.",
+  "如果你周五还书，我可以让你多借三天。"
+ ],
+ [
+  "talk:book:1",
+  "Does it have to be back before the desk closes?",
+  "必须在服务台关门之前还吗？"
+ ],
+ [
+  "talk:book:2",
+  "No, you can use the book drop by the side entrance.",
+  "不用，可以放进侧门旁的还书箱。"
+ ],
+ [
+  "talk:book:1",
+  "That's a relief. I work late on Fridays.",
+  "那就放心了，我周五下班晚。"
+ ],
+ [
+  "talk:book:2",
+  "You might also like the audio edition for your commute.",
+  "通勤时你或许也会喜欢它的有声版。"
+ ],
+ [
+  "talk:book:3",
+  "What did the person originally expect at the library?",
+  "当事人原来在图书馆有什么预期？"
+ ],
+ [
+  "talk:book:4",
+  "The original plan was another two weeks.",
+  "最初的计划是再借两周。"
+ ],
+ [
+  "talk:book:3",
+  "What made it hard to finish a novel as planned?",
+  "为什么没法按计划读完小说？"
+ ],
+ [
+  "talk:book:4",
+  "The problem was a waiting list.",
+  "问题是等候借阅的名单。"
+ ],
+ [
+  "talk:book:3",
+  "Which option did they settle on, another two weeks or three extra days?",
+  "他们最后选了再借两周还是多借三天？"
+ ],
+ [
+  "talk:book:4",
+  "They decided on three extra days instead of another two weeks.",
+  "他们选择了多借三天，放弃了再借两周。"
+ ],
+ [
+  "talk:book:3",
+  "There's one more detail to remember before you finish a novel.",
+  "要读完小说之前，还要记住一个细节。"
+ ],
+ [
+  "talk:book:4",
+  "Don't forget to return the book on Friday.",
+  "别忘了周五归还这本书。"
+ ],
+ [
+  "talk:book:3",
+  "Try explaining the change to a friend, starting with a waiting list.",
+  "试着从等候借阅的名单说起，向朋友解释这次变化。"
+ ],
+ [
+  "talk:book:4",
+  "See if you can do it without mentioning three extra days until the very end.",
+  "试试看能不能到最后才提到多借三天。"
+ ]
+]

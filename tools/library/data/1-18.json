@@ -1,0 +1,63 @@
+[
+ "开一家小店",
+ [
+  "play:dog:0",
+  "Dog opens a tiny shop.",
+  "小狗开了一家小店。"
+ ],
+ [
+  "play:pineapple:1",
+  "A pineapple goes on the top shelf.",
+  "菠萝放在最上层。"
+ ],
+ [
+  "play:banana:2",
+  "A banana goes on the bottom shelf.",
+  "香蕉放在最下层。"
+ ],
+ [
+  "play:pig:3",
+  "Pig is the first customer today.",
+  "小猪是今天的第一位顾客。"
+ ],
+ [
+  "play:pig:pineapple:4",
+  "How much is the pineapple up there?",
+  "上面的菠萝多少钱？"
+ ],
+ [
+  "play:dog:0",
+  "Just two buttons, says Dog.",
+  "小狗说，只要两颗纽扣。"
+ ],
+ [
+  "play:pig:banana:1",
+  "And how much for the banana down here?",
+  "下面的香蕉多少钱呢？"
+ ],
+ [
+  "play:dog:2",
+  "That one costs three buttons.",
+  "那一个要三颗纽扣。"
+ ],
+ [
+  "play:pig:3",
+  "Pig has only two buttons left.",
+  "小猪只剩下两颗纽扣。"
+ ],
+ [
+  "play:pineapple:banana:4",
+  "Which one can Pig buy today?",
+  "今天小猪能买哪一个呢？"
+ ],
+ [
+  "play:pig:pineapple:0",
+  "Pig chooses the pineapple from the top shelf.",
+  "小猪选了最上层的菠萝。"
+ ],
+ [
+  "play:dog:pig:1",
+  "Come back tomorrow, calls Dog.",
+  "小狗喊道，明天再来呀。"
+ ]
+]

@@ -1,0 +1,28 @@
+"""Cross-check all extended audio assets against their script and timestamps."""
+from pathlib import Path
+import json,hashlib,subprocess,sys,concurrent.futures
+root=Path('dist/library')
+def validate(m):
+ audio=m.with_suffix('.mp3')
+ words=json.loads((Path('tools/library/data')/m.name).read_text())[1:]
+ sha,marks=json.loads(m.read_text())
+ assert sha==hashlib.sha256(json.dumps([r[1] for r in words]).encode()).hexdigest(),m
+ assert len(marks)==len(words)+1 and marks[0]==0
+ for (key,en,cn),start,end in zip(words,marks,marks[1:]):
+  kind,icon,*rest=key.split(':')
+  assert kind in ['flag','play','game','tile','pair','talk']
+  assert en.strip() and cn.strip()
+  icons=[icon]
+  if kind in ['game','tile']:icons.append(rest[-1])
+  if kind in ['play','pair'] and len(rest)>1:icons.append(rest[0])
+  for name in icons:assert (root/'icons'/(name+'.png')).is_file(),name
+  assert .5<end-start<12,(m,en)
+ raw=subprocess.check_output(['ffmpeg','-threads','1','-loglevel','error','-xerror','-i',str(audio),'-f','s16le','-ar','22050','-ac','1','-'])
+ assert abs(len(raw)/44100-marks[-1])<.035,m
+ return marks[-1]
+if __name__=='__main__':
+ tracks=[f for f in root.glob('*/*.json') if f.parent.name!='icons']
+ with concurrent.futures.ThreadPoolExecutor(2) as pool:
+  duration=sum(pool.map(validate,tracks))
+ print('Verified',len(tracks),'tracks,',round(duration),'seconds')
+ if '--partial' not in sys.argv:assert len(tracks)==360

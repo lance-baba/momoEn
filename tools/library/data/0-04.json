@@ -1,0 +1,353 @@
+[
+ "花园里",
+ [
+  "tile:tree:0:4:ladybug",
+  "It's a tree.",
+  "是树。"
+ ],
+ [
+  "tile:tree:5:0:ladybug",
+  "Reach up to the branches.",
+  "伸手够够树枝。"
+ ],
+ [
+  "tile:tree:1:1:ladybug",
+  "Watch the tree come down.",
+  "看树往下。"
+ ],
+ [
+  "tile:tree:1:4:ladybug",
+  "The tree is hiding.",
+  "树躲起来了。"
+ ],
+ [
+  "tile:tree:2:8:ladybug",
+  "Show me the tree first.",
+  "先指指树。"
+ ],
+ [
+  "tile:tree:3:5:ladybug",
+  "Look closely at the tree.",
+  "仔细看看树。"
+ ],
+ [
+  "tile:tree:4:2:ladybug",
+  "The tree is above the ladybug.",
+  "树在瓢虫上面。"
+ ],
+ [
+  "tile:leaf:0:5:rock",
+  "Show me the leaf.",
+  "给我指指叶子。"
+ ],
+ [
+  "tile:leaf:5:0:rock",
+  "Watch it float down.",
+  "看它飘落下来。"
+ ],
+ [
+  "tile:leaf:1:2:rock",
+  "The leaf slides to the left.",
+  "叶子滑向左边。"
+ ],
+ [
+  "tile:leaf:1:5:rock",
+  "Where did the leaf go?",
+  "叶子去哪儿了？"
+ ],
+ [
+  "tile:leaf:2:9:rock",
+  "Can you name the leaf?",
+  "你会说叶子的名字吗？"
+ ],
+ [
+  "tile:leaf:3:6:rock",
+  "I like this leaf.",
+  "我喜欢这个叶子。"
+ ],
+ [
+  "tile:leaf:4:3:rock",
+  "The leaf is below the rock.",
+  "叶子在石头下面。"
+ ],
+ [
+  "tile:flower:0:6:mushroom",
+  "Here comes the flower.",
+  "花来了。"
+ ],
+ [
+  "tile:flower:5:0:mushroom",
+  "Smell the petals.",
+  "闻闻花瓣。"
+ ],
+ [
+  "tile:flower:1:3:mushroom",
+  "Now the flower goes right.",
+  "现在花向右移。"
+ ],
+ [
+  "tile:flower:1:6:mushroom",
+  "There's the flower again!",
+  "花又出现了！"
+ ],
+ [
+  "tile:flower:2:0:mushroom",
+  "Is this the flower or the mushroom?",
+  "这是花还是蘑菇？"
+ ],
+ [
+  "tile:flower:3:7:mushroom",
+  "Here's our little flower.",
+  "我们的花在这里。"
+ ],
+ [
+  "tile:flower:4:4:mushroom",
+  "The flower comes before the mushroom.",
+  "花排在蘑菇前面。"
+ ],
+ [
+  "tile:bee:0:7:tree",
+  "I spy a bee.",
+  "我发现一个蜜蜂。"
+ ],
+ [
+  "tile:bee:5:0:tree",
+  "Buzz like a bee.",
+  "学蜜蜂嗡嗡叫。"
+ ],
+ [
+  "tile:bee:1:4:tree",
+  "The bee is hiding.",
+  "蜜蜂躲起来了。"
+ ],
+ [
+  "tile:bee:1:7:tree",
+  "The bee is getting bigger.",
+  "蜜蜂变大了。"
+ ],
+ [
+  "tile:bee:2:1:tree",
+  "Can you find the bee next to the tree?",
+  "能在树旁边找到蜜蜂吗？"
+ ],
+ [
+  "tile:bee:3:8:tree",
+  "You spotted the bee!",
+  "你发现了蜜蜂！"
+ ],
+ [
+  "tile:bee:4:5:tree",
+  "The bee comes after the tree.",
+  "蜜蜂排在树后面。"
+ ],
+ [
+  "tile:butterfly:0:8:leaf",
+  "Let's find the butterfly.",
+  "我们找找蝴蝶。"
+ ],
+ [
+  "tile:butterfly:5:0:leaf",
+  "Move your hands like wings.",
+  "两手像翅膀一样扇动。"
+ ],
+ [
+  "tile:butterfly:1:5:leaf",
+  "Where did the butterfly go?",
+  "蝴蝶去哪儿了？"
+ ],
+ [
+  "tile:butterfly:1:8:leaf",
+  "What a tiny butterfly!",
+  "多小的蝴蝶呀！"
+ ],
+ [
+  "tile:butterfly:2:2:leaf",
+  "Which one is the butterfly?",
+  "哪个是蝴蝶？"
+ ],
+ [
+  "tile:butterfly:3:9:leaf",
+  "Let's say it together. butterfly!",
+  "一起说，蝴蝶！"
+ ],
+ [
+  "tile:butterfly:4:6:leaf",
+  "First the butterfly, then the leaf.",
+  "先是蝴蝶，再是叶子。"
+ ],
+ [
+  "tile:snail:0:9:flower",
+  "Look, a snail!",
+  "看，蜗牛！"
+ ],
+ [
+  "tile:snail:5:0:flower",
+  "Move very slowly.",
+  "慢慢地移动。"
+ ],
+ [
+  "tile:snail:1:6:flower",
+  "There's the snail again!",
+  "蜗牛又出现了！"
+ ],
+ [
+  "tile:snail:1:9:flower",
+  "Wave to the snail.",
+  "向蜗牛挥挥手。"
+ ],
+ [
+  "tile:snail:2:3:flower",
+  "Do you remember the snail?",
+  "还记得蜗牛吗？"
+ ],
+ [
+  "tile:snail:3:0:flower",
+  "Yes, that's the snail!",
+  "对，那是蜗牛！"
+ ],
+ [
+  "tile:snail:4:7:flower",
+  "Let's count the snail and the flower.",
+  "我们来数数蜗牛和花。"
+ ],
+ [
+  "tile:worm:0:0:bee",
+  "Can you see the worm?",
+  "你看到蚯蚓了吗？"
+ ],
+ [
+  "tile:worm:5:0:bee",
+  "Wiggle like a worm.",
+  "像蚯蚓那样扭动。"
+ ],
+ [
+  "tile:worm:1:7:bee",
+  "The worm is getting bigger.",
+  "蚯蚓变大了。"
+ ],
+ [
+  "tile:worm:1:0:bee",
+  "The worm goes up.",
+  "蚯蚓往上了。"
+ ],
+ [
+  "tile:worm:2:4:bee",
+  "Let's pick the worm this time.",
+  "这次选蚯蚓吧。"
+ ],
+ [
+  "tile:worm:3:1:bee",
+  "The worm is right here.",
+  "蚯蚓就在这里。"
+ ],
+ [
+  "tile:worm:4:8:bee",
+  "One worm and one bee.",
+  "一个蚯蚓，一个蜜蜂。"
+ ],
+ [
+  "tile:ladybug:0:1:butterfly",
+  "There's a ladybug!",
+  "有个瓢虫！"
+ ],
+ [
+  "tile:ladybug:5:0:butterfly",
+  "Count the black dots.",
+  "数数黑色小点。"
+ ],
+ [
+  "tile:ladybug:1:8:butterfly",
+  "What a tiny ladybug!",
+  "多小的瓢虫呀！"
+ ],
+ [
+  "tile:ladybug:1:1:butterfly",
+  "Watch the ladybug come down.",
+  "看瓢虫往下。"
+ ],
+ [
+  "tile:ladybug:2:5:butterfly",
+  "Is the ladybug on this side?",
+  "瓢虫在这边吗？"
+ ],
+ [
+  "tile:ladybug:3:2:butterfly",
+  "We found the ladybug together.",
+  "我们一起找到了瓢虫。"
+ ],
+ [
+  "tile:ladybug:4:9:butterfly",
+  "Goodbye, ladybug. Goodbye, butterfly.",
+  "再见，瓢虫。再见，蝴蝶。"
+ ],
+ [
+  "tile:rock:0:2:snail",
+  "Say hello to the rock.",
+  "和石头打个招呼。"
+ ],
+ [
+  "tile:rock:5:0:snail",
+  "Pretend to be very still.",
+  "假装一动也不动。"
+ ],
+ [
+  "tile:rock:1:9:snail",
+  "Wave to the rock.",
+  "向石头挥挥手。"
+ ],
+ [
+  "tile:rock:1:2:snail",
+  "The rock slides to the left.",
+  "石头滑向左边。"
+ ],
+ [
+  "tile:rock:2:6:snail",
+  "Point to the rock, not the snail.",
+  "指指石头，别指蜗牛。"
+ ],
+ [
+  "tile:rock:3:3:snail",
+  "Hello again, little rock.",
+  "又见面了，小小的石头。"
+ ],
+ [
+  "tile:rock:4:0:snail",
+  "The rock and the snail are together.",
+  "石头和蜗牛在一起。"
+ ],
+ [
+  "tile:mushroom:0:3:worm",
+  "What's that little picture?",
+  "那张小图是什么？"
+ ],
+ [
+  "tile:mushroom:5:0:worm",
+  "See the little cap?",
+  "看到小伞盖了吗？"
+ ],
+ [
+  "tile:mushroom:1:0:worm",
+  "The mushroom goes up.",
+  "蘑菇往上了。"
+ ],
+ [
+  "tile:mushroom:1:3:worm",
+  "Now the mushroom goes right.",
+  "现在蘑菇向右移。"
+ ],
+ [
+  "tile:mushroom:2:7:worm",
+  "I see a worm and a mushroom.",
+  "我看到蚯蚓和蘑菇。"
+ ],
+ [
+  "tile:mushroom:3:4:worm",
+  "One mushroom, all by itself.",
+  "只有一个蘑菇。"
+ ],
+ [
+  "tile:mushroom:4:1:worm",
+  "Here's the mushroom beside the worm.",
+  "蘑菇就在蚯蚓旁边。"
+ ]
+]

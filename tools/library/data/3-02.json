@@ -1,0 +1,118 @@
+[
+ "换一间安静的房间",
+ [
+  "talk:bed:0",
+  "Here's a conversation at the hotel. Listen for a specific request.",
+  "下面是发生在酒店的对话，注意听具体请求。"
+ ],
+ [
+  "talk:bed:1",
+  "How are you finding the room so far?",
+  "目前觉得房间怎么样？"
+ ],
+ [
+  "talk:bed:2",
+  "The view is lovely, but I have an early start tomorrow.",
+  "风景很好，但我明天得早起。"
+ ],
+ [
+  "talk:bed:1",
+  "I didn't realize there was a stage right under my window.",
+  "我原先没发现窗户正下方有个舞台。"
+ ],
+ [
+  "talk:bed:2",
+  "There's a late concert in the square this evening.",
+  "今晚广场上有音乐会，会开到很晚。"
+ ],
+ [
+  "talk:bed:1",
+  "Could I move to the other side of the building?",
+  "能换到楼的另一侧吗？"
+ ],
+ [
+  "talk:bed:2",
+  "Let me see if we've got anything facing away from the square.",
+  "我看看有没有不朝广场的房间。"
+ ],
+ [
+  "talk:bed:1",
+  "There's a smaller room overlooking the courtyard.",
+  "还有一间小一点的，窗外是内院。"
+ ],
+ [
+  "talk:bed:2",
+  "Does it still have a desk and a reading lamp?",
+  "里面还有书桌和阅读灯吗？"
+ ],
+ [
+  "talk:bed:1",
+  "Yes, and it's on the same floor as your current room.",
+  "有的，而且跟你现在的房间在同一层。"
+ ],
+ [
+  "talk:bed:2",
+  "That sounds perfect. Do I have to move straight away?",
+  "听起来正合适。我得马上搬吗？"
+ ],
+ [
+  "talk:bed:1",
+  "Take your time, but please leave the key at reception before dinner.",
+  "不着急，不过请在晚饭前把钥匙交给前台。"
+ ],
+ [
+  "talk:bed:2",
+  "Thanks. I'll move my bags before I head out.",
+  "谢谢，我出门前就把行李搬过去。"
+ ],
+ [
+  "talk:bed:3",
+  "Which two possibilities did you hear while listening to the conversation at the hotel?",
+  "刚才酒店的对话中提到了哪两种可能？"
+ ],
+ [
+  "talk:bed:4",
+  "You heard both a room facing the square and a room overlooking the courtyard.",
+  "你听到了朝广场的房间和朝内院的房间。"
+ ],
+ [
+  "talk:bed:3",
+  "Only one of those choices will help the person get a quiet room now.",
+  "现在只有其中一个选择能帮当事人住进安静的房间。"
+ ],
+ [
+  "talk:bed:4",
+  "Was it the first suggestion, a room facing the square?",
+  "是最先提到的朝广场的房间吗？"
+ ],
+ [
+  "talk:bed:3",
+  "No, the new arrangement is a room overlooking the courtyard.",
+  "不是，新的安排是朝内院的房间。"
+ ],
+ [
+  "talk:bed:4",
+  "Listen again in your mind for the cause of the change at the hotel.",
+  "在脑海中回想一下酒店那次变化的原因。"
+ ],
+ [
+  "talk:bed:3",
+  "Did you catch the part about a late concert?",
+  "你听到关于一场很晚结束的音乐会的部分了吗？"
+ ],
+ [
+  "talk:bed:4",
+  "Now imagine the conversation at the hotel has just ended.",
+  "现在想象一下，酒店的对话刚刚结束。"
+ ],
+ [
+  "talk:bed:3",
+  "What action is still needed? Remember to leave the key at reception.",
+  "还有什么事要做？记得把钥匙交给前台。"
+ ],
+ [
+  "talk:bed:4",
+  "Try saying that last reminder politely to someone at the hotel.",
+  "试着向酒店的人礼貌地说出最后那个提醒。"
+ ]
+]
