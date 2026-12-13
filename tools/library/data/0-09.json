@@ -63,17 +63,17 @@
  [
   "tile:moon:3:6:balloon",
   "I like this moon.",
-  "我喜欢这个月亮。"
+  "我喜欢这轮月亮。"
  ],
  [
   "tile:moon:4:8:balloon",
   "One moon and one balloon.",
-  "一个月亮，一个气球。"
+  "一轮月亮，一个气球。"
  ],
  [
   "tile:star:0:1:windmill",
   "There's a star!",
-  "有个星星！"
+  "有颗星星！"
  ],
  [
   "tile:star:5:0:windmill",
@@ -343,7 +343,7 @@
  [
   "tile:windmill:3:4:snowflake",
   "One windmill, all by itself.",
-  "只有一个风车。"
+  "只有一架风车。"
  ],
  [
   "tile:windmill:4:6:snowflake",

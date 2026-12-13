@@ -98,7 +98,7 @@
  [
   "tile:cherry:3:6:lemon",
   "I like this cherry.",
-  "我喜欢这个樱桃。"
+  "我喜欢这颗樱桃。"
  ],
  [
   "tile:banana:1:2:cherry",
@@ -158,7 +158,7 @@
  [
   "tile:melon:4:8:banana",
   "One melon and one banana.",
-  "一个甜瓜，一个香蕉。"
+  "一个甜瓜，一根香蕉。"
  ],
  [
   "tile:pineapple:4:1:peach",

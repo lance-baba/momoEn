@@ -63,7 +63,7 @@
  [
   "tile:leaf:3:6:rock",
   "I like this leaf.",
-  "我喜欢这个叶子。"
+  "我喜欢这片叶子。"
  ],
  [
   "tile:leaf:4:3:rock",
@@ -108,7 +108,7 @@
  [
   "tile:bee:0:7:tree",
   "I spy a bee.",
-  "我发现一个蜜蜂。"
+  "我发现一只蜜蜂。"
  ],
  [
   "tile:bee:5:0:tree",
@@ -243,12 +243,12 @@
  [
   "tile:worm:4:8:bee",
   "One worm and one bee.",
-  "一个蚯蚓，一个蜜蜂。"
+  "一条蚯蚓，一只蜜蜂。"
  ],
  [
   "tile:ladybug:0:1:butterfly",
   "There's a ladybug!",
-  "有个瓢虫！"
+  "有只瓢虫！"
  ],
  [
   "tile:ladybug:5:0:butterfly",
@@ -343,7 +343,7 @@
  [
   "tile:mushroom:3:4:worm",
   "One mushroom, all by itself.",
-  "只有一个蘑菇。"
+  "只有一朵蘑菇。"
  ],
  [
   "tile:mushroom:4:1:worm",

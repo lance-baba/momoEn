@@ -174,6 +174,12 @@ First the @, then the %.|先是#，再是~。
 Let's count the @ and the %.|我们来数数#和~。
 One @ and one %.|一个#，一个~。
 Goodbye, @. Goodbye, %.|再见，#。再见，~。"""
+measure=dict(zip([w.split('|')[1] for g in words.split('\n\n') for w in g.splitlines()[1:]],
+ "只只只只只头只只只只"+"个个根个个个个颗颗个"+"个只面列辆艘架块个只"+"顶只只只件件条只条个"+"棵片朵只只只条只块朵"+"只把只只口口只个张只"+"辆辆辆辆辆辆枚艘架辆"+"条头只只只只只条枚只"+"本座盏把张张个条把条"+"个轮颗朵道滴片个个架"))
+def classifiers(s,z,h):
+ for word in [z,h]:
+  s=s.replace('个'+word,measure[word]+word)
+ return s
 banks=[g.splitlines() for g in games.split('\n\n')]
 for g,group in enumerate(words.split('\n\n')):
  title,*items=group.splitlines()
@@ -188,7 +194,7 @@ for g,group in enumerate(words.split('\n\n')):
    def insert(s):
     for char,noun in [('@',a),('%',b)]:
      s=s.replace('a '+char,('an ' if noun[0] in 'aeiou' else 'a ')+char).replace(char,noun)
-    return s.replace('#',z).replace('~',h)
+    return classifiers(s.replace('#',z).replace('~',h),z,h)
    rows.append([f'tile:{a}:{game}:{m}:{b}',*map(insert,banks[game][m].split('|'))])
    if game==0:rows.append([f'tile:{a}:5:0:{b}',en,cn])
  save(0,g,title,rows)

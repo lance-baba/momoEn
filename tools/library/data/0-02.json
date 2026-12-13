@@ -178,7 +178,7 @@
  [
   "tile:boat:0:7:ball",
   "I spy a boat.",
-  "我发现一个小船。"
+  "我发现一艘小船。"
  ],
  [
   "tile:boat:5:0:ball",
@@ -243,7 +243,7 @@
  [
   "tile:plane:4:8:kite",
   "One plane and one kite.",
-  "一个飞机，一个风筝。"
+  "一架飞机，一只风筝。"
  ],
  [
   "tile:block:0:9:drum",
@@ -273,7 +273,7 @@
  [
   "tile:block:3:4:drum",
   "One block, all by itself.",
-  "只有一个积木。"
+  "只有一块积木。"
  ],
  [
   "tile:block:4:9:drum",
@@ -318,7 +318,7 @@
  [
   "tile:bear:0:1:car",
   "There's a bear!",
-  "有个小熊！"
+  "有只小熊！"
  ],
  [
   "tile:bear:5:0:car",
@@ -343,7 +343,7 @@
  [
   "tile:bear:3:6:car",
   "I like this bear.",
-  "我喜欢这个小熊。"
+  "我喜欢这只小熊。"
  ],
  [
   "tile:bear:4:1:car",

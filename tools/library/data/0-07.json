@@ -3,7 +3,7 @@
  [
   "tile:fish:0:7:starfish",
   "I spy a fish.",
-  "我发现一个鱼。"
+  "我发现一条鱼。"
  ],
  [
   "tile:fish:5:0:starfish",
@@ -68,7 +68,7 @@
  [
   "tile:whale:4:8:dolphin",
   "One whale and one dolphin.",
-  "一个鲸鱼，一个海豚。"
+  "一头鲸鱼，一只海豚。"
  ],
  [
   "tile:crab:0:9:shark",
@@ -143,7 +143,7 @@
  [
   "tile:turtle:0:1:penguin",
   "There's a turtle!",
-  "有个海龟！"
+  "有只海龟！"
  ],
  [
   "tile:turtle:5:0:penguin",
@@ -273,7 +273,7 @@
  [
   "tile:shark:3:4:crab",
   "One shark, all by itself.",
-  "只有一个鲨鱼。"
+  "只有一条鲨鱼。"
  ],
  [
   "tile:shark:4:4:crab",
@@ -343,7 +343,7 @@
  [
   "tile:penguin:3:6:turtle",
   "I like this penguin.",
-  "我喜欢这个企鹅。"
+  "我喜欢这只企鹅。"
  ],
  [
   "tile:penguin:4:6:turtle",

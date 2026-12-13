@@ -68,12 +68,12 @@
  [
   "tile:spoon:4:8:pot",
   "One spoon and one pot.",
-  "一个勺子，一个锅。"
+  "一把勺子，一口锅。"
  ],
  [
   "tile:bowl:0:7:pan",
   "I spy a bowl.",
-  "我发现一个碗。"
+  "我发现一只碗。"
  ],
  [
   "tile:bowl:5:0:pan",
@@ -203,7 +203,7 @@
  [
   "tile:pan:3:4:napkin",
   "One pan, all by itself.",
-  "只有一个平底锅。"
+  "只有一口平底锅。"
  ],
  [
   "tile:pan:4:2:napkin",
@@ -213,7 +213,7 @@
  [
   "tile:bottle:0:1:basket",
   "There's a bottle!",
-  "有个瓶子！"
+  "有只瓶子！"
  ],
  [
   "tile:bottle:5:0:basket",

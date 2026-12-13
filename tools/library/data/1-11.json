@@ -3,7 +3,7 @@
  [
   "game:cup:5:0:chair",
   "Look for a second cup.",
-  "再找一个杯子。"
+  "再找一只杯子。"
  ],
  [
   "game:bike:5:1:raindrop",
@@ -13,7 +13,7 @@
  [
   "game:turtle:5:2:chick",
   "One turtle here and another one there.",
-  "这里一个海龟，那里还有一个。"
+  "这里一只海龟，那里还有一个。"
  ],
  [
   "game:pillow:5:3:pineapple",
@@ -28,12 +28,12 @@
  [
   "game:cat:5:5:boot",
   "Do these two cats look the same?",
-  "这两个小猫看起来一样吗？"
+  "这两只小猫看起来一样吗？"
  ],
  [
   "game:banana:5:6:snail",
   "Touch the air in front of each banana.",
-  "在每个香蕉前面隔空点一下。"
+  "在每根香蕉前面隔空点一下。"
  ],
  [
   "game:car:5:7:lid",
@@ -53,12 +53,12 @@
  [
   "game:spoon:6:1:table",
   "Find the table between the two spoons.",
-  "找出两个勺子中间的桌子。"
+  "找出两把勺子中间的桌子。"
  ],
  [
   "game:taxi:6:2:snowflake",
   "What's in the middle of the taxis?",
-  "两个出租车中间有什么？"
+  "两辆出租车中间有什么？"
  ],
  [
   "game:starfish:6:3:frog",
@@ -98,7 +98,7 @@
  [
   "game:mushroom:6:0:crab",
   "Two mushrooms and a crab make three pictures.",
-  "两个蘑菇和一个螃蟹，一共三张图。"
+  "两朵蘑菇和一只螃蟹，一共三张图。"
  ],
  [
   "game:bowl:7:2:bed",
@@ -168,7 +168,7 @@
  [
   "game:towel:8:6:banana",
   "Is there a banana hiding back there?",
-  "是不是有个香蕉藏在后面？"
+  "是不是有根香蕉藏在后面？"
  ],
  [
   "game:moon:8:7:car",
@@ -288,7 +288,7 @@
  [
   "game:bear:0:2:bowl",
   "There's a bowl next to the bear.",
-  "小熊旁边有个碗。"
+  "小熊旁边有只碗。"
  ],
  [
   "game:sock:0:3:van",
@@ -323,7 +323,7 @@
  [
   "game:rainbow:1:0:block",
   "There's a rainbow up high.",
-  "高处有个彩虹。"
+  "高处有道彩虹。"
  ],
  [
   "game:sheep:1:1:bag",

@@ -58,7 +58,7 @@
  [
   "tile:turtle:3:6:fish",
   "I like this turtle.",
-  "我喜欢这个海龟。"
+  "我喜欢这只海龟。"
  ],
  [
   "tile:shark:3:9:seal",
@@ -88,7 +88,7 @@
  [
   "tile:crab:3:4:shell",
   "One crab, all by itself.",
-  "只有一个螃蟹。"
+  "只有一只螃蟹。"
  ],
  [
   "tile:starfish:3:7:whale",
@@ -158,7 +158,7 @@
  [
   "tile:dolphin:4:8:crab",
   "One dolphin and one crab.",
-  "一个海豚，一个螃蟹。"
+  "一只海豚，一只螃蟹。"
  ],
  [
   "tile:penguin:4:1:starfish",

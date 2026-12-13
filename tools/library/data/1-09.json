@@ -58,7 +58,7 @@
  [
   "game:basket:5:0:lamp",
   "Look for a second basket.",
-  "再找一个篮子。"
+  "再找一只篮子。"
  ],
  [
   "game:truck:5:1:rainbow",
@@ -68,12 +68,12 @@
  [
   "game:seal:5:2:sheep",
   "One seal here and another one there.",
-  "这里一个海豹，那里还有一个。"
+  "这里一只海豹，那里还有一个。"
  ],
  [
   "game:bed:5:3:cherry",
   "Can you point to two beds?",
-  "你能指出两个床吗？"
+  "你能指出两张床吗？"
  ],
  [
   "game:snowman:5:4:ball",
@@ -83,7 +83,7 @@
  [
   "game:bird:5:5:shoe",
   "Do these two birds look the same?",
-  "这两个小鸟看起来一样吗？"
+  "这两只小鸟看起来一样吗？"
  ],
  [
   "game:pear:5:6:butterfly",
@@ -103,17 +103,17 @@
  [
   "game:rock:6:0:whale",
   "Two rocks and a whale make three pictures.",
-  "两个石头和一个鲸鱼，一共三张图。"
+  "两块石头和一头鲸鱼，一共三张图。"
  ],
  [
   "game:cup:6:1:chair",
   "Find the chair between the two cups.",
-  "找出两个杯子中间的椅子。"
+  "找出两只杯子中间的椅子。"
  ],
  [
   "game:bike:6:2:raindrop",
   "What's in the middle of the bikes?",
-  "两个自行车中间有什么？"
+  "两辆自行车中间有什么？"
  ],
  [
   "game:turtle:6:3:chick",
@@ -138,7 +138,7 @@
  [
   "game:banana:6:7:snail",
   "The snail has a banana on each side.",
-  "蜗牛两边各有一个香蕉。"
+  "蜗牛两边各有一根香蕉。"
  ],
  [
   "game:car:6:8:lid",
@@ -343,7 +343,7 @@
  [
   "game:doll:0:2:spoon",
   "There's a spoon next to the doll.",
-  "娃娃旁边有个勺子。"
+  "娃娃旁边有把勺子。"
  ],
  [
   "game:hat:0:3:taxi",

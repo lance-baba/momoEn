@@ -178,7 +178,7 @@
  [
   "game:kite:0:2:pot",
   "There's a pot next to the kite.",
-  "风筝旁边有个锅。"
+  "风筝旁边有口锅。"
  ],
  [
   "game:boot:0:3:rocket",
@@ -213,7 +213,7 @@
  [
   "game:snowflake:1:0:bear",
   "There's a snowflake up high.",
-  "高处有个雪花。"
+  "高处有片雪花。"
  ],
  [
   "game:frog:1:1:sock",

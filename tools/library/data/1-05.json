@@ -178,22 +178,22 @@
  [
   "game:whale:5:2:pig",
   "One whale here and another one there.",
-  "这里一个鲸鱼，那里还有一个。"
+  "这里一头鲸鱼，那里还有一个。"
  ],
  [
   "game:chair:5:3:melon",
   "Can you point to two chairs?",
-  "你能指出两个椅子吗？"
+  "你能指出两把椅子吗？"
  ],
  [
   "game:raindrop:5:4:doll",
   "Give each raindrop a little wave.",
-  "向每个雨滴挥挥手。"
+  "向每滴雨滴挥挥手。"
  ],
  [
   "game:chick:5:5:hat",
   "Do these two chicks look the same?",
-  "这两个小鸡看起来一样吗？"
+  "这两只小鸡看起来一样吗？"
  ],
  [
   "game:pineapple:5:6:flower",
@@ -213,17 +213,17 @@
  [
   "game:worm:6:0:penguin",
   "Two worms and a penguin make three pictures.",
-  "两个蚯蚓和一个企鹅，一共三张图。"
+  "两条蚯蚓和一只企鹅，一共三张图。"
  ],
  [
   "game:napkin:6:1:clock",
   "Find the clock between the two napkins.",
-  "找出两个餐巾中间的钟。"
+  "找出两张餐巾中间的钟。"
  ],
  [
   "game:bus:6:2:cloud",
   "What's in the middle of the buses?",
-  "两个公交车中间有什么？"
+  "两辆公交车中间有什么？"
  ],
  [
   "game:crab:6:3:cow",

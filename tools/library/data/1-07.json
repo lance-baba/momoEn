@@ -113,7 +113,7 @@
  [
   "game:napkin:5:0:clock",
   "Look for a second napkin.",
-  "再找一个餐巾。"
+  "再找一张餐巾。"
  ],
  [
   "game:bus:5:1:cloud",
@@ -123,22 +123,22 @@
  [
   "game:crab:5:2:cow",
   "One crab here and another one there.",
-  "这里一个螃蟹，那里还有一个。"
+  "这里一只螃蟹，那里还有一个。"
  ],
  [
   "game:table:5:3:strawberry",
   "Can you point to two tables?",
-  "你能指出两个桌子吗？"
+  "你能指出两张桌子吗？"
  ],
  [
   "game:snowflake:5:4:bear",
   "Give each snowflake a little wave.",
-  "向每个雪花挥挥手。"
+  "向每片雪花挥挥手。"
  ],
  [
   "game:frog:5:5:sock",
   "Do these two frogs look the same?",
-  "这两个青蛙看起来一样吗？"
+  "这两只青蛙看起来一样吗？"
  ],
  [
   "game:apple:5:6:bee",
@@ -158,17 +158,17 @@
  [
   "game:ladybug:6:0:fish",
   "Two ladybugs and a fish make three pictures.",
-  "两个瓢虫和一个鱼，一共三张图。"
+  "两只瓢虫和一条鱼，一共三张图。"
  ],
  [
   "game:basket:6:1:lamp",
   "Find the lamp between the two baskets.",
-  "找出两个篮子中间的灯。"
+  "找出两只篮子中间的灯。"
  ],
  [
   "game:truck:6:2:rainbow",
   "What's in the middle of the trucks?",
-  "两个卡车中间有什么？"
+  "两辆卡车中间有什么？"
  ],
  [
   "game:seal:6:3:sheep",
@@ -182,7 +182,7 @@
  ],
  [
   "game:snowman:6:5:ball",
-  "Count the snowmans, then count the ball.",
+  "Count the snowmen, then count the ball.",
   "数数雪人，再数数球。"
  ],
  [

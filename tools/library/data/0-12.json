@@ -58,7 +58,7 @@
  [
   "tile:car:3:6:ball",
   "I like this car.",
-  "我喜欢这个小汽车。"
+  "我喜欢这辆小汽车。"
  ],
  [
   "tile:block:3:9:train",
@@ -88,7 +88,7 @@
  [
   "tile:drum:3:4:doll",
   "One drum, all by itself.",
-  "只有一个鼓。"
+  "只有一面鼓。"
  ],
  [
   "tile:boat:3:7:kite",
@@ -183,7 +183,7 @@
  [
   "tile:kite:4:8:block",
   "One kite and one block.",
-  "一个风筝，一个积木。"
+  "一只风筝，一块积木。"
  ],
  [
   "tile:car:4:1:ball",

@@ -98,7 +98,7 @@
  [
   "game:windmill:1:0:drum",
   "There's a windmill up high.",
-  "高处有个风车。"
+  "高处有架风车。"
  ],
  [
   "game:bunny:2:2:shirt",
@@ -253,12 +253,12 @@
  [
   "game:cow:5:5:dress",
   "Do these two cows look the same?",
-  "这两个奶牛看起来一样吗？"
+  "这两头奶牛看起来一样吗？"
  ],
  [
   "game:strawberry:5:6:tree",
   "Touch the air in front of each strawberry.",
-  "在每个草莓前面隔空点一下。"
+  "在每颗草莓前面隔空点一下。"
  ],
  [
   "game:bear:5:7:bowl",
@@ -278,7 +278,7 @@
  [
   "game:pan:5:0:brush",
   "Look for a second pan.",
-  "再找一个平底锅。"
+  "再找一口平底锅。"
  ],
  [
   "game:ship:5:1:sun",
@@ -288,17 +288,17 @@
  [
   "game:penguin:5:2:bunny",
   "One penguin here and another one there.",
-  "这里一个企鹅，那里还有一个。"
+  "这里一只企鹅，那里还有一个。"
  ],
  [
   "game:clock:5:3:lemon",
   "Can you point to two clocks?",
-  "你能指出两个钟吗？"
+  "你能指出两座钟吗？"
  ],
  [
   "game:cloud:5:4:plane",
   "Give each cloud a little wave.",
-  "向每个云朵挥挥手。"
+  "向每朵云朵挥挥手。"
  ],
  [
   "game:sheep:6:6:bag",
@@ -308,7 +308,7 @@
  [
   "game:cherry:6:7:leaf",
   "The leaf has a cherry on each side.",
-  "叶子两边各有一个樱桃。"
+  "叶子两边各有一颗樱桃。"
  ],
  [
   "game:ball:6:8:plate",
@@ -323,17 +323,17 @@
  [
   "game:butterfly:6:0:shark",
   "Two butterflies and a shark make three pictures.",
-  "两个蝴蝶和一个鲨鱼，一共三张图。"
+  "两只蝴蝶和一条鲨鱼，一共三张图。"
  ],
  [
   "game:bottle:6:1:towel",
   "Find the towel between the two bottles.",
-  "找出两个瓶子中间的毛巾。"
+  "找出两只瓶子中间的毛巾。"
  ],
  [
   "game:helicopter:6:2:moon",
   "What's in the middle of the helicopters?",
-  "两个直升机中间有什么？"
+  "两架直升机中间有什么？"
  ],
  [
   "game:fish:6:3:duck",

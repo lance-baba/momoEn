@@ -58,7 +58,7 @@
  [
   "tile:butterfly:3:4:tree",
   "One butterfly, all by itself.",
-  "只有一个蝴蝶。"
+  "只有一只蝴蝶。"
  ],
  [
   "tile:ladybug:3:7:bee",
@@ -78,7 +78,7 @@
  [
   "tile:worm:3:6:flower",
   "I like this worm.",
-  "我喜欢这个蚯蚓。"
+  "我喜欢这条蚯蚓。"
  ],
  [
   "tile:mushroom:3:9:snail",
@@ -183,7 +183,7 @@
  [
   "tile:leaf:4:8:ladybug",
   "One leaf and one ladybug.",
-  "一个叶子，一个瓢虫。"
+  "一片叶子，一只瓢虫。"
  ],
  [
   "tile:butterfly:4:1:tree",

@@ -123,7 +123,7 @@
  [
   "game:drum:0:2:pan",
   "There's a pan next to the drum.",
-  "鼓旁边有个平底锅。"
+  "鼓旁边有口平底锅。"
  ],
  [
   "game:coat:0:3:ship",
@@ -353,17 +353,17 @@
  [
   "game:towel:5:3:banana",
   "Can you point to two towels?",
-  "你能指出两个毛巾吗？"
+  "你能指出两条毛巾吗？"
  ],
  [
   "game:moon:5:4:car",
   "Give each moon a little wave.",
-  "向每个月亮挥挥手。"
+  "向每轮月亮挥挥手。"
  ],
  [
   "game:duck:5:5:scarf",
   "Do these two ducks look the same?",
-  "这两个小鸭看起来一样吗？"
+  "这两只小鸭看起来一样吗？"
  ],
  [
   "game:peach:5:6:rock",

@@ -68,7 +68,7 @@
  [
   "tile:cat:3:4:sheep",
   "One cat, all by itself.",
-  "只有一个小猫。"
+  "只有一只小猫。"
  ],
  [
   "tile:duck:3:7:bird",
@@ -88,7 +88,7 @@
  [
   "tile:bunny:3:6:frog",
   "I like this bunny.",
-  "我喜欢这个小兔。"
+  "我喜欢这只小兔。"
  ],
  [
   "tile:cow:3:9:dog",
@@ -183,7 +183,7 @@
  [
   "tile:dog:4:8:chick",
   "One dog and one chick.",
-  "一个小狗，一个小鸡。"
+  "一只小狗，一只小鸡。"
  ],
  [
   "tile:pig:4:1:cat",

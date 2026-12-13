@@ -68,7 +68,7 @@
  [
   "tile:cup:3:4:bottle",
   "One cup, all by itself.",
-  "只有一个杯子。"
+  "只有一只杯子。"
  ],
  [
   "tile:plate:3:7:basket",
@@ -88,7 +88,7 @@
  [
   "tile:bowl:3:6:napkin",
   "I like this bowl.",
-  "我喜欢这个碗。"
+  "我喜欢这只碗。"
  ],
  [
   "tile:pan:3:9:spoon",
@@ -158,7 +158,7 @@
  [
   "tile:bottle:4:8:bowl",
   "One bottle and one bowl.",
-  "一个瓶子，一个碗。"
+  "一只瓶子，一只碗。"
  ],
  [
   "tile:basket:4:1:pan",

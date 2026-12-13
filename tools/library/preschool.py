@@ -1,5 +1,5 @@
 from common import save
-from little import words
+from little import words,classifiers
 # Stories use a rotating cast and different picture cards. Each trip has a different problem.
 groups=[[r.split('|')[:2] for r in g.splitlines()[1:]] for g in words.split('\n\n')]
 cast=groups[0]
@@ -160,9 +160,9 @@ for j,plot in enumerate(plots.split('\n\n')):
   keys=[a,b,x,y]
   for n,line in enumerate(parts):
    pair,en,cn=line.split('|')
-   en=re.sub('^A (?=gust|shadow|second|X |Y )','a ',en)
+   en=re.sub('^A (?=gust|shadow|tiny giggle|second|X |Y )','a ',en)
    objects=[keys['ABXY'.index(q)][0] for q in pair]
-   rows.append(['play:'+':'.join(objects)+':'+str(n%5),text(en,keys),text(cn,keys)])
+   rows.append(['play:'+':'.join(objects)+':'+str(n%5),text(en,keys),classifiers(text(cn,keys),x[1],y[1])])
  save(1,j*2,name,rows)
 # Listen, compare, and follow. Distinct sentence patterns within each challenge.
 tasks="""Can you find the @ on the left?|你能找到左边的#吗？
@@ -275,7 +275,7 @@ Let's name both pictures, starting with the @.|从#开始说出两张图的名�
 Now say the names in reverse, % first.|这次倒过来说，先说~。
 Say goodbye to the @ and the %.|和#、~说再见吧。"""
 banks=[a.splitlines() for a in tasks.split('\n\n')]
-plural={'fish':'fish','sheep':'sheep','starfish':'starfish','leaf':'leaves','butterfly':'butterflies','cherry':'cherries','strawberry':'strawberries','brush':'brushes','ladybug':'ladybugs','bus':'buses','scarf':'scarves'}
+plural={'snowman':'snowmen','bunny':'bunnies','dress':'dresses','peach':'peaches','fish':'fish','sheep':'sheep','starfish':'starfish','leaf':'leaves','butterfly':'butterflies','cherry':'cherries','strawberry':'strawberries','brush':'brushes','ladybug':'ladybugs','bus':'buses','scarf':'scarves'}
 for g in range(10):
  rows=[]
  for r in range(10):
@@ -287,5 +287,5 @@ for g in range(10):
    en=en.replace('@s',plural.get(a,a+'s'))
    for token,noun in [('@',a),('%',b)]:
     en=en.replace('a '+token,('an ' if noun[0] in 'aeiou' else 'a ')+token).replace(token,noun)
-   rows.append([f'game:{a}:{r}:{n}:{b}',en,cn.replace('#',z).replace('~',h)])
+   rows.append([f'game:{a}:{r}:{n}:{b}',en,classifiers(cn.replace('#',z).replace('~',h),z,h)])
  save(1,g*2+1,'听指令 · '+['左右','高低','大小','移动','消失','配对','中间','动作','遮挡','先后'][g]+'起步',(rows[g*10:]+rows[:g*10])[:74])

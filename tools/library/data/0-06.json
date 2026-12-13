@@ -38,7 +38,7 @@
  [
   "tile:truck:0:7:tractor",
   "I spy a truck.",
-  "我发现一个卡车。"
+  "我发现一辆卡车。"
  ],
  [
   "tile:truck:5:0:tractor",
@@ -63,7 +63,7 @@
  [
   "tile:truck:3:4:tractor",
   "One truck, all by itself.",
-  "只有一个卡车。"
+  "只有一辆卡车。"
  ],
  [
   "tile:truck:4:3:tractor",
@@ -133,7 +133,7 @@
  [
   "tile:taxi:3:6:ship",
   "I like this taxi.",
-  "我喜欢这个出租车。"
+  "我喜欢这辆出租车。"
  ],
  [
   "tile:taxi:4:5:ship",
@@ -178,7 +178,7 @@
  [
   "tile:tractor:0:1:scooter",
   "There's a tractor!",
-  "有个拖拉机！"
+  "有辆拖拉机！"
  ],
  [
   "tile:tractor:5:0:scooter",
@@ -243,7 +243,7 @@
  [
   "tile:rocket:4:8:bus",
   "One rocket and one bus.",
-  "一个火箭，一个公交车。"
+  "一枚火箭，一辆公交车。"
  ],
  [
   "tile:ship:0:3:truck",

@@ -22,8 +22,8 @@
  ],
  [
   "pair:ball:coat:4",
-  "Let's help Ben look in the last place we heard about before the desk.",
-  "我们帮本回到提到前台之前说的那个地方找找。"
+  "Let's check the music room for the ball first.",
+  "先去音乐室找找球吧。"
  ],
  [
   "pair:kite:shirt:0",
@@ -47,8 +47,8 @@
  ],
  [
   "pair:kite:shirt:4",
-  "Let's help Lily look in the last place we heard about before the desk.",
-  "我们帮莉莉回到提到前台之前说的那个地方找找。"
+  "Let's check the playground for the kite first.",
+  "先去操场找找风筝吧。"
  ],
  [
   "pair:drum:scarf:0",
@@ -72,8 +72,8 @@
  ],
  [
   "pair:drum:scarf:4",
-  "Let's help Jack look in the last place we heard about before the desk.",
-  "我们帮杰克回到提到前台之前说的那个地方找找。"
+  "Let's check the library for the drum first.",
+  "先去图书馆找找鼓吧。"
  ],
  [
   "pair:train:mitten:0",
@@ -97,8 +97,8 @@
  ],
  [
   "pair:train:mitten:4",
-  "Let's help Zoe look in the last place we heard about before the desk.",
-  "我们帮佐伊回到提到前台之前说的那个地方找找。"
+  "Let's check the art room for the train first.",
+  "先去美术室找找小火车吧。"
  ],
  [
   "pair:car:dress:0",
@@ -122,8 +122,8 @@
  ],
  [
   "pair:car:dress:4",
-  "Let's help Leo look in the last place we heard about before the desk.",
-  "我们帮利奥回到提到前台之前说的那个地方找找。"
+  "Let's check the garden for the car first.",
+  "先去花园找找小汽车吧。"
  ],
  [
   "pair:boat:bag:0",
@@ -147,8 +147,8 @@
  ],
  [
   "pair:boat:bag:4",
-  "Let's help Ruby look in the last place we heard about before the desk.",
-  "我们帮露比回到提到前台之前说的那个地方找找。"
+  "Let's check the gym for the boat first.",
+  "先去体育馆找找小船吧。"
  ],
  [
   "pair:plane:hat:0",
@@ -172,7 +172,7 @@
  ],
  [
   "pair:plane:hat:4",
-  "Let's help Max look in the last place we heard about before the desk.",
-  "我们帮麦克斯回到提到前台之前说的那个地方找找。"
+  "Let's check the cafeteria for the plane first.",
+  "先去食堂找找飞机吧。"
  ]
 ]

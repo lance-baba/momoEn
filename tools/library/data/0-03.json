@@ -68,7 +68,7 @@
  [
   "tile:sock:4:8:mitten",
   "One sock and one mitten.",
-  "一个袜子，一个连指手套。"
+  "一只袜子，一只连指手套。"
  ],
  [
   "tile:shoe:0:5:dress",
@@ -133,7 +133,7 @@
  [
   "tile:boot:3:4:bag",
   "One boot, all by itself.",
-  "只有一个靴子。"
+  "只有一只靴子。"
  ],
  [
   "tile:boot:4:0:bag",
@@ -143,7 +143,7 @@
  [
   "tile:coat:0:7:hat",
   "I spy a coat.",
-  "我发现一个外套。"
+  "我发现一件外套。"
  ],
  [
   "tile:coat:5:0:hat",
@@ -203,7 +203,7 @@
  [
   "tile:shirt:3:6:sock",
   "I like this shirt.",
-  "我喜欢这个衬衫。"
+  "我喜欢这件衬衫。"
  ],
  [
   "tile:shirt:4:2:sock",
@@ -283,7 +283,7 @@
  [
   "tile:dress:0:1:coat",
   "There's a dress!",
-  "有个连衣裙！"
+  "有条连衣裙！"
  ],
  [
   "tile:dress:5:0:coat",

@@ -11,6 +11,7 @@ def write(g,title,fn):
  for j in range(7):
   a,z=groups[[1,2,3,5,6,8,0,9,4,7][g]][j]
   b,h=groups[[2,3,5,8,2,0,9,4,7,1][g]][(j+4)%10]
+  if g==3:b,h=groups[5][(j+3)%8]
   who,person=names[(g+j)%10],people[(g+j)%10]
   x=j%5+3;y=j%3+1
   text=fn(j,who,person,a,z,b,h,x,y)
@@ -28,13 +29,13 @@ write(1,'失物招领 · 辨认物品',lambda j,w,p,a,z,b,h,x,y:f"""{w} left a {
 The last place {w} remembers is the {['music room','playground','library','art room','garden','gym','cafeteria','hall','classroom'][j]}.|{p}记得最后去过的地方是{['音乐室','操场','图书馆','美术室','花园','体育馆','食堂','大厅','教室'][j]}。
 There's a {b} at the front desk, but no {a}.|前台有{h}，却没有{z}。
 Would you send {w} to the front desk or back to the {['music room','playground','library','art room','garden','gym','cafeteria','hall','classroom'][j]}?|你会让{p}去前台还是回到{['音乐室','操场','图书馆','美术室','花园','体育馆','食堂','大厅','教室'][j]}？
-Let's help {w} look in the last place we heard about before the desk.|我们帮{p}回到提到前台之前说的那个地方找找。""")
+Let's check the {['music room','playground','library','art room','garden','gym','cafeteria'][j]} for the {a} first.|先去{['音乐室','操场','图书馆','美术室','花园','体育馆','食堂'][j]}找找{z}吧。""")
 write(2,'收拾行李 · 听顺序',lambda j,w,p,a,z,b,h,x,y:f"""{w} needs a {a} and a {b} for the school play.|参加校园剧，{p}需要{z}和{h}。
 The {b} goes into the bag before the {a}.|{h}比{z}先放进包里。
 Later, {w} takes the top item out first.|后来{p}先拿出最上面的物品。
 Which item comes out of the bag first, the {a} or the {b}?|先从包里拿出来的是{z}还是{h}？
 The {a} went in last, so it comes out first.|{z}最后放进去，所以最先拿出来。""")
-write(3,'厨房时间 · 倒推时刻',lambda j,w,p,a,z,b,h,x,y:f"""It's {num[j+1]} o'clock and {w} is on kitchen duty.|现在是{j+1}点，今天{p}在厨房值日。
+write(3,'厨房时间 · 算结束时间',lambda j,w,p,a,z,b,h,x,y:f"""It's {num[j+1]} o'clock and {w} is on kitchen duty.|现在是{j+1}点，今天{p}在厨房值日。
 It takes {num[x]} minutes to wash and dry the {a}.|洗净擦干{z}需要{x}分钟。
 Putting the {b} away takes another {num[y]} {'minute' if y==1 else 'minutes'}.|收好{h}还需要{y}分钟。
 How many minutes after {num[j+1]} will the two jobs be done?|两件事做完时是{j+1}点几分？

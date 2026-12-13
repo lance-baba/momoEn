@@ -58,7 +58,7 @@
  [
   "tile:rainbow:3:4:sun",
   "One rainbow, all by itself.",
-  "只有一个彩虹。"
+  "只有一道彩虹。"
  ],
  [
   "tile:snowman:3:7:cloud",
@@ -78,7 +78,7 @@
  [
   "tile:snowflake:3:6:star",
   "I like this snowflake.",
-  "我喜欢这个雪花。"
+  "我喜欢这片雪花。"
  ],
  [
   "tile:windmill:3:9:raindrop",
@@ -158,7 +158,7 @@
  [
   "tile:snowflake:4:8:star",
   "One snowflake and one star.",
-  "一个雪花，一个星星。"
+  "一片雪花，一颗星星。"
  ],
  [
   "tile:windmill:4:1:raindrop",

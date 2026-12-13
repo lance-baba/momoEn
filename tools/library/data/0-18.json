@@ -68,7 +68,7 @@
  [
   "tile:book:3:6:pillow",
   "I like this book.",
-  "我喜欢这个书。"
+  "我喜欢这本书。"
  ],
  [
   "tile:chair:3:9:towel",
@@ -98,7 +98,7 @@
  [
   "tile:brush:3:4:table",
   "One brush, all by itself.",
-  "只有一个刷子。"
+  "只有一把刷子。"
  ],
  [
   "tile:lamp:1:6:brush",
@@ -183,7 +183,7 @@
  [
   "tile:clock:4:8:blanket",
   "One clock and one blanket.",
-  "一个钟，一个毯子。"
+  "一座钟，一条毯子。"
  ],
  [
   "tile:table:4:1:book",

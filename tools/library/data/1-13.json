@@ -3,7 +3,7 @@
  [
   "game:van:6:2:snowman",
   "What's in the middle of the vans?",
-  "两个面包车中间有什么？"
+  "两辆面包车中间有什么？"
  ],
  [
   "game:dolphin:6:3:bird",
@@ -22,7 +22,7 @@
  ],
  [
   "game:bunny:6:6:shirt",
-  "Skip the bunnys and show me the shirt.",
+  "Skip the bunnies and show me the shirt.",
   "跳过小兔，指给我看衬衫。"
  ],
  [
@@ -43,12 +43,12 @@
  [
   "game:tree:6:0:seal",
   "Two trees and a seal make three pictures.",
-  "两个树和一个海豹，一共三张图。"
+  "两棵树和一只海豹，一共三张图。"
  ],
  [
   "game:bowl:6:1:bed",
   "Find the bed between the two bowls.",
-  "找出两个碗中间的床。"
+  "找出两只碗中间的床。"
  ],
  [
   "game:tractor:7:3:balloon",
@@ -233,7 +233,7 @@
  [
   "game:ball:0:2:plate",
   "There's a plate next to the ball.",
-  "球旁边有个盘子。"
+  "球旁边有只盘子。"
  ],
  [
   "game:shoe:0:3:tractor",
@@ -268,7 +268,7 @@
  [
   "game:raindrop:1:0:doll",
   "There's a raindrop up high.",
-  "高处有个雨滴。"
+  "高处有滴雨滴。"
  ],
  [
   "game:chick:1:1:hat",

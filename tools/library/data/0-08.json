@@ -108,7 +108,7 @@
  [
   "tile:chair:0:1:towel",
   "There's a chair!",
-  "有个椅子！"
+  "有把椅子！"
  ],
  [
   "tile:chair:5:0:towel",
@@ -133,7 +133,7 @@
  [
   "tile:chair:3:4:towel",
   "One chair, all by itself.",
-  "只有一个椅子。"
+  "只有一把椅子。"
  ],
  [
   "tile:chair:4:5:towel",
@@ -203,7 +203,7 @@
  [
   "tile:bed:3:6:clock",
   "I like this bed.",
-  "我喜欢这个床。"
+  "我喜欢这张床。"
  ],
  [
   "tile:bed:4:7:clock",
@@ -243,7 +243,7 @@
  [
   "tile:pillow:4:8:lamp",
   "One pillow and one lamp.",
-  "一个枕头，一个灯。"
+  "一个枕头，一盏灯。"
  ],
  [
   "tile:blanket:0:5:chair",
@@ -318,7 +318,7 @@
  [
   "tile:towel:0:7:bed",
   "I spy a towel.",
-  "我发现一个毛巾。"
+  "我发现一条毛巾。"
  ],
  [
   "tile:towel:5:0:bed",

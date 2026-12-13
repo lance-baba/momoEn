@@ -38,7 +38,7 @@
  [
   "tile:dog:0:1:pig",
   "There's a dog!",
-  "有个小狗！"
+  "有只小狗！"
  ],
  [
   "tile:dog:5:0:pig",
@@ -203,7 +203,7 @@
  [
   "tile:cow:3:4:frog",
   "One cow, all by itself.",
-  "只有一个奶牛。"
+  "只有一头奶牛。"
  ],
  [
   "tile:cow:4:7:frog",
@@ -243,12 +243,12 @@
  [
   "tile:sheep:4:8:bird",
   "One sheep and one bird.",
-  "一个绵羊，一个小鸟。"
+  "一只绵羊，一只小鸟。"
  ],
  [
   "tile:chick:0:7:cat",
   "I spy a chick.",
-  "我发现一个小鸡。"
+  "我发现一只小鸡。"
  ],
  [
   "tile:chick:5:0:cat",
@@ -273,7 +273,7 @@
  [
   "tile:chick:3:6:cat",
   "I like this chick.",
-  "我喜欢这个小鸡。"
+  "我喜欢这只小鸡。"
  ],
  [
   "tile:chick:4:9:cat",

@@ -68,7 +68,7 @@
  [
   "game:train:0:2:bottle",
   "There's a bottle next to the train.",
-  "小火车旁边有个瓶子。"
+  "小火车旁边有只瓶子。"
  ],
  [
   "game:shirt:0:3:helicopter",
@@ -303,12 +303,12 @@
  [
   "game:star:5:4:boat",
   "Give each star a little wave.",
-  "向每个星星挥挥手。"
+  "向每颗星星挥挥手。"
  ],
  [
   "game:pig:5:5:mitten",
   "Do these two pigs look the same?",
-  "这两个小猪看起来一样吗？"
+  "这两只小猪看起来一样吗？"
  ],
  [
   "game:melon:5:6:mushroom",
@@ -333,7 +333,7 @@
  [
   "game:pot:5:0:blanket",
   "Look for a second pot.",
-  "再找一个锅。"
+  "再找一口锅。"
  ],
  [
   "game:rocket:5:1:windmill",
@@ -343,12 +343,12 @@
  [
   "game:shell:5:2:dog",
   "One shell here and another one there.",
-  "这里一个贝壳，那里还有一个。"
+  "这里一枚贝壳，那里还有一个。"
  ],
  [
   "game:book:5:3:orange",
   "Can you point to two books?",
-  "你能指出两个书吗？"
+  "你能指出两本书吗？"
  ],
  [
   "game:cloud:6:5:plane",
@@ -363,7 +363,7 @@
  [
   "game:strawberry:6:7:tree",
   "The tree has a strawberry on each side.",
-  "树两边各有一个草莓。"
+  "树两边各有一颗草莓。"
  ],
  [
   "game:bear:6:8:bowl",

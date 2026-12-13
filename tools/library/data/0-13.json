@@ -68,7 +68,7 @@
  [
   "tile:hat:3:6:scarf",
   "I like this hat.",
-  "我喜欢这个帽子。"
+  "我喜欢这顶帽子。"
  ],
  [
   "tile:boot:3:9:bag",
@@ -98,7 +98,7 @@
  [
   "tile:dress:3:4:coat",
   "One dress, all by itself.",
-  "只有一个连衣裙。"
+  "只有一条连衣裙。"
  ],
  [
   "tile:shoe:1:6:dress",
@@ -158,7 +158,7 @@
  [
   "tile:scarf:4:8:shoe",
   "One scarf and one shoe.",
-  "一个围巾，一个鞋子。"
+  "一条围巾，一只鞋子。"
  ],
  [
   "tile:bag:4:1:shirt",

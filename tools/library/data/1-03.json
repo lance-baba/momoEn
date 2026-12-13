@@ -203,7 +203,7 @@
  [
   "game:cherry:5:6:leaf",
   "Touch the air in front of each cherry.",
-  "在每个樱桃前面隔空点一下。"
+  "在每颗樱桃前面隔空点一下。"
  ],
  [
   "game:ball:5:7:plate",
@@ -223,7 +223,7 @@
  [
   "game:bottle:5:0:towel",
   "Look for a second bottle.",
-  "再找一个瓶子。"
+  "再找一只瓶子。"
  ],
  [
   "game:helicopter:5:1:moon",
@@ -233,22 +233,22 @@
  [
   "game:fish:5:2:duck",
   "One fish here and another one there.",
-  "这里一个鱼，那里还有一个。"
+  "这里一条鱼，那里还有一个。"
  ],
  [
   "game:lamp:5:3:peach",
   "Can you point to two lamps?",
-  "你能指出两个灯吗？"
+  "你能指出两盏灯吗？"
  ],
  [
   "game:rainbow:5:4:block",
   "Give each rainbow a little wave.",
-  "向每个彩虹挥挥手。"
+  "向每道彩虹挥挥手。"
  ],
  [
   "game:sheep:5:5:bag",
   "Do these two sheep look the same?",
-  "这两个绵羊看起来一样吗？"
+  "这两只绵羊看起来一样吗？"
  ],
  [
   "game:pineapple:6:7:flower",
@@ -268,7 +268,7 @@
  [
   "game:snail:6:0:shell",
   "Two snails and a shell make three pictures.",
-  "两个蜗牛和一个贝壳，一共三张图。"
+  "两只蜗牛和一枚贝壳，一共三张图。"
  ],
  [
   "game:lid:6:1:book",
@@ -278,7 +278,7 @@
  [
   "game:scooter:6:2:star",
   "What's in the middle of the scooters?",
-  "两个滑板车中间有什么？"
+  "两辆滑板车中间有什么？"
  ],
  [
   "game:whale:6:3:pig",

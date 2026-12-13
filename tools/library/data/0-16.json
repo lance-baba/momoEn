@@ -78,7 +78,7 @@
  [
   "tile:rocket:3:4:bike",
   "One rocket, all by itself.",
-  "只有一个火箭。"
+  "只有一枚火箭。"
  ],
  [
   "tile:scooter:3:7:tractor",
@@ -98,7 +98,7 @@
  [
   "tile:helicopter:3:6:van",
   "I like this helicopter.",
-  "我喜欢这个直升机。"
+  "我喜欢这架直升机。"
  ],
  [
   "tile:bike:1:2:helicopter",
@@ -183,7 +183,7 @@
  [
   "tile:truck:4:8:ship",
   "One truck and one ship.",
-  "一个卡车，一个大船。"
+  "一辆卡车，一艘大船。"
  ],
  [
   "tile:van:4:1:bus",
