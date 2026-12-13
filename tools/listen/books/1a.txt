@@ -1,0 +1,103 @@
+r1-01|开张第一天|park|bunny|小兔把空树洞变成邮局，第一封信却没有地址。
+tree|One morning, Pip the rabbit found a little door at the bottom of an old tree.|一天早晨，小兔皮普发现老树底下有一扇小门。
+tree|He knocked three times. Nobody came to the door.|他敲了三下，没人来开门。
+box|Inside, he found a wooden box, a pencil and a pile of paper.|里面有个木箱、一支铅笔和一叠纸。
+book|On the wall was a sign. It said, Little Tree Post Office.|墙上有块牌子，写着“小树邮局”。
+bunny jump|Pip had always wanted to carry letters. Now he had a place to start!|皮普一直想送信。现在有地方开工啦！
+bag|He put on his bag and waited by the door.|他背上包，在门边等着。
+bird arrive|His first customer was a little bird named Dot.|第一位客人是小鸟点点。
+book|She had a letter for her best friend. But there was no name on it.|她带来一封写给好朋友的信，上面却没有名字。
+bird|I always call him my best friend, she said. I don't know his name.|她说，我一直叫他好朋友，不知道他的名字。
+bunny|Pip scratched one ear. Where does he live?|皮普挠挠耳朵。他住在哪儿？
+tree|In a little green house, just past the pond.|在池塘那边的一座绿色小屋里。
+frog|And every night, he sings me a song that goes like this.|而且他每晚都给我唱一首这样的歌。
+bird jump|Dot puffed up her chest and made a funny little croak.|点点挺起胸，学了一声有趣的呱呱叫。
+frog appear|Pip knew that song! He ran to the pond and called out, Fred!|皮普听过这首歌！他跑到池塘边大喊，弗雷德！
+frog jump|A green frog jumped out of a green house. Is that for me?|一只绿青蛙跳出绿色小屋。是给我的吗？
+book near|It was an invitation to sing with Dot that evening.|原来是点点邀请他晚上一起唱歌。
+bird|And that night, for the first time, Pip heard a bird and a frog sing together.|那晚，皮普第一次听见小鸟和青蛙一起唱歌。
+
+r1-02|一封湿漉漉的信|rain|bunny|雨水冲掉了信封上的名字，皮普还能把信送到吗？
+raindrop fall|On Tuesday it rained so hard that even the ducks went inside.|星期二雨下得很大，连鸭子都进屋了。
+umbrella|Pip had a new umbrella, but his mailbag had a little hole in the bottom.|皮普有把新雨伞，可邮包底下破了个小洞。
+bag shake|When he got to the pond, the last letter in his bag was wet.|到了池塘边，包里最后一封信湿了。
+book|The name on the front was just a blue cloud of ink.|信封上的名字变成了一团蓝色的墨迹。
+duck|Was it for Duck? Or was it for Fred the frog?|是给鸭子的？还是给青蛙弗雷德的？
+bunny|Pip didn't open the letter. It wasn't his to read.|皮普没有拆信，那不是写给他的。
+flower|He turned it over. On the back was a picture of a red flower.|他把信翻过来，背面画着一朵红花。
+bee|I know who draws flowers like that, he thought. It's Bea the bee!|我知道谁这样画花，他想。是蜜蜂小贝！
+flower high|He hurried to the flower shop at the top of the hill.|他赶紧跑到山顶的花店。
+bee near|Bea took one look and nodded. I sent that letter to Duck.|小贝看了一眼，点点头。我把那封信寄给了鸭子。
+bee|She's coming to help me plant seeds when the rain stops.|雨停了，她要来帮我播种。
+bag|Bea gave Pip a dry paper bag. He put the letter inside.|小贝给了皮普一个干纸袋，他把信装进去。
+duck arrive|Duck was waiting at her window. A letter for me? How nice!|鸭子正在窗边等着。有我的信？真好！
+umbrella|She gave Pip a present before he left.|皮普临走前，她送给他一份礼物。
+bag|It was a little raincoat, just the right size for a mailbag.|是一件小雨衣，大小正好能套在邮包上。
+
+r1-03|送不到的生日礼物|room|bunny|有一件礼物大得过不了门，皮普决定把收礼物的人请出来。
+box big|On Wednesday, Pip found a very big box outside the post office.|星期三，皮普在邮局门口发现一个大箱子。
+box|It had a yellow ribbon and a card that said, Happy birthday, Mouse!|箱子上系着黄丝带，卡片上写着“小老鼠，生日快乐！”
+bunny move|Pip pushed the box. He pulled the box. It moved about an inch.|皮普又推又拉，箱子才挪了约一英寸。
+bear arrive|Along came Bear with a little red wagon.|小熊拉着一辆红色小拖车来了。
+box up|Together they lifted the box onto the wagon and set off.|他们一起把箱子抬上拖车，出发了。
+tree|Mouse lived behind a tiny door under the stairs in an old house.|小老鼠住在老房子楼梯下的一扇小门后面。
+box|The box was bigger than the door. It was even bigger than the stairs!|箱子比门大，甚至比楼梯还大！
+bear|Bear tried turning it on its side. Pip tried turning it on its end.|小熊试着侧放箱子，皮普试着把它竖起来。
+box shake|Something inside gave a little squeak. Then it rang a bell.|里面有什么东西吱了一声，接着铃铛响了。
+bunny|Wait, said Pip. Maybe this present belongs outside.|等等，皮普说。也许这份礼物该放在外面。
+tree|They called Mouse out into the yard. Mouse untied the ribbon.|他们把小老鼠叫到院子里。小老鼠解开丝带。
+bike appear|Inside was a bright yellow bicycle with a little blue seat.|箱子里是一辆亮黄色的自行车，车座是蓝色的。
+bike|It's from my cousins, said Mouse. They all want a ride!|小老鼠说，是表兄弟们送的。他们都想坐一坐！
+basket|And there, on the front of the bike, was a basket with room for six little mice.|车头有个篮子，能坐下六只小老鼠。
+bike drive|Pip and Bear ran beside them all the way around the yard.|皮普和小熊陪着他们绕院子跑了一大圈。
+
+r1-04|闻起来像夏天|park|bunny|松鼠想把夏天寄给远方的奶奶，什么东西能装进信封呢？
+tree|On Thursday, a squirrel came to the post office with an empty envelope.|星期四，一只松鼠带着空信封来到邮局。
+sun|My grandma lives far away, she told Pip. It's cold where she lives.|她告诉皮普，奶奶住得很远，那儿很冷。
+flower|I want to send her a little bit of summer.|我想寄给她一点夏天。
+sun high|Pip looked up at the sky. The sun was much too big to send.|皮普抬头看天。太阳太大，寄不了。
+melon|What about a slice of watermelon? asked the squirrel.|松鼠问，一片西瓜怎么样？
+melon low|Pip shook his head. Think of all that juice in my bag!|皮普摇头。想想我包里会有多少果汁呀！
+bee|They went outside to think. A bee flew past their noses.|他们到外面想办法。一只蜜蜂从鼻子前飞过。
+flower near|The bee landed on a patch of little purple flowers.|蜜蜂落在一片紫色小花上。
+flower|The squirrel closed her eyes. That smells just like Grandma's garden!|松鼠闭上眼睛。闻起来就像奶奶的花园！
+leaf|Under the flowers they found some dry petals that still smelled sweet.|花下有些干花瓣，依然香香的。
+bag|They put the petals in a tiny cloth bag and slipped it into the envelope.|他们把花瓣装进小布袋，塞进信封。
+book|The squirrel wrote, Close your eyes before you open this bag.|松鼠写道，打开布袋之前，请先闭上眼睛。
+bird arrive|A week later, Dot brought back a letter from Grandma.|一周后，点点带回一封奶奶的信。
+sun|Thank you for the sunshine, Grandma wrote. I keep it right beside my bed.|奶奶写道，谢谢你送来的阳光。我把它放在床边。
+flower|Now every morning, even when it snows, I wake up in my summer garden.|现在每天早上，哪怕下雪，我也能在夏天的花园里醒来。
+
+r1-05|没有脚印的客人|park|bunny|邮局门口每天都有一片叶子，却找不到送信人的脚印。
+leaf|On Friday morning, Pip found a green leaf under the door.|星期五早上，皮普发现门缝下面有片绿叶。
+leaf small|Someone had made a little hole in the middle, shaped like a heart.|有人在中间开了一个心形的小孔。
+leaf two|There was another leaf on Saturday and a third one on Sunday.|星期六又来一片，星期天来了第三片。
+bunny bow|Pip looked for footprints in the soft dirt. He couldn't find any.|皮普在松软的泥土上找脚印，一个也没有。
+bird|Maybe the leaves are falling out of the tree, said Dot.|点点说，也许叶子是从树上掉下来的。
+tree high|But all the leaves on that tree were long and thin.|可是那棵树的叶子又细又长。
+leaf|The leaves under the door were round, like little green plates.|门缝下的叶子是圆的，像绿色的小盘子。
+lamp|That evening Pip lit a lamp and sat very still by the door.|那晚，皮普点亮一盏灯，在门边静静坐着。
+snail arrive|Very slowly, a leaf came sliding under the door.|一片叶子慢慢从门缝下滑了进来。
+snail near|Behind it was a small snail with a shiny trail behind him.|后面跟着一只小蜗牛，身后有条亮亮的痕迹。
+snail|No feet, said Pip. That's why there are no footprints!|没有脚，皮普说。难怪没有脚印！
+leaf|The snail smiled. You bring everyone letters. Who brings you letters?|蜗牛笑了。你给大家送信，那谁给你送信呢？
+bunny|Pip had never thought about that before.|皮普从来没想过这个问题。
+leaf high|He put the four little leaves in his window for everyone to see.|他把四片小叶子摆在窗边，让大家都看得见。
+book|Then he sat down to write his very first thank-you note.|然后他坐下，写了自己的第一封感谢信。
+
+r1-06|邮局休息日|park|bunny|邮局关门了，皮普却收到一串神秘邀请。
+tree|On Monday the little post office was closed. It was Pip's day off.|星期一，小邮局关门了。今天皮普休息。
+bed|He was still in bed when something tapped on the window.|他还躺在床上，就听见有东西敲窗户。
+bird tap|It was Dot with a letter in her beak. This one's for you!|是点点，嘴里叼着一封信。这是给你的！
+book|Pip opened it. Put on your hat and go to the pond.|皮普拆开信。戴上帽子，去池塘边。
+hat|He put on his hat and hurried down the path.|他戴好帽子，沿小路快步走去。
+frog jump|Fred jumped out with a second letter. Follow the sound of a bell.|弗雷德跳出来，拿着第二封信。跟着铃声走。
+bike drive|Mouse rode past on his yellow bicycle. Ring, ring, ring!|小老鼠骑着黄色自行车经过。叮铃铃！
+bunny move|Pip followed the bike all the way up the hill.|皮普一路跟着自行车上了山。
+flower|At the flower shop, Bea gave him a third letter.|在花店里，小贝递给他第三封信。
+book|It said, Turn around and count to three.|上面写着，转过身，数到三。
+bunny bow|Pip turned around. One, two, three!|皮普转过身。一、二、三！
+basket appear|All his friends came out from behind the trees with a picnic basket.|朋友们提着野餐篮，从树后走出来。
+apple|There were apples, warm bread and a pie as big as a wheel.|有苹果、热面包，还有一个车轮那么大的派。
+bag|Pip reached for his bag. Wait, did I forget to bring the mail?|皮普伸手去摸邮包。等等，我忘带信了吗？
+snail|Not today, said Snail. Today the mail brought you to us!|今天不用，蜗牛说。今天是信把你送到了我们这里！

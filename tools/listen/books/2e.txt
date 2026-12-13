@@ -1,0 +1,21 @@
+r2-24|蜗牛来信|park|snail|菜叶上的银线让科学社收到一个新问题。
+leaf move|The next morning, June found a thin silver line across a cabbage leaf. It curved around a hole and ended at the edge.|第二天早晨，琼在卷心菜叶上发现一条细银线。它绕过一个洞，延伸到边缘。
+sun high|She turned the leaf toward the sun. The line flashed like a mirror. When she turned it back, the line disappeared.|她把叶子转向阳光，银线像镜子一样闪亮。转回去，线就消失了。
+book appear|June sent the science club a picture with a question. Did our little friend from the last page leave us a message?|琼给科学社发了张照片，附上一个问题。最后一页的小朋友给我们留言了吗？
+leaf low|Mia and Leo came down after lunch. They got down on their knees to look under the cabbage leaves.|午饭后米娅和利奥来了。他们跪下来检查卷心菜叶子底下。
+rock near|There, on a flat gray stone, was a snail with a brown shell. A shiny line ran all the way up to its tail.|一块扁平的灰石上趴着一只有褐色壳的蜗牛。一道亮线一直通到它的尾巴。
+leaf move|As they watched, the snail moved forward. A little more of the wet line appeared behind it.|他们看着蜗牛往前爬，身后湿湿的线又长了一点。
+shoe near|Imagine if your shoes did that, said Leo. Everyone could see where you went, even after you got home.|利奥说，想想你的鞋要是也这样。就算你回到家，大家也知道你去过哪儿。
+sun low|Mia looked along the path. In the low afternoon light, dozens of silver lines crossed the stones.|米娅向小路望去。午后的斜阳下，几十条银线交错在石头上。
+book high|I think we have a whole book of messages, she said. Let's make a map before the light changes.|她说，我们收到的留言够写本书了。趁光线还没变，画张地图吧。
+
+r2-25|花园里的秘密公路|park|frog|科学社展出花园地图，青蛙司机再一次来到桥头。
+book near|Mia drew the garden path on a large sheet of black paper. June marked the stones with circles of white chalk.|米娅在一大张黑纸上画出花园小路。琼用白粉笔画圆圈表示石头。
+snail move|Leo followed each shining snail trail with his eyes. He called out where it started and where it ended.|利奥用目光追踪每条发亮的蜗牛足迹，大声报出起点和终点。
+leaf two|Some trails ran between two leaves. Others crossed the whole path and vanished under the garden gate.|有些足迹连着两片叶子。还有些穿过整条小路，消失在花园门下。
+moon high|By sunset the map looked like a city seen from a plane at night. The little silver roads went everywhere.|日落时，地图像夜里从飞机上看到的城市。银色小路通向四面八方。
+book high|At the school fair, they hung the map behind their table. They put the book of sunflower pictures on one side.|学校展览上，他们把地图挂在桌后，把向日葵相册放在一头。
+car near|On the other side stood the old paper bridge. A little boy picked up the yellow car. Where does this road go?|另一头是最初的纸桥。一个小男孩拿起黄车问，这条路通往哪里？
+tree grow|Leo thought about the garden, the birds in the trees, and all the things they had seen because of one stone.|利奥想到花园、树上的鸟，还有一颗石头让他们发现的种种事情。
+rock appear|He put the painted stone at the far end of the bridge. Mia helped the boy settle the frog into the driver's seat.|他把彩绘石头放在桥的另一端。米娅帮男孩把青蛙安置在驾驶座上。
+car move|It goes to the garden, Leo said. But if you take your time, there's a whole city along the way.|利奥说，它通往花园。不过要是慢慢走，一路上还有整座城市等你发现。

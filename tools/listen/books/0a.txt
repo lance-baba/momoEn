@@ -1,0 +1,138 @@
+r0-01|小兔的第一只袜子|room|bunny|小兔只穿了一只袜子，另一只跑哪儿去了？
+sun high|Good morning, little feet. Time to get up!|小脚丫早上好，该起床啦！
+sock|Bunny has a sock. One soft, warm sock.|小兔有一只软软的、暖暖的袜子。
+sock near|On it goes. Wiggle, wiggle, wiggle!|穿上啦。扭一扭，扭一扭！
+boot|One foot is warm. One foot is cold.|一只脚暖暖的，一只脚凉凉的。
+sock hide|Where is the other sock?|另一只袜子在哪儿呢？
+bed|Bunny looks under the bed.|小兔往床底下看。
+ball roll|Out rolls a ball. A ball is not a sock!|滚出来一个球。球可不是袜子！
+chair|Bunny looks on the chair. Something is moving.|小兔朝椅子上看。有东西在动。
+cat jump|Up jumps a cat. Hello, Cat!|小猫跳了起来。你好呀，小猫！
+cat|Have you seen my little sock?|你见过我的小袜子吗？
+cat bow|Cat puts her nose in a shoe.|小猫把鼻子伸进鞋里。
+shoe shake|The shoe goes this way. The shoe goes that way.|鞋子往这边晃，往那边晃。
+sock pop|Out comes a sock, right on her nose!|袜子蹦出来，正好落在她鼻子上！
+cat|Thank you, Cat. That one is mine.|谢谢小猫，那是我的。
+sock near|On it goes. Now both feet are warm.|穿好啦。现在两只脚都暖和了。
+bunny jump|Two little feet can hop to breakfast!|两只小脚可以蹦着去吃早饭了！
+
+r0-02|早餐的歌声|cafe|bunny|小兔和妈妈用早餐桌上的声音唱一首歌。
+bowl|Bunny sits down. Mama sets out a bowl.|小兔坐下了，妈妈摆好碗。
+spoon|Here is a spoon, a little silver spoon.|这儿有把银色的小勺。
+bowl tap|Tap the bowl. Ting, ting, ting!|敲敲碗。叮，叮，叮！
+cup|Mama puts a cup beside the bowl.|妈妈把杯子放在碗旁。
+cup tap|Tap the cup. What a tiny sound!|敲敲杯子，声音真轻！
+table|Bunny pats the table with one paw.|小兔用一只爪子拍拍桌子。
+table tap|Pat the table. Pat it twice.|拍桌子，拍两下。
+spoon|Mama sings a little song.|妈妈唱起一首小曲。
+bowl tap|A tap on the bowl and a tap on the cup.|敲一下碗，再敲一下杯。
+spoon up|A pat on the table, and the spoon goes up!|拍拍桌子，举起勺！
+spoon fall|Down comes the spoon. Where does it go?|勺子落下来，要去哪儿呢？
+bowl near|Into the bowl of warm oatmeal.|伸进热乎乎的燕麦粥里。
+banana|There's a bit of banana on top.|上面还有一小块香蕉。
+banana near|One bite for Bunny. One bite for Mama.|小兔一口，妈妈一口。
+bowl|Now the bowl is empty.|现在碗空了。
+spoon tap|But the spoon still wants to sing.|可是小勺还想唱歌。
+cup tap|A tap for you and a tap for me!|为你敲一下，为我敲一下！
+
+r0-03|大口袋|room|bunny|一件大衣的大口袋里藏着许多声音。
+coat|Bunny finds a big coat by the door.|小兔在门边发现一件大衣。
+coat big|It's Daddy's coat. It comes down to the floor!|是爸爸的大衣，都拖到地上了！
+coat shake|Bunny takes a step. Something goes crunch.|小兔走了一步。有什么东西咔嚓响。
+leaf appear|What's in this pocket? A little brown leaf.|这个口袋里有什么？一片棕色小叶子。
+leaf shake|Crunch, crunch. Hello, noisy leaf!|咔嚓咔嚓。你好，爱响的叶子！
+coat|Bunny takes another step. Something goes click.|小兔又迈一步。有什么东西咔哒响。
+rock two|Two little rocks are hiding in the other pocket.|另一个口袋里藏着两块小石头。
+rock near|They bump together. Click, click, click.|它们碰在一起。咔哒，咔哒，咔哒。
+coat up|Daddy lifts the coat. Now Bunny can walk.|爸爸提起大衣。现在小兔能走路了。
+shoe move|Step, step, step. Now something goes squeak!|一步，两步，三步。又有什么吱吱响！
+coat shake|Bunny checks both pockets. Nothing there.|小兔摸摸两个口袋。什么也没有。
+shoe|Daddy points to Bunny's feet.|爸爸指了指小兔的脚。
+shoe tap|One little shoe goes squeak with every step.|每走一步，有只小鞋就吱一声。
+shoe near|Bunny gives Daddy a big smile.|小兔朝爸爸咧嘴一笑。
+shoe jump|Let's go for a squeaky walk!|咱们一起去吱吱散步吧！
+
+r0-04|追影子|park|bunny|小兔发现一只总学自己做动作的小黑兔。
+sun high|Out in the sun, Bunny sees two long ears.|阳光下，小兔看见两只长耳朵。
+bunny shadow|Two dark ears, right there on the ground.|黑黑的两只耳朵，就在地上。
+bunny bow|Bunny bends down. The ears bend down, too.|小兔弯下腰，耳朵也弯下去。
+bunny jump|Bunny jumps up. Up go the ears!|小兔一跳，耳朵也跳起来！
+bunny|Is that another bunny? Hello down there!|那是另一只小兔吗？下面的朋友你好！
+bunny move|Bunny runs. The dark bunny runs along.|小兔跑，黑兔子也跟着跑。
+bunny shadow|Bunny stops. The dark bunny stops.|小兔停下，黑兔子也停下。
+cloud drift|A big cloud slides across the sun.|一朵大云飘过，遮住了太阳。
+cloud|Oh! Where did my friend go?|咦！我的朋友去哪儿了？
+tree|Bunny peeks behind a tree. No long ears.|小兔往树后看。没有长耳朵。
+cloud gone|A little wind blows the cloud away.|一阵小风把云吹走了。
+bunny shadow|There you are, right by my feet!|原来你就在我脚边呀！
+sun|Mama says, that's your shadow, Bunny.|妈妈说，小兔，那是你的影子。
+bunny bow|Bunny gives a bow. So does the shadow.|小兔鞠个躬，影子也鞠个躬。
+bunny jump|One more jump before we go home!|回家前再一起跳一下！
+
+r0-05|小鸟的小床|park|bird|小鸟给宝宝找一张柔软又暖和的床。
+tree|Little Bird has a nest in a tree.|小鸟在树上有个窝。
+tree high|Way up high, a baby bird is waiting.|高高的树上，一只鸟宝宝在等着。
+bird|Baby wants a nap. The nest feels hard.|宝宝想睡觉，可鸟窝硬硬的。
+bird bow|Little Bird looks down at the ground.|小鸟低头朝地面看。
+rock|Here is a rock. Is it soft?|这里有块石头。它软吗？
+rock low|No, the rock is hard. Leave it there.|不，石头硬硬的。让它留在那儿吧。
+leaf fall|Here comes a leaf. It lands on the grass.|一片叶子飘来，落在草地上。
+leaf shake|The leaf is dry. It makes a crunchy sound.|叶子干干的，发出咔嚓声。
+sheep arrive|Along comes Sheep with a warm woolly coat.|绵羊走来了，身上是暖暖的羊毛。
+tree|Sheep rubs her back on the tree.|绵羊在树上蹭蹭背。
+sheep|A little bit of wool sticks to the tree.|一小团羊毛留在了树上。
+bird up|Little Bird takes the wool up to the nest.|小鸟把羊毛带回窝里。
+bird near|Baby puts a tiny head on the wool.|宝宝把小脑袋搁在羊毛上。
+bird sleep|Soft and warm. Just right for a nap.|又软又暖。正好睡一觉。
+sheep bye|Thank you, Sheep. Sleep well, little one.|谢谢绵羊。睡个好觉，小宝贝。
+
+r0-06|一顶会飞的帽子|park|bunny|一阵风把帽子吹走了，它要落在哪里呢？
+hat|Bunny wears a hat with a wide, wide brim.|小兔戴着一顶帽檐宽宽的帽子。
+sun high|The hat keeps the sun out of Bunny's eyes.|帽子挡住阳光，让小兔的眼睛不刺眼。
+hat high|Here comes the wind. Hold on to your hat!|风来了。抓紧帽子！
+hat spin|Too late! The hat flies up in the air.|来不及了！帽子飞上了天。
+tree|Over the tree and over the gate it goes.|它飘过树梢，越过大门。
+cow|It lands on a cow with a soft brown nose.|它落在奶牛头上，奶牛有个软软的棕鼻子。
+cow shake|Cow shakes her head. Off goes the hat!|奶牛摇摇头，帽子又飞了！
+duck|It lands on a duck in a little blue pond.|它落在蓝色小池塘里的一只鸭子身上。
+duck bow|Duck dips down. Now the hat is a boat.|鸭子一头钻进水里。帽子变成了一条船。
+frog jump|A frog jumps in for a ride.|一只青蛙跳进去坐船。
+hat drift|The wind pushes the hat back to Bunny.|风又把帽子吹回小兔身边。
+frog near|Out hops Frog. What a lovely ride!|青蛙跳了出来。这趟船真好玩！
+hat shake|Bunny shakes out the water.|小兔把水甩掉。
+hat|Back on it goes. Oh, my ears are wet!|帽子戴回去了。哎呀，耳朵湿啦！
+sun|Come on, sunshine. Dry my hat!|快来呀，阳光。帮我晒干帽子吧！
+
+r0-07|雨滴的小鼓|rain|bunny|下雨了，小兔给滴滴答答的雨找了一面小鼓。
+raindrop fall|A drop of rain falls on Bunny's nose.|一滴雨落在小兔鼻子上。
+raindrop two|Two more drops land on Bunny's ears.|又有两滴落在了耳朵上。
+umbrella up|Up goes the umbrella. Now Bunny is dry.|撑开雨伞，这下淋不到了。
+umbrella tap|Listen to the rain on top. Tip, tap, tip!|听听伞上的雨声。滴，答，滴！
+boot|Bunny steps into a puddle in big red boots.|小兔穿着大红靴子踩进水坑。
+boot jump|Splish, splash! That's a different sound.|噼里啪啦！这个声音不一样。
+bowl|There's an empty bowl beside the door.|门旁边有个空碗。
+bowl tap|Rain falls in the bowl. Plink, plink, plink.|雨落进碗里。叮，叮，叮。
+bowl spin|Bunny turns the bowl upside down.|小兔把碗翻了过来。
+drum tap|Now the rain is playing a drum!|现在雨在打鼓了！
+drum|Fast at first, then slow and soft.|先是很快，后来慢了，轻了。
+raindrop gone|One last drop. The rain is done.|最后一滴。雨停了。
+drum|Bunny waits. No more music?|小兔等了等。没有音乐了吗？
+bowl tap|Two little paws can play that bowl.|两只小爪子也能敲敲碗。
+drum tap|The rain has stopped, but the band plays on!|雨停了，乐队还在演奏！
+
+r0-08|小兔和蜗牛赛跑|park|bunny|跑得快的小兔和慢慢爬的蜗牛，谁先到花朵旁？
+snail|Bunny meets a snail on a garden path.|小兔在花园小路上遇见了蜗牛。
+flower|Let's race to the yellow flower!|我们比比谁先到黄花那儿！
+snail move|Snail starts to slide. Slowly, slowly.|蜗牛开始往前滑。慢慢地，慢慢地。
+bunny jump|Bunny takes a great big hop.|小兔使劲跳了一大步。
+snail low|Wait for me, says Snail. I have no feet!|等等我，蜗牛说。我没有脚丫呀！
+bunny bow|Bunny looks back. Snail is so far away.|小兔回头一看，蜗牛还在好远的地方。
+leaf|Bunny picks up a wide green leaf.|小兔捡起一片宽宽的绿叶子。
+leaf near|Would you like a ride on my leaf?|你想坐我的叶子车吗？
+snail near|Snail slides on. Bunny pulls the leaf.|蜗牛爬上叶子，小兔拉着叶子走。
+rock|Over a rock. Bump, bump!|翻过石头。颠呀颠！
+tree|Around a tree. Round we go!|绕过大树。转个弯！
+flower near|There's the flower. Who got here first?|黄花到了。谁先到的呢？
+bee appear|A tiny bee pops out of the flower.|一只小蜜蜂从花里钻了出来。
+bee bow|I did, says Bee. I've been here all morning!|我呀，蜜蜂说。我在这儿待了一早上！
+snail|Bunny and Snail laugh all the way home.|小兔和蜗牛一路笑着回了家。

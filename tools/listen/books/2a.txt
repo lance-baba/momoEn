@@ -1,0 +1,102 @@
+r2-01|没有照片的地图|books|talk|米娅和利奥想帮新同学认识学校，他们的地图里没有一张照片。
+1 book|Leo, the school asked us to make a map for the new students.|利奥，学校请我们给新同学做一张地图。
+2 book|Another map? There's already a big one by the front door.|又做地图？正门旁已经有张大的了。
+1 mic|I know. But I want to make one you can listen to.|我知道。但我想做一张可以听的地图。
+2 mic|You mean someone reads the names of all the rooms out loud?|你是说有人把所有房间的名字读出来吗？
+1 ball|No, imagine hearing a ball bounce in the gym. Then you hear someone open a door.|不，想象一下体育馆里球落地的声音。然后有人打开一扇门。
+2 drum|And suddenly there's music! The band room is right across the hall.|突然响起了音乐！乐队排练室就在走廊对面。
+1 mic|Exactly. You could follow the sounds on a walk around the school.|没错。你可以跟着声音在学校里走一圈。
+2 book|When I was new, I spent a whole morning looking for the library.|我刚来时，花了一上午找图书馆。
+1 book|Didn't you ask anyone where it was?|你没问别人在哪儿吗？
+2 book|I did. They said it was just past the big blue doors.|问了。他们说就在蓝色大门后面不远。
+1 book|Oh, I remember. Every door in that building used to be blue!|哦，我记得。那栋楼以前每扇门都是蓝色的！
+2 mic|Let's start at the front gate and record the walk to the library.|咱们从正门开始，录下去图书馆的路吧。
+1 clock|Wait. It's almost time for lunch. We'll hear hundreds of voices.|等等。快到午饭时间了，会听见好多人说话。
+2 clock|Then let's come in early tomorrow, before the first bell.|那我们明天早点来，赶在第一遍铃响之前。
+1 mic|I'll bring the recorder. You bring a notebook so we can mark each stop.|我带录音机。你带笔记本，把每一站记下来。
+2 book|And Mia? Just in case we get lost, I'm bringing the old map, too.|还有，米娅，为了防止迷路，旧地图我也带上。
+
+r2-02|校门口的六声脆响|park|talk|同一扇校门，为什么走过两次，录下的声音却不一样？
+2 mic|Mia, listen to our first recording. That's me walking through the school gate.|米娅，听第一段录音。那是我走过校门的声音。
+1 shoe|I hear your shoes on the path. Then there's a little clicking sound.|我听见鞋踩在小路上，然后是轻轻的咔哒声。
+2 clock|Six clicks, all in a row. I counted them twice.|一连六声。我数了两遍。
+1 mic|I didn't hear any clicks when I walked through the gate.|我走过校门时可没听见咔哒声。
+2 tree|Maybe it was a bird in the tree above us.|也许是我们头顶树上的鸟。
+1 bird|Let's stand under the tree without moving and listen for a minute.|我们站在树下别动，听一会儿。
+2 leaf|All I hear is the wind in the leaves. Want me to try walking again?|我只听到风吹树叶的声音。要我再走一次吗？
+1 shoe|Yes, and this time I'll walk right beside you.|好，这回我紧挨着你走。
+2 shoe|There it is again! Six little clicks as soon as I get past the gate.|又响了！一过校门就有六声。
+1 bag|Leo, take off your backpack and try one more time.|利奥，摘下背包，再试一次。
+2 bag|No clicks. What's in my bag that could make that sound?|不响了。包里什么东西会发出这种声音呢？
+1 bottle|Look at the little metal cup hanging next to your water bottle.|看看你水瓶旁挂着的那个小金属杯。
+2 bottle|Oh! It hits the bottle every time I take a step.|哦！我每走一步，它就碰一下水瓶。
+1 shoe|And it takes you six steps to walk from the gate to the tree.|从校门到树下，你正好走六步。
+2 cup|So our first recording tells people how to find my cup.|所以第一段录音是教别人怎么找到我的杯子。
+1 mic|Let's put the cup inside the bag and record the gate itself this time.|把杯子放进包里，这次录校门本身的声音吧。
+
+r2-03|安静的图书馆|books|talk|图书馆里静悄悄的，声音地图到了这里该录什么？
+1 mic|Here's the tricky part, Leo. How do we put a quiet library on a sound map?|利奥，难题来了。安静的图书馆怎么放进声音地图里？
+2 book|We could record ten seconds of nothing and call it the library.|录十秒钟的安静，管它叫图书馆。
+1 book|Then how would anyone know it wasn't an empty classroom?|那别人怎么知道这不是间空教室呢？
+2 book|Good point. Let's ask the librarian what she hears every morning.|有道理。问问图书管理员每天早上都听见什么吧。
+1 box|She says we should wait by that little box near the door.|她让我们在门边的小箱子旁等着。
+2 box|The one with a narrow opening at the top? What's it for?|上面有一条窄缝的那个吗？它是干什么的？
+1 book|Students can return books here even when the library is closed.|就算图书馆没开门，同学们也能在这里还书。
+2 book|Someone's coming with a pile of books. I'll turn on the recorder.|有人抱着一摞书过来了。我来打开录音机。
+1 box|There! A little squeak, a slide, and then a soft bump.|听！先是吱的一声，然后滑下来，最后轻轻一撞。
+2 book|The squeak is the little door. The slide is the book going down.|吱声来自小门，滑动声是书滑下去。
+1 box|But why is the bump so soft? That's a heavy book.|可为什么撞击声这么轻？那本书很重呀。
+2 pillow|The librarian just opened the box. There's a pillow at the bottom!|管理员刚打开箱子。底下有个枕头！
+1 book|So the books have a soft place to land. That's a lovely idea.|这样书就能落在柔软的地方。真是个好主意。
+2 mic|I think we have our library sound. Shall we record the gym next?|图书馆的声音找到了。接下来录体育馆好吗？
+1 ball|Only if you promise to keep the recorder away from flying basketballs.|可以，但你得答应我，别让飞来的篮球碰到录音机。
+
+r2-04|体育馆的回声|books|talk|一个篮球听起来像两个，米娅想出了分辨的办法。
+2 ball|How many basketballs can you hear in this recording, Mia?|米娅，这段录音里你听得出有几个篮球吗？
+1 ball|It sounds like two. One is much quieter than the other.|听起来像两个。有一个声音小得多。
+2 ball|There was just one. I bounced it once and put it back on the shelf.|只有一个。我只拍了一下就放回架子上了。
+1 mic|Then that second sound must be an echo. Where were you standing?|那第二声一定是回声。你当时站在哪儿？
+2 chair|At the far end of the gym, near those rows of empty seats.|体育馆最里面，靠近那几排空座位。
+1 ball|The wall across from you is very high and very smooth.|你对面的墙又高又光滑。
+2 ball|Are you saying the sound bounced off the wall like a ball?|你是说声音像球一样碰到墙又弹回来了吗？
+1 ball|Yes. By the time it got back to you, you could hear a second bounce.|对。等它传回来，你就听到了第二次拍球声。
+2 mic|Let's try a hand clap instead. Come over here and stand beside me.|换拍手试试吧。过来站我旁边。
+1 mic|I can hear it! Now let's walk closer to the wall and clap again.|听见了！现在走近墙壁，再拍一次。
+2 clock|The two sounds are almost together. I can hardly tell them apart.|两声几乎重叠了，我很难分开。
+1 clock|That's because the sound has a shorter trip to make.|因为声音要走的路变短了。
+2 mic|Let's keep the first recording. The echo makes the gym sound huge.|留下第一段吧。回声让人听出体育馆很大。
+1 book|I'll write a note for our map. One ball, one bounce, two sounds.|我给地图加条说明。一个球，拍一下，两声响。
+2 drum|And now the band is starting next door. We won't need a map to find them!|隔壁乐队开始了。找他们根本不用地图！
+
+r2-05|排练室里的雨|rain|talk|窗外是晴天，排练室里却传来下雨的声音。
+1 sun|Leo, it's bright and sunny outside. Why does it sound like rain in the band room?|利奥，外面阳光灿烂，为什么排练室里像在下雨？
+2 raindrop|Maybe someone left the window open and the garden hose is on.|也许有人开着窗，外面正用水管浇花。
+1 raindrop|The windows are closed. Look at the students standing in a circle.|窗户关着呢。看看那些围成一圈的同学。
+2 mic|Nobody's holding an instrument. They're all watching the teacher's hands.|没人拿着乐器。他们都盯着老师的手。
+1 mic|First she rubs her hands together. Now the whole circle is doing it.|她先搓了搓手。现在整圈人都跟着搓手。
+2 leaf|That sounds like wind moving through tall grass.|听起来像风吹过高高的草丛。
+1 raindrop|Now they're tapping one finger against the palm of the other hand.|现在他们用一根手指轻敲另一只手的掌心。
+2 raindrop|There's the rain! It starts on one side and travels around the circle.|雨声来了！从一边开始，绕着圈传过去。
+1 drum|Listen to what happens when they all pat their knees.|听听大家一起拍膝盖时会发生什么。
+2 cloud|A whole storm, right here inside the school!|一场暴风雨，就在学校里面！
+1 cloud|And now they're getting quieter, one person at a time.|现在他们一个接一个地安静下来。
+2 sun|I can almost see the sun coming out again.|我仿佛看见太阳又出来了。
+1 mic|The teacher says we can record their rain for the map.|老师说可以把这场雨录下来放进地图。
+2 mic|Can we join in for one round before we leave?|走之前咱们能不能也参加一轮？
+1 raindrop|Sure. I'll start the wind. You can be the first drop of rain.|好呀。我来起风，你来当第一滴雨。
+
+r2-06|新同学带路|books|talk|第一次试用声音地图的新同学，发现了两位制作者都没注意的事。
+2 book|Mia, our first visitor is here. Her name is June, and she starts school on Monday.|米娅，第一位访客到了。她叫琼，周一来上学。
+1 mic|Did she find the library using our sound map?|她用我们的声音地图找到图书馆了吗？
+2 book|Right away. She recognized the little door on the book return box.|一下就找到了。她认出了还书箱小门的声音。
+1 drum|And what did she think of the rain in the band room?|那她觉得排练室里的雨怎么样？
+2 drum|She loved it. She wants to join the band when she gets here.|她很喜欢，来上学之后想加入乐队。
+1 mic|Great! Did she have any trouble along the way?|太好了！她路上遇到什么困难了吗？
+2 tree|Just one thing. She got to the big tree and didn't know which way to turn.|只有一件。她走到大树旁，不知道往哪边拐。
+1 tree|But you can hear us walk from the tree all the way to the gym.|可是录音里能听见我们从大树一直走到体育馆呀。
+2 shoe|True, but footsteps sound the same whether you turn left or right.|没错，可不论左拐还是右拐，脚步声是一样的。
+1 book|Oh! We knew where we were going, so we never noticed.|对呀！我们知道该往哪儿走，所以一直没发现。
+2 mic|June suggested adding a few words before each sound.|琼建议每段声音之前都加几句提示。
+1 mic|Would she like to record the directions? She's just tried the whole walk herself.|她愿意录指路的部分吗？她刚刚亲自走过全程。
+2 mic|She already has. Listen to the beginning. That's her voice by the gate.|她已经录好了。听开头，校门边就是她的声音。
+1 book|So on her very first day, June will be showing the rest of us around!|这么说，琼上学第一天就要带大家参观学校啦！

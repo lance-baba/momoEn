@@ -9,12 +9,13 @@ var albums=[
  ['周末计划有变',[9,85,88,97],'朋友出游','听懂计划变动和原因',4],
  ['旅途小插曲',[11,72,73,99],'旅行对话','能在较长对话中跟住地点和时间变化',5]
 ];
+albums=albums.concat(shelf);
 // Only reviewed stories and self-contained dialogues are eligible for family listening.
 // Picture dependence is a separate filter, never a proxy for story suitability.
 var familyTypes={};
 albums.forEach(function(album){
  album[1].forEach(function(k){
-  familyTypes[k]=dialogues[k]||k==6||k==7||k==9||k>=526?'对话':'故事'
+  familyTypes[k]=(studio[k]&&studio[k][0])||k==6||k==7||k==9||(k>=526&&k<=535)||/^r2-0[1-6]$/.test(catalog[k][1])?'对话':'故事'
  })
 });
 function contentType(k){return familyTypes[k]||(needsPicture(k)?'看图':'听辨')}
@@ -23,10 +24,10 @@ function albumFor(k,preferred){
  for(var j=0;j<albums.length;j++)if(albums[j][1].indexOf(k)>=0)return j;
  return null
 }
-function cut(){return state.album!=null&&dialogues[i]}
+function cut(){return state.album!=null&&studio[i]}
 function timeline(){return cut()?cut()[2]:timings[0][i]}
 function storySeconds(k){
- var m=dialogues[k]&&dialogues[k][2];return m?m[m.length-1]:catalog[k][2][0]
+ var m=studio[k]&&studio[k][2];return m?m[m.length-1]:catalog[k][2][0]
 }
 function albumInfo(n){
  var album=albums[n],total=0;
@@ -48,6 +49,15 @@ var introductions={
  526:'米娅和利奥想参加学校的赛车比赛，没马达的车怎么跑？',527:'小车一出发就往左拐，两人在找原因。',528:'比赛开始了，小车却在终点线前慢了下来。',
  529:'校园电台录到一声奇怪的哨音，每天正午都会响。',530:'米娅和利奥把院子和图书馆里的录音放在一起听。',531:'两人用风扇和空瓶子做实验，解开哨声之谜。'
 };
+for(var storyId in storyIntros)introductions[storyId]=storyIntros[storyId];
+// Keep each series in order. A story can be in two albums but only plays once.
+var collections=[[],[],[],[]],collectionSeconds=[0,0,0,0];
+albums.forEach(function(album){
+ album[1].forEach(function(k){
+  var g=catalog[k][4],list=collections[g];
+  if(list.indexOf(k)<0){list.push(k);collectionSeconds[g]+=storySeconds(k)}
+ })
+});
 function needsPicture(k){
  return (k>=12&&k<=31)||(k>=32&&k<52&&(k%2==1||k==40||k==44))||
         (k>=52&&k<72&&(k%2==0||k==63))||(k>=102&&k<202)
@@ -61,6 +71,7 @@ function familiarList(){
  return filtered(q).filter(function(k){return !!familyTypes[k]})
 }
 function listeningQueue(){
+ if(state.album=='all')return collections[group(i)];
  if(state.album=='saved')return familiarList();
  if(albums[state.album])return albums[state.album][1];
  return filtered(queue(i))
@@ -76,19 +87,18 @@ function pickAlbum(n){
 function resumeFamily(g){
  var k=state.home[g],key=state.lists[g];
  if(!familyTypes[k]||group(k)!=g){pickAlbum(g);return}
- if(key!='saved'||familiarList().indexOf(k)<0)key=albumFor(k,key);
+ if(key!='all'&&(key!='saved'||familiarList().indexOf(k)<0))key=albumFor(k,key);
  openList(key,k,storyPosition(k))
 }
 function storyPosition(k){return state.storyResume[k]||0}
 // Prefer a different album for this age, balancing feedback with prior listening.
-// A single album in the youngest band can lead to the nearest short-story collection.
 function nextAlbum(k){
  var g=group(k),now=albumFor(k,state.album),rank=-Infinity,best=g;
  var target=state.manual?null:state.storyLevel[g];
  albums.forEach(function(album,n){
   if(n===now||album[1][0]===k)return;
   var gap=Math.abs(group(album[1][0])-g);
-  if(gap>1)return;
+  if(gap)return;
   var unseen=album[1].some(function(id){return !state.plays[id]});
   var score=(unseen?3:0)-gap*8-Math.min(4,state.visits[n]||0);
   if(target!=null)score-=Math.abs(album[4]-target)*5;
@@ -100,7 +110,11 @@ function showFamily(){
  var saved=state.favorites.indexOf(i)>=0,album=albums[state.album],q=listeningQueue(),where=q.indexOf(i);
  el('favorite').textContent=saved?'★ 已收藏':'☆ 收藏';
  el('favorite').setAttribute('aria-pressed',saved?'true':'false');
- el('series').textContent=(state.album=='saved'?'常听故事':album?album[0]:'课程练习')+
+ var total=collectionSeconds[group(i)];
+ el('flow').textContent='精选 '+Math.floor(total/60)+' 分';
+ el('flow').title='从头连听本年龄组 '+collections[group(i)].length+' 集 · 原速 '+duration(Math.round(total));
+ el('flow').setAttribute('aria-label',el('flow').title);
+ el('series').textContent=(state.album=='all'?'本龄精选':state.album=='saved'?'常听故事':album?album[0]:'课程练习')+
   (where<0?'':'  '+(where+1)+' / '+q.length);
  el('intro').textContent=introductions[i]||tasks[i][0];
  el('intro').hidden=!!state.hideIntro;
@@ -112,7 +126,7 @@ function showFamily(){
  el('resumeStudy').hidden=!catalog[state.lastTraining]||state.album==null;
  if(!el('resumeStudy').hidden)el('resumeStudy').title=catalog[state.lastTraining][0];
  el('savedStudy').hidden=!state.favorites.some(function(k){return !familyTypes[k]});
- el('chapters').hidden=!album;
+ el('chapters').hidden=!album&&state.album!='all';
  el('settings').textContent=state.off?'纯听 · 设置':'播放设置'
 }
 function markFinished(){
@@ -130,7 +144,7 @@ function initFamily(){
  if(!state.home){
   state.home={};
   for(var id in familyTypes){
-   var cue=state.resume[id]||0,clip=dialogues[id];
+   var cue=state.resume[id]||0,clip=studio[id];
    if(clip)cue=Math.max(0,cue-clip[0]);
    state.storyResume[id]=clip&&cue>=clip[2].length-1?0:cue
   }
@@ -143,7 +157,7 @@ function initFamily(){
  if(state.album==null&&familyTypes[state.lastFamily])g=group(state.lastFamily);
  i=familyTypes[state.home[g]]?state.home[g]:albums[g][1][0];
  state.album=state.lists[g];
- if(state.album!='saved'||familiarList().indexOf(i)<0)state.album=albumFor(i,state.album);
+ if(state.album!='all'&&(state.album!='saved'||familiarList().indexOf(i)<0))state.album=albumFor(i,state.album);
  el('home').onclick=function(){resumeFamily(state.lastFamily==null?group(i):group(state.lastFamily))};
  function practiceAt(k){note('');select(k,true,false,state.resume[k]||0);playerFocus()}
  el('resumeStudy').onclick=function(){practiceAt(state.lastTraining)};
@@ -162,10 +176,15 @@ function initFamily(){
   save();showFamily()
  };
  el('hint').onclick=function(){state.hideIntro=!state.hideIntro;save();showFamily()};
+ el('flow').onclick=function(){
+  one=false;
+  openList('all',collections[group(i)][0],0);
+  if(!goal)timer(-1)
+ };
  el('chapters').onclick=function(){
-  var n=state.album,ids=albums[n][1];
+  var n=state.album,ids=listeningQueue();
   menu('chapters',ids.map(function(k,j){return (j+1)+'  '+catalog[k][0]+' · '+duration(Math.round(storySeconds(k)))}),
-   ids.indexOf(i),function(j){openList(n,ids[j])},albums[n][0]+' · '+albums[n][3])
+   ids.indexOf(i),function(j){openList(n,ids[j])},n=='all'?el('flow').title:albums[n][0]+' · '+albums[n][3])
  };
  el('albums').onclick=function(){
   var order=[],names=[];

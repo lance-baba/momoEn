@@ -1,0 +1,94 @@
+r1-07|只卖一碗汤|cafe|bear|小熊本想开一家餐厅，可厨房里只有一根胡萝卜。
+table|Ben the bear wanted to open a restaurant. He had four chairs and a table by the window.|小熊本想开家餐厅。他有四把椅子和一张靠窗的桌子。
+bowl|He had bowls for soup, plates for cake and a little bell to ring when lunch was ready.|有汤碗、蛋糕盘，还有午饭好了就摇的小铃铛。
+basket|But when he looked in his basket, he found exactly one carrot.|可是篮子里只有一根胡萝卜。
+bunny|Pip the rabbit came by on his way to work. What's for lunch today, Ben?|小兔皮普上班路过。今天午餐吃什么呀，本？
+pot|Carrot soup, said Ben. But I can only make one bowl.|胡萝卜汤，本说。可我只能做一碗。
+bunny|I have two potatoes at home. Would they help?|我家有两个土豆。能用上吗？
+pot|Into the pot went the carrot and the two potatoes.|胡萝卜和两个土豆一起下了锅。
+duck|Duck came in with an onion. I love onions in soup, she said.|小鸭带来一个洋葱。她说，我喜欢汤里放洋葱。
+cow|Cow brought a little jug of milk. Hen brought some corn.|奶牛带来一小罐牛奶，母鸡带来了一些玉米。
+spoon spin|Ben stirred the pot. A wonderful smell floated out of the window.|本搅着锅里的汤，香味飘出了窗户。
+bowl|When he rang the bell, there was enough soup for everyone, with one bowl left over.|铃响时，汤够大家喝，还多了一碗。
+bear|I've been so busy feeding my friends, said Ben. I forgot to have lunch!|本说，我忙着招待朋友，忘了自己也要吃午饭！
+bowl near|Pip pulled up a chair. We saved that last bowl for you.|皮普拉过一把椅子。最后这碗是留给你的。
+
+r1-08|一张画出来的菜单|cafe|bear|小客人看不懂菜单，本给每道菜画了一幅画。
+book|On the second day, Ben wrote a menu in his very best handwriting.|第二天，本用最工整的字写了一张菜单。
+apple|There was apple pie, hot soup and bread with butter.|有苹果派、热汤和黄油面包。
+pig|A little pig came in with his big sister. He turned the menu upside down.|一只小猪跟着姐姐进来，把菜单拿反了。
+book spin|Then he turned it around again. I can't read yet, he whispered.|他把菜单又转回来，小声说，我还不识字呢。
+brush|Ben took out a paintbrush. I'll make a menu you can read right now!|本拿出画笔。我画一张你现在就能看懂的菜单！
+bowl|He painted a bowl with three little curls of steam above it.|他画了一个碗，碗上飘着三缕热气。
+plate|He painted a piece of bread with a square of yellow butter.|他画了一片面包，上面有一小方块黄色的黄油。
+apple|For the pie, he painted a big shiny apple.|表示苹果派，他画了个亮闪闪的大苹果。
+pig|The little pig pointed to the apple. That one, please!|小猪指着苹果说，请给我这个！
+plate near|Ben brought out a warm slice of pie. The little pig looked surprised.|本端来一块热派。小猪一脸惊讶。
+apple|But I wanted a crunchy apple, he said. Just like the picture.|可是我想吃一个脆苹果呀，就跟画上的一样。
+bear bow|Ben looked at his menu. You're right. I forgot to draw the pie!|本看看菜单。你说得对。我忘了画派！
+apple near|He brought the little pig an apple and gave him the paintbrush.|他给小猪拿来一个苹果，又把画笔递给他。
+brush|By the time they finished, there were four things on the menu instead of three.|等他们画好，菜单上从三样变成了四样。
+pig|And the little pig could read every single one.|每一样小猪都看得懂。
+
+r1-09|长腿客人|cafe|bear|长颈鹿坐不进餐厅，大家想出了新的用餐方式。
+tree|Ben was washing the windows when he saw two long legs outside.|本擦窗户时，看见外面有两条长长的腿。
+tree high|He looked up and up. A giraffe was looking down at him.|他抬头再抬头。一只长颈鹿正低头看他。
+bear|Good morning! Are you open for breakfast? she asked.|早上好！可以吃早饭了吗？她问。
+chair|Of course, said Ben. I'll get you our tallest chair.|当然可以，本说。我去搬最高的椅子。
+chair big|But the tallest chair was still too short, and the door was much too low.|可最高的椅子还是太矮，门也太低。
+tree|I could eat out here, said the giraffe. I like a little fresh air.|长颈鹿说，我可以在外面吃。我喜欢呼吸新鲜空气。
+table|Ben carried a table outside. It came up to her knees.|本把桌子搬到外面，桌子只到她膝盖。
+apple|If I put your breakfast down here, how will you reach it?|要是我把早饭放在这里，你怎么够得着呢？
+bird high|Dot the bird called from above. Ben, look at your upstairs window!|小鸟点点在上面喊，本，看看楼上的窗户！
+tree|The window was right beside the giraffe's nose.|那扇窗正好在长颈鹿的鼻子旁边。
+bear move|Ben ran upstairs. He opened the window and put a plate on the wide shelf.|本跑上楼，打开窗，把盘子放在宽窗台上。
+apple two|Two apples, a bunch of grapes and a very long piece of toast.|两个苹果、一串葡萄和一片长长的吐司。
+bird|Dot sat beside the plate. May I have a crumb?|点点坐在盘子旁边。我能吃点面包屑吗？
+bear|Come and join me, said the giraffe. What a lovely view we have up here!|长颈鹿说，一起来吧。这里的风景真好！
+tree high|From then on, Ben called that window the table in the sky.|从那以后，本管那扇窗叫空中餐桌。
+
+r1-10|面包不见了|cafe|bear|刚烤好的面包少了一块，地上却是两排细细的车辙。
+plate|Ben made six little rolls for the morning rush. He put them on a plate to cool.|本为早高峰烤了六个小面包，放在盘子上晾凉。
+clock|When he came back five minutes later, he counted only five.|五分钟后回来，他只数到五个。
+bird|Did you take one, Dot? he asked. No, said Dot. But I did hear a bell.|点点，你拿了一个吗？没有，点点说。不过我听见了铃声。
+bike|A bell? Ben looked out the door. Two thin lines ran through the flour on the floor.|铃声？本朝门外看。地上的面粉里有两条细线。
+bike move|The lines went past the table, around a chair and out into the yard.|两条线经过桌子，绕过椅子，一直通到院子里。
+basket|Behind the gate, a tiny blue wagon was sitting in the sun.|大门后，一辆蓝色小拖车停在阳光下。
+plate|And there was the missing roll, with a little bite out of one side!|不见的面包就在上面，一边被咬了一小口！
+bear|A family of mice came running out of the grass.|一家小老鼠从草丛里跑了出来。
+book|We left you a note, said the smallest mouse. Didn't you see it?|最小的老鼠说，我们留了字条。你没看见吗？
+plate|Back in the kitchen, Ben lifted the plate. Under it was a tiny piece of paper.|回到厨房，本拿起盘子。下面有一小片纸。
+book small|It said, One roll, please. We left the money in the blue cup.|上面写着，请给我们一个面包。钱放在蓝杯子里了。
+cup shake|Ben shook the cup. A little coin went round and round inside.|本摇摇杯子。一枚小硬币在里面转呀转。
+bear|Next time, ring twice, Ben called. I'd like to say good morning!|下次按两下铃，本喊道。我想跟你们说早上好！
+
+r1-11|冰冰凉凉的生日蛋糕|cafe|bear|小企鹅要一个冷冷的蛋糕，送到她家之前可不能化掉。
+penguin|Penny the penguin wanted a birthday cake. Could you make it nice and cold? she asked.|企鹅佩妮想要生日蛋糕。能把它做得冰冰凉凉的吗？
+snowflake|Ben knew just what to make. He made an ice cream cake with a strawberry on top.|本知道该做什么。他做了个冰激凌蛋糕，顶上放一颗草莓。
+sun|But Penny lived across the park, and it was the hottest day of the summer.|可是佩妮住在公园对面，今天又是夏天最热的一天。
+strawberry|Ben took the cake outside. A little pink drop ran down the side.|本把蛋糕拿到外面。一小滴粉色的水顺着边流下来。
+box|Back inside it went. How could he keep it cold on the way?|他赶紧拿回屋。怎么让它路上不化呢？
+duck|Duck brought a big box. We can put ice in the bottom, she said.|小鸭拿来大箱子。我们可以在底部铺冰块。
+towel|Pip brought two thick towels to wrap around the box.|皮普拿来两条厚毛巾，把箱子包起来。
+umbrella|Dot had a little umbrella to keep the sun off the lid.|点点拿着小伞给箱盖遮阳。
+tree|They took the path under the trees. It was a little longer, but much cooler.|他们走树下的小路。路长一点，却凉快多了。
+penguin arrive|Penny met them at the gate. Is it still a cake? she asked.|佩妮在大门口等着。它还是蛋糕吗？她问。
+box pop|Ben opened the box. There was the cake, as cold as could be.|本打开箱子。蛋糕好好的，还是冰冰凉凉。
+strawberry|And the strawberry was still sitting right on top.|草莓也还稳稳地坐在上面。
+penguin|Penny cut the cake into five pieces. Now let's cool you down, too!|佩妮把蛋糕切成五块。现在也让你们凉快凉快！
+
+r1-12|厨师也要放一天假|park|bear|本生病了，朋友们想把餐厅搬到他的窗边。
+bed|One morning Ben woke up with a sore throat. He could hardly say hello.|一天早上，本醒来嗓子疼得几乎说不出你好。
+book|He put a note on the door. Closed today. The cook needs a rest.|他在门上贴了字条。今天关门，厨师需要休息。
+bunny|Pip was the first to read it. He sat on the steps and thought for a minute.|皮普第一个看到字条。他坐在台阶上想了想。
+pot|Every day Ben makes us lunch. Who's going to make lunch for Ben?|每天本给我们做午饭。今天谁给本做呢？
+duck|Duck came by with a basket of onions. I'll help, she said.|小鸭提着一篮洋葱经过。我来帮忙，她说。
+cow|Cow had some milk. Pip still had a few potatoes at home.|奶牛有些牛奶。皮普家里还剩几个土豆。
+pot|Soon a pot of soup was bubbling away in Duck's kitchen.|不一会儿，小鸭厨房里的汤就咕嘟咕嘟地冒泡了。
+spoon|They each took a little taste. Something was missing.|大家各尝了一小口。好像少了点什么。
+bunny|What did Ben put in our very first soup? asked Pip.|皮普问，本做的第一锅汤里放了什么？
+pot|A carrot! They all remembered at once.|一根胡萝卜！大家一下子都想起来了。
+bowl|At noon, Dot tapped on Ben's window. Your table is ready, sir!|中午，点点敲敲本的窗户。先生，您的餐桌准备好了！
+table|Outside stood his little table, with a bowl of soup and a spoon.|外面摆着他的小桌子，桌上有一碗汤和一把勺子。
+book|Ben took a sip. Then he drew something on the back of his note.|本喝了一口汤，接着在字条背面画了点东西。
+bowl|It was a picture of an empty bowl. Under it he wrote, More, please!|画的是一只空碗。下面写着，请再来一碗！

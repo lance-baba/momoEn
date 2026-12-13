@@ -27,9 +27,9 @@ function rateWord(k,known){
 // Only count real playback over the focus sentence. Seeking or merely opening
 // a lesson must not add a word to the queue.
 var heard=0,tracked=false;
-function hearWord(k,from,to){
+function hearWord(k,from,to,focus){
  if(tracked)return;
- var clip=tasks[k][2],a0=clip[1],b0=clip[2];
+ var clip=tasks[k][2],a0=focus?focus[0]:clip[1],b0=focus?focus[1]:clip[2];
  heard+=Math.max(0,Math.min(to,b0)-Math.max(from,a0));
  if(heard>=(b0-a0)*.75){
   tracked=true;

@@ -1,0 +1,32 @@
+r3-05|午餐桌上的采访|cafe|mic|诺拉答应接受采访，但她希望能自己决定在哪里录、什么时候停。
+chair near|Nora agreed to an interview on two conditions. She wanted to choose the place, and she wanted to be the one holding the recorder.|诺拉答应采访，条件有两个。地点她选，录音机也要拿在她自己手里。
+table arrive|She led them to a corner of the cafeteria where an old round table stood between two windows. There were four seats.|她把大家带到餐厅角落，两扇窗之间放着一张旧圆桌，配了四把椅子。
+bag low|Without thinking, she dropped her bag on the chair next to her. Then she caught Sam smiling and moved it to the floor.|她随手把包放在旁边的椅子上。看到萨姆在笑，又把包挪到了地上。
+mic high|She pressed the red button. My name is Nora, and this is the story of... She stopped and pressed the button again.|她按下红按钮。我的名字是诺拉，这是一个关于……她停了下来，又按了一次按钮。
+cup near|Can we just talk for a minute? she asked. Mia put her list of questions away. Sam passed Nora a cup of water.|她问，能不能先随便聊一会儿？米娅收起问题清单。萨姆递给诺拉一杯水。
+chair two|Do you remember how you saved me a seat? he asked. Nora looked confused. I thought you saved one for me.|他问，还记得你给我留座吗？诺拉一脸困惑。我还以为是你给我留了座呢。
+plate move|They both turned to look at the empty chair. Sam remembered walking past with his lunch and seeing Nora move her bag.|两人都看向空椅子。萨姆记得自己端着午餐经过，看见诺拉挪开了包。
+bag near|But you were already sitting here when I came in, Nora said. I remember because I almost tripped over your backpack.|诺拉说，可我进来时你已经坐在这里了。我差点被你的双肩包绊倒，记得特别清楚。
+clock appear|Leo took out a pencil. Before we try that interview again, he said, can we figure out what day we're talking about?|利奥拿出铅笔。他说，再试一次采访之前，咱们能不能先弄清楚说的是哪一天？
+
+r3-06|星期二的汤|cafe|bowl|两个人都觉得是对方先帮了忙，一份菜单解开了误会。
+book near|Mia drew a line down the middle of a page. On one side she wrote down everything Sam remembered about the lunch.|米娅在一页纸中间画了条线。一边写下萨姆对那顿午饭的全部记忆。
+apple appear|He'd bought an apple and a cheese sandwich. It was raining so hard that the windows looked like waterfalls.|他买了个苹果和一份奶酪三明治。雨下得很大，窗户看着像瀑布。
+sun high|On the other side she wrote down Nora's memories. Bright sunshine, a bowl of tomato soup, and a missing spoon.|另一边她记下诺拉的回忆。灿烂的阳光、一碗番茄汤，还有一把不见了的勺子。
+spoon near|That's why I was walking back to the kitchen, Nora said. I needed a spoon. On my way back, Sam waved me over.|诺拉说，所以我才往厨房走。我得拿勺子。回来时萨姆招手叫我过去。
+book move|They found the lunch menu on the school website. Tomato soup was only served on Tuesdays. Cheese sandwiches were a Friday special.|他们在学校网站上找到了菜单。番茄汤只在周二供应，奶酪三明治则是周五特餐。
+clock two|So it happened twice, said Leo. The question is, which lunch came first?|利奥说，这事发生了两次。现在的问题是，哪一顿在前？
+bag low|Nora leaned back and thought for a moment. Does it matter? she asked. One day I moved my bag. Another day you waved.|诺拉靠着椅背想了一会儿。她问，这重要吗？有一天我挪了包，另一天你招了手。
+chair two|And after that, neither of us had to wonder where to sit anymore.|从那以后，我们谁都不必再发愁坐哪儿了。
+mic appear|She reached across the table for the recorder. Can you ask me that question again? This time I know exactly what to say.|她伸手拿录音机。能再问我一次吗？这次我知道要说什么了。
+
+r3-07|十一秒的新结尾|books|mic|节目播出时，那十一秒里出现了诺拉自己的声音。
+clock low|With twenty minutes left before the show, Mia played the whole piece for Sam and Nora. The speech came first, just as Sam had given it.|离节目还有二十分钟，米娅给萨姆和诺拉播放完整片段。开头是萨姆当时的演讲原声。
+chair near|After his invitation, Mia explained that the audience had stood and cheered, but the microphone had been switched off.|在他的邀请之后，米娅解释观众曾起立欢呼，只是话筒已经关了。
+mic high|Then came the voice of the first person to stand up. Nora sounded almost surprised to hear herself on the recording.|随后响起第一个起立的人的声音。听到录音里自己的声音，诺拉似乎有些惊讶。
+bag low|He remembers me moving my bag. I remember him waving me over. I guess we both thought the other person made the first move.|他记得我挪开包，我记得他朝我招手。看来我们都以为是对方先迈出的第一步。
+clock near|Eleven seconds. Not a single word had been cut. Sam asked them to play it one more time, then nodded.|十一秒。一个字都没剪。萨姆请他们再播一遍，然后点了点头。
+lamp high|When the red studio light came on, Leo introduced the story. This is what happened when we went looking for a missing sound, he said.|直播室红灯亮起，利奥介绍道，这是我们去寻找一段丢失的声音时发生的事。
+table arrive|The next day at lunch, Mia passed the round table between the windows. Every seat was taken, and two students were standing nearby.|第二天午饭时米娅经过窗间的圆桌。座无虚席，还有两位学生站在旁边。
+chair move|She was about to walk over when she heard a familiar scrape. Sam and Nora were pulling another table over to join theirs.|她正想走过去，就听到熟悉的摩擦声。萨姆和诺拉正拉来另一张桌子拼在一起。
+mic hide|For once, Mia was glad she hadn't brought a microphone. She put down her lunch and grabbed the other end of the table.|这一次米娅庆幸自己没带话筒。她放下午饭，抬起了桌子的另一头。

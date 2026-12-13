@@ -589,7 +589,7 @@ function activity(id,key,t,cue){
 }
 
 function draw(id,k,t,cue){
- if(id>=102){lab(k.split(':'),t,id>=526&&id<=535);return}
+ if(id>=102){lab(k.split(':'),t,id>=526);return}
  if(id>=12){activity(id,k,t,cue);return}
  var u=Math.min(1,t*1.4),p=u*u*(3-2*u),bounce=Math.sin(t*Math.PI),beat=Math.abs(Math.sin(t*2*Math.PI)),j,x,y,s;
  var night=id==2,wet=k=='rain'||k=='clear';

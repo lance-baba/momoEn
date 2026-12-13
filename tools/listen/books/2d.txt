@@ -1,0 +1,55 @@
+r2-19|黄花石头的家|park|frog|青蛙司机跟着石头来到花园，却发现花都不见了。
+rock near|The girl from the garden club was named June. She led Mia and Leo down a path behind the gym.|园艺社的女孩叫琼。她带米娅和利奥沿着体育馆后的小路走去。
+flower low|June put the stone with the yellow flower next to a patch of dark earth. Leo looked around for real flowers.|琼把画着黄花的石头放在一片黑土旁。利奥四处寻找真的花。
+leaf hide|There wasn't a single green leaf. Even the little frog in his pocket seemed surprised.|连一片绿叶都没有。他口袋里的小青蛙似乎也有些吃惊。
+flower near|The sunflowers are still under the ground, June explained. We planted the seeds this morning.|琼解释说，向日葵还在地下呢。我们今天早上才播的种。
+rock two|Each row had a different stone. There was a purple bean on one and a bright red tomato on another.|每排都有一块不同的石头。有的画着紫豆角，有的画着红番茄。
+bird arrive|Just then a brown bird landed by the tomatoes. It pulled up a little white stick and flew away with it.|这时一只褐色的鸟落在番茄旁，拔起一根白色小棍就飞走了。
+tree high|They watched it tuck the stick into a nest in the big tree by the fence.|他们看着鸟把小棍塞进篱笆旁大树上的鸟窝。
+bird move|That was our old garden sign, June said. The birds have taken nearly all of them this week.|琼说，那是我们原来的标牌。这周鸟儿快把它们拿光了。
+rock shake|The bird came back and tried to lift the new sign. The stone didn't move an inch.|小鸟飞回来想叼起新标牌，石头纹丝不动。
+tree near|Maybe we can find some better building supplies for our neighbor, Leo said, looking up at the nest.|利奥抬头看着鸟窝说，或许可以帮邻居找些更好的建材。
+
+r2-20|小鸟的材料店|park|bird|孩子们在树下摆出三种树枝，看看小鸟会选哪一种。
+tree near|On Monday the science club opened a very small store under a tree. It sold sticks, and everything was free.|周一，科学社在树下开了家迷你商店，专卖树枝，全部免费。
+basket low|June brought a basket of short sticks from the garden path. Mia found long ones under the apple trees.|琼从花园小路捡来一篮短枝，米娅在苹果树下找到了长枝。
+leaf near|Leo added a third pile. His sticks had tiny branches that reached out like fingers.|利奥添了第三堆。他的树枝上伸出一根根手指般的小杈。
+book appear|The children sat on a bench far away with a notebook. They wanted to see which sticks the bird would choose.|孩子们拿着本子坐在远处的长凳上，想看看小鸟会挑哪一种。
+tree low|Their first customer flew down, picked up a long stick, and caught the end of it in the grass.|第一位顾客飞下来，叼起一根长枝，末梢却被草缠住了。
+leaf move|She dropped it, tried a short stick, then flew straight to the nest. Mia drew a star in the notebook.|她放下长枝，试了一根短的，直接飞回了窝。米娅在本子上画了一颗星。
+star two|Soon they had six stars for short sticks and none for the other piles. Leo closed the book.|很快短枝就得了六颗星，另外两堆一颗也没有。利奥合上本子。
+basket arrive|Then June noticed something strange. A second bird had landed by the basket. It was much bigger than the first.|琼却发现了怪事。篮子旁落了第二只鸟，比第一只大得多。
+tree high|It took one of Leo's biggest branches and carried it right over their heads, away from the nest.|它叼起利奥最大的一根枝条，从他们头顶飞过，朝远离鸟窝的方向去了。
+
+r2-21|操场另一头的家|park|bird|第二只鸟把大树枝带到了哪里？原来材料店有两家顾客。
+tree high|The second bird flew across the playground and disappeared into a tall pine tree. The children stayed on the path.|第二只鸟飞过操场，消失在高高的松树里。孩子们留在小路上。
+ball near|From there, they could see something about the size of a basketball between two branches. Was that another nest?|从那里望去，树枝间有个篮球大小的东西。又是一个巢吗？
+leaf move|A dark tail stuck out on one side. A moment later, the big bird climbed out and flew back toward the garden.|一边露出一截黑尾巴。片刻后，大鸟钻了出来，飞回花园。
+book appear|Wait a minute, said Leo. We only made room in our notebook for one customer.|利奥说，等等。咱们的本子只给一位顾客留了位置。
+book two|On a clean page, June drew a little bird and a big bird. Under each one she drew three kinds of sticks.|琼在新的一页上画了一大一小两只鸟，各在下面画了三种树枝。
+star grow|For the rest of the morning, Mia watched the birds. Leo watched the sticks. June kept track of the stars.|接下来整个上午，米娅看鸟，利奥看树枝，琼负责记星星。
+tree near|The little bird kept taking short sticks. The big one took branches with fingers and two long sticks as well.|小鸟总挑短枝。大鸟叼走了带杈的树枝，还拿了两根长枝。
+rock low|Neither bird touched the painted stones. Every row in the garden still had a sign.|两只鸟都没碰彩绘石头。花园里的每一排都保住了标牌。
+frog jump|When they got back, Leo found a tiny green shape beside the sunflower sign. He checked his pocket in a hurry.|回来时，利奥发现向日葵标牌旁有个绿色小东西。他赶紧摸了摸口袋。
+
+r2-22|一片叶子的照片|park|frog|第一棵向日葵冒了头，孩子们想拍出它长高的样子。
+leaf appear|The toy frog was safe in Leo's pocket. The green shape in the garden was a brand new sunflower plant.|玩具青蛙好好地待在利奥口袋里。花园里绿色的小东西是刚冒头的向日葵。
+leaf two|Two small leaves were starting to open. Between them, a drop of water caught the morning light.|两片小叶子刚要展开。叶子中间，一滴水映着晨光。
+rock near|June took a picture of the plant beside its painted stone. Let's take another picture every morning, she said.|琼给小苗和旁边的彩绘石头拍了张照。她说，以后每天早晨都来拍吧。
+book move|By Friday they had five pictures. Leo put them in order and showed them to the science club.|周五，他们有了五张照片。利奥按顺序排好，拿给科学社看。
+leaf grow|On Monday the plant looked tiny. On Tuesday it looked huge. On Wednesday it seemed to shrink again.|周一小苗很小，周二大得很，周三好像又缩了回去。
+rock grow|Did you notice the stone? asked Mia. In the second picture the stone grew bigger too.|米娅问，你注意到石头了吗？第二张照片里石头也变大了。
+rock low|June laughed. I remember what happened on Tuesday. I was on my knees with the camera right next to the plant.|琼笑了。我记得周二的事。我跪在地上，把相机放得离小苗特别近。
+chair near|What we need is a place for the camera, said Leo. A place that stays exactly the same every day.|利奥说，我们得给相机找个位置，一个每天都完全相同的位置。
+frog high|And something that never grows, added Mia. She looked at the little driver sitting on Leo's hand.|米娅补充道，还要有个永远不会长大的东西。她看向利奥手上的小司机。
+
+r2-23|青蛙当尺子|park|frog|一位身高永远不变的小司机有了新工作。
+box near|On Saturday, Leo brought a wooden box to the garden. He set it on the path beside the sunflower.|星期六，利奥带了个木箱来花园，把它放在向日葵旁的小路上。
+rock two|Mia marked two corners of the box with stones. Now they could always put it back in the same spot.|米娅用石头标出木箱的两个角。这样他们每次都能放回原位。
+leaf near|June rested her camera on the box. Leo stood the little frog right beside the plant, facing the camera.|琼把相机放在木箱上。利奥让小青蛙面向镜头，站在小苗旁。
+leaf low|In the first picture, the top leaf reached the frog's knees. Three days later it touched his round green belly.|第一张照片里，最高的叶子只到青蛙膝盖。三天后已经碰到圆圆的绿肚皮了。
+hat high|After a week, the frog looked as if he were wearing a beautiful green hat.|过了一周，青蛙看上去像戴了一顶漂亮的绿帽子。
+book move|June printed the pictures and made a little book. When she turned the pages quickly, the sunflower grew before their eyes.|琼印出照片做了本小书。快速翻页时，向日葵在他们眼前长高了。
+frog fall|Something else happened too. On the last page, the frog suddenly fell flat on his face.|还有件事。最后一页，青蛙突然脸朝下摔了个大跟头。
+snail near|Look behind him, said Mia. At the bottom of the picture they could just see the head of a curious snail.|米娅说，看他背后。照片底部隐约露出一只好奇的蜗牛脑袋。
+snail move|It had been a very slow race, but someone had finally passed the fastest driver in the garden.|这场比赛真慢，可终于有人超过了花园里最快的车手。

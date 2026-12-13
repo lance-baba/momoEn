@@ -56,6 +56,9 @@ with open('tools/library/order.csv','w',newline='') as f:
 from series.catalog import expand
 tasks=practice(all_lessons,us_tracks)
 expand(root,catalog,groups,all_lessons,us_tracks,tasks,count,preview)
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"listen"))
+from package_stories import append_stories
+append_stories(root,catalog,groups,all_lessons,us_tracks,tasks,count)
 with open('tools/library/series.csv','w',newline='') as f:
  writer=csv.writer(f,lineterminator='\n')
  writer.writerow(['group','position','id','title','stage','seconds','aim','focus','partner'])

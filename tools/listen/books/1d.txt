@@ -1,0 +1,66 @@
+r1-19|小小修理铺|room|turtle|乌龟爷爷教小乌龟修玩具，第一件送来的玩具却不肯停下来。
+box|Toby the turtle spent Saturdays in Grandpa's little repair shop.|小乌龟托比每周六都在爷爷的小修理铺里过。
+chair|Grandpa could fix a broken chair, a wobbly table, or a clock that ran too fast.|爷爷能修坏椅子、摇晃的桌子和走得太快的钟。
+turtle|Today, said Grandpa, you can take care of the toys.|爷爷说，今天，玩具就交给你了。
+train drive|The first toy came in all by itself. It was a little blue train.|第一件玩具自己开进来了，是一列蓝色的小火车。
+bunny arrive|Pip came running after it. I can't get it to stop!|皮普追着跑了进来。我没法让它停下！
+train|Toby picked up the train and held it in the air. The wheels kept spinning.|托比把小火车举在空中，轮子还在转。
+train spin|He looked for a switch on the bottom. There wasn't one.|他在底下找开关，却没找到。
+book|Did the train come with a book? he asked. Pip nodded and ran home to get it.|火车配了说明书吗？他问。皮普点头，跑回去拿。
+train|On the very first page was a picture of a train with a little red roof.|第一页画着一列红色车顶的小火车。
+train tap|Push the roof to make it go. Push it again to make it stop.|按一下车顶就开，再按一下就停。
+bunny|Pip pushed the roof. The wheels stopped at once.|皮普按了一下车顶，轮子立刻停了。
+turtle|I didn't fix a thing, said Toby. Grandpa smiled. You found the answer. That's what counts.|我什么也没修呀，托比说。爷爷笑了。你找到了答案，这就很重要。
+
+r1-20|没有声音的小鼓|room|turtle|小猪的鼓不响了，托比摇一摇，听见里面有东西。
+drum|A little pig brought a drum to the shop. It used to wake up the whole house, she said.|小猪抱来一面鼓。她说，以前一敲，全家都会醒。
+drum tap|Now listen. She hit the drum with both sticks. It made a soft little thud.|现在你听。她用两根鼓棒敲了一下，只有轻轻的闷响。
+drum shake|Toby picked it up. It felt heavy. He turned it over and heard something slide.|托比拿起鼓，好沉。他翻过来，听见有什么东西滑过去。
+drum|He turned it back. There was that sound again!|他又翻回来。那个声音又出现了！
+turtle|Is there a way to open it? he asked. Pig showed him a little door on the side.|有办法打开吗？他问。小猪指给他看侧面的小门。
+sock pop|Toby opened the door. Out came a sock, a mitten and a very small hat.|托比打开门，掉出一只袜子、一只手套和一顶小帽子。
+hat|Those are my brother's things, said Pig. We've been looking for them all week!|都是我弟弟的，小猪说。我们找了整整一周！
+drum tap|She tried the drum again. Boom! Grandpa nearly fell off his chair.|她再敲鼓。咚！爷爷差点从椅子上掉下来。
+pig|At home, Pig gave her brother his things. Why did you put them in my drum?|回家后，小猪把东西还给弟弟。为什么放在我的鼓里？
+bed|Her brother pulled his blanket up over his ears. I wanted to sleep a little longer.|弟弟把毯子拉过耳朵。我想多睡一会儿。
+clock|So they made a deal. No drums before breakfast. And no socks inside the drum.|他们约好了。早饭前不打鼓，鼓里也不放袜子。
+
+r1-21|会跳舞的桌子|room|turtle|小熊的桌子在店里稳稳的，到了家却爱跳舞。
+bear|Ben came in with a little round table. It dances when I eat, he told Toby.|本搬来一张小圆桌。他告诉托比，我吃饭时它总跳舞。
+table wobble|Every time I cut my toast, my cup slides closer to the edge.|每次我切吐司，杯子就往桌边滑一点。
+table|Toby pressed one side of the table. Then he pressed the other side. Nothing moved.|托比按按这边，又按按那边。桌子纹丝不动。
+cup|He set a cup on top and gave the table a little shake. The cup stayed right there.|他放上杯子，晃晃桌子。杯子还在原地。
+bear|That's funny, said Ben. It never sits still in my kitchen.|真奇怪，本说。在我厨房里它从来都不老实。
+turtle|Then we'd better go to your kitchen, said Toby.|托比说，那我们最好去你的厨房看看。
+table wobble|Sure enough, in the kitchen the table danced again.|果然，到了厨房，桌子又跳起舞来。
+turtle bow|Toby put his head down near the floor. One table leg was sitting in a little hole.|托比把头贴近地面。原来一条桌腿正好落在一个小坑里。
+table move|They moved the table a few inches to the left. It stood perfectly still.|他们把桌子往左挪了几英寸，桌子就站稳了。
+cup|Ben cut his toast. The cup didn't move. He cut another piece and passed it to Toby.|本切开吐司，杯子没动。他又切了一块递给托比。
+bear|You fixed my table! he said. Toby grinned. I just found a nicer place for it to stand.|你修好了我的桌子！他说。托比咧嘴笑了。我只是给它找了个更好的位置。
+
+r1-22|小熊缺了一只耳朵|room|turtle|玩具熊掉了一只耳朵，小猫想让它还像以前一样。
+cat|Cat came into the shop holding an old toy bear very close to her chest.|小猫走进修理铺，怀里紧紧抱着一只旧玩具熊。
+bear|One of his ears was missing. The other one was soft and flat from years of hugs.|他少了一只耳朵。另一只被抱了好多年，软软扁扁的。
+turtle|Toby opened Grandpa's box of cloth. What color would you like for his new ear?|托比打开爷爷的布料箱。新耳朵你想要什么颜色？
+blanket|Brown, said Cat. Just like his old one.|棕色，小猫说。和原来的一样。
+box|They found dark brown cloth and light brown cloth. None of it felt quite right.|他们找到深棕色和浅棕色的布，可摸起来都不太对。
+scarf|Then Cat remembered something. Bear used to have a little scarf with brown pockets.|这时小猫想起来，小熊以前有条带棕色口袋的小围巾。
+scarf near|She brought it from home. Feel this, Toby. It's just as soft as his ear!|她从家里拿来围巾。托比，摸摸看，和他的耳朵一样软！
+bear|Grandpa cut a round ear from one pocket. Toby helped him choose the thread.|爷爷用一个口袋剪出圆耳朵，托比帮忙挑线。
+bear near|When the ear was on, Cat held Bear up to her cheek and shut her eyes.|耳朵缝好后，小猫让小熊贴着脸颊，闭上眼睛。
+cat|Does it feel right? asked Toby. Cat nodded. It feels like my bear.|感觉对吗？托比问。小猫点点头。就是我的小熊。
+scarf|And the scarf still had one pocket left, just big enough for a thank-you note.|围巾还剩一个口袋，刚好可以放一张感谢卡。
+
+r1-23|爷爷的礼物|room|turtle|修理铺的招牌褪色了，托比和朋友们悄悄准备一份礼物。
+clock|On the last Saturday of summer, Grandpa went out early to fix the town clock.|夏天最后一个星期六，爷爷一早出门去修镇上的钟。
+turtle|Toby stayed behind to mind the shop. He had a little surprise in mind.|托比留下来看店。他想准备一份小惊喜。
+book|The old sign above the door was so pale that nobody could read it from the street.|门上的旧招牌颜色淡得让人在街上看不清字。
+brush|Toby wanted to paint a new one. But the board was long, and his arms were short.|托比想画块新的。可是木板那么长，他的胳膊那么短。
+bunny|Pip came by with the mail. I'll paint a train at this end, he offered.|皮普来送信。我可以在这头画一列火车，他说。
+pig|Pig painted a drum at the other end. Cat added a bear with two round ears.|小猪在另一头画了面鼓。小猫添了一只有两只圆耳朵的熊。
+bear|Ben brought a table so they could all reach the middle of the board.|本搬来桌子，大家都能够到木板中间了。
+brush|Together they painted the name of the shop in big blue letters.|大家一起用蓝色的大字写上店名。
+turtle|There was a little space left at the bottom. Toby painted two turtles there.|底下还空了一小块。托比在那里画了两只乌龟。
+clock|When Grandpa came back, he saw the new sign from the other side of the street.|爷爷回来时，从街对面就看见了新招牌。
+turtle near|He looked at the two turtles for a long time. You remembered my glasses, he said.|他望着两只乌龟看了好久。你记得画我的眼镜，他说。
+bear|Then he pointed to the smaller turtle. And there's my favorite helper!|接着他指指小乌龟。还有我最喜欢的小帮手！

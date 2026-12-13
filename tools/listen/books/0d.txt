@@ -1,0 +1,98 @@
+r0-21|谁叫醒了太阳|park|chick|小鸡想学爸爸叫醒太阳，可它的声音太小了。
+moon|The farm is dark. The moon is still up.|农场黑黑的，月亮还在天上。
+chick|A little chick opens one eye. Then the other.|小鸡睁开一只眼，又睁开另一只。
+sun hide|Where is the sun? Why is it so dark?|太阳呢？为什么这么黑？
+chick|Every morning Dad stands on the fence and calls.|每天早上，爸爸都会站在篱笆上叫。
+sun up|And every morning the sun comes up.|每天早上，太阳就升起来了。
+chick|Today Dad is fast asleep. It's my turn!|今天爸爸睡得正香。轮到我了！
+rock|Chick climbs to the top of a little rock.|小鸡爬上一块小石头。
+chick bow|She takes a deep breath and opens her beak.|她深吸一口气，张开嘴。
+chick|Peep! Just one little peep.|啾！只有小小一声。
+sun hide|She waits. The sky is still dark.|她等了等，天空还是黑黑的。
+cow|Can you help me, Cow? I need a bigger voice.|奶牛，能帮我吗？我需要大一些的声音。
+cow bow|Cow gives a long, low moo.|奶牛低低地哞了一长声。
+sheep|Sheep joins in. So does Pig.|绵羊也来帮忙，小猪也来了。
+duck|Even Duck wakes up and gives a sleepy quack.|就连小鸭也醒来，迷迷糊糊地嘎了一声。
+chick|Chick takes one more breath. Peep, peep, peep!|小鸡又吸了口气。啾啾啾！
+sun appear|A line of gold shines over the hill.|小山上出现了一道金光。
+sun grow|Here comes the sun, round and warm.|太阳出来了，又圆又暖。
+chick near|Dad wakes up. What a lovely morning song!|爸爸醒来了。多好听的早晨之歌呀！
+sun|Chick stands tall. Tomorrow, let's all sing again.|小鸡挺起胸。明天咱们再一起唱吧。
+
+r0-22|一粒种子的被子|park|chick|小鸡给种子盖好被子，还想给它送早饭。
+flower|Grandma gives Chick a tiny seed.|奶奶给了小鸡一粒小种子。
+flower small|Can something big grow from something so small?|这么小的东西，能长出大东西吗？
+rock|Chick digs a little hole beside the fence.|小鸡在篱笆旁挖了个小坑。
+flower low|In goes the seed. Good night, little seed.|把种子放进去。晚安，小种子。
+blanket|Chick runs to get her favorite blanket.|小鸡跑去拿她最喜欢的毯子。
+chick|Grandma laughs. The ground can be its blanket.|奶奶笑了。泥土就能当它的被子。
+rock|Together they put soft brown soil over the seed.|她们一起给种子盖上松软的泥土。
+bowl|The next morning Chick brings a bowl of corn.|第二天一早，小鸡端来一碗玉米。
+chick|Wake up, little seed. Breakfast is ready!|起床啦，小种子。早饭好了！
+raindrop|Grandma says a drink of water will do.|奶奶说，喝点水就够了。
+cup|Chick fills a cup and carries it very slowly.|小鸡装满一杯水，慢慢端过去。
+raindrop fall|A little water today. A little more tomorrow.|今天浇一点，明天再浇一点。
+sun|For many days the sun shines on that spot.|好多天，阳光都照着那块地方。
+leaf appear|Then one morning Chick sees a bit of green.|终于有天早上，小鸡看见一点绿。
+leaf two|Two tiny leaves are coming out to play.|两片小小的叶子出来玩啦。
+flower grow|Every day the plant grows a little taller.|每天，小苗都长高一点。
+flower high|At last a sunflower opens high above Chick's head.|终于，一朵向日葵在小鸡头顶上方绽放。
+sun|Now Chick has a little sun of her own.|现在小鸡有了自己的小太阳。
+
+r0-23|泥巴里的大脚印|rain|chick|小鸡跟着一串脚印，想找一只好大的动物。
+raindrop fall|It rains all night. In the morning the yard is soft and wet.|下了一夜雨，早晨院子里又软又湿。
+chick move|Chick walks across the mud on her tiny toes.|小鸡用小脚趾走过泥地。
+chick bow|She looks behind her. Three little lines for each foot!|回头一看，每个脚印都有三条小线！
+duck arrive|Duck comes over and walks beside her.|小鸭过来跟她并排走。
+duck|Duck leaves wide, flat marks, like little fans.|小鸭的脚印又宽又平，像一把把小扇子。
+pig|Pig runs past. His feet make little hearts.|小猪跑过，脚印像一颗颗小爱心。
+boot big|Then Chick sees a mark as big as a plate.|接着小鸡看见一个盘子那么大的印子。
+plate|And another one. And another one!|又一个。还有一个！
+chick|Who has feet that big? Let's go and see.|谁有这么大的脚？去看看吧。
+tree|The marks go past the tree, all the way to the barn.|脚印经过大树，一直通向谷仓。
+duck near|Duck stays close. Pig walks in front.|小鸭紧紧跟着，小猪走在前面。
+boot|Inside the barn they find two big yellow boots.|谷仓里有两只黄色的大靴子。
+boot two|One boot is empty. The other one goes peep!|一只靴子空空的，另一只发出了啾啾声！
+chick pop|Out pops Chick's little brother.|小鸡的弟弟钻了出来。
+chick|Did you make those great big marks?|那些大脚印是你踩出来的吗？
+boot|No, I just found a nice dry place to play.|不是呀，我只是找了个干爽的地方玩。
+boot arrive|Here comes the farmer in his socks, looking for his boots.|农夫只穿着袜子，过来找靴子了。
+pig|Now they know who has the biggest feet on the farm!|这下大家知道谁的脚最大啦！
+
+r0-24|长长的午餐桌|cafe|chick|朋友带着午餐来了，小鸡的小桌子却放不下。
+table|Chick has a little table, just right for two.|小鸡有张小桌子，刚好够两个人用。
+plate|She puts a plate at each end.|她在两头各放一个盘子。
+duck|Duck comes to lunch with a basket of pears.|小鸭提着一篮梨来吃午饭。
+pear|One pear for Duck. One pear for Chick.|一个梨给小鸭，一个给小鸡。
+pig|There's a knock at the door. Pig has come to visit.|有人敲门。小猪来做客了。
+melon|He has a big green melon to share.|他带了个大绿瓜和大家分享。
+table|Chick slides the plates a little closer together.|小鸡把盘子往一起挪了挪。
+cow|Another knock! Cow is here with a bottle of milk.|又有人敲门！奶牛带着一瓶牛奶来了。
+bottle|There is no room on the table for the milk.|桌上放不下牛奶了。
+chair|Duck puts the bottle on a chair.|小鸭把奶瓶放在椅子上。
+cow|But now where will Cow sit?|可是现在奶牛坐哪儿呢？
+blanket|Chick has an idea. She brings out a big old blanket.|小鸡有办法了。她拿来一条旧大毯子。
+tree|They spread it on the grass under the tree.|大家把毯子铺在树下的草地上。
+pear|There's room for the pears and the milk.|梨和牛奶有地方放了。
+melon|There's room for the melon and four hungry friends.|瓜和四个饿肚子的朋友也都坐得下。
+sheep arrive|And here comes Sheep with a plate of apples!|绵羊端着一盘苹果也来了！
+blanket|Come on over! Our table is as long as the yard.|快来呀！我们的桌子和院子一样长。
+
+r0-25|会走路的树叶堆|park|chick|树叶堆一摇一晃地走了，下面藏着谁？
+sun|It's a warm afternoon. Chick is playing in the yard.|暖暖的午后，小鸡在院子里玩。
+leaf|She makes a little pile of dry leaves.|她堆起一小堆干叶子。
+leaf grow|One more leaf on top. Now it's as tall as Chick.|顶上再放一片叶子。现在和小鸡一样高了。
+chick jump|Chick takes a running jump and lands in the leaves.|小鸡跑了几步，一下跳进叶子堆。
+leaf shake|What a soft landing! Let's do it again.|落在里面真软呀！再来一次吧。
+chick move|She runs back to the fence and turns around.|她跑回篱笆边，转过身。
+leaf move|But the pile is walking away!|可是叶子堆竟然走了！
+tree|It walks to the tree and stops for a rest.|它走到树边，停下来休息。
+leaf|Chick tiptoes up to it. Are you a walking tree?|小鸡踮着脚走近。你是一棵会走的树吗？
+leaf shake|The leaves shake, but nobody answers.|叶子晃了晃，没人回答。
+leaf fall|A leaf falls off. Chick sees a little green head.|一片叶子掉下来，小鸡看见一个绿色小脑袋。
+turtle appear|It's Turtle, with leaves all over his shell!|是乌龟，他的壳上全是叶子！
+turtle|I was taking a nap when the sky went dark, he says.|他说，我正睡午觉呢，天突然黑了。
+chick bow|I'm sorry, Turtle. I didn't see you under there.|对不起，乌龟。我没看见你在下面。
+leaf low|Chick brushes the leaves into a new pile.|小鸡把叶子扫成了新的一堆。
+turtle near|This time Turtle sits beside it to watch.|这回乌龟坐在旁边看。
+chick jump|Ready, little Chick? One, two, three, jump!|准备好了吗，小鸡？一、二、三，跳！

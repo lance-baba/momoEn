@@ -1,0 +1,44 @@
+r3-01|失踪的掌声|books|mic|校园电台打算播出一场演讲，却发现最重要的一段声音不见了。
+book near|On Monday afternoon Mia had a choice to make. She could play the recording exactly as it was, or she could break a promise.|周一下午，米娅得做个选择。她可以原样播出录音，也可以打破承诺。
+clock high|She had promised Sam a full minute on the school radio show. He had spent weeks preparing a speech about starting over at a new school.|她答应给萨姆整整一分钟的校园广播时间。他花了几周准备关于转学后重新开始的演讲。
+chair two|Last Friday he had stood in front of two hundred students and told them how hard it was to find a seat at lunch.|上周五，他在两百名同学面前讲起午饭时找个座位有多难。
+table near|Not an empty seat, he said. There were plenty of those. He meant a seat where somebody wanted him to sit down.|他说，空位有的是。他想找的是一个有人欢迎他坐下的位子。
+book bow|Mia remembered how quiet the room had been. Then Sam had described the day a girl saved him a place with her backpack.|米娅记得当时全场寂静。接着萨姆讲到有天一个女孩用书包替他占了座。
+bag appear|He finished with a simple invitation. Tomorrow, bring a friend to lunch. And if you can't find one, come sit with me.|他用一个简单的邀请收尾。明天带个朋友来吃午饭，要是找不着，就来和我坐吧。
+drum jump|The whole room had burst into applause. Someone in the back row had even stood up and cheered.|全场掌声雷动。后排甚至有人站起来欢呼。
+clock low|But on the recording, Sam's last word was followed by eleven seconds of silence. Then came the sound of chairs moving.|但录音里萨姆最后一个字之后是十一秒的沉默，然后是挪椅子的声音。
+mic shake|Leo listened twice. If we play that, he said, everyone will think nobody clapped.|利奥听了两遍，说，这样播出去，大家会以为没人鼓掌。
+bag near|Mia looked at the clock. They had three hours to find out what had happened to the most important part of the speech.|米娅看了看钟。他们还有三个小时，得找出这段演讲里最重要的部分去了哪里。
+
+r3-02|倒着查的时间表|books|mic|利奥从椅子移动的声音往前查，意外找到了另一个目击者。
+clock move|Leo liked solving problems backward. He started with the last sound they could hear and tried to work his way back to the missing applause.|利奥喜欢倒着解决问题。他从能听见的最后一个声音开始，往回寻找消失的掌声。
+chair move|At the end of the recording, a chair scraped across the floor. Then a woman whispered something about a blue jacket.|录音结尾，一把椅子划过地板。随后一位女士小声提到一件蓝外套。
+coat near|That's my jacket, Mia said. I left it on the piano bench. Our music teacher handed it to me after the speech.|米娅说，那是我的外套。我把它落在钢琴凳上了。演讲结束后音乐老师把它递给了我。
+book appear|They found their teacher sorting music in the auditorium. She remembered the jacket, the speech, and one other detail.|他们在礼堂找到正在整理乐谱的老师。她记得外套、演讲，还有一个细节。
+lamp low|The little green light on the recorder had gone dark. She was sure of it because she'd almost walked over to turn it back on.|录音机上的绿灯灭了。她很确定，因为她差点走过去重新打开它。
+mic high|But before I got there, she said, Sam picked up the microphone. The light came right back on, so I left it alone.|她说，可我还没走到，萨姆就拿起了话筒。灯马上又亮了，我就没管。
+clock near|Did the recorder ever stop? Leo checked the numbers on the screen. Every second was there, including the eleven empty ones.|录音中断过吗？利奥检查屏幕上的数字。每一秒都在，包括那空白的十一秒。
+lamp appear|Mia pointed to a tiny green light on their own desk. It went dark when she stopped talking and lit up when she spoke again.|米娅指着桌上的一盏小绿灯。她停下时灯灭了，再说话时又亮了。
+mic near|Maybe that light doesn't tell us whether we're recording, she said. Maybe it tells us whether the microphone can hear us.|她说，也许灯显示的并非有没有在录音，而是话筒能不能听见我们。
+
+r3-03|那只蓝色开关|books|mic|米娅重演了萨姆最后的动作。沉默又出现了，这次他们知道了原因。
+box appear|The school kept three microphones in a padded box. Two had a silver ring around the handle. The third had a strip of blue tape.|学校把三支话筒放在软垫盒里。两支手柄上有银环，第三支贴了一圈蓝胶带。
+book near|Sam recognized the blue one immediately. He'd been so nervous on Friday that he'd spent the entire speech looking at that tape.|萨姆一眼就认出了蓝色的。周五他太紧张了，整个演讲都盯着那圈胶带。
+table low|Show us what you did when you finished, Mia said. Sam repeated his final sentence and set the microphone down on the table.|米娅说，演示一下你说完时做了什么。萨姆重复最后一句，把话筒放在桌上。
+lamp low|The green light went out. Leo clapped his hands directly above the microphone. Nothing happened.|绿灯灭了。利奥在话筒正上方拍手，毫无反应。
+lamp high|Sam reached down to pick it up. The light flashed on before he even lifted it off the table.|萨姆伸手去拿，还没把话筒拿离桌面，灯就亮了。
+mic near|Under his thumb was a little blue switch, almost the same color as the tape. He showed them how it worked.|他的拇指下面有个蓝色小开关，和胶带颜色几乎一样。他给两人演示了用法。
+mic low|I always switch it off before I put it down, he explained. Otherwise the whole room hears a terrible bump through the speakers.|他说，我放下前总会先关掉。否则整个房间都会听到音箱里咚的一声巨响。
+book bow|Mia sank into a chair. The only microphone connected to the recorder had been off during the applause. There was nothing to recover.|米娅瘫坐下来。唯一连着录音机的话筒在鼓掌时关了，根本没录到。
+drum near|We could always record some new applause, Leo suggested. Sam shook his head. I'd rather have the silence, he said.|利奥提议，我们可以再录一段掌声。萨姆摇摇头说，我宁愿留着那段沉默。
+
+r3-04|谁的掌声|room|mic|离播出还剩两小时，萨姆为什么拒绝补录一段掌声？
+drum near|Leo couldn't understand why Sam objected. The audience had clapped. Why would it matter if a different group of people made the sound?|利奥不明白萨姆为什么反对。观众确实鼓掌了，换一群人录又有什么关系呢？
+book bow|Sam folded his speech in half and then in half again. Do you remember the girl who saved me a seat? he asked.|萨姆把演讲稿对折再对折。他问，还记得那个帮我留座的女孩吗？
+bag low|Her name was Nora. She'd been sitting in the back row on Friday, and she was the first person to stand up.|她叫诺拉。周五她坐在最后一排，是第一个站起来的人。
+chair high|I was looking straight at her when I finished, Sam said. She started cheering before anyone else moved. That's what I remember.|萨姆说，结束时我正看着她。别人都没动，她就开始欢呼了。那是我记住的声音。
+drum hide|If you put a bunch of people in a room today and ask them to clap, I won't hear her in there.|如果你们今天找一群人来屋里拍手，我就听不到她了。
+clock move|For a while the only sound in the studio was the clock. Then Mia unfolded the speech and read the last few lines again.|一时间录音室里只有钟声。米娅展开讲稿，重读了最后几行。
+table near|What if we use those eleven seconds for something else? she asked. We could let Nora tell us what she remembers about that lunch.|她问，能不能用那十一秒做点别的？我们可以请诺拉讲讲她记忆里的那顿午饭。
+bag appear|Sam smiled for the first time that afternoon. There's just one thing you should probably know about Nora, he said.|那天下午萨姆第一次笑了。他说，不过关于诺拉，有件事你们得知道。
+mic shake|She can talk to anyone over lunch. Put a microphone in front of her, and she forgets her own name.|吃午饭时她和谁都能聊。可一到话筒面前，她连自己的名字都会忘。

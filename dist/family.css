@@ -102,3 +102,13 @@
  .lead{font-size:14px}
  #hint,#chapters{min-height:36px;font-size:14px}
 }
+#flow{background:#21594c;color:#fff;border-color:#21594c}
+#familiar{background:#fff;color:#21594c;border-color:#dcded0}
+#favorite{margin-left:auto;padding:0 .85em}
+@media(orientation:landscape){
+ h1.long.extended,.listen h1.long.extended{font-size:1.61vw;line-height:1.23;min-height:6.1vw}
+}
+@media(orientation:portrait){
+ #favorite{min-height:40px;font-size:14px}
+ h1.long.extended,.listen h1.long.extended{font-size:18px;line-height:1.25}
+}

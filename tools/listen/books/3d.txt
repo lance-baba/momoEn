@@ -1,0 +1,42 @@
+r3-11|多出来的足球|park|ball|八个人一起收拾器材，数出来的足球却比借出来的还多。
+clock high|At four fifty on Wednesday, the coach blew his whistle. Jay started the stopwatch. Eight players ran in eight different directions.|周三四点五十分，教练吹哨，杰伊按下秒表。八名队员朝八个方向跑去。
+bag move|Within a minute, all the equipment was back in the storage room. The captain counted the soccer balls and frowned.|一分钟内，所有器材都回到了储藏室。队长数了数足球，皱起了眉头。
+ball two|We took out twelve, he said. How did we end up with thirteen? Nobody had an answer.|他说，我们拿出去十二个，怎么回来十三个？没人能回答。
+book near|He checked the list again. Twelve balls, two bags of practice shirts, and a set of orange cones. Everything else was right.|他又核对清单。十二个球，两袋训练衫，一套橙色标志筒。其他都对。
+clock move|By the time they found a name written on the extra ball and returned it to a boy on the next field, ten minutes had passed.|等他们找到多余足球上写的名字，还给隔壁场地的男孩时，十分钟过去了。
+bus hide|We just missed our imaginary bus, Jay announced. And we still have to walk across the parking lot.|杰伊宣布，我们刚错过了想象中的校车。况且还得走过停车场。
+bag two|Elena had been watching from the steps. In our band, she said, each person is responsible for one instrument.|埃琳娜一直坐在台阶上看。她说，在我们乐队，每个人负责一件乐器。
+shirt near|What if everyone on the team had a job before practice even started? Two people for the shirts, two for the cones.|如果训练开始前，每个人就有分工呢？两个人收衣服，两个人收标志筒。
+ball near|And four for the balls, the captain said. Three balls each. This time, we'll check the names before we pick them up.|队长说，还有四个人收球。每人三个。这次捡起来之前先看名字。
+
+r3-12|有人想坐车吗|books|bus|为了找到更多乘客，埃琳娜把一张空白海报贴到食堂门口。
+book high|On Thursday morning Elena put a blank poster outside the cafeteria. Across the top she wrote one question in bright blue letters.|周四早上，埃琳娜把一张空白海报贴在餐厅外。她用亮蓝色大字在顶端写了一个问题。
+clock near|Where do you need to go after school on Friday? She left a marker on a string and went to class.|周五放学后你需要去哪儿？她留下一支用绳系好的笔，去上课了。
+moon high|By lunch, someone had written the moon in enormous letters. Underneath, another student had drawn a little rocket with a smiling face.|午饭时，已经有人写下两个大字，月球。下面还有人画了带笑脸的小火箭。
+book low|Jay was ready to take the poster down. Elena stopped him. Look at the bottom, she said. Somebody started a list.|杰伊正想取下海报，埃琳娜拦住了他。看底下，她说，有人列了张单子。
+tree near|The library. The park. The bridge by the river. Next to each place was a row of tiny check marks.|图书馆、公园、河边的桥。每个地名旁边都有一排小对勾。
+bus move|Elena added the time the late bus reached each stop. By the end of the day, she had answered questions from three different clubs.|埃琳娜补上晚班车到每站的时间。当天放学前，她已经回答了三个社团的问题。
+bike low|One student wanted to know if he could bring his bike. Jay showed him where he had left his own bike locked up last week.|一个学生想知道能不能带自行车。杰伊给他看自己上周锁车的地方。
+rocket appear|As they packed up, Elena drew a dotted line from the bridge to the little rocket. Next to it she wrote, Walking required.|收东西时，埃琳娜从桥到小火箭画了道虚线，在旁边写上，此段需步行。
+
+r3-13|空荡荡的停车场|station|bus|周五下午突然下起大雨，停车场上只剩埃琳娜和她的吉他。
+raindrop fall|On Friday afternoon, rain hammered against the music room windows. Halfway through practice, Elena saw the soccer team running off the field.|周五下午，大雨敲打着音乐室的窗户。排练到一半，埃琳娜看到足球队跑下了球场。
+ball hide|By the time she finished packing her guitar, the field was empty. Even the orange cones were gone.|等她装好吉他，球场已经空了。连橙色标志筒都不见了。
+clock near|At four fifty five, she hurried to the parking lot under a borrowed umbrella. The yellow bus was there. Nobody was waiting.|四点五十五分，她撑着借来的伞赶到停车场。黄校车在那儿，却没人等车。
+chair low|She climbed aboard and sat in her usual seat. The driver glanced at the clock. Where's your friend with the bike?|她上车坐在老位子。司机看了眼钟。你那个骑车的朋友呢？
+umbrella near|Elena was about to call him when a voice came over the driver's radio. Could you pull around to the gym entrance, please?|埃琳娜刚想打给他，司机的对讲机就响了。能把车开到体育馆门口吗？
+bus move|As the bus turned the corner, Elena saw a crowd under the wide roof by the gym doors. Jay was at the front.|校车转过弯，埃琳娜看到体育馆门口宽屋檐下聚着一群人。杰伊站在最前面。
+coat two|Eight green jackets climbed aboard. Behind them came the art club, three students from the library, and a girl carrying a violin.|八件绿外套上了车。接着是美术社、三个从图书馆来的学生，还有一个拿小提琴的女孩。
+clock high|The captain held up his stopwatch as he passed Elena. Three minutes and twelve seconds, he said. And exactly twelve balls.|队长经过时向埃琳娜举起秒表。三分十二秒，他说。正好十二个球。
+bag low|For the first time all year, Elena had to move her guitar off the seat beside her.|这一年来，埃琳娜头一次得把吉他从旁边座位上拿走。
+
+r3-14|最后一站之后|station|bus|车上坐满了一次就够了吗？两位朋友决定把真正有用的发现带给学校。
+clock near|The following Monday, Jay and Elena brought their passenger count to the school office. They expected a quick decision about the bus.|下周一，杰伊和埃琳娜把乘客人数报给学校办公室。他们以为马上会有决定。
+book low|Instead, the principal asked a question. How many of those students would still take the bus on a sunny day?|校长却问了个问题。如果天气晴朗，那些学生里还有多少会坐车？
+sun high|Jay thought about his bike. He knew exactly what he'd do if the sun came out. He'd ride home along the river.|杰伊想到了自行车。他很清楚要是出太阳，自己会沿河骑车回家。
+book appear|We don't know yet, Elena admitted. But we do know that some students had the wrong map. She showed him both copies.|埃琳娜承认，我们还不知道。但我们知道有些学生拿错了地图。她给校长看了两份地图。
+ball near|Jay explained how the soccer team had changed the way they put away equipment. The captain could now catch the bus every week.|杰伊解释足球队怎样改变收器材的方式。现在队长每周都能赶上车了。
+clock move|The principal offered to keep the route for another month while they counted riders, rain or shine. Then they'd meet again.|校长提出线路再保留一个月，无论晴雨都记录乘客数，到时再开会。
+sun appear|The next Friday was bright and clear. Jay rode his bike. At the bridge, he stopped to let a yellow bus turn ahead of him.|下一个周五阳光灿烂。杰伊骑着车，在桥边停下，让一辆黄校车先转弯。
+coat two|He saw green jackets, a violin case, and Elena waving through the glass. In the window behind her was a new sign.|他看见绿外套、小提琴盒，还有隔着玻璃挥手的埃琳娜。她身后的车窗上有块新牌子。
+rocket high|Last stop, the river bridge. For the moon, please continue on foot.|终点站，河桥。前往月球的乘客请继续步行。

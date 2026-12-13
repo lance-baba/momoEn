@@ -1,0 +1,31 @@
+r3-08|末班车的约定|station|bus|为了保住周五的晚班校车，两位同学决定用一周时间为它寻找乘客。
+clock high|Every Friday at five, a yellow bus left the school parking lot with exactly two passengers. One was Elena. The other was her guitar.|每周五五点，一辆黄色校车载着两位乘客离校。一位是埃琳娜，另一位是她的吉他。
+bag near|Her friend Jay usually rode his bike home after band practice. But on the first Friday in October, he found a flat tire.|乐队排练后，朋友杰伊通常骑车回家。可十月第一个周五，他发现轮胎没气了。
+bike low|He locked his bike by the gym and climbed aboard. Is it always this empty? he asked, looking down the long row of seats.|他把车锁在体育馆旁，上了校车。望着一长排座椅，他问，一直都这么空吗？
+chair two|Enjoy it while you can, Elena said. The school might cancel the late bus next month. They think nobody needs it.|埃琳娜说，趁还能坐，好好享受吧。学校下个月可能取消晚班车。他们觉得没人需要。
+clock low|Without that ride, Elena would have to leave practice forty minutes early to catch the regular bus. She'd probably lose her solo.|没了这趟车，埃琳娜得提前四十分钟离开排练去赶普通校车。她可能会失去独奏机会。
+book near|Jay opened the activity calendar on his phone. Six different clubs met after school on Fridays. Where was everybody going?|杰伊打开手机上的活动日历。周五放学后有六个社团活动。大家都去哪儿了？
+bus move|At the first stop, the driver opened the doors for a line of students. To Jay's surprise, they all shook their heads.|第一站，司机为一队学生打开车门。杰伊吃惊地看到他们全都摇了摇头。
+bike move|They go to our school, he said. I recognize those green team jackets. Why would they turn down a free ride home?|他说，他们是我们学校的。我认得那些绿色队服。他们为什么不愿意免费搭车回家？
+clock appear|Elena gave him a week to find out. Next Friday, she said, let's see if we can fill this bus.|埃琳娜给他一周找答案。她说，下周五，咱们试试看能不能坐满这辆车。
+
+r3-09|过期的路线图|books|bus|队员们宁愿走路去坐另一班车，杰伊发现他们手里拿着旧路线图。
+coat near|On Monday Jay caught up with a student in a green jacket. His name was Max, and he played on the school soccer team.|周一杰伊追上一名穿绿外套的学生。他叫马克斯，是校足球队队员。
+ball move|After practice, Max explained, the team walked to the public bus stop by the grocery store. That bus went to the river.|马克斯解释说，训练后大家走到杂货店旁的公交站。那趟车开往河边。
+bus near|So does the school bus, Jay said. I saw the river from my window on Friday. We stopped right beside the bridge.|杰伊说，校车也去啊。周五我从车窗看到了河，还在桥边停了车。
+book low|Max pulled a folded piece of paper out of his pocket. The route on the map ended at the grocery store.|马克斯从口袋里掏出一张折好的纸。图上的路线到杂货店就结束了。
+book near|Where did you get this? Jay asked. Max took him to the gym. A whole stack of maps sat on a shelf by the door.|杰伊问，这从哪儿拿的？马克斯带他去体育馆。门边架子上放着一整摞地图。
+clock high|In the bottom corner, in print so small they had to lean in to read it, was a date from three years ago.|在最下方的角落里，印着一个三年前的日期，字小得他们得凑近才看清。
+book two|They brought a fresh copy from the school office and compared the routes. The new one had four extra stops, including the bridge.|他们从校办拿来新版对照路线。新图多了四站，包括桥边那站。
+ball jump|Max took a picture to share with the team. That should get us eight more riders, Jay told Elena that afternoon.|马克斯拍下照片发给队友。下午杰伊对埃琳娜说，这样应该能多八名乘客。
+clock low|Make that seven, she said. I just heard from the captain. Practice ends five minutes after the bus leaves.|她说，改成七个吧。我刚收到队长的消息，他的训练要到发车五分钟后才结束。
+
+r3-10|五分钟的差距|park|ball|晚班车能不能多等五分钟？司机带他们看了另一张时间表。
+clock near|Jay had never thought much about what happened to a school bus after the last student got off. He assumed the driver went home.|杰伊从没想过最后一名学生下车后校车还要去哪儿。他以为司机就回家了。
+bus arrive|On Tuesday he and Elena asked the driver if she could leave five minutes later so the soccer captain could ride with his team.|周二他和埃琳娜问司机能不能晚五分钟出发，好让足球队长和队友一起坐车。
+clock low|She showed them a schedule with two schools at the top. After the river stop, she drove across town to pick up the swim team.|她拿出一张抬头有两所学校的时间表。过了河边站，她还要穿过镇子去接游泳队。
+bus move|On a good day, I get there with two minutes to spare, she said. On a rainy day, they're already waiting outside.|她说，顺利时我还能提前两分钟到。下雨天他们早就在外面等着了。
+raindrop fall|Elena pictured a dozen swimmers standing in the rain with wet hair. Maybe changing the bus schedule wasn't such a good idea.|埃琳娜想象着十几个队员头发湿漉漉地站在雨里。改校车时间可能不太合适。
+ball two|Why does the captain stay later than everyone else? she asked Max at lunch. Does he get extra time on the field?|午饭时她问马克斯，队长为什么比别人走得晚？他要加练吗？
+bag near|He gets extra time in the equipment room, Max said. He has to count the balls and put everything away before he leaves.|马克斯说，他得在器材室多待一会儿。走之前得数好足球，放回所有东西。
+clock high|How long would that take if eight people helped? Jay asked. Max grinned. Let's bring a stopwatch to practice and find out.|杰伊问，八个人一起帮忙要多久？马克斯笑了。咱们带个秒表去训练场试试看。

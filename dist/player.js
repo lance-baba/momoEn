@@ -121,7 +121,7 @@ function menu(id,names,selected,change,hint){
  (panel.querySelector('button.on')||panel.querySelector('button')).focus()
 }
 el('stats').onclick=function(){menu('stats',[])};
-function sourceFor(k){return k<12?k+'.mp3':'library/us/'+catalog[k][1]+'.mp3'}
+function sourceFor(k){return k<12?k+'.mp3':k>=536?'listen/'+catalog[k][1]+'.mp3':'library/us/'+catalog[k][1]+'.mp3'}
 // Use the same MP3 and cue boundaries. A separate audio element leaves lesson
 // playback position, the practice timer and the automatic queue untouched.
 var preview=el('preview'),reviewResume=false,reviewStop=0,reviewEnd=0;
@@ -251,11 +251,11 @@ function syncStory(){
   var role=speakers[i]?Number(speakers[i].charAt(n)):0;
   if(row[0].indexOf('lab:')===0)role=+row[0].split(':')[5];
   if(row[0].indexOf('talk:')===0)role=+row[0].split(':')[2];
-  var tag=catalog[i][1]&&catalog[i][1].indexOf('s4-')===0?(role==1?'米娅':'利奥'):role==1?'对话 A':role==2?'对话 B':role>=3?'复盘':stages[level(i)];
+  var tag=i>=526&&role?(role==1?'米娅':'利奥'):role==1?'对话 A':role==2?'对话 B':role>=3?'复盘':i>=536?'旁白':stages[level(i)];
   el('title').textContent=lessons[i][0]+' · '+tag+' · '+(n+1)+'/'+(bank.length-1);
   el('fill').style.width=((n+1)/(bank.length-1)*100)+'%';
   el('en').textContent=row[1];el('cn').textContent=row[2];
-  el('en').className=row[1].length>38?'long':''
+  el('en').className=row[1].length>82?'long extended':row[1].length>38?'long':''
  }
  if(!state.off&&!document.hidden&&window.storyFrame){
   var t=Math.min(.999,Math.max(0,(time-bank[n])/(bank[n+1]-bank[n])));
@@ -306,7 +306,7 @@ function select(k,run,planned,from,album){
  el('fill').style.width='0%';
  if(window.invalidateStory)window.invalidateStory();
  fetchText(k);
- a.src=cut()?'library/us/story-'+k+'.mp3':sourceFor(k);
+ a.src=cut()?'listen/'+k+'.mp3':sourceFor(k);
  speed();showLength();showFamily();mediaTitle();
 
  for(var j=0;j<4;j++)ages[j].className=j==g?'on':'';
@@ -376,7 +376,7 @@ a.ontimeupdate=function(){
  var marks=timeline();
  if(delta>0&&!a.seeking){
   listened+=delta;
-  var offset=cut()?cut()[1]:0;hearWord(i,prev+offset,last+offset);
+  var track=cut();if(!track||track[1])hearWord(i,prev,last,track&&track[1]);
   if(goal>0){
    remaining-=delta/(a.playbackRate||1);
    if(marks&&remaining<=0)for(var j=1;j<marks.length;j++)if(prev<marks[j]-.21&&last>=marks[j]-.21){finish();break}

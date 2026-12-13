@@ -1,0 +1,91 @@
+r1-13|海边来的小客人|sea|penguin|佩妮收到一张画着大海的明信片，决定回去看看老朋友。
+shell|Penny kept a pink shell on the shelf above her bed.|佩妮把一个粉色贝壳放在床头的架子上。
+shell near|Whenever she missed the ocean, she held it to her ear and closed her eyes.|每当她想念大海，就把贝壳贴在耳边，闭上眼睛。
+book|One morning, Pip brought a postcard from her old friend Sam, a little seal.|一天早上，皮普送来一张小海豹山姆寄来的明信片。
+ship|On the front was a picture of a ship with a big white sail.|正面画着一条挂着大白帆的船。
+book|On the back, Sam had written just five words. Come and see our show!|背面山姆只写了五个词。快来看我们的表演！
+bag|Penny packed a towel, a warm sweater and a bag of rolls from Ben's restaurant.|佩妮装好毛巾、暖毛衣和本餐厅里的一袋面包。
+shell|She was about to leave when she remembered the shell. Would it like to see the ocean again, too?|正要出门时她想起了贝壳。它会不会也想再看看大海呢？
+train drive|She slipped it into her pocket and caught the first train to the coast.|她把贝壳装进口袋，赶上了去海边的第一班火车。
+seal arrive|At the station Sam was waving both flippers. You're just in time, he called.|车站里山姆挥着两只鳍。你来得正好，他喊道。
+penguin|Is the show about to start? asked Penny. I haven't even found my seat!|演出要开始了吗？佩妮问。我还没找到座位呢！
+seal|Not quite, said Sam. We still have one little problem.|还没有，山姆说。我们还有个小问题。
+drum|We have a stage, we have a band, and we have a whole beach full of friends.|我们有舞台，有乐队，还有满满一海滩的朋友。
+seal|But we don't have a show. Can you help us make one?|可是我们还没有节目。你能帮我们想一个吗？
+
+r1-14|第一场排练|sea|penguin|大家都想在舞台上做自己最拿手的事，怎么拼成一个节目呢？
+seal|Sam took Penny down to the beach. A flat rock was the stage.|山姆带佩妮来到海边。一块平坦的岩石就是舞台。
+crab|A small crab was walking sideways across it, first one way and then the other.|一只小螃蟹在上面横着走，先往这边，再往那边。
+crab move|That's what I do best, said Crab. I can do it all afternoon.|这是我的拿手好戏，螃蟹说。我可以走一下午。
+seal jump|Sam jumped up and balanced a ball on his nose. What do you think of this?|山姆跳上台，用鼻子顶着球。你觉得这个怎么样？
+ball roll|A gust of wind blew the ball off his nose. It rolled right past Crab.|一阵风把球吹了下来，正好从螃蟹身边滚过。
+crab jump|Crab ran after it, still moving sideways. Penny started to laugh.|螃蟹横着追了过去。佩妮笑了起来。
+ball|Do that again, she said. Only this time, pretend the ball is an egg.|再来一次，她说。这一次，假装球是个蛋。
+penguin|I'll be a mother penguin looking for my egg. Sam, you can help me find it.|我来演找蛋的企鹅妈妈。山姆，你可以帮我一起找。
+seal|Sam put the ball back on his nose. You mean this egg? he asked.|山姆又把球放在鼻子上。你是说这个蛋吗？
+ball fall|He let it drop, and Crab ran after it. This time everyone laughed.|他让球掉下来，螃蟹跟着追。这回大家都笑了。
+drum tap|The drummer played a little tune to go with Crab's quick feet.|鼓手敲了一段短曲，配合螃蟹飞快的脚步。
+bird|Even the birds stopped to watch. One landed right in the middle of the stage.|连小鸟都停下来看。一只落在舞台正中间。
+penguin|Penny looked at the bird and smiled. I think we just found our baby!|佩妮看着小鸟笑了。我想我们找到演宝宝的演员了！
+
+r1-15|红球漂走了|sea|seal|海浪冲走了演出用的红球，小螃蟹想到了一个完全不同的蛋。
+ball|The next morning Sam took the red ball down to the beach for another practice.|第二天早上，山姆带着红球到沙滩上继续排练。
+rock|He left it on the flat rock while he went to find his friends.|他把红球放在平石头上，去找朋友们了。
+boat|When they came back, a wave was washing over the rock.|他们回来时，一道浪正漫过石头。
+ball drift|There went the ball, bobbing up and down on the water!|球漂走了，在水面上一上一下地晃！
+seal|Sam could swim fast, but the water was rough. He stayed on the beach.|山姆游得快，可风浪很大。他留在了沙滩上。
+ship|A fisherman in a boat saw the ball and waved. I'll bring it back at sunset!|船上的渔夫看见球，挥手说，日落时我给你们送回来！
+clock|But our show is right after lunch, said Penny. What can we use for an egg?|可我们午饭后就要表演，佩妮说。能用什么当蛋呢？
+rock|Sam tried a round stone. It was too heavy for his nose.|山姆试了一块圆石头。鼻子顶着太重了。
+balloon|Crab found a balloon, but the wind wouldn't let it stay still.|螃蟹找到一个气球，可风吹得它停不下来。
+crab|Then Crab looked down at the wet sand. I can draw an egg! he said.|接着螃蟹低头看着湿沙子。我可以画个蛋！他说。
+crab spin|With one claw he drew a big circle. With the other he drew a little crack.|他用一只钳子画了个大圆，又用另一只画了条小裂缝。
+bird jump|The little bird hopped into the circle and popped out again.|小鸟跳进圆圈，又蹦了出来。
+penguin|Penny clapped. A picture of an egg was just what they needed.|佩妮拍起手来。画出来的蛋正合适。
+seal|And this time, said Sam, my nose gets a rest!|山姆说，这回我的鼻子能休息了！
+
+r1-16|消失的舞台|sea|crab|海水越涨越高，舞台只剩一个尖尖角了。
+rock low|The friends were ready for their show. But where was their stage?|朋友们准备好表演了。可舞台去了哪儿？
+rock small|Only a tiny corner of the flat rock was sticking out of the water.|那块平石头只剩一个小角露在水面上。
+seal|The tide is coming in, Sam explained. Soon the whole rock will be under water.|山姆解释说，正在涨潮，很快整块石头都会淹没。
+crab move|Crab took three quick steps back. The water was coming up the beach, too.|螃蟹快步后退三步。海水也漫上了沙滩。
+penguin|We can move our stage, said Penny. Let's find a place high up on the sand.|佩妮说，我们可以搬舞台。去沙滩高处找个地方吧。
+towel|They spread a blue towel on the sand to mark the front of the stage.|他们在沙子上铺了条蓝毛巾，当作舞台的前沿。
+shell|Crab made two long lines of shells, one on each side.|螃蟹在舞台两边各排了一长串贝壳。
+umbrella high|The drummer put up a big umbrella so everyone could see where to go.|鼓手撑起一把大伞，让大家知道该往哪里走。
+bird|The little bird flew up to take a look. There's just one thing missing!|小鸟飞上去看了看。还少一样东西！
+crab|Crab checked the shells. Penny checked the towel. Sam checked the umbrella.|螃蟹检查贝壳，佩妮检查毛巾，山姆检查大伞。
+bird|Where are the people who came to see us? asked the bird.|来看表演的观众在哪儿呀？小鸟问。
+rock|Far down the beach, a row of friends was still sitting near the old rock.|沙滩远处，一排朋友还坐在原来的石头旁边。
+drum tap|The drummer began to play. Follow the music, everyone!|鼓手敲了起来。大家跟着音乐来吧！
+crab|Crab led the way to the new stage, walking sideways all the way.|螃蟹带大家去了新舞台，一路都是横着走的。
+
+r1-17|观众也上台|sea|penguin|小鸟怯场了，佩妮请观众来帮忙。
+drum|Three beats on the drum, and the show began.|三声鼓响，演出开始了。
+penguin|Penny came out with her flippers in the air. Oh dear! Where is my egg?|佩妮举着两只鳍走出来。哎呀！我的蛋在哪儿？
+seal|Sam looked behind his ears. He looked under his tail. No egg anywhere!|山姆看看耳朵后面，又找找尾巴下面。哪儿也没有蛋！
+crab move|Crab hurried across the sand, drawing a circle as he went.|螃蟹匆匆横穿沙地，边走边画了个圆。
+penguin|Penny sat beside the circle. Now, she said, we just have to wait.|佩妮坐在圆圈旁。现在，我们只要等着就好。
+bird hide|It was time for the little bird to hop out. But the bird stayed behind the umbrella.|该小鸟跳出来了。可是小鸟躲在伞后面没动。
+bird|There were so many faces looking at her! She felt very small.|那么多双眼睛看着她！她觉得自己好渺小。
+penguin|Penny had an idea. Everyone, close your eyes and listen for the baby!|佩妮想到了办法。大家闭上眼睛，听听宝宝的声音！
+seal|All along the beach, big eyes and little eyes closed tight.|整片沙滩上，大眼睛小眼睛都紧紧闭上了。
+bird near|Penny held out a flipper. The little bird came over and stood beside her.|佩妮伸出一只鳍。小鸟走过来，站在她身旁。
+bird jump|Peep, peep! The bird hopped into the circle. Now open your eyes!|啾啾！小鸟跳进圆圈。现在睁开眼吧！
+drum tap|Everyone clapped. The bird was so happy that she did a little dance.|大家鼓起掌来。小鸟高兴得跳起了一小段舞。
+penguin|That part was new, whispered Sam. Can we keep it in the show?|刚才那段是新加的，山姆悄声说。以后也这样演好吗？
+
+r1-18|一张会唱歌的明信片|sea|penguin|演出结束了，佩妮想给没能来的朋友带点什么回去。
+sun low|At sunset the fisherman came back with the red ball, just as he had promised.|日落时，渔夫果然带着红球回来了。
+ball near|Sam rolled it to the little bird. She rolled it back with her beak.|山姆把球滚给小鸟。小鸟用嘴把球顶回来。
+book|Penny sat on the sand with a blank postcard. She wanted to tell Pip all about the show.|佩妮拿着一张空白明信片坐在沙滩上。她想把演出讲给皮普听。
+brush|She drew the umbrella, the line of shells and the little bird doing her dance.|她画下大伞、排成行的贝壳，还有跳舞的小鸟。
+drum|But how do you draw the sound of a drum? she asked.|可是鼓声怎么画呢？她问。
+crab|And how do you draw the sound of a hundred friends clapping?|还有一百个朋友一起鼓掌的声音，又怎么画呢？
+shell|She reached into her pocket and found the pink shell she had brought from home.|她把手伸进口袋，摸到了从家带来的粉色贝壳。
+shell near|She held it to her ear. She could hear a soft, steady sound.|她把贝壳贴在耳边，听见一阵轻柔平稳的声音。
+drum tap|She tapped the shell three times. Then she clapped her flippers together.|她敲了三下贝壳，又把两只鳍拍在一起。
+book|On the back of the postcard she wrote, Tap three times, then clap with me!|她在明信片背面写下，轻敲三下，再跟我一起拍手！
+train drive|The next day Pip met her at the station. She handed him the card and the shell.|第二天，皮普到车站接她。佩妮把卡片和贝壳递给他。
+bunny|He read the words, tapped the shell and clapped his paws.|他读完那句话，敲了敲贝壳，拍起爪子。
+bird|And all the way home, Penny taught him the little bird's dance.|一路回家，佩妮教他跳小鸟的舞。

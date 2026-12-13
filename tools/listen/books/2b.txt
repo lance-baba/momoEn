@@ -1,0 +1,109 @@
+r2-07|旧风筝上的名字|room|kite|诺拉在旧风筝上找到了外公小时候写的字。
+box|On the first day of spring break, Nora helped her grandpa clean out the closet.|春假第一天，诺拉帮外公清理储物柜。
+box big|Behind a box of winter coats, she found a long package wrapped in brown paper.|冬衣箱后面，有个用牛皮纸包着的长包裹。
+kite appear|She opened it carefully. Inside was a beautiful kite shaped like a bird, with two long blue tails.|她小心打开，里面是一只漂亮的鸟形风筝，拖着两条蓝尾巴。
+bird|Grandpa put on his glasses. Well, hello, Bluebird! I haven't seen you in years.|外公戴上眼镜。你好呀，蓝鸟！好多年没见了。
+book|On the back of the kite, someone had written two names in pencil. One of them was Grandpa's.|风筝背面有人用铅笔写了两个名字，其中一个是外公的。
+kite|Who's Rosa? Nora asked. Was she your sister?|罗莎是谁？诺拉问。是您的姐妹吗？
+tree|She lived next door, said Grandpa. Every spring we entered the kite festival together.|她以前住在隔壁，外公说。每年春天，我们都一起参加风筝节。
+kite low|But Bluebird never got to fly. A big storm came through town, and the festival was canceled.|可蓝鸟一直没飞过。那年镇上来了场大风暴，风筝节取消了。
+bus|That summer we moved away. I took the kite along, but Rosa kept the string.|那年夏天我们搬家了。我带走了风筝，线还在罗莎那里。
+clock|Nora checked the calendar on the kitchen wall. This year's festival was only a week away.|诺拉看看厨房墙上的日历。今年的风筝节只剩一周了。
+kite near|What if we finish what you started? she asked, holding up the kite.|她举起风筝。要不我们把当年的事情做完？
+kite|Grandpa smiled. First we'll have to find out if this old bird still has two good wings.|外公笑了。首先得看看这只老鸟的两只翅膀还好不好用。
+
+r2-08|翅膀上的补丁|room|kite|修补旧风筝该用什么材料？诺拉找到一袋特别的纸。
+sun high|Nora held Bluebird up to the window. Sunlight came through three little holes in one wing.|诺拉把蓝鸟举到窗前，阳光从一侧翅膀上的三个小洞透了过来。
+leaf|The paper felt as thin as a dry leaf. She was afraid to touch it.|纸薄得像干树叶，她都不敢碰。
+book|We could cover the holes with these stickers, she said. I've got stars in every color.|可以用贴纸盖住洞，她说。我有各种颜色的星星贴纸。
+star|She put a shiny gold star on the table. Grandpa gave her a piece of the old wrapping paper.|她把一颗金星放在桌上。外公递给她一片旧包装纸。
+star near|Try the sticker on this first. Now see what happens when you try to move it.|先贴在这上面。现在看看挪动它会怎么样。
+book|Nora pulled up one corner. A piece of the paper came away with the star.|诺拉揭起一个角，一小片纸跟着星星一起掉了下来。
+kite|That could make the holes even bigger, she said. What did you use when you were little?|那样洞会更大，她说。您小时候用什么？
+bag|Grandpa reached back into the brown package. A small bag was stuck inside one end.|外公又伸手去摸牛皮纸包，一头粘着一个小袋子。
+kite|It was full of little pieces of blue paper, left over from the day they made the kite.|里面是做风筝那天剩下的一小片一小片的蓝纸。
+brush|Together they brushed a little paste around the holes and laid the pieces gently on top.|他们一起在洞边刷上一点浆糊，轻轻盖上蓝纸片。
+bird|The patches looked like feathers. Nora added one more on the other wing, just for luck.|补丁像羽毛。诺拉在另一侧也加了一片，希望带来好运。
+clock|They left Bluebird on the table overnight. Tomorrow would be the first flight.|他们让蓝鸟在桌上晾一夜。明天就要第一次试飞了。
+
+r2-09|飞不高的蓝鸟|park|kite|风筝一飞起来就打转，外公建议先看看两条尾巴。
+tree|After breakfast, Nora and Grandpa walked to a wide field, far from the road and the trees.|早饭后，诺拉和外公来到远离道路和树木的空地。
+leaf|There was just enough wind to lift the leaves along the edge of the field.|风刚好能吹起空地边上的叶子。
+kite up|Nora held the string. Grandpa lifted Bluebird high above his head and let go.|诺拉握着线，外公把蓝鸟高高举过头顶，松开手。
+kite spin|For one wonderful moment the kite climbed straight up. Then it turned in a tight circle and fell.|有那么一瞬间，风筝直直升空。接着它转了个小圈，跌了下来。
+kite low|Nora tried again. This time it turned twice before it landed in the grass.|诺拉再试一次，这回转了两圈才落在草地上。
+bird|Did we put too many patches on the wing? she asked. Should we take one off?|是不是翅膀上的补丁太多了？她问。要撕掉一片吗？
+kite|Let's look at the whole bird before we change anything, Grandpa said.|外公说，先看看整只鸟，再决定改什么。
+scarf two|They spread the two blue tails out on the grass. One ended near Nora's knee.|他们把两条蓝尾巴摊在草上。一条到诺拉膝盖旁。
+scarf|The other went all the way past her foot. A piece was missing from the short one!|另一条一直超过她的脚。短的那条少了一截！
+kite|Nora remembered a strip of blue cloth at the bottom of the package.|诺拉想起包裹底下有一条蓝布。
+bag|She had used it to tie up the bag of extra paper. Now she knew where it belonged.|她用它系住了装剩纸的袋子。现在她知道它本来在哪里了。
+kite high|With both tails the same length, Bluebird rose slowly and stayed up for a whole minute.|两条尾巴一样长了，蓝鸟慢慢升起，在空中待了整整一分钟。
+
+r2-10|背面的第三行字|room|kite|在一处折痕下，诺拉发现了寻找罗莎的新线索。
+table|That evening Nora laid the kite on the table to check the new patches.|当晚，诺拉把风筝放在桌上检查新补丁。
+lamp|As she turned on the lamp, she saw a line of tiny letters below the two names.|打开台灯时，她在两个名字下面发现一行小字。
+book|The writing had been hidden in a fold. It said, Made at the Blue Door Club.|字藏在折痕里，写着“制作于蓝门俱乐部”。
+bird|Grandpa, what was the Blue Door Club? Was it a club for people who made kites?|外公，蓝门俱乐部是什么？是做风筝的俱乐部吗？
+book|Oh, we made all kinds of things there, he said. Boats, puppets, even a little wooden train.|哦，我们什么都做，他说。船、木偶，甚至还有木头小火车。
+tree|It was a room at the back of the library. You went in through a bright blue door.|就在图书馆后面的房间里，从一扇亮蓝色的门进去。
+bike|Nora knew the library well. She rode her bike there every week to pick out new books.|诺拉很熟悉那座图书馆。她每周都骑车去选新书。
+book|She didn't remember a blue door. But she knew someone who might.|她不记得有扇蓝门。但她知道有个人可能记得。
+clock|The next morning she called the librarian. Do you still have a club that makes things?|第二天早上她给管理员打电话。你们还有做手工的俱乐部吗？
+box|We certainly do. We're making kites today, in fact. Would you like to join us?|当然有。其实我们今天就在做风筝。你想来吗？
+kite|Nora looked at Bluebird. Can I bring a kite that somebody made there a very long time ago?|诺拉看看蓝鸟。我能带一只很久以前有人在那里做的风筝吗？
+book|Please do, said the librarian. Our teacher loves old kites.|请带来吧，管理员说。我们的老师很喜欢老风筝。
+
+r2-11|蓝门俱乐部|books|kite|现在的门已经是绿色的，但房间里有人一眼就认出了蓝鸟。
+book|The librarian led Nora and Grandpa past the shelves and down a long, narrow hall.|图书管理员带着诺拉和外公穿过书架，走过一条狭长的走廊。
+tree|At the very end was a green door. Grandpa stopped and put a hand on the frame.|尽头有一扇绿门。外公停下，把手放在门框上。
+leaf|A little bit of green paint had come off. Underneath it was bright blue.|一小块绿漆掉了，下面是亮蓝色。
+kite|Inside the room, children were working on paper fish, dragons and birds of every size.|房间里，孩子们在做大大小小的纸鱼、纸龙和纸鸟。
+bird|A woman in a red sweater came over. She looked at Nora's kite and started to laugh.|一位穿红毛衣的女士走过来，看着诺拉的风筝笑了。
+kite near|I know that bird, she said. I made one of those wings!|她说，我认识这只鸟。其中一只翅膀是我做的！
+bear|Grandpa looked at her over his glasses. Rosa? Is that really you?|外公从眼镜上方看着她。罗莎？真的是你吗？
+bird|It took Rosa a moment to recognize him. Then she gave him a great big hug.|罗莎过了一会儿才认出他，然后给了他一个大大的拥抱。
+book|The children gathered around to hear the story of the storm and the festival that never happened.|孩子们围过来，听他们讲那场风暴和没能办成的风筝节。
+box|When Grandpa finished, Rosa reached into a drawer and pulled out a wooden handle.|外公讲完，罗莎从抽屉里拿出一个木把手。
+kite|Around it was a long piece of string. I believe this goes with your kite, she said.|上面缠着一根长线。她说，我想这是配你们这只风筝的。
+star|Nora could hardly believe it. Both halves of the team were together again.|诺拉简直不敢相信。当年的两位搭档又凑齐了。
+
+r2-12|风筝节的新规矩|books|kite|今年的参赛队伍要有三名成员，第三位要做什么？
+book|Rosa opened a folder and handed Nora a form for the festival.|罗莎打开文件夹，把风筝节报名表递给诺拉。
+book|Each team needs three people this year, she said. One person to hold the kite, one to fly it, and one to tell its story.|她说，今年每队三个人。一个举风筝，一个放风筝，还有一个讲它的故事。
+kite|Grandpa could hold Bluebird. Rosa could fly it. That left the story for Nora.|外公可以举蓝鸟，罗莎可以放风筝，讲故事就留给了诺拉。
+mic|Do I have to talk into a microphone in front of everyone? she asked.|我得当着所有人的面对着麦克风说话吗？她问。
+bird|She loved telling stories at home. At school, even reading one sentence aloud made her knees shake.|她喜欢在家讲故事。在学校，哪怕只朗读一句，她的膝盖也会发抖。
+book|You can write it down and let someone else read it, Rosa said. Or you can try it here first.|罗莎说，你可以写下来请别人读，也可以先在这里试一试。
+kite|Nora stood in front of the children and held the kite against her chest.|诺拉站到孩子们面前，把风筝抱在胸前。
+book|She began with the date of the old festival. Halfway through the first sentence, she lost her place.|她从当年风筝节的日期开始讲。第一句讲到一半，她就忘了讲到哪儿了。
+bird|A little boy raised his hand. Why does the bird have two different kinds of feathers?|一个小男孩举起手。这只鸟为什么有两种不同的羽毛？
+kite near|Nora showed him the patches. Then someone asked about the tails, and she told that story, too.|诺拉给他看补丁。又有人问起尾巴，她也讲了那件事。
+mic|By the time the children ran out of questions, Nora had forgotten to be afraid.|等到孩子们问完，诺拉早就忘了害怕。
+
+r2-13|风停了|park|kite|好不容易等到风筝节，旗子却纹丝不动。
+sun|The morning of the festival was warm and bright. The sky was blue, and not a single leaf was moving.|风筝节那天早上暖洋洋的，天空湛蓝，连一片树叶都不动。
+kite low|Hundreds of kites lay on the grass. A long red dragon lay beside a family of yellow fish.|几百只风筝躺在草地上。长长的红龙旁边是一家黄色的小鱼。
+bird|After all those years, said Grandpa, it looks as if Bluebird will have to wait a little longer.|外公说，等了这么多年，看来蓝鸟还得再等一会儿。
+mic|A voice came over the speakers. We'll start with the stories while we wait for the wind!|扬声器里传来声音。等风的时候，咱们先讲故事吧！
+clock|Nora's team was first. She felt her knees begin to shake again.|诺拉的小队排第一。她觉得膝盖又开始发抖了。
+kite|She looked down at Bluebird, then out at the people sitting on the grass.|她低头看看蓝鸟，又看看坐在草地上的人们。
+mic|Does anybody want to know why this bird has two different kinds of feathers? she asked.|有谁想知道这只鸟为什么有两种不同的羽毛吗？她问。
+star|Seven hands went up. One of them belonged to the little boy from the library.|七只手举了起来。有一只是图书馆里那个小男孩的。
+book|Nora told them about the holes, the missing tail and the little blue door under the green paint.|诺拉讲了破洞、丢失的尾巴，还有绿漆下的蓝门。
+leaf shake|Just as she finished, a leaf blew across her shoe. Then another one landed in her hair.|她刚说完，一片叶子掠过鞋面，又一片落在头发上。
+kite up|Behind her, the two long blue tails began to dance.|她身后，两条长长的蓝尾巴开始舞动了。
+
+r2-14|蓝鸟终于飞起来了|park|kite|蓝鸟在空中盘旋，诺拉有了明年春天的计划。
+kite|Rosa took the wooden handle. Grandpa held Bluebird up and waited for her signal.|罗莎握住木把手，外公举起蓝鸟，等着她发信号。
+leaf|The first little breeze went by. Rosa waited. Then a stronger wind came across the field.|第一阵微风过去了。罗莎等了等，接着一阵更大的风吹过草地。
+kite up|Now! she called. Grandpa let go, and the kite rose above the crowd.|就是现在！她喊道。外公松开手，风筝飞过人群头顶。
+kite high|Rosa let out the string a little at a time. Soon Bluebird was higher than the tallest tree.|罗莎一点点放线。很快，蓝鸟比最高的树还高。
+bird|Nora looked at her grandpa. He was laughing like a little boy.|诺拉看看外公。他笑得像个小男孩。
+kite near|Your turn, said Rosa. She showed Nora how to hold the handle with both hands.|轮到你了，罗莎说。她教诺拉怎样双手握住把手。
+bird|For a moment Nora could feel every little change in the wind, all the way down the string.|那一刻，诺拉能感觉到风的每一点变化都沿着线传下来。
+sun low|They took turns until the sun was low and the last few families were packing up.|他们轮流放风筝，直到太阳西斜，最后几家人也在收拾东西了。
+book|Before they left, Rosa took a pencil from her pocket. There's one more thing we need to do.|离开前，罗莎从口袋里拿出一支铅笔。我们还有一件事要做。
+kite|She turned Bluebird over. Under the two old names she wrote a new one. Nora.|她把蓝鸟翻过来，在两个旧名字下面写了个新名字。诺拉。
+book|Next Saturday, Nora said, let's meet at the library. I have an idea for another bird.|诺拉说，下周六咱们图书馆见。我想到另一只鸟该怎么做了。
+bird two|This one, she added, is going to have a friend to fly with.|她又说，这样蓝鸟就有个一起飞的朋友了。

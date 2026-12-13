@@ -1,0 +1,101 @@
+r0-09|小鸭的泡泡|sea|duck|小鸭想把亮晶晶的泡泡送给妈妈。
+duck|Little Duck swims with Mama in the pond.|小鸭和妈妈在池塘里游泳。
+fish low|A fish swims by, deep down in the water.|水底游过一条鱼。
+fish up|Up comes a bubble. A big shiny bubble!|一个大大的、亮亮的泡泡浮上来了！
+sun|Little Duck can see the sun in it.|小鸭在泡泡里看见了太阳。
+rainbow|Now there's a tiny rainbow in it, too.|现在里面还有一道小彩虹。
+duck near|Mama, this one is for you!|妈妈，这个送给你！
+fish gone|Little Duck touches the bubble. Pop!|小鸭碰碰泡泡。啪！
+duck bow|Oh, no. Where did my present go?|哎呀，我的礼物去哪儿了？
+fish|Fish blows two more bubbles.|小鱼又吹了两个泡泡。
+fish high|One goes up. One floats away.|一个升上去，一个飘远了。
+duck|How can I keep a bubble for Mama?|我怎么才能给妈妈留住一个泡泡呢？
+duck near|Mama swims close and gives Duck a kiss.|妈妈游过来，亲亲小鸭。
+fish appear|Let's watch the next one together.|咱们一起看下一个吧。
+rainbow grow|A new bubble grows between them.|一个新泡泡在它们中间慢慢变大。
+rainbow|Two little rainbows shine in two pairs of eyes.|两双眼睛里映出了两道小彩虹。
+
+r0-10|排好队，过小桥|park|duck|三只小鸭过桥，有一只不敢走。
+tree|Three little ducks come to a bridge.|三只小鸭来到桥边。
+duck two|One in front. One in the middle. One in back.|一只在前，一只在中间，一只在后。
+duck move|The first duck walks across. Step by step.|第一只小鸭走过了桥。一步一步。
+duck jump|The second duck hops across. Hop by hop.|第二只小鸭跳过了桥。一蹦一蹦。
+duck low|The last little duck sits down.|最后那只小鸭坐下了。
+duck|It's too high for me!|这儿太高了，我不敢！
+fish low|The water looks so far away.|水面看起来好远啊。
+duck near|The first duck comes back to help.|第一只小鸭回来帮忙了。
+duck two|The second duck comes back, too.|第二只小鸭也回来了。
+duck|Let's all walk across together.|我们一起走过去吧。
+duck near|The little duck gets in the middle.|胆小的小鸭站到了中间。
+duck move|One step, two steps, three steps, four.|一步，两步，三步，四步。
+duck jump|One little hop, and we're on the grass!|再轻轻一跳，我们到草地上了！
+tree|The little duck looks back at the bridge.|小鸭回头看看小桥。
+duck|Can we do that again? I'll go first!|能再走一遍吗？这回我走前面！
+
+r0-11|一只小红靴|rain|duck|一只红靴子在水面上漂，小鸭要找到它的主人。
+boot drift|A red boot floats down the stream.|一只红靴子顺着小溪漂下来。
+boot near|Little Duck pushes it to the bank.|小鸭把它推到了岸边。
+boot|One boot. No foot. Who lost a boot?|一只靴子，没有脚丫。谁丢了靴子？
+frog jump|Here comes Frog with two wet feet.|青蛙来了，两只脚湿漉漉的。
+boot big|Frog tries it on. Much too big!|青蛙试一试。太大啦！
+cow|Here comes Cow with four muddy feet.|奶牛来了，四只脚都是泥。
+boot small|Cow tries it on. Much too small!|奶牛试一试。太小啦！
+duck bow|Duck puts an ear to the ground.|小鸭把耳朵贴近地面。
+boot tap|Listen. Thump, pat. Thump, pat.|听。咚，啪。咚，啪。
+bunny arrive|Here comes Bunny, walking very slowly.|小兔走来了，走得特别慢。
+boot|One foot has a boot. One foot has a sock.|一只脚穿着靴子，另一只只穿了袜子。
+boot near|Is this your boot, Bunny?|小兔，这是你的靴子吗？
+bunny jump|Yes! I lost it when I jumped too high.|对呀！我跳得太高，把它弄丢了。
+boot two|Now both boots are back on Bunny's feet.|两只靴子都回到了小兔脚上。
+boot tap|Thump, thump. Thump, thump. That's better!|咚咚，咚咚。这下好多了！
+
+r0-12|送一朵花|park|duck|小鸭不想摘花，怎样才能让朋友看到花呢？
+flower|Little Duck finds a flower by the water.|小鸭在水边发现一朵花。
+flower grow|It has a yellow middle and white petals.|黄黄的花心，白白的花瓣。
+duck bow|Duck leans in for a sniff.|小鸭凑过去闻一闻。
+flower near|Oh, how sweet! I want to show Bear.|真香呀！我想给小熊看看。
+bee|Bee is having breakfast on the flower.|蜜蜂正在花上吃早饭。
+butterfly|Butterfly is resting on a petal.|蝴蝶正在花瓣上休息。
+snail low|Snail is keeping cool under a leaf.|蜗牛正在叶子底下乘凉。
+duck|If I pick the flower, where will they go?|我要是把花摘走，它们去哪儿呢？
+duck move|Duck runs home without the flower.|小鸭空着手跑回家。
+bear|Bear, put on your shoes. Come with me!|小熊，穿好鞋。跟我来！
+bear move|Down the path and around the pond they go.|它们沿着小路绕过池塘。
+flower appear|Surprise! Here's a flower for you to see.|惊喜！带你来看一朵花。
+bear bow|Bear sits down beside the flower.|小熊在花旁边坐下了。
+bee near|There's even a little bee to say hello.|还有只小蜜蜂飞来打招呼。
+flower|Thank you, Duck. Can we visit again tomorrow?|谢谢你，小鸭。明天我们还能来看它吗？
+
+r0-13|面包屑小路|park|duck|小鸭一路撒下面包屑，回头一看却不见了。
+basket|Duck and Bear pack a basket for lunch.|小鸭和小熊装好午餐篮。
+tree|They walk into the woods to find a shady spot.|它们走进树林，想找个阴凉的地方。
+bear|How will we find our way back, Duck?|小鸭，我们怎么找到回去的路呢？
+basket|I'll drop a few crumbs from my bread.|我会从面包上撒点碎屑。
+tree|A crumb by the tree. A crumb by the log.|树旁一粒，圆木旁一粒。
+rock|A little row of crumbs by the big gray rock.|大灰石旁还有一小排。
+apple|They eat their lunch and share an apple.|它们吃了午餐，分着吃了个苹果。
+basket|Time to go home. Let's follow the crumbs.|该回家了。跟着面包屑走吧。
+rock|But the rock is bare. The crumbs are gone!|可是石头旁空空的，面包屑没了！
+bird bow|A little bird pecks at one last crumb.|一只小鸟啄起最后一粒面包屑。
+bear|Oh, Bird! We need to get home.|哎呀，小鸟！我们得回家呀。
+bird up|Bird flies up high. I can see your pond!|小鸟飞到高处。我能看见你们的池塘！
+bird move|Follow me past the rock and the log.|跟我来，经过石头，再绕过圆木。
+tree|One more tree, and there's the water.|再经过一棵树，水面就在眼前。
+duck jump|Home again! Three friends wave goodbye.|到家啦！三个朋友挥手道别。
+
+r0-14|池塘里的月亮|night|duck|小鸭以为月亮掉进水里了。
+moon high|It's almost bedtime at the pond.|池塘边快到睡觉时间了。
+moon low|Little Duck sees a round white moon in the water.|小鸭看见水里有一轮圆圆的白月亮。
+moon|Oh, Moon! Did you fall in?|哎呀，月亮！你掉进去了吗？
+duck move|Duck swims out to help the moon.|小鸭游出去帮月亮。
+moon shake|The moon breaks into little bits of light.|月亮碎成一小片一小片的光。
+duck|Duck stops swimming. Everything is still.|小鸭不游了。四周静悄悄的。
+moon grow|Slowly, the bits come back together.|慢慢地，那些小光片又合到一起。
+moon|There you are! Let me get a boat.|你回来啦！我去找条船。
+boat arrive|Duck brings a little toy boat.|小鸭带来一条玩具小船。
+moon low|But the moon slips right under it.|可是月亮从船底下溜了过去。
+duck near|Mama comes over. Look up, little Duck.|妈妈走过来。小鸭，往上看。
+moon high|There's the moon, high in the sky!|月亮在那儿呢，高高地挂在天上！
+moon|The pond is like a big mirror, says Mama.|妈妈说，池塘就像一面大镜子。
+duck bow|Duck looks down and sees a little beak.|小鸭低头，看见了一张小嘴巴。
+duck|Hello, little me. Good night, big Moon.|你好，小小的我。晚安，大大的月亮。

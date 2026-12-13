@@ -1,0 +1,110 @@
+r0-15|小熊的纸箱火车|room|bear|小熊只有一个空箱子，怎样才能开一列长火车？
+box|Bear has a box. A big box. An empty box.|小熊有个大大的空箱子。
+box near|He climbs inside and sits down.|他爬进去坐下。
+train|All aboard! This is the little red train.|上车喽！这是红色小火车。
+bunny jump|Bunny hops over. Can I come, too?|小兔蹦过来。我也能上车吗？
+box|Bear moves over to make room for Bunny.|小熊往旁边挪，给小兔腾地方。
+bunny near|Two friends in a box. Two happy faces.|一个箱子，两个朋友，两张笑脸。
+duck arrive|Duck waddles in. Is there room for me?|小鸭摇摇摆摆地来了。有我的位置吗？
+box shake|Bear wiggles. Bunny wiggles. The box is full.|小熊扭扭，小兔扭扭。箱子满了。
+duck|I have a box at home, says Duck.|小鸭说，我家也有一个箱子。
+box two|Back comes Duck with a little blue box.|小鸭带回了一个蓝色小箱子。
+train|Let's put it right behind the red one.|咱们把它放在红箱子后面。
+duck near|Now Duck has a seat by the window.|这下小鸭有个靠窗的座位了。
+dog|Dog has a box for his toys.|小狗有个装玩具的箱子。
+cat|Cat has a box for her bed.|小猫有个当床的箱子。
+box arrive|Soon there are boxes all across the room.|很快，箱子从房间这头排到了那头。
+train drive|Choo, choo! The long train is ready to go.|呜呜！长长的火车准备出发啦。
+bear|Where are we going, Bear?|小熊，我们去哪里呀？
+apple|To the kitchen, of course. It's time for a snack!|当然是去厨房。该吃点心啦！
+
+r0-16|小火车上的苹果|cafe|bear|小熊只剩一个苹果，车上的朋友却都饿了。
+train drive|The little red train is coming into the kitchen.|红色小火车开进厨房了。
+basket|Bear reaches for the snack basket.|小熊伸爪去拿点心篮。
+apple|Inside is one big, bright red apple.|里面有一个又大又红的苹果。
+bear|Bear is hungry. His tummy makes a noise.|小熊饿了，肚子咕噜响。
+bunny|Bunny is hungry, too. So is Duck.|小兔也饿了，小鸭也是。
+dog|Dog would like a bite. Cat would like a bite.|小狗想吃一口，小猫也想吃一口。
+apple|Bear looks at the apple. Just one apple!|小熊看看苹果。只有一个呀！
+apple near|He takes it to Grandma. Can you help us?|他拿着苹果去找奶奶。您能帮帮我们吗？
+plate|Grandma comes back with a big plate.|奶奶端着大盘子回来了。
+apple two|On the plate are five little pieces of apple.|盘子里有五小块苹果。
+bunny|One for Bunny, sitting up front.|一块给坐在前面的小兔。
+duck|One for Duck in the little blue box.|一块给蓝箱子里的小鸭。
+dog|One for Dog and one for Cat.|一块给小狗，一块给小猫。
+apple near|And the last little piece is for Bear.|最后一小块给小熊。
+train|For a moment, the train is very quiet.|火车上安静了一会儿。
+apple shake|Then, crunch, crunch, crunch, all down the line!|然后，咔嚓咔嚓，整列车都响起来了！
+plate|Grandma smiles. Now that's a noisy train.|奶奶笑了。这火车可真响。
+
+r0-17|站台上的小熊|station|bear|一只玩具熊落在站台上，谁会回来找它？
+train|Bear waves as the little train pulls away.|小熊挥挥手，小火车开走了。
+chair|There is something on the seat beside him.|旁边的座位上有个东西。
+doll|It's a toy bear with a little red scarf.|是一只围着小红围巾的玩具熊。
+bear near|Hello, little bear. Did you miss your train?|你好，小熊。你没赶上火车吗？
+scarf|The toy bear says nothing at all.|玩具熊一句话也没说。
+bear|Are you waiting for a friend? I'll wait with you.|你在等朋友吗？我陪你等。
+bus arrive|Here comes a bus. Off steps a little pig.|公交车来了，下来一只小猪。
+pig|Is this your bear? No, my bear is pink.|这是你的熊吗？不，我的熊是粉红色的。
+bike|Here comes a bike with a basket on the back.|来了一辆车后带篮子的自行车。
+sheep|Is this your bear, Sheep? Mine is at home.|绵羊，这是你的熊吗？我的在家呢。
+train arrive|Look! The little train is coming back.|看！小火车开回来了。
+bunny jump|Bunny jumps off and runs to the seat.|小兔跳下车，朝座位跑来。
+scarf|My little bear! I knew I'd find you here.|我的小熊！我就知道你在这儿。
+bunny near|Bunny gives the toy bear a hug.|小兔抱了抱玩具熊。
+bear near|Then she gives the big bear a hug, too.|然后又抱了抱大熊。
+scarf|Thank you for keeping my friend company.|谢谢你陪着我的朋友。
+
+r0-18|不想走的轮子|room|bear|玩具火车停住了，原来轮子上藏着一个小秘密。
+train drive|Round the rug goes Bear's toy train.|小熊的玩具火车绕着地毯跑。
+chair|Past the chair and under the table.|经过椅子，钻过桌底。
+train|Then it stops. Right in the middle of the track.|火车突然停了，就停在轨道中间。
+bear bow|Bear gets down on his tummy to look.|小熊趴下来瞧了瞧。
+train shake|He gives the train a little push. No luck.|他轻轻推了一下火车。没用。
+block|Is there a block in the way?|是不是积木挡路了？
+block gone|Bear moves all the blocks. The train still won't go.|小熊挪走所有积木。火车还是不走。
+train|He turns the train over to look at the wheels.|他翻过火车看看轮子。
+train spin|This wheel turns. That wheel turns.|这个轮子转，那个轮子也转。
+train|But one little wheel won't turn at all.|可是有个小轮子一点也不转。
+scarf|A long red thread is wrapped around it.|一根长长的红线缠在上面。
+scarf move|Dad helps Bear pull it off, a little at a time.|爸爸帮小熊一点一点地解开线。
+train spin|Now all the wheels can turn together.|现在所有轮子都可以一起转了。
+cat|Cat comes in with a ball of red yarn.|小猫带着一团红毛线进来。
+bear|Oh, Cat! I think we found something of yours.|哎呀，小猫！我们好像找到你的东西啦。
+train drive|Away goes the train, all around the rug again.|火车又出发了，绕着地毯跑呀跑。
+
+r0-19|开往海边的火车|sea|bear|小熊第一次听见海浪声，想把声音装进包里带回家。
+train drive|Today, Bear rides a real train with Grandpa.|今天，小熊和爷爷坐上了真正的火车。
+bag|He has a little bag for the things he finds.|他带了个小包，准备装找到的宝贝。
+tree|Out the window he sees trees and houses.|他看见窗外有树，还有房子。
+boat appear|Then he sees a boat. And another boat!|接着他看见一条船。又有一条！
+train|Here we are, says Grandpa. Smell that air!|爷爷说，我们到了。闻闻这空气！
+rock|Bear picks up a smooth stone on the beach.|小熊在沙滩上捡起一块光滑的石头。
+rock bag|Into the bag it goes.|放进小包里。
+shell|Next he finds a shell with a pink stripe.|接着他找到一个有粉红条纹的贝壳。
+shell bag|There is room in the bag for that, too.|小包里也装得下它。
+boat|The waves roll in. The waves roll out.|海浪涌上来，海浪退回去。
+bag|Bear holds his bag wide open.|小熊把包口张得大大的。
+bear|I want to take that sound home, he says.|他说，我想把这个声音带回家。
+shell near|Grandpa holds the shell up to Bear's ear.|爷爷把贝壳放到小熊耳边。
+shell|Bear listens. It sounds a little like the sea!|小熊听了听。听起来有点像大海！
+train drive|On the train home, Bear closes his eyes.|在回家的火车上，小熊闭上眼。
+shell|With the shell by his ear, he's back on the beach.|贝壳贴在耳边，他仿佛又回到了沙滩上。
+
+r0-20|小熊开夜车|night|bear|小熊在床上开起了夜班火车，乘客一个接一个睡着了。
+bed|It's dark outside. Bear is wide awake.|外面天黑了，小熊一点也不困。
+blanket|He pulls his blanket up to his chin.|他把毯子拉到下巴边。
+train|This bed is a train, he whispers.|他小声说，这张床是一列火车。
+moon|We're going all the way to the moon.|我们要一直开到月亮上去。
+bunny|His toy bunny sits on the pillow.|他的玩具兔坐在枕头上。
+dog|His toy dog curls up by his feet.|他的玩具狗蜷在脚边。
+star high|First stop, the little star by the window.|第一站，窗边的小星星。
+bunny sleep|Bunny is already asleep. Let's go very quietly.|小兔已经睡着了。我们轻轻地走吧。
+cloud drift|Next stop, a soft white cloud.|下一站，一朵软软的白云。
+dog sleep|Dog is snoring, just a little bit.|小狗在打呼噜，声音很轻很轻。
+moon|The moon is getting closer. Bear can see a smile.|月亮越来越近了。小熊看见一张笑脸。
+bear bow|He gives a big, slow yawn.|他慢慢地打了个大哈欠。
+star|Is anybody getting off at the moon?|有谁要在月亮站下车吗？
+bed|Nobody says a word. Not even Bear.|没有谁说话。连小熊也没出声。
+blanket|Mama tucks the blanket around three sleepy friends.|妈妈给三个困困的小伙伴掖好毯子。
+train|The night train can rest until morning.|夜班火车可以休息到明天早上了。

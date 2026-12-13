@@ -1,0 +1,132 @@
+r0-26|晚风送来一条围巾|park|cat|小猫想把围巾还给夜路上有点冷的朋友。
+tree|The wind is blowing, and the sun is going down.|风吹起来了，太阳要落山了。
+scarf drift|A long blue scarf floats over the fence.|一条长长的蓝围巾飘过篱笆。
+scarf near|It wraps itself around Cat's little legs.|它绕在了小猫的腿上。
+cat|What a soft scarf! Who is out in the cold without it?|好软的围巾！谁没戴围巾在外面挨冻呢？
+tree|Cat carries the scarf to the big oak tree.|小猫把围巾带到大橡树下。
+bird high|Bird, did you lose a blue scarf in the wind?|小鸟，风把你的蓝围巾吹跑了吗？
+bird|No, my feathers keep me nice and warm.|没有呀，我的羽毛可暖和了。
+tree|Cat takes the scarf down the path to the field.|小猫沿着小路把围巾带到田野。
+sheep|Sheep, is this your scarf? It feels like wool.|绵羊，这是你的围巾吗？摸着像羊毛。
+sheep bow|No, but I know who made it. Grandma Bear did.|不是，但我知道谁织的。是熊奶奶。
+bear arrive|Just then Bear comes running around the corner.|正在这时，小熊从转角跑过来。
+bear shake|He's rubbing his paws and shaking all over.|他搓着爪子，浑身发抖。
+scarf|Oh, my scarf! It flew away on the hill.|我的围巾！它在山坡上被吹跑了。
+scarf near|Cat helps Bear put it back around his neck.|小猫帮小熊把围巾重新围好。
+cat|Now the wind is making Cat feel cold, too.|现在风吹得小猫也有点冷了。
+bear|Come closer, says Bear. Grandma made it very long.|小熊说，靠近些，奶奶织得可长了。
+scarf|One end for Bear and one end for Cat.|围巾一头给小熊，一头给小猫。
+moon high|Two warm friends walk home under the moon.|两个暖和的小伙伴在月光下一起回家。
+
+r0-27|洗澡的小船|room|cat|小船总是歪向一边，小猫给玩具们换换座位。
+bowl|Mama fills a little blue tub with warm water.|妈妈往小蓝盆里装上温水。
+boat|Cat brings a yellow boat for the bath.|小猫带来一只洗澡时玩的黄色小船。
+duck|A toy duck wants a ride. In she goes.|玩具鸭想坐船。坐上去啦。
+boat move|Cat pushes the boat from one end to the other.|小猫把船从这头推到那头。
+frog|A toy frog is waiting on the edge of the tub.|一只玩具蛙在盆边等着。
+frog jump|He jumps in and sits right beside Duck.|他跳进去，紧挨着小鸭坐下。
+boat wobble|Oh, the boat is leaning to one side!|哎呀，小船歪向一边了！
+duck|Duck slides. Frog slides. Over they go!|小鸭滑了，青蛙也滑了。都翻下去了！
+frog low|Two green feet stick out of the water.|两只绿色的小脚伸出水面。
+duck up|A yellow beak comes up for air.|一张黄色的嘴巴冒出水面透气。
+boat|Cat turns the little boat the right way up.|小猫把船翻正。
+duck|Let's try again. Duck, you sit on this side.|再来一次。小鸭，你坐这边。
+frog|Frog, you sit on the other side, facing Duck.|青蛙，你坐对面，朝着小鸭。
+boat move|Back and forth goes the boat, nice and steady.|小船来回走，稳稳当当。
+towel|Mama comes with a towel. Bath time is over.|妈妈拿着浴巾来了。洗澡时间结束。
+cat|Cat lifts the two toys out and dries their feet.|小猫把两个玩具拿出来，擦干它们的脚。
+boat|The boat can stay in the tub until tomorrow.|小船就留在盆里，明天再玩吧。
+
+r0-28|星星睡衣|night|cat|小猫要找最喜欢的星星睡衣，先得把一大篮衣服送回家。
+basket|A basket of clean clothes is sitting on the bed.|床上放着一篮干净的衣服。
+star|Cat wants to wear her pajamas with the little stars.|小猫想穿印着小星星的睡衣。
+shirt|She pulls out a shirt. It has stripes, not stars.|她拿出一件衬衫。上面是条纹，没有星星。
+shirt big|It's much too big for Cat. It must be Daddy's.|小猫穿太大了。一定是爸爸的。
+bed|She lays it on Daddy's side of the bed.|她把衬衫放在爸爸睡的那一边。
+sock two|Next come two little socks with pink toes.|接着是两只脚尖粉粉的小袜子。
+sock small|These are much too small. They belong to the baby.|这双太小了，是宝宝的。
+basket|Cat puts the socks in the baby's basket.|小猫把袜子放进宝宝的篮子。
+hat|Here's a hat with a big yellow flower on it.|还有一顶带大黄花的帽子。
+flower|Mama wore that hat to the park this morning.|妈妈早上戴着它去了公园。
+chair|Cat puts the hat on Mama's chair.|小猫把帽子放在妈妈的椅子上。
+basket bow|She looks in the basket again. It's empty!|她再往篮子里看。空了！
+star hide|Where can those little stars be hiding?|小星星们会藏在哪里呢？
+pillow|Cat lifts her pillow. There they are!|小猫拿起枕头。在这儿呢！
+star appear|Grandma put the pajamas there before dinner.|奶奶晚饭前就把睡衣放在那儿了。
+star|Cat counts the stars as Mama does up the buttons.|妈妈扣纽扣，小猫数星星。
+bed sleep|One last button. One last star. All ready for bed.|最后一颗扣子，最后一颗星。可以上床啦。
+
+r0-29|门外的小铃声|night|cat|小猫听到门外叮铃铃，却没有人来敲门。
+bed|Cat is sitting in bed with a book on her knees.|小猫坐在床上，膝盖上放着一本书。
+book|She opens the book to a picture of a bicycle.|她打开书，翻到有自行车的那页。
+bike|Then she hears a tiny bell. Ring, ring!|忽然她听到小铃铛响。叮铃铃！
+book|Did that sound come out of my book?|声音是从书里传出来的吗？
+book gone|She shuts the book and listens. Ring, ring!|她合上书仔细听。叮铃铃！
+lamp|Dad turns on the light in the hall.|爸爸打开走廊的灯。
+cat|Someone must be at the door, says Cat.|小猫说，一定是有人在门外。
+dog hide|Dad opens the door. Nobody is there.|爸爸打开门，一个人也没有。
+tree|Only the wind is moving the branches of the tree.|只有风吹着树枝在动。
+bike|There it is again! A little louder this time.|又响了！这次更响一点。
+cat bow|Cat looks down at the steps. Dad looks up.|小猫往台阶上看，爸爸抬起头。
+tree high|Something shiny is hanging from a low branch.|一根低低的树枝上挂着亮闪闪的东西。
+star shake|It's a little silver bell on a string.|原来是一只系着细绳的小银铃。
+bird|Grandpa hung it there to hear the wind, says Dad.|爸爸说，爷爷挂在那里是为了听风声。
+cat|Cat goes back to bed and opens her book.|小猫回到床上，又打开了书。
+bike move|As the bicycle goes down the hill in the story, the wind blows.|故事里的自行车骑下山时，风吹了起来。
+book|Ring, ring! Just in time for the next page.|叮铃铃！正好该翻页了。
+
+r0-30|小猫的晚安电话|room|cat|小猫想给奶奶打电话，玩具们也想说晚安。
+clock|Every night before bed, Cat calls Grandma.|每天睡前，小猫都会给奶奶打电话。
+cat|Tonight Cat has a long list of things to tell her.|今晚小猫有好多好多话要告诉她。
+hat|She tells Grandma about the hat that flew away.|她给奶奶讲飞走的帽子。
+boat|She tells her about the little boat in the bath.|她又讲洗澡盆里的小船。
+bear|Then her toy bear falls off the bed.|这时她的玩具熊掉下了床。
+bear up|Oh, Grandma, I think Bear wants to talk to you.|奶奶，我想小熊也想跟你说话。
+bear near|Cat holds the phone close to Bear's nose.|小猫把电话放在小熊鼻子旁边。
+bear|In a low voice she says, good night, Grandma Bear!|她压低嗓子说，晚安，熊奶奶！
+bird|Next it's the little toy bird's turn.|接着轮到小玩具鸟了。
+bird high|In a high voice Cat says, sweet dreams, Grandma!|小猫尖着嗓子说，做个好梦，奶奶！
+dog|The toy dog has a very short message.|玩具狗只有一句很短的话。
+dog jump|Woof! Grandma laughs so hard she has to sit down.|汪！奶奶笑得都要坐下了。
+cat|Now I want to hear my favorite voice, says Grandma.|奶奶说，现在我想听我最喜欢的声音。
+doll|Cat looks around. All the toys have had a turn.|小猫看看四周。玩具们都说过话了。
+cat|Do you mean me? she asks in her own little voice.|她用自己小小的声音问，您是说我吗？
+star|That's the one. I love you, little Cat.|就是这个声音。我爱你，小猫。
+moon|I love you, too, Grandma. Good night!|我也爱您，奶奶。晚安！
+
+r0-31|给月亮留一盏灯|night|cat|云把月亮藏起来了，小猫担心月亮找不到回来的路。
+moon high|Every night the moon looks in through Cat's window.|每天夜里，月亮都透过窗户往小猫家里看。
+bed|Every night Cat waves from her little bed.|每天夜里，小猫都在小床上挥手。
+cloud|But tonight a big gray cloud covers the sky.|可是今晚，一朵大灰云遮住了天空。
+moon hide|Cat looks out. There is no moon to wave to.|小猫往外看，看不见可以挥手的月亮了。
+tree|She looks over the trees. She looks over the houses.|她看看树梢上方，又看看屋顶上方。
+star hide|She can't even see a single star.|就连一颗星星也看不见。
+cat|What if the moon can't find our house tonight?|要是月亮今晚找不到我们家怎么办？
+lamp|Dad brings a lamp with a little yellow shade.|爸爸拿来一盏有黄色灯罩的小灯。
+lamp high|He sets it on the shelf near the window.|他把灯放在靠窗的架子上。
+lamp|Now the moon will know where to find us, says Cat.|小猫说，这下月亮知道去哪儿找我们了。
+book|Dad reads a story about a mouse in a red boat.|爸爸读了一个小老鼠坐红船的故事。
+boat move|The boat sails on and on across a quiet lake.|小船在安静的湖面上一直往前漂。
+cloud gone|While they read, the wind moves the cloud along.|他们读书时，风慢慢把云推走了。
+moon appear|A little bit of moonlight falls across the book.|一小片月光落在书上。
+cat|Cat looks up. You found us! she whispers.|小猫抬头小声说，你找到我们了！
+lamp gone|Dad turns off the lamp and kisses Cat good night.|爸爸关掉灯，给小猫一个晚安吻。
+moon|Now it's the moon's turn to leave a light on.|现在轮到月亮为小猫留一盏灯了。
+
+r0-32|最小的一声晚安|night|cat|家里的东西都说了晚安，最后是谁在轻轻响？
+lamp|The light is off. The room is quiet.|灯关了，房间静静的。
+cat|Cat closes her eyes and listens to the house.|小猫闭上眼，听听家里的声音。
+cup tap|In the kitchen, Dad puts away the last cup.|厨房里，爸爸收好最后一个杯子。
+cup|Clink! Good night, little cup.|叮！晚安，小杯子。
+shoe two|In the hall, Mama takes off her shoes.|走廊里，妈妈脱下鞋子。
+shoe fall|One soft thump. Then another. Good night, shoes.|轻轻咚一声，又一声。晚安，鞋子。
+clock|On the wall, the clock is ticking.|墙上的钟滴答响。
+clock tap|Tick, tock. Good night to you, too.|滴答滴答。也祝你晚安。
+tree|Outside, a branch brushes the window.|窗外，一根树枝轻轻扫过玻璃。
+leaf shake|Good night, leaves. Good night, tree.|晚安，叶子。晚安，大树。
+cat|Now there's one more sound, very close by.|还有一个声音，就在旁边。
+pillow|Is it coming from the pillow? No.|是从枕头里传出来的吗？不是。
+blanket|Is it under the blanket? Yes!|在毯子底下吗？对啦！
+cat near|A little gray kitten is asleep beside Cat.|一只灰色的小猫咪在她身边睡着了。
+cat|It's her baby brother, purring in his sleep.|是小弟弟，他睡着了还在打呼噜。
+bed sleep|Cat gives him the quietest good night of all.|小猫轻轻地向他道了晚安，声音比谁都小。
