@@ -1,0 +1,24 @@
+.tools{float:right;font-size:16px}
+.tools button,#panel button,.learn button{padding:0 15px;margin-left:6px}
+.learn{display:flex;align-items:center;justify-content:center;margin:14px auto;flex-wrap:wrap;gap:6px;font-size:16px}
+.learn span{margin-left:18px}
+#visual{margin-left:auto}
+#auto{margin:0 auto 0 0}
+#notice{text-align:center;color:#35695b;font-size:16px}
+#panel{background:#f7eacd;text-align:center;padding:14px;border-radius:18px;margin:10px 0}
+#panel button{margin:4px}
+#panel p{margin:8px 0 0}
+#timer{margin-left:10px}
+#art{position:absolute;top:0;left:0;right:0;bottom:0}
+canvas{width:100%;height:100%;display:block}
+.ready svg{visibility:hidden}
+body.night{background:#132331;color:#e8e7da}
+.night article,.night #panel,.night button{background:#233746;color:#e8e7da;border-color:#546774}
+.night small,.night p,.night #notice{color:#b3ccc4}
+.night button.on,.night #play{background:#abc7bc;color:#172c34}
+.night aside{opacity:.23}
+.sport #play{height:72px;font-size:26px}
+.chart{display:flex;max-width:500px;margin:14px auto 0;justify-content:space-around;align-items:flex-end;font-size:14px}
+.chart i{display:block;background:#42977a;border-radius:6px;width:22px;margin:6px auto}
+@media(max-width:760px){header{font-size:17px}header svg{width:29px;margin-right:4px}.tools{font-size:13px}.tools button,.learn button{min-height:42px;padding:0 7px;margin:2px}.learn{font-size:14px;gap:1px}.learn span{display:none}#auto,#visual{margin:2px}#visual{font-size:12px}#panel{padding:8px}#panel button{padding:0 9px}#timer{margin-left:5px}.copy{padding-top:16px}h1{margin-top:88px}aside{right:0;width:133px}}
+@media(max-width:350px){header svg{display:none}.tools button{padding:0 4px}}
