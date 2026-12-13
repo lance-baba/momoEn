@@ -3,7 +3,7 @@
  [
   "talk:clock:0",
   "Picture yourself at the language school, trying to join a conversation class.",
-  "想象自参加试听课在语言学校，想要参加口语班。"
+  "想象自己在语言学校，想要参加口语班。"
  ],
  [
   "talk:clock:1",
@@ -21,47 +21,47 @@
   "完全不是，我很喜欢老师和同学。"
  ],
  [
-  "talk:clock:2",
+  "talk:clock:1",
   "It's my new work schedule that's causing a problem.",
   "问题是我的工作时间变了。"
  ],
  [
-  "talk:clock:1",
+  "talk:clock:2",
   "Do you get a long enough break in the middle of the day?",
   "你中午休息时间够长吗？"
  ],
  [
-  "talk:clock:2",
+  "talk:clock:1",
   "I have an hour and a half on Tuesdays and Thursdays.",
   "周二和周四有一个半小时。"
  ],
  [
-  "talk:clock:1",
+  "talk:clock:2",
   "Our lunchtime group meets on those days for forty minutes.",
   "我们的午间班就在这两天上课，每次四十分钟。"
  ],
  [
-  "talk:clock:2",
+  "talk:clock:1",
   "Are they using the same book as my current group?",
   "他们用的教材和现在这个班一样吗？"
  ],
  [
-  "talk:clock:1",
+  "talk:clock:2",
   "Yes, although they're one unit ahead of you.",
   "一样，不过他们比你快一个单元。"
  ],
  [
-  "talk:clock:2",
+  "talk:clock:1",
   "Could I attend a trial lesson before I decide?",
   "我能先试听一节课再决定吗？"
  ],
  [
-  "talk:clock:1",
+  "talk:clock:2",
   "Absolutely. Come along next Tuesday and see how it feels.",
   "当然，下周二来感受一下吧。"
  ],
  [
-  "talk:clock:2",
+  "talk:clock:1",
   "I'll read the next unit over the weekend to catch up.",
   "我周末会读一下下个单元，赶上进度。"
  ],
@@ -113,6 +113,6 @@
  [
   "talk:clock:4",
   "Now tell the story of what happened at the language school in your own words.",
-  "现在用自参加试听课的话讲讲语言学校的经历。"
+  "现在用自己的话讲讲语言学校的经历。"
  ]
 ]

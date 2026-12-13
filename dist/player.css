@@ -71,3 +71,34 @@ footer button span{line-height:1.4}
  #groupTitle{font-size:16px}
 }
 @media(max-width:390px){#length{font-size:12px}#timer,#repeat{font-size:13px;padding:0 6px}#timer{margin-left:4px}}
+[hidden]{display:none!important}
+#path{display:flex;align-items:center;gap:6px;margin:10px 0}
+#path button{min-width:17%;padding:0 14px;font-size:16px}
+#test{margin-left:auto;background:#ffdc81;color:#213c37}
+#courses small{font-size:13px;line-height:1.45;text-align:right;min-width:45px}
+#courses span{flex:1}
+#quiz{position:fixed;z-index:9;top:0;left:0;right:0;bottom:0;overflow:auto;background:rgba(18,43,38,.7);padding:6vh 4%}
+.paper{background:#fffaf0;color:#213c37;margin:auto;max-width:620px;padding:28px;border-radius:24px}
+.paper h2{line-height:1.4;padding:12px 0;margin:16px 0}
+.paper button{padding:0 16px}
+.paper small{line-height:46px}
+#options{display:flex;flex-wrap:wrap;margin:14px 0;gap:8px}
+#options button{flex:auto;color:#21463e}
+#options .correct{background:#c5edcb}
+#options .wrong{background:#ffddce}
+#explain{line-height:1.5}
+#accept{margin-top:16px;color:white;background:#21594c}
+.night .paper{background:#233746;color:white}
+.night #options button{color:white}
+.night #options button:disabled{color:#274237;background:#dde6e1}
+.night #options .correct:disabled{background:#a3d89e}
+@media(max-width:760px){
+ #path button{font-size:14px;padding:0 7px;flex:1;min-height:42px}
+ #path #test{min-width:76px}
+ #options{display:block}
+ #options button{width:100%;margin-bottom:6px}
+ .paper{padding:16px}
+ #title{font-size:13px;min-height:58px}
+ h1{margin-top:46px}
+ #auto,#visual,#caption{font-size:13px}
+}

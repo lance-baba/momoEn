@@ -26,47 +26,47 @@
   "前方线路有信号故障。"
  ],
  [
-  "talk:train:1",
+  "talk:train:2",
   "They're sending our train to a different platform.",
   "我们的列车要换站台了。"
  ],
  [
-  "talk:train:2",
+  "talk:train:1",
   "My ticket says platform six. Is that still right?",
   "票上写着六号站台，现在还对吗？"
  ],
  [
-  "talk:train:1",
+  "talk:train:2",
   "No, we need to get over to platform nine.",
   "不对了，我们要去九号站台。"
  ],
  [
-  "talk:train:2",
+  "talk:train:1",
   "Is there enough time to go around by the lifts?",
   "还有时间绕过去坐电梯吗？"
  ],
  [
-  "talk:train:1",
+  "talk:train:2",
   "We've got twelve minutes, so we should be fine.",
   "还有十二分钟，应该来得及。"
  ],
  [
-  "talk:train:2",
+  "talk:train:1",
   "I'll check the departure board on the way.",
   "路上我再看看发车显示屏。"
  ],
  [
-  "talk:train:1",
+  "talk:train:2",
   "Good idea. The last train changed platforms twice.",
   "好主意，上一班车换了两次站台。"
  ],
  [
-  "talk:train:2",
+  "talk:train:1",
   "Would you mind keeping an eye out for my stop?",
   "能麻烦你帮我留意一下我要下的站吗？"
  ],
  [
-  "talk:train:1",
+  "talk:train:2",
   "Of course. I'm getting off there too.",
   "当然，我也在那站下。"
  ],

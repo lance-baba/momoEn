@@ -3,7 +3,7 @@
  [
   "talk:clock:0",
   "Picture yourself at the radio studio, trying to record an interview.",
-  "想象自事先发送采访问题在电台录音室，想要录制采访。"
+  "想象自己在电台录音室，想要录制采访。"
  ],
  [
   "talk:clock:1",
@@ -26,42 +26,42 @@
   "有一个我们没考虑到的时差问题。"
  ],
  [
-  "talk:clock:1",
+  "talk:clock:2",
   "When we're on air, it'll be the middle of the night for her.",
   "我们播出时，她那边正好是半夜。"
  ],
  [
-  "talk:clock:2",
+  "talk:clock:1",
   "Could we use a recorded segment and introduce it live?",
   "能不能用预录片段，再由我们现场介绍？"
  ],
  [
-  "talk:clock:1",
+  "talk:clock:2",
   "That would work. She has an hour free on Friday afternoon.",
   "可以，她周五下午有一小时空闲。"
  ],
  [
-  "talk:clock:2",
+  "talk:clock:1",
   "Let's record then and leave ourselves enough time to edit it.",
   "那就那时候录，留足时间剪辑。"
  ],
  [
-  "talk:clock:1",
+  "talk:clock:2",
   "She asked if we could send the questions beforehand.",
   "她问能不能提前发采访问题。"
  ],
  [
-  "talk:clock:2",
+  "talk:clock:1",
   "I'll put together a short list and keep the language simple.",
   "我会整理一份简短的清单，措辞尽量简单。"
  ],
  [
-  "talk:clock:1",
+  "talk:clock:2",
   "Remember that a lot of our listeners are still at school.",
   "记住，我们很多听众还在上学。"
  ],
  [
-  "talk:clock:2",
+  "talk:clock:1",
   "I'll ask her to explain the main idea using an everyday example.",
   "我会请她用日常例子解释核心概念。"
  ],
@@ -113,6 +113,6 @@
  [
   "talk:clock:4",
   "Now tell the story of what happened at the radio studio in your own words.",
-  "现在用自事先发送采访问题的话讲讲电台录音室的经历。"
+  "现在用自己的话讲讲电台录音室的经历。"
  ]
 ]

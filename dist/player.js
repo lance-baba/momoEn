@@ -8,6 +8,25 @@ state.resume=state.resume||{};
 state.recent=state.recent||[0,3,6,9];
 function group(k){return catalog[k][4]}
 function queue(k){return groups[group(k)]}
+var stages=['起步','进阶','挑战'],buttons=document.querySelectorAll('#path button');
+function level(k){return catalog[k][5]}
+function stageStart(g,s){
+ var q=groups[g];for(var n=0;n<q.length;n++)if(level(q[n])==s)return q[n];
+ return q[0]
+}
+function showPath(){
+ for(var j=0;j<3;j++){
+  buttons[j].className=level(i)==j?'on':'';
+  buttons[j].setAttribute('aria-pressed',level(i)==j?'true':'false');
+  var best=(state.checks||{})[group(i)*3+j];
+  buttons[j].textContent=stages[j]+(best==null?'':' '+best+'/3')
+ }
+}
+for(var s=0;s<3;s++)(function(t){
+ buttons[t].onclick=function(){
+  note('');select(stageStart(group(i),t),true);el('play').focus()
+ }
+})(s);
 function position(k){return queue(k).indexOf(k)}
 function registerLesson(k,rows,bank){
  delete pending[k];
@@ -127,7 +146,10 @@ function syncStory(){
  var row=lessons[i][1+n];
  if(current!=n){
   current=n;
-  el('title').textContent=lessons[i][0]+' · '+(n+1)+' / '+(bank.length-1);
+  var role=speakers[i]?Number(speakers[i].charAt(n)):0;
+  if(row[0].indexOf('talk:')===0)role=+row[0].split(':')[2];
+  var tag=role==1?'对话 A':role==2?'对话 B':role>=3?'复盘':stages[level(i)];
+  el('title').textContent=lessons[i][0]+' · '+tag+' · '+(n+1)+'/'+(bank.length-1);
   el('fill').style.width=((n+1)/(bank.length-1)*100)+'%';
   el('en').textContent=row[1];el('cn').textContent=row[2];
   el('en').className=row[1].length>38?'long':''
@@ -153,7 +175,7 @@ function renderPage(num){
  page=(num+pages)%pages;root.innerHTML='';
  for(var j=page*6;j<Math.min(q.length,(page+1)*6);j++)(function(n){
   var k=q[n],b=document.createElement('button'),d=Math.round(catalog[k][2][state.accent]);
-  b.innerHTML='<b>'+(n<9?'0':'')+(n+1)+'</b><span>'+catalog[k][0]+'</span><small>'+Math.floor(d/60)+':'+('0'+d%60).slice(-2)+'</small>';
+  b.innerHTML='<b>'+(n<9?'0':'')+(n+1)+'</b><span>'+catalog[k][0]+'</span><small>'+stages[level(k)]+'<br>'+Math.floor(d/60)+':'+('0'+d%60).slice(-2)+'</small>';
   if(k==i)b.className='on';
   b.onclick=function(){note('');select(k,true,false,0);el('play').focus()};
   root.appendChild(b)
@@ -167,7 +189,7 @@ function select(k,run,planned,from){
  if(k!=i)remember();
  current=-1;resumeAt=from||0;
  var g=group(k);i=k;state.lesson=k;state.recent[g]=k;state.level=state.abilities[g];save();last=0;
- el('title').textContent=catalog[k][0];el('en').textContent='';el('cn').textContent='';
+ showPath();el('title').textContent=catalog[k][0];el('en').textContent='';el('cn').textContent='';
  el('fill').style.width='0%';
  var context=el('stage').getContext('2d');if(context)context.clearRect(0,0,360,300);
  if(window.invalidateStory)window.invalidateStory();
@@ -183,29 +205,32 @@ function select(k,run,planned,from){
 function step(n,planned){
  var q=queue(i);select(q[(position(i)+q.length+n)%q.length],true,planned)
 }
-function difficulty(k){
- var base=group(k);
- if(k<12)return position(k)*.45;
- var index=position(k)-3;
- if(base==0)return 1.1+index*.075;
- if(base==1)return 1+index*.055+(index%2)*.55;
- if(base==2)return 1+index*.07;
- return 1+index*.05
-}
+function difficulty(k){return catalog[k][6]}
 function vote(score){
- var p=1/(1+Math.exp(difficulty(i)-state.level));
- state.level=Math.min(4,Math.max(-1,state.level+1.6*(score-p)));
+ var here=difficulty(i);
+ // Anchor the estimate to the exercise just heard, including manual course changes.
+ var estimate=.75*here+.25*state.level;
+ state.level=Math.max(0,Math.min(3,estimate+(score==0?-.32:score==1 ? .36:.09)));
  state.abilities[group(i)]=state.level;state.votes[i]=score;save();
  if(!state.manual){
-  var k=recommend();select(k,true);note('根据你的反馈，推荐「'+catalog[k][0]+'」')
+  var k=recommend(score);
+  if(k==i){
+   select(i,true,true);note('已是本组第一课，可以跟着再听一次。');return
+  }
+  select(k,true);note('已选'+stages[level(k)]+'课「'+catalog[k][0]+'」')
  }else note('已记录本课反馈')
 }
-function recommend(){
- var q=queue(i),best=-Infinity,k=q[0];
- for(var j=0;j<q.length;j++){
-  var candidate=q[j],probability=1/(1+Math.exp(difficulty(candidate)-state.level));
-  var score=-Math.abs(probability-.7)-(candidate==i ? 1 : 0)-(state.votes[candidate]!=null ? .11 : 0);
-  if(score>best){best=score;k=candidate}
+function recommend(score){
+ var q=queue(i),pos=position(i),target=state.level,dir=score==0?-1:1;
+ var best=-Infinity,k=i;
+ for(var d=1;d<=(score==.7?1:3);d++){
+  var candidate=q[pos+d*dir];if(candidate==null)continue;
+  var value=-Math.abs(difficulty(candidate)-target)-(state.votes[candidate]!=null ? .08:0);
+  if(value>best){best=value;k=candidate}
+ }
+ if(k==i&&dir==1){
+  for(var n=q.length-2;n>=0;n--)if(state.votes[q[n]]!==1)return q[n];
+  return stageStart(group(i),2)
  }
  return k
 }
@@ -243,13 +268,23 @@ el('play').onclick=function(){if(a.paused){if(a.error)a.load();start()}else a.pa
 el('prev').onclick=function(){step(-1)};el('next').onclick=function(){step(1)};
 el('repeat').onclick=function(){if(rounds)timer(0);one=!one;this.textContent=one?'单课循环':'列表循环'};
 el('visual').onclick=function(){state.off=!state.off;save();paint()};
+function subtitles(){
+ var k=state.subtitle||0;
+ el('caption').textContent=['双语字幕','英文字幕','隐藏字幕'][k];
+ el('cn').style.visibility=k==0?'visible':'hidden';
+ el('en').style.visibility=k==2?'hidden':'visible';
+ el('en').setAttribute('aria-hidden',k==2?'true':'false')
+}
+el('caption').onclick=function(){state.subtitle=((state.subtitle||0)+1)%3;save();subtitles()};
+subtitles();
 document.onkeydown=function(e){
  var k=e.keyCode,active=document.activeElement;
+ if(k==27&&!el('quiz').hidden){el('exitQuiz').click();return}
  if(k==27&&showing){closePanel();return}
  if(active===document.body&&(k==13||k==23||k==66)){e.preventDefault();el('play').click();return}
- if(k==23||k==66){active.click();return}
+ if(k==23||k==66){e.preventDefault();active.click();return}
  if(k<37||k>40)return;e.preventDefault();
- var all=document.querySelectorAll('button,a'),r=active.getBoundingClientRect(),best=Infinity,target;
+ var all=document.querySelectorAll(el('quiz').hidden?'main button,main a':'#quiz button:not([disabled])'),r=active.getBoundingClientRect(),best=Infinity,target;
  for(var j=0;j<all.length;j++){
   var b=all[j],s=b.getBoundingClientRect();if(!s.width||b===active)continue;
   var x=s.left+s.width/2-r.left-r.width/2,y=s.top+s.height/2-r.top-r.height/2;

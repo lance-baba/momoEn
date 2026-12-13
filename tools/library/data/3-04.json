@@ -3,7 +3,7 @@
  [
   "talk:bike:0",
   "Picture yourself at the rental shop, trying to cycle around the lake.",
-  "想象自日落前还车在租车店，想要骑车环湖。"
+  "想象自己在租车店，想要骑车环湖。"
  ],
  [
   "talk:bike:1",
@@ -36,32 +36,32 @@
   "暴风雨损坏了老磨坊附近的人行桥。"
  ],
  [
-  "talk:bike:1",
+  "talk:bike:2",
   "Take the upper trail instead and follow the blue signs.",
   "改走上面的步道，沿着蓝色标志走。"
  ],
  [
-  "talk:bike:2",
+  "talk:bike:1",
   "Does that add much distance to the ride?",
   "这样会多骑很远吗？"
  ],
  [
-  "talk:bike:1",
+  "talk:bike:2",
   "Only two miles, but the first hill is quite steep.",
   "只多两英里，不过第一段坡很陡。"
  ],
  [
-  "talk:bike:2",
+  "talk:bike:1",
   "I might walk the bike up that part.",
   "那一段我可能会推车上去。"
  ],
  [
-  "talk:bike:1",
+  "talk:bike:2",
   "Just make sure you return the bike before sunset.",
   "记得日落前把车还回来就好。"
  ],
  [
-  "talk:bike:2",
+  "talk:bike:1",
   "I'll leave early so I have time to stop for photos.",
   "我会早点出发，留出拍照的时间。"
  ],
@@ -113,6 +113,6 @@
  [
   "talk:bike:4",
   "Now tell the story of what happened at the rental shop in your own words.",
-  "现在用自日落前还车的话讲讲租车店的经历。"
+  "现在用自己的话讲讲租车店的经历。"
  ]
 ]

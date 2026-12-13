@@ -16,52 +16,52 @@
   "我正要给你打电话。"
  ],
  [
-  "talk:car:1",
+  "talk:car:2",
   "We've finished the inspection, but we're still waiting for a part.",
   "检查已经完成，但还在等一个零件。"
  ],
  [
-  "talk:car:2",
+  "talk:car:1",
   "I thought the delivery was due first thing this morning.",
   "我以为今天一早就应该送到了。"
  ],
  [
-  "talk:car:1",
+  "talk:car:2",
   "So did we. The supplier says the van was delayed.",
   "我们也这么想，供货商说送货车晚了。"
  ],
  [
-  "talk:car:2",
+  "talk:car:1",
   "Do you think I could collect it on my way home tonight?",
   "我晚上回家路上能取车吗？"
  ],
  [
-  "talk:car:1",
+  "talk:car:2",
   "I'd rather promise you tomorrow morning than keep you waiting tonight.",
   "我宁愿约明早，也不想让你今晚白等。"
  ],
  [
-  "talk:car:2",
+  "talk:car:1",
   "Fair enough. I'll arrange a ride to work.",
   "有道理，我会安排搭车上班。"
  ],
  [
-  "talk:car:1",
+  "talk:car:2",
   "Please wait for a text message before you set off.",
   "出发之前请先等短信通知。"
  ],
  [
-  "talk:car:2",
+  "talk:car:1",
   "Could you send it to the number I'm calling from?",
   "能发到我现在用的这个号码上吗？"
  ],
  [
-  "talk:car:1",
+  "talk:car:2",
   "Yes, that's the one I have on file.",
   "可以，我们登记的就是这个号码。"
  ],
  [
-  "talk:car:2",
+  "talk:car:1",
   "Thanks for letting me know what's going on.",
   "谢谢你告诉我现在的情况。"
  ],

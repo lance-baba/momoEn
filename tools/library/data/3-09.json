@@ -3,7 +3,7 @@
  [
   "talk:flower:0",
   "Picture yourself at the flower shop, trying to send a birthday bouquet.",
-  "想象自加一张手写卡片在花店，想要送生日花束。"
+  "想象自己在花店，想要送生日花束。"
  ],
  [
   "talk:flower:1",
@@ -21,47 +21,47 @@
   "其实是地址变了。"
  ],
  [
-  "talk:flower:2",
+  "talk:flower:1",
   "She had to leave town on an unexpected business trip.",
   "她临时要出差，离开了本地。"
  ],
  [
-  "talk:flower:1",
+  "talk:flower:2",
   "We were going to deliver the bouquet to her office entrance.",
   "原计划是把花束送到她办公室入口。"
  ],
  [
-  "talk:flower:2",
+  "talk:flower:1",
   "Could you send it to the front desk of her hotel instead?",
   "能改送到她住的酒店前台吗？"
  ],
  [
-  "talk:flower:1",
+  "talk:flower:2",
   "As long as it's within our delivery area, that should be fine.",
   "只要在配送范围内就可以。"
  ],
  [
-  "talk:flower:2",
+  "talk:flower:1",
   "It's the little hotel opposite the convention center.",
   "是会展中心对面那家小酒店。"
  ],
  [
-  "talk:flower:1",
+  "talk:flower:2",
   "We deliver there every day. Would you like to include a message?",
   "我们每天都去那儿配送。要附上留言吗？"
  ],
  [
-  "talk:flower:2",
+  "talk:flower:1",
   "Please add a handwritten card wishing her luck with the presentation.",
   "请加张手写卡片，祝她演讲顺利。"
  ],
  [
-  "talk:flower:1",
+  "talk:flower:2",
   "Do you want us to mention her birthday as well?",
   "也要提到她的生日吗？"
  ],
  [
-  "talk:flower:2",
+  "talk:flower:1",
   "Absolutely. Put that at the top in big letters!",
   "当然，把生日祝福用大字写在最上面！"
  ],
@@ -113,6 +113,6 @@
  [
   "talk:flower:4",
   "Now tell the story of what happened at the flower shop in your own words.",
-  "现在用自加一张手写卡片的话讲讲花店的经历。"
+  "现在用自己的话讲讲花店的经历。"
  ]
 ]

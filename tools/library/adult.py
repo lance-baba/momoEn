@@ -1,4 +1,5 @@
 from common import save
+from roles import cast
 from pathlib import Path
 import re
 intro="""You're at A. Listen for a change of plan.|你在甲。留意计划有什么变化。
@@ -67,12 +68,12 @@ for j,block in enumerate(Path('tools/library/dialogues.txt').read_text().strip()
  def make(line):
   en,cn=line.split('|')
   en=re.sub(r'\b[A-F]\b',lambda m:pairs[(ord(m.group())-65)*2],en)
-  cn=re.sub('[甲乙丙丁戊己]',lambda m:pairs['甲乙丙丁戊己'.index(m.group())*2+1],cn)
+  cn=re.sub('(?<!自)[甲乙丙丁戊己]',lambda m:pairs['甲乙丙丁戊己'.index(m.group())*2+1],cn)
   return [en,cn]
  rows=[['talk:'+icon+':0',*make(intro.splitlines()[j%5])]]
- for n,line in enumerate(dialogue):
+ for speaker,line in zip(cast(j,len(dialogue)),dialogue):
   en,cn=line.split('|')
-  rows.append(['talk:'+icon+':'+str(n%2+1),en,cn])
+  rows.append(['talk:'+icon+':'+str(speaker),en,cn])
  for n,line in enumerate(questions.split('\n\n')[j%5].splitlines()):
   rows.append(['talk:'+icon+':'+str(3+n%2),*make(line)])
  save(3,j,title,rows)
