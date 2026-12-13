@@ -212,10 +212,10 @@ function installMedia(){
    if(el('quiz').hidden&&showing!='practice')fn(d)
   })}catch(e){}
  }
- bind('play',start);bind('pause',function(){a.pause()});
+ bind('play',start);bind('pause',pauseLesson);
  bind('nexttrack',function(){step(1)});bind('previoustrack',function(){step(-1)});
  bind('seekbackward',function(){jump(-1)});bind('seekforward',function(){jump(1)});
- bind('seekto',function(d){if(isFinite(a.duration))a.currentTime=Math.min(a.duration,Math.max(0,d.seekTime))})
+ bind('seekto',function(d){if(!reading&&isFinite(a.duration))a.currentTime=Math.min(a.duration,Math.max(0,d.seekTime))})
 }
 function mediaTitle(){
  if(navigator.mediaSession&&window.MediaMetadata)try{

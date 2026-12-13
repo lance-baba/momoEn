@@ -49,29 +49,30 @@ function registerLesson(k,rows,bank){
    delete timings[0][old]
   }
  }
- if(k==i){current=-1;restore();paint()}
+ if(k==i){current=-1;restore();paint();if(reading&&narrating)readLine()}
 }
 function fetchText(k){
  if(lessons[k]||pending[k])return;
  var tag=document.createElement('script');pending[k]=true;
  tag.src='library/'+catalog[k][1]+'.js';
  tag.onload=function(){tag.parentNode.removeChild(tag)};
- tag.onerror=function(){delete pending[k];tag.parentNode.removeChild(tag);if(k==i)note('字幕加载失败，重新选择本课可重试')};
+ tag.onerror=function(){delete pending[k];tag.parentNode.removeChild(tag);if(k==i){if(reading)pauseLesson();note('字幕加载失败，重新选择本课可重试')}};
  document.body.appendChild(tag)
 }
 function restore(){
- if(!resumeAt||!timeline()||a.readyState<1)return;
+ if(reading||!resumeAt||!timeline()||a.readyState<1)return;
  var m=timeline();
  try{a.currentTime=m[Math.min(resumeAt,m.length-2)];resumeAt=0;last=a.currentTime}catch(e){}
 }
 a.onloadedmetadata=restore;
 function bookmark(){return state.album!=null?state.storyResume:state.resume}
 function remember(){
- if(current>=0&&!resumeAt&&!a.ended)bookmark()[i]=current;
+ if(current>=0&&!resumeAt&&(reading||!a.ended))bookmark()[i]=current;
  save()
 }
 function jump(by){
  var m=timeline();if(!m)return;
+ if(reading){seekLine(Math.min(m.length-2,Math.max(0,current+by)));return}
  if(a.readyState<1){resumeAt=Math.min(m.length-2,Math.max(0,current+by));a.preload='auto';a.load();return}
  var n=Math.min(m.length-2,Math.max(0,current+by));
  a.currentTime=m[n];last=m[n];syncStory();remember()
@@ -129,7 +130,7 @@ function leaveReview(resume){
  panel.className='';
  panel.removeAttribute('role');
  panel.removeAttribute('aria-label');
- clearTimeout(reviewStop);preview.pause();preview.onloadedmetadata=null;
+ clearTimeout(reviewStop);speech.stop();preview.pause();preview.onloadedmetadata=null;
  preview.onplaying=preview.ontimeupdate=preview.onended=preview.onerror=null;
  preview.removeAttribute('src');preview.load();
  if(resume&&reviewResume)start();
@@ -138,7 +139,7 @@ function leaveReview(resume){
 el('practice').onclick=function(){
  if(showing=='practice'){closePanel();return}
  if(showing)closePanel();
- reviewResume=!a.paused;a.pause();
+ reviewResume=!lessonPaused();pauseLesson();
  showing='practice';panel.hidden=false;panel.className='review';
  panel.setAttribute('role','dialog');panel.setAttribute('aria-label','听词练习');
  var task,clip,serial=0,card,queue;
@@ -157,7 +158,7 @@ el('practice').onclick=function(){
   buttons[0].focus();listen(0)
  }
  function rate(known){
-  serial++;clearTimeout(reviewStop);preview.pause();preview.onloadedmetadata=null;
+  serial++;clearTimeout(reviewStop);speech.stop();preview.pause();preview.onloadedmetadata=null;
   var wait=rateWord(card,known);
   buttons[4].hidden=buttons[5].hidden=true;
   buttons[2].disabled=true;
@@ -172,12 +173,12 @@ el('practice').onclick=function(){
  buttons[5].onclick=function(){rate(true)};
  function listen(n){
   var turn=++serial;
-  clearTimeout(reviewStop);preview.pause();clip=task[n+2];
+  clearTimeout(reviewStop);speech.stop();preview.pause();clip=task[n+2];
   for(var j=0;j<2;j++)buttons[j].className=n==j?'on':'';
   status.textContent='找出两句中相同的词 · '+catalog[clip[0]][0];
   function end(){
    if(turn!=serial||showing!='practice')return;
-   clearTimeout(reviewStop);preview.pause();status.textContent=n?'听出来了吗？可以再听一遍。':'再听另一个场景，找出共同的词。'
+   clearTimeout(reviewStop);speech.stop();preview.pause();status.textContent=n?'听出来了吗？可以再听一遍。':'再听另一个场景，找出共同的词。'
   }
   function schedule(){
    clearTimeout(reviewStop);
@@ -186,6 +187,16 @@ el('practice').onclick=function(){
    if(left<=.025)end();else reviewStop=setTimeout(schedule,Math.max(20,left*1000))
   }
   function fail(){if(turn==serial&&showing=='practice')status.textContent='片段暂时无法播放，请重试。'}
+  if(useSpeech(edition=='full'||(edition=='hybrid'&&clip[0]>=536),clip[0]>=536)){
+   preview.onloadedmetadata=null;
+   speech.speak(clip[3],0,1,{end:end,error:function(){
+    if(edition=='full'||(edition=='hybrid'&&clip[0]>=536))playClip();
+    else status.textContent=missingVoice
+   }});
+   return
+  }
+  playClip();
+  function playClip(){
   preview.onerror=fail;preview.onended=end;
   preview.ontimeupdate=preview.onplaying=schedule;
   reviewEnd=clip[2];
@@ -193,6 +204,7 @@ el('practice').onclick=function(){
    preview.currentTime=clip[1];var promise=preview.play();if(promise&&promise.catch)promise.catch(fail)
   };
   preview.src=sourceFor(clip[0]);preview.load()
+  }
  }
  buttons[0].onclick=function(){listen(0)};
  buttons[1].onclick=function(){listen(1)};
@@ -211,7 +223,7 @@ function timer(min){
  el('repeat').textContent=one?'单课循环':'列表循环'
 }
 function finish(){
- finished=true;timer(0);a.pause();save();note('已按定时停止。')
+ finished=true;timer(0);pauseLesson();save();note('已按定时停止。')
 }
 function groupLength(){
  var q=queue(i),sum=0;
@@ -226,7 +238,7 @@ el('timer').onclick=function(){
  var g=group(i),mins=[2,5,10,15][g];
  menu('timer',['只听一轮',mins+' 分钟','30 分钟','取消定时','本集播完停止'],goal&&goal!=20?[-1,mins,30,0,-2].indexOf(goal):-2,function(k){
   timer([-1,mins,30,0,-2][k]);note(k==4?'本集播完自动停止':k==3?'已取消定时':k?'按实际播放计时，听完当前句再停':'从本课开始，每课听一次');
-  if(k==0)select(i,true,true,0,state.album);else if(k!=3&&a.paused)start()
+  if(k==0)select(i,true,true,0,state.album);else if(k!=3&&lessonPaused())start()
  },'当前列表共 '+listeningQueue().length+' 集。按实际播放时间计时，暂停时不计时。')
 };
 function rate(){return mode==1&&state.normal?1:[1,.88,1.12][mode]}
@@ -240,7 +252,7 @@ el('mode').onclick=function(){menu('mode',modes,mode,function(k){
  speed();showLength();if(k==1){timer(20);el('timer').textContent='20 分钟后停'}else timer(0);paint()
 },'通勤正常连播 · 睡前暗屏，可选原速，20 分钟停 · 运动加速，大播放键')};
 function syncStory(){
- var bank=timeline(),time=a.currentTime,n=Math.max(0,current);
+ var bank=timeline(),time=reading?speechTime(bank):a.currentTime,n=Math.max(0,current);
  if(!bank||!lessons[i])return;
  if(resumeAt&&bank[resumeAt])time=bank[resumeAt];
  while(n>0&&time<bank[n])n--;
@@ -269,12 +281,12 @@ function paint(){
  document.querySelector('main').className=state.off?'audioOnly':'';
  document.querySelector('article').className=state.off?'listen':'';
  syncStory();
- if(!a.paused&&a.readyState>=3&&!document.hidden&&!state.off&&mode!=1&&window.storyRate)
+ if((reading?narrating&&lineStart:!a.paused&&a.readyState>=3)&&!document.hidden&&!state.off&&mode!=1&&window.storyRate)
   frameTimer=setInterval(syncStory,Math.round(1000/window.storyRate))
 }
 document.addEventListener('visibilitychange',function(){if(document.hidden)remember();else showDue();paint()});
-function playLabel(){return resumeAt||bookmark()[i]||a.currentTime>0&&!a.ended?'▶ 继续听':'▶ 开始听'}
-function start(){var r=a.play();if(r&&r.catch)r.catch(function(e){if(e.name!='AbortError')el('play').textContent=e.name=='NotAllowedError'?playLabel():'▶ 重试'})}
+function playLabel(){return resumeAt||bookmark()[i]||(reading?lineIndex>0:a.currentTime>0&&!a.ended)?'▶ 继续听':'▶ 开始听'}
+function start(){if(reading){beginReading();return}var r=a.play();if(r&&r.catch)r.catch(function(e){if(e.name!='AbortError')el('play').textContent=e.name=='NotAllowedError'?playLabel():'▶ 重试'})}
 function renderPage(num){
  resetMap();
  var q=queue(i),pages=Math.ceil(q.length/6),root=el('courses');
@@ -294,6 +306,7 @@ function select(k,run,planned,from,album){
  if(showing=='practice'){reviewResume=false;closePanel()}
  if(!planned&&rounds){timer(0);note('已切换内容，原定的按集停止已取消')}
  if(k!=i)remember();
+ if(reading){speech.stop();narrating=false}else if(!a.paused)a.pause();
  current=-1;resumeAt=from||0;listened=0;
  state.album=album==null?null:album;
  if(state.album==null)state.lastTraining=k;
@@ -306,7 +319,7 @@ function select(k,run,planned,from,album){
  el('fill').style.width='0%';
  if(window.invalidateStory)window.invalidateStory();
  fetchText(k);
- a.src=cut()?'listen/'+k+'.mp3':sourceFor(k);
+ loadSound();
  speed();showLength();showFamily();mediaTitle();
 
  for(var j=0;j<4;j++)ages[j].className=j==g?'on':'';
@@ -372,6 +385,7 @@ for(var j=0;j<4;j++)(function(k){
  ages[k].onclick=function(){resumeFamily(k)}
 })(j);
 a.ontimeupdate=function(){
+ if(reading)return;
  var prev=last,delta=a.currentTime-last;last=a.currentTime;
  var marks=timeline();
  if(delta>0&&!a.seeking){
@@ -386,19 +400,20 @@ a.ontimeupdate=function(){
  }
  if(!frameTimer||a.paused||a.seeking)syncStory()
 };
-a.onended=function(){
+a.onended=function(){if(!reading)completeLesson()};
+function completeLesson(){
  bookmark()[i]=0;markFinished();save();if(finished)return;
  if((rounds&&!--rounds)||(goal>0&&remaining<=0)){showFamily();finish();return}
  note('');step(one?0:1,true)
 };
-a.onseeking=function(){last=a.currentTime};
-a.onseeked=function(){last=a.currentTime;syncStory()};
+a.onseeking=function(){if(!reading)last=a.currentTime};
+a.onseeked=function(){if(reading)return;last=a.currentTime;syncStory()};
 a.onplaying=paint;
 a.onwaiting=function(){clearInterval(frameTimer);frameTimer=0};
-a.onplay=function(){finished=false;if(el('notice').textContent.indexOf('已按定时停止')===0)note('');el('play').textContent='Ⅱ 暂停';speed()};
-a.onpause=function(){clearInterval(frameTimer);frameTimer=0;remember();if(a.paused)el('play').textContent=playLabel()};
-a.onerror=function(){note('音频暂时无法播放，请重试');el('play').textContent='▶ 重试'};
-el('play').onclick=function(){if(showing=='practice'){reviewResume=false;closePanel()}if(a.paused){if(a.error)a.load();start()}else a.pause()};
+a.onplay=function(){if(reading||a.paused)return;finished=false;if(el('notice').textContent.indexOf('已按定时停止')===0)note('');el('play').textContent='Ⅱ 暂停';speed()};
+a.onpause=function(){if(reading)return;clearInterval(frameTimer);frameTimer=0;remember();if(a.paused)el('play').textContent=playLabel()};
+a.onerror=function(){if(reading)return;note('音频暂时无法播放，请重试');el('play').textContent='▶ 重试'};
+el('play').onclick=function(){if(showing=='practice'){reviewResume=false;closePanel()}if(lessonPaused()){if(!reading&&a.error)a.load();start()}else pauseLesson()};
 el('prev').onclick=function(){step(-1)};el('next').onclick=function(){step(1)};
 el('repeat').onclick=function(){if(rounds)timer(0);one=!one;this.textContent=one?'单课循环':'列表循环'};
 el('visual').onclick=function(){state.off=!state.off;
@@ -502,11 +517,13 @@ document.onkeydown=function(e){
   if(quiz||showing=='practice')return;
   if(k==176||e.key=='MediaTrackNext')step(1);
   else if(k==177||e.key=='MediaTrackPrevious')step(-1);
-  else if(e.key=='MediaPlay')start();else if(e.key=='MediaPause')a.pause();else el('play').click()
+  else if(e.key=='MediaPlay')start();else if(e.key=='MediaPause')pauseLesson();else el('play').click()
  }else if(active===document.body)(quiz?el('listenAgain'):showing?panel.querySelector('button'):el('play')).click();
  else active.click()
 };
+el('voice').onclick=voiceMenu;
 window.addEventListener('pagehide',remember);
+window.addEventListener('pagehide',function(){if(reading)pauseLesson();speech.stop()});
 // Guide links enter a specific exercise regardless of the previous resume point.
 var exercise={'#blanket':[20,49],'#picnic':[38,0],'#coins':[53,0],'#platform':[72,0]}[location.hash];
 initFamily();autoLabel();

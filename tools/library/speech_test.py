@@ -1,0 +1,88 @@
+"""Exercise the two actual ZIPs with deterministic browser speech events."""
+from pathlib import Path
+import sys, zipfile, mimetypes
+from urllib.parse import urlparse
+from playwright.sync_api import sync_playwright
+
+mock = """
+window.voiceList=[
+ {lang:'en-US',localService:false,name:'Cloud'},
+ {lang:'en-GB',localService:true,name:'British'},
+ {lang:'en_US',localService:true,name:'David'},
+ {lang:'en-US',localService:true,name:'Samantha'}
+];
+window.SpeechSynthesisUtterance=function(text){this.text=text};
+Object.defineProperty(window,'speechSynthesis',{value:{
+ getVoices:()=>voiceList, cancel:()=>{window.said=null},
+ speak:u=>{window.said=u;u.onstart()}
+}});
+"""
+def serve(route):
+    name=urlparse(route.request.url).path[1:] or 'index.html'
+    if name not in archive.namelist():
+        errors.append(name)
+        route.abort()
+        return
+    route.fulfill(body=archive.read(name),content_type=mimetypes.guess_type(name)[0] or 'application/octet-stream')
+
+with sync_playwright() as api:
+    browser=api.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--autoplay-policy=no-user-gesture-required'])
+    for edition in ['text','hybrid']:
+        archive=zipfile.ZipFile(Path(sys.argv[1])/('momoEn-'+edition+'.zip'))
+        errors=[]
+        t=browser.new_page()
+        t.add_init_script(mock)
+        t.on('pageerror',lambda error:errors.append(str(error)))
+        t.route('**/*',serve)
+        t.set_default_timeout(4500)
+        t.goto('http://localhost:3000/')
+        js=t.evaluate
+        wait=t.wait_for_function
+        if edition=='hybrid':
+            wait("!reading && a.src.endsWith('/listen/3.mp3') && a.currentTime>0")
+            t.click('#settings')
+            t.click('#voice')
+            t.locator('#panel button').nth(1).click()
+        wait("reading && narrating && window.said && said.text===el('en').textContent")
+        js("pickAlbum(2)")
+        wait("i===526 && current===0 && window.said && said.voice.name==='David'")
+        js('window.previous=said;said.onend()')
+        assert js("current==1 && said.text===el('en').textContent && said.voice.name=='Samantha'")
+        js("previous.onend();said.onboundary({charIndex:5})")
+        assert js('current==1 && lineProgress>0')
+        t.click('#play')
+        assert js('lessonPaused() && !said && !frameTimer')
+        t.click('#forward')
+        t.click('#play')
+        assert js("current==2 && said.text===el('en').textContent")
+        t.reload()
+        wait("i===526 && current===2 && window.said && said.text===el('en').textContent")
+        js("timer(-2);seekLine(timeline().length-2);said.onend()")
+        assert js("i===526 && finished && lessonPaused()")
+        js('start();seekLine(timeline().length-2);said.onend()')
+        wait("i===527 && current===0 && window.said")
+        js("select(322,true)")
+        wait("current===0 && window.said && said.text===el('en').textContent")
+        js("el('practice').click()")
+        assert js("lessonPaused() && said.text==tasks[i][2][3]")
+        js("closePanel();el('test').click()")
+        assert js("lessonPaused() && said.text===questions[group(i)*9+level(i)*3][2]")
+        js("el('exitQuiz').click();timer(2);remaining=.01;lineStart-=1000;said.onend()")
+        assert js('finished && lessonPaused() && current==1')
+        js('window.said=null;voiceList=voiceList.slice(0,2);start()')
+        wait("lessonPaused() && el('notice').textContent.includes('本地美音')")
+        assert js('!said')
+        js("voiceList.push({lang:'en-US',localService:true,name:'US'});start()")
+        wait("said && said.voice.name==='US'")
+        js('pickAlbum(2)')
+        wait('current===0 && window.said')
+        js("said.onerror({error:'synthesis-failed'})")
+        if edition=='hybrid':
+            wait("!reading && a.src.endsWith('/listen/526.mp3') && a.currentTime>0")
+        else:
+            assert js("lessonPaused() && !a.hasAttribute('src')")
+        assert not errors,errors
+        print(edition,'OK')
+        t.close()
+        archive.close()
+    browser.close()

@@ -4,11 +4,23 @@
  var lesson,stage,index,round,points,wasPlaying,answered,miss;
  state.checks=state.checks||{};
  function close(resume){
-  sample.pause();modal.hidden=true;
+  speech.stop();sample.pause();modal.hidden=true;
   document.querySelector('main').removeAttribute('inert');
   el('test').focus();if(resume&&wasPlaying)start()
  }
  function replay(){
+  speech.stop();sample.pause();
+  if(useSpeech(edition=='full',false)){
+   speech.speak(questions[round*3+index][2],0,1,{end:function(){},error:function(){
+    if(edition=='full')playSample();else el('explain').textContent=missingVoice
+   }});
+   return
+  }
+  playSample()
+ }
+ function playSample(){
+  var src='checks/'+(round*3+index)+'-0.mp3';
+  if(sample.getAttribute('src')!=src)sample.src=src;
   sample.currentTime=0;
   var promise=sample.play();
   if(promise&&promise.catch)promise.catch(function(e){
@@ -29,7 +41,7 @@
   for(j=0;j<3;j++)(function(pos){
    var b=document.createElement('button');b.textContent=item[1][pos];
    b.onclick=function(){
-    if(answered)return;answered=true;sample.pause();
+    if(answered)return;answered=true;speech.stop();sample.pause();
     if(pos==0)points++;else if(miss==null)miss=item[3];
     for(var z=0;z<3;z++){
      choices.children[z].disabled=true;
@@ -43,10 +55,10 @@
   })(answers[j]);
   el('listenAgain').hidden=false;el('listenAgain').textContent='▶ 再听一次';
   el('listenAgain').focus();
-  sample.src='checks/'+id+'-0.mp3';replay()
+  replay()
  }
  function result(){
-  sample.pause();
+  speech.stop();sample.pause();
   state.checks[round]=Math.max(state.checks[round]||0,points);
   save();showPath();
   var g=group(lesson),advance=points==3&&stage<2;
@@ -67,7 +79,7 @@
  el('test').onclick=function(){
   if(showing)closePanel();
   lesson=i;stage=level(i);round=group(i)*3+stage;
-  wasPlaying=!a.paused;a.pause();index=0;points=0;miss=null;
+  wasPlaying=!lessonPaused();pauseLesson();index=0;points=0;miss=null;
   document.querySelector('main').setAttribute('inert','');
   modal.hidden=false;
   next.onclick=function(){index++;if(index<3)question();else result()};

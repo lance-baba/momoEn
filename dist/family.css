@@ -112,3 +112,5 @@
  #favorite{min-height:40px;font-size:14px}
  h1.long.extended,.listen h1.long.extended{font-size:18px;line-height:1.25}
 }
+#voiceInfo{flex:2 1 220px;font-size:.91em;overflow-wrap:anywhere;line-height:1.45}
+.night #voiceInfo{color:#d3e4dc}
