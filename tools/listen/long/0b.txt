@@ -1,0 +1,30 @@
+r0-34|船长找早饭|cafe|bear|一觉醒来，小熊发现昨晚的船少了一个乘客。谁先起床了？
+sun high|Good morning, Captain Bear. The sun is at your window.|早上好，小熊船长。太阳来敲窗啦。
+pillow near|Bear opens one eye. Here is my pillow.|小熊睁开一只眼。我的枕头在这儿。
+blanket low|He opens the other eye. Here is my blanket.|他睁开另一只眼。我的毯子在这儿。
+hat hide|But where is my hat?|可我的帽子呢？
+bed low|Bear looks under the bed. He finds a boat.|小熊往床底下一看，找到一条船。
+boat near|A little toy boat with a little red sail.|一条玩具小船，上面有一面小红帆。
+boat move|Let's go, little boat. Let's find my hat.|走吧，小船。我们去找帽子。
+sock near|Two red socks go on two warm feet.|两只红袜子，套上两只暖暖的小脚。
+boat high|Up goes the boat, right onto Bear's head.|小船举高高，正好放在小熊头上。
+bed move|One slow step. Two slow steps. Don't let the boat fall!|慢慢一步，慢慢两步。别让小船掉啦！
+apple near|What smells so good? Is it an apple?|什么这么香？是苹果吗？
+apple shake|Bear sniffs. No, it's not an apple.|小熊闻了闻。不，不是苹果。
+banana near|Is it a banana? A big yellow banana?|是香蕉吗？一根黄黄的大香蕉？
+banana shake|No, it's not a banana. It's something warm.|不，不是香蕉。那个东西热乎乎的。
+pan high|Something goes up in the air.|有什么东西飞上了天。
+pan fall|Something comes down in a pan.|又掉回了锅里。
+plate grow|It's a pancake! A big round pancake!|是煎饼！一张大大的圆煎饼！
+boat fall|Bear claps his paws. Down comes the boat.|小熊拍拍爪子。小船掉了下来。
+basket near|It lands in a basket by the table.|正好落在桌边的篮子里。
+hat appear|And there, in the basket, is his hat.|篮子里躺着的，正是他的帽子。
+hat high|Mama, did you bring my hat to breakfast?|妈妈，是你带我的帽子来吃早饭的吗？
+hat shake|Not me, says Mama. Ask your little sister.|不是我呀，妈妈说。问问你妹妹。
+doll near|Baby Bear points to her doll. Baby needed a bed.|熊妹妹指着娃娃。宝宝需要一张床。
+hat low|She puts the hat on the floor. In goes the doll.|她把帽子放在地上。娃娃躺进去。
+blanket near|On goes a tiny blanket. Shh. Baby is asleep.|盖上一条小毯子。嘘，宝宝睡着了。
+boat near|Bear looks at his boat. He looks at his hat.|小熊看看船，又看看帽子。
+doll sleep|Sleep well, little baby. You can keep my hat.|好好睡吧，小宝宝。帽子给你用。
+boat high|I have a new one!|我有新帽子啦！
+plate near|And Captain Bear eats his breakfast with a boat on his head.|小熊船长头上顶着一条船，吃起了早饭。

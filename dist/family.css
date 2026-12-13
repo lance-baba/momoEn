@@ -114,3 +114,10 @@
 }
 #voiceInfo{flex:2 1 220px;font-size:.91em;overflow-wrap:anywhere;line-height:1.45}
 .night #voiceInfo{color:#d3e4dc}
+
+.family button{width:19%;font-size:.95em}
+#longPlay{background:#ffcf55;color:#263b34;border-color:#ffcf55}
+#panel[data-menu=longPlay] button,#panel[data-menu=chapters] button.part{display:block;width:94%;text-align:left;margin:.35em auto;padding:.65em .85em;white-space:normal}
+#panel button.part small{display:block;font-size:.85em;font-weight:normal;color:inherit;margin-top:.22em}
+@media(orientation:portrait){.family button{font-size:13px;line-height:1.15}}
+@media(max-width:365px){.family button{font-size:12px;padding:0}}

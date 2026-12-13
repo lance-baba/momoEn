@@ -1,0 +1,21 @@
+r0-35|小船要洗澡|room|bear|小船沾了果酱。小熊洗完小船，发现还有一样东西也得洗。
+boat low|After breakfast, Bear takes off his boat.|早饭后，小熊摘下头上的小船。
+boat near|Oh, little boat. What's on your nose?|哎呀，小船，你鼻子上是什么？
+strawberry appear|A spot of red jam. Sticky, sticky jam.|一点红果酱。黏黏的果酱。
+bowl near|Bear gets a bowl. In goes some warm water.|小熊拿来一只碗，倒进温水。
+boat low|In goes the boat. The boat is too big!|小船放进去。小船太大了！
+bowl high|One end sticks out. The other end sticks out.|这一头伸出来，那一头也伸出来。
+towel near|Bear gets a little cloth. In goes the cloth.|小熊找来一块小布。小布放进去。
+raindrop fall|Squeeze, squeeze. Drip, drip. Now we're ready.|挤一挤，滴答滴答。准备好啦。
+boat tap|Rub the front. Rub the back. Rub the little red sail.|擦擦前面，擦擦后面，再擦擦小红帆。
+boat shake|Is the spot gone? No. Rub a little more.|红点没了吗？还没。再擦一擦。
+boat high|Now the boat is clean. Bear gives it a kiss.|现在船干净了。小熊亲了亲它。
+strawberry appear|Oh! There's a new red spot!|咦！又有一个红点！
+towel move|Bear wipes it off. One more kiss.|小熊把它擦掉。再亲一下。
+strawberry appear|One more spot. Where does it come from?|又有一个红点。哪儿来的呢？
+bowl low|Bear looks down at the water. A little bear looks up at him.|小熊低头看水。一只小熊抬头看他。
+strawberry near|And that little bear has jam all around his mouth!|那只小熊的嘴巴周围全是果酱！
+towel high|Up comes the cloth. Wipe one cheek. Wipe the other cheek.|拿起小布。擦擦这边脸，再擦擦那边脸。
+towel near|Wipe all around that sticky little mouth.|把黏黏的小嘴周围都擦一遍。
+boat near|One last kiss for the boat. No spots!|再给小船最后一个吻。没有红点啦！
+boat move|Off you go, little boat. And off goes Bear to wash his paws.|去玩吧，小船。小熊也去洗爪子啦。

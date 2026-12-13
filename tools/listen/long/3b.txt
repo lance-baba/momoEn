@@ -1,0 +1,47 @@
+r3-16|不能剪掉的八秒钟|books|mic|面包师给电台送来一盘新录音，要求他们一定要保留中间的沉默。B1–B2 · 理解人物的犹豫与选择。
+bag appear|The morning after the exhibition, the school radio station received another delivery from the bakery. This time the bag contained no bread.|展览次日早晨，校园电台又收到了面包店送来的袋子。这次袋子里没有面包。
+mic near|Inside was a small digital recorder wrapped in a clean kitchen towel. A note asked Mia and Leo to listen to the first file together.|里面有台裹在干净厨房毛巾里的小录音机。字条请米娅和利奥一起听第一个文件。
+book high|The baker had signed his name at the bottom. Daniel Park. Below that, in smaller letters, he'd added a single request.|面包师在底下签了名，丹尼尔·帕克。下面还有一行小字，只提了一个请求。
+clock low|If you decide to play this on the radio, please leave in the eight seconds in the middle. They're the reason I'm sending it.|如果你们决定播出这段录音，请保留中间那八秒。那是我寄来这段录音的原因。
+mic high|Leo put on his headphones. Mia pressed play. A door opened, a bell rang, and a young voice asked for a job.|利奥戴上耳机。米娅按下播放键。门开了，铃响了，一个年轻的声音来应聘。
+clock move|For eight seconds there was almost nothing. Then Daniel said, How early can you get here tomorrow morning?|接下来八秒钟几乎没有声音。然后丹尼尔说，你明早最早几点能来？
+chair near|That was it. No interview, no discussion of experience, no mention of money. Just a question, a long pause, and another question.|就这些。没有面试，没有讨论经验，也没提工资。只有一个问题，一段漫长的停顿，然后又是一个问题。
+book low|Mia checked the length of the file. Twenty seconds. It was exactly the amount of time they had left in Friday's program about first jobs.|米娅看了下文件时长。二十秒。正好是周五那期初次工作主题节目剩下的时间。
+clock high|But eight seconds of silence on the radio is a long time. Try it sometime. Sit still and count slowly to eight while someone waits for you to speak.|可广播里八秒的沉默很长。你可以试试。别人等你说话时，坐着不动，慢慢数到八。
+mic shake|By the time you reach five, you may find yourself saying something you never intended to say, simply to fill the space.|数到五时，你可能就会为了填补空白，说出本来没想说的话。
+book near|Who made the recording? Mia asked. And did the other person know about it? Leo reached for his jacket. Let's go find out.|谁录的？米娅问。另一位知道这件事吗？利奥伸手拿外套。走，去弄清楚。
+sun high|At half past three the bakery was nearly empty. Behind the counter, a teenager in a green apron was drawing a map on a paper bag.|三点半，面包店里几乎没有人。柜台后，一个穿绿围裙的少年正在纸袋上画地图。
+bag near|I'm drawing the route for our new delivery driver, he explained. Last week we sent twelve birthday cakes to a building with no elevator.|我在给新来的送货员画路线，他解释道。上周我们给一栋没电梯的楼送了十二个生日蛋糕。
+box high|There is an elevator, Daniel called from the kitchen. You just have to go in through the other door. That's what the map is for.|有电梯，丹尼尔从厨房喊道。只是得从另一扇门进去。所以才要画图。
+mic near|Mia recognized the teenager's voice immediately. He introduced himself as Theo and asked if they'd noticed anything unusual about the recording.|米娅立刻认出了少年的声音。他自我介绍说叫西奥，问他们有没有发现录音有什么特别。
+clock low|Apart from the world's longest pause? Leo asked. Theo laughed. Actually, he said, that was the short version.|除了世界上最长的停顿吗？利奥问。西奥笑了。其实，他说，那是短的那个版本。
+book appear|It turned out that Theo had recorded the conversation for a school project. He was collecting the sounds of ordinary moments that changed people's lives.|原来西奥是为了学校项目录下这段谈话的。他在收集改变人生的平凡时刻的声音。
+mic move|He had permission to share the recording. In fact, both of them had signed a form. What he hadn't recorded was the original conversation.|他有权分享这段录音。实际上两个人都签了同意书。只是他录下的并不是最初那次谈话。
+chair low|That happened six months ago, Theo explained. We tried to do it again yesterday so I could include it in my project.|那是半年前的事，西奥解释道。昨天我们试着重演了一遍，好把它放进我的项目里。
+clock near|The first time, I think we stood here for a whole minute. Neither of us had any idea what to say next.|第一次，我想我们在这儿站了足足一分钟。两个人都不知道下一句该说什么。
+book bow|Mia closed her notebook. She had planned to introduce the clip as the moment a local student got his first job. Now she couldn't do that.|米娅合上笔记本。她原想把录音介绍为本地一名学生得到第一份工作的瞬间。现在不能这么说了。
+mic high|Why did it take you so long to answer? she asked Daniel. Were you trying to decide whether to hire him?|她问丹尼尔，为什么过了那么久才回答？你在考虑要不要雇他吗？
+table near|Daniel pulled out a chair for each of them. Before he answered, he set a small plate of broken cookies in the middle of the table.|丹尼尔给每人拉出一把椅子。回答之前，他先把一小盘碎饼干放在桌子中间。
+plate low|I knew I needed help, he said. I also knew I couldn't afford to pay anyone until the end of the month.|他说，我知道自己需要帮手。我也知道得等到月底才有钱付工资。
+book near|I was trying to find a way to explain that without telling a complete stranger how much money I had in the bank.|我在想怎么解释这件事，又不用告诉一个陌生人我银行里还有多少钱。
+chair move|Theo stared at him. You've never told me that before. I thought you were trying to figure out how to let me down gently.|西奥看着他。你从没跟我说过这个。我以为你在想怎么委婉地拒绝我。
+clock move|What were you thinking about? Daniel asked. Theo picked up half a cookie and turned it over in his fingers.|丹尼尔问，你当时在想什么？西奥拿起半块饼干，在指间翻了个面。
+bag low|I was trying to remember where I'd left my application. I'd spent all night writing it, and now I couldn't find it in my bag.|我在想我把申请表放哪儿了。我写了整整一晚，当时却怎么也没在包里找到。
+book high|For a moment I thought about running home to get it. Then you asked me about the next morning and I forgot all about the paper.|有一阵我想跑回家去拿。然后你问我第二天早上能几点到，我就把申请表忘得一干二净了。
+sun appear|The next morning Daniel showed him around the kitchen. They agreed on a starting date three weeks later, when Daniel could pay him.|第二天早晨，丹尼尔带他参观了厨房。他们约好三周后正式上班，到那时丹尼尔就能付工资了。
+bag near|And the application? Leo asked. Theo pointed toward the kitchen. My dad found it in the refrigerator that evening, right under the milk.|申请表呢？利奥问。西奥指了指厨房。那天晚上爸爸在家里冰箱的牛奶下面找到了它。
+mic low|On the walk back, Mia was unusually quiet. She kept thinking about the two completely different things happening inside the same silence.|回去路上，米娅格外安静。她一直想着同一段沉默里发生的两件截然不同的事。
+clock high|We need more than twenty seconds, she finally said. Leo nodded. They had a decision to make about Friday's show.|我们需要的不止二十秒，她终于开口了。利奥点点头。他们得为周五的节目做个决定。
+book move|They could remove a short interview with a student who walked dogs. Or they could give up the weekly contest, their most popular feature.|他们可以删去一段采访遛狗学生的内容，或者取消最受欢迎的每周竞赛。
+dog near|Cutting the interview felt unfair. The student had gotten up at five to record the sounds of six dogs waiting for breakfast.|剪掉采访似乎不公平。那名学生五点就起床，才录到六只狗等早饭的声音。
+clock low|Canceling the contest would disappoint half the school. Besides, Leo had already bought the prize with his own money.|取消竞赛会让半个学校的人失望。况且利奥已经自己掏钱买好了奖品。
+mic appear|What if the recording is the contest? Mia asked. We play the scene and ask people what they think is happening during those eight seconds.|要是拿录音做竞赛呢？米娅问。我们播出这个场景，请大家猜那八秒里发生了什么。
+book high|And give the prize to the person who guesses the refrigerator? Leo said. We'd be stuck with that prize until graduation.|奖给猜到冰箱的人吗？利奥说。那这奖怕是到毕业也送不出去了。
+bag near|So they changed the rules. Everyone who sent in an idea would have an equal chance of winning. Daniel and Theo agreed to come on the show.|于是他们改了规则。所有提交想法的人都有同等机会获奖。丹尼尔和西奥也同意上节目。
+mic high|On Friday, Mia explained that the two guests had recorded a scene from their own lives. Then she pressed play and took her hands off the controls.|周五米娅解释说，两位来宾重新录制了自己生活中的一个场景。然后她按下播放键，双手离开了控制台。
+clock move|During the pause, she watched the second hand travel across the clock. For the first time in her life, she hoped nobody would speak.|停顿时，她看着秒针在钟面上移动。这辈子她第一次希望谁都别出声。
+book two|By the end of the show they had received forty answers. Someone thought Daniel had recognized an old friend. Someone else imagined a mouse.|节目结束时他们收到了四十个答案。有人以为丹尼尔认出了老朋友。还有人猜出现了一只老鼠。
+lamp high|One listener wrote that both people were probably worried about something, and each thought the other person had everything figured out.|有位听众写道，两个人大概各有心事，又各自以为对方早已胸有成竹。
+plate near|Daniel asked if he could keep that answer. The next week he put it in a frame beside the cash register at the bakery.|丹尼尔问能否留下这个答案。下一周，他把它装进相框，摆在面包店收银机旁。
+book low|Underneath it was a second frame, containing a single sheet of paper with a pale round mark in one corner.|它下面还有另一个相框，装着一张纸，纸的一角有个浅浅的圆印。
+cup near|Theo's application, Mia guessed when she saw it. Exactly, said Daniel. And that's where the milk went.|西奥的申请表，米娅看见时猜道。没错，丹尼尔说。那就是放牛奶的地方。

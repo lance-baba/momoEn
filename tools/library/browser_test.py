@@ -268,7 +268,7 @@ with sync_playwright() as p:
     family.click('#play')
     family.wait_for_function('!a.paused && a.currentTime>'+str(position))
     family.click('#flow')
-    family.wait_for_function("state.album=='all' && rounds==collections[1].length && !a.paused")
+    family.wait_for_function("state.album=='all' && rounds==listeningQueue().length && !a.paused")
     family.click('#chapters')
     family.locator('#panel button').filter(has_text='开张第一天').click()
     family.wait_for_function("a.src.includes('/listen/r1-01.mp3') && current===0 && !a.paused")

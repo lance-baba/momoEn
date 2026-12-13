@@ -1,0 +1,37 @@
+r2-26|灯塔上的第二个太阳|sea|boat|诺拉在外公的旧照片里看见两个太阳。她和朋友决定用一面镜子，找回岛上消失的问候。A2 · 比较线索与实验结果。
+boat arrive|By the time the ferry reached the island, Nora had looked at the old photograph so many times she knew every boat in the harbor.|渡轮靠岸时，诺拉已经看了那张老照片无数遍，连港口里的每条船都认得了。
+bird high|She knew about the gull that had stolen half a sandwich. She knew about the boy with one shoe standing at the end of the dock.|她知道有只海鸥偷走了半份三明治。她也知道码头尽头站着一个只穿了一只鞋的男孩。
+shoe low|That boy was her grandfather. He still refused to tell her what had happened to the other shoe.|男孩就是她外公。他至今不肯说另一只鞋出了什么事。
+sun high|But there was one thing about the picture he couldn't explain. Above the lighthouse, in a perfectly clear sky, there were two suns.|但照片里有件事他解释不了。灯塔上方晴朗的天空里，有两个太阳。
+sun near|One was a big white circle. The other was much smaller, like a button sewn onto a blue shirt.|一个是大白圆盘，另一个小多了，像蓝衬衫上缝的一颗纽扣。
+lamp high|It's probably the light at the top of the tower, her friend Ben said when she showed him the picture.|朋友本看了照片说，多半是塔顶的灯。
+book near|Nora put her finger on the roof of the lighthouse. Then she moved it up the width of her thumb. The little sun was up there.|诺拉指着灯塔的屋顶，又往上移了一个拇指的宽度。小太阳在那上面。
+lamp hide|Unless that lamp can fly, she said, I don't think that's our answer.|她说，除非那盏灯会飞，否则我觉得这解释不通。
+clock move|They had until four o'clock, when the last ferry left for home. Ben packed two sandwiches and a very large bag of chips.|他们只剩下到四点的时间，那时回家的末班渡轮就要开了。本装了两个三明治和一大包薯片。
+bird near|This time, he said, the gull can have a snack of its own.|他说，这次就让海鸥自己找零食吧。
+rock high|The path to the lighthouse ran along the beach and up a steep hill. At the top they found a small museum inside the tower.|通往灯塔的路沿着海滩爬上一座陡坡。到了顶上，他们发现塔里有间小博物馆。
+book appear|A woman behind the desk was putting numbers on old pictures. Her name was Rose, and she'd lived on the island all her life.|柜台后面一位女士正在给老照片编号。她叫罗丝，一辈子都住在岛上。
+shoe near|I remember that shoe! she said as soon as she saw the photograph. It made a wonderful home for a family of crabs.|我记得那只鞋！她一看见照片就说。一家螃蟹住进去，可舒服了。
+crab move|Nora made a note to ask her grandfather about the crabs later. Right now she needed to know about the little sun.|诺拉记下回头要问外公螃蟹的事。眼下她得先弄清小太阳的来历。
+sun near|Rose held the picture up to the window. I used to see that flash every Saturday, she said. Always just before lunch.|罗丝对着窗户举起照片。她说，以前每周六我都能看到那道闪光，总在午饭前。
+ship move|That's when the mail boat came in. My brother was on it. He worked on the boat all summer to pay for his first bike.|那时候邮船进港。我哥哥就在船上。他在船上干了整整一个夏天，攒钱买第一辆自行车。
+bike near|Did the flash come from the boat? Ben asked. Rose shook her head. No, she said. We could see it from the boat, too.|本问，亮光是船上发出的吗？罗丝摇头说，不，我们在船上也能看到。
+tree high|She took them outside and pointed past the lighthouse. Behind it, almost hidden by trees, stood a white house on a second hill.|她把他们带到屋外，指向灯塔后面。另一座山上有间白房子，几乎被树遮住了。
+book high|Nora held up the photo again. From this side of the tower the house was easy to see. But what about from the dock?|诺拉再次举起照片。从塔的这一侧很容易看见房子。可从码头看呢？
+boat move|They hurried down the path. Ben stood where the boy in the picture had been. Nora walked backward until the view looked right.|他们赶下山。本站到照片里男孩的位置。诺拉往后退，直到眼前景色和照片一致。
+tree near|There was the lighthouse. There was the roof. And just above it, between two trees, was a single upstairs window.|灯塔在那儿，屋顶也在。屋顶正上方，两棵树之间，露出一扇楼上的窗户。
+sun hide|They watched the window for ten minutes. Nothing happened. The sun was out, but the glass stayed dark.|他们盯着窗户看了十分钟。什么也没发生。太阳出来了，窗玻璃却还是暗的。
+bag appear|Ben opened his chips. A bright spot jumped across Nora's notebook. She looked up just in time to see it disappear.|本打开薯片袋。一个亮点从诺拉的笔记本上跳过。她一抬头，亮点刚好消失。
+bag shake|Do that again! she said. Ben put a chip in his mouth and took a very loud bite.|再来一次！她说。本往嘴里送了一片薯片，咬得特别响。
+book near|Not that part! Turn the bag toward my book. The silver lining caught the sunlight and sent it straight onto the page.|不是这个！把袋子转向我的本子。银色内衬接住阳光，把光反射到了纸上。
+sun move|When Ben turned the bag a little, the spot moved. When he turned it a little more, it was gone.|本稍稍转动袋子，光点跟着动。再转一点，光点就不见了。
+lamp high|The window might be at the wrong angle today, Nora said. Or maybe someone used to stand there with a mirror.|诺拉说，也许今天窗户的角度不对。也可能以前有人拿着镜子站在那儿。
+clock low|They went back to the museum. Rose was closing up for lunch, but when she heard about the mirror, she sat down on the steps.|他们回到博物馆。罗丝正要关门吃午饭，一听到镜子，她在台阶上坐了下来。
+tree high|My mother lived in that house, she said slowly. She couldn't walk down to the dock anymore. But she always knew when my brother arrived.|她慢慢说，我妈妈就住在那间屋里。她那时已经走不到码头了，却总知道我哥哥什么时候到。
+book appear|Rose called her brother. She asked one question, listened for a moment, and handed the phone to Nora with a smile.|罗丝打给哥哥。她问了个问题，听了一会儿，笑着把电话递给诺拉。
+boat near|Every Saturday I'd wave a red towel from the boat, a warm voice told her. Mom would send back three flashes with her little mirror.|电话里一个温暖的声音说，每周六我都在船上挥红毛巾。妈妈会用小镜子闪三下回应我。
+towel high|The first flash meant hello. The second meant lunch was ready. And the third? Nora asked.|第一下是你好，第二下是午饭好了。第三下呢？诺拉问。
+sun appear|The man laughed. The third was just in case I missed the other two.|那人笑了。第三下是怕我漏看前两下。
+ship arrive|At four o'clock Nora stood on the ferry with her grandfather. As the boat pulled away, she saw Rose at the museum door.|四点钟，诺拉和外公站在渡轮上。船离岸时，她看见罗丝站在博物馆门边。
+towel move|Rose waved a red towel. Nora waved her red sweater. Beside her, Grandfather took off one shoe and held it high above his head.|罗丝挥着红毛巾。诺拉挥着红毛衣。身旁的外公脱下一只鞋，高高举过头顶。
+crab jump|So you know about the crabs, he said. Nora grinned. I know where one family lived. Now tell me how they got there.|这么说你知道螃蟹的事了，外公说。诺拉咧嘴一笑。我知道一家螃蟹住哪儿了。现在讲讲它们怎么住进去的吧。

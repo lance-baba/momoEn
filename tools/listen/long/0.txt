@@ -1,0 +1,41 @@
+r0-33|小熊的月亮船|night|bear|小熊把床当成一条船，偏偏船底传来咚咚声。Pre-A1 · 听懂身体动作和方位。
+moon high|The moon is up. Bear is up, too.|月亮起来了，小熊也还醒着。
+bed near|Bear sits on his bed. He looks out the window.|小熊坐在床上，往窗外看。
+moon drift|The moon is a little white boat.|月亮像一艘白色的小船。
+cloud move|It sails past a cloud. It sails past a tree.|它驶过一朵云，又驶过一棵树。
+bed jump|I have a boat, too! says Bear.|我也有船！小熊说。
+pillow high|He puts a pillow at the front.|他在船头放了个枕头。
+blanket grow|He pulls up his blanket. A big blue sail!|他拉起毯子。好大的一面蓝帆！
+hat appear|He puts a little hat on his head.|他给自己戴上小帽子。
+hat bow|Hello, Captain Bear!|你好，小熊船长！
+bed move|Rock to the left. Rock to the right.|往左摇，往右摇。
+moon high|Off we go, all the way to the moon!|出发啦，一直开到月亮上！
+drum shake|Bump, bump, bump. What was that?|咚，咚，咚。那是什么？
+bed low|Something is tapping under the boat.|有东西在船底敲呢。
+hat low|Bear takes off his hat. He listens.|小熊摘下帽子，仔细听。
+drum hide|No more bumps. How funny!|不响了。真奇怪！
+hat high|Back on goes the hat. Off we go!|重新戴好帽子。出发！
+drum tap|Bump, bump, bump. There it is again!|咚，咚，咚。又来了！
+fish near|Is it a fish? A little fish with a big tail?|是小鱼吗？一条有大尾巴的小鱼？
+pillow high|Bear lifts the pillow. No fish here.|小熊抬起枕头。这里没有鱼。
+duck near|Is it a duck? A little duck with big feet?|是小鸭吗？一只有大脚丫的小鸭？
+blanket high|Bear lifts the blanket. No duck here.|小熊掀起毯子。这里没有鸭子。
+sock appear|But look! Two little feet in two red socks.|可是看呀！两只小脚，穿着两只红袜子。
+sock move|Bear wiggles one foot. Bump!|小熊动动一只脚。咚！
+sock tap|Bear wiggles both feet. Bump, bump!|小熊两脚一起动。咚，咚！
+bed shake|His heels are tapping on the bed!|原来是他的脚后跟在敲床！
+sock bow|Oh, hello, feet. Do you want a ride?|哦，小脚你好。你们也想搭船吗？
+pillow low|Bear puts the pillow under his feet.|小熊把枕头垫在脚下。
+sock jump|One little kick. Two little kicks.|轻轻踢一下，再踢一下。
+drum hide|Not a sound. Good job, pillow.|一点声音也没有。枕头真棒。
+bed move|Rock to the left. Rock to the right.|往左摇，往右摇。
+moon near|The moon comes closer. Bear gives a little wave.|月亮靠近了，小熊轻轻挥手。
+hat fall|His hat slips down over his eyes.|帽子滑下来，盖住了眼睛。
+moon hide|Where did the moon go?|月亮去哪儿了？
+hat high|Up goes the hat. There you are!|掀起帽子。你在这儿呀！
+moon low|The moon is low. Bear is sleepy.|月亮低低的，小熊困了。
+pillow near|The pillow goes back under his head.|枕头又回到他脑袋下面。
+blanket low|Down comes the sail. Up to his chin.|帆落了下来，一直盖到下巴。
+sock sleep|Good night, little feet. No more trips tonight.|晚安，小脚丫。今晚不出门啦。
+moon drift|The little white boat sails on without him.|白色小船独自往前驶去。
+bed sleep|And Captain Bear is fast asleep.|小熊船长睡得可香了。

@@ -16,7 +16,7 @@ def build(folder, edition="full"):
     expected.update('listen/'+p.stem+'.mp3' for p in (root/'listen').glob('*.json'))
     if edition == 'hybrid':
         expected = {name for name in expected if name.startswith('listen/')}
-        assert len(expected) == 140
+        assert len(expected) == 148
     elif edition == 'text':
         expected = set()
     with zipfile.ZipFile(target, 'w', zipfile.ZIP_DEFLATED) as z:

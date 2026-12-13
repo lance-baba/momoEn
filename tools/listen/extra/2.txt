@@ -1,0 +1,19 @@
+r2-28|寄给未来的港口|sea|boat|诺拉想重拍外公的老照片，才发现脚下的码头已经换过位置。
+book near|When Nora got home from the island, she put two pictures side by side on the kitchen table.|从岛上回来，诺拉把两张照片并排摆在厨房桌上。
+shoe low|One showed her grandfather standing on the dock with one shoe on. The other showed Ben standing in the same place, wearing both shoes.|一张是外公穿着一只鞋站在码头上。另一张是本穿着两只鞋站在同一个地方。
+tree high|At first the pictures looked almost the same. The trees were taller now, of course, and someone had painted the lighthouse yellow.|乍一看照片几乎一样。当然，如今树更高了，还有人把灯塔漆成了黄色。
+boat near|Then she noticed the island in the distance. In the old picture it was on the left side of the tower. In hers it was on the right.|然后她注意到远处的小岛。老照片里它在塔左边，她拍的却在右边。
+book shake|Is it possible to move an island? she asked Ben on the phone. He thought for a while. How big is the island?|她在电话里问本，有没有可能把一座岛搬走？本想了一会儿。那岛多大？
+tree two|Big enough for a hundred trees and a school, Nora said. In that case, he said, I think we should start with something smaller.|诺拉说，够种一百棵树，盖一所学校。既然这样，本说，我们还是从小一点的东西入手吧。
+bottle appear|Ben came over with a bottle of lemonade. He put the bottle at one end of the table and a cup at the other.|本带了一瓶柠檬汽水来。他把瓶子放在桌子一头，杯子放在另一头。
+cup near|The bottle is the lighthouse, he said. The cup is the island. Try to hide the cup behind the bottle without touching either one.|瓶子是灯塔，他说。杯子是岛。不碰它们，试试让杯子藏在瓶子后面。
+bottle low|Nora bent down until her chin was level with the table. She moved her head a little to the left. The cup disappeared.|诺拉弯下腰，让下巴和桌面一样高。头稍稍向左移，杯子消失了。
+cup move|She moved a little farther. The cup came out on the other side. She sat up so fast she nearly knocked the bottle over.|再挪一点，杯子从另一边冒出来了。她猛地坐起来，差点碰倒瓶子。
+book high|We took the picture from a different place! she said. But I stood at the very end of the dock, just like Rose did.|我们拍照的位置不一样！她说。可我和罗丝一样，就站在码头尽头啊。
+boat arrive|They called Rose at the museum. Which dock? she asked. The wooden one or the one with the blue metal steps?|他们给博物馆的罗丝打电话。哪个码头？她问。木头的还是带蓝色金属台阶的？
+rock low|The wooden dock had been damaged in a storm years ago. The town had built a new one farther along the shore, where the water was deeper.|原来的木码头多年前在风暴中受损。镇上沿岸另找了水深的地方建新码头。
+book near|Rose sent them a map. A dotted line showed where the old dock had been. The end of it was now in the middle of the swimming area.|罗丝发来地图。一条虚线标出旧码头的位置。它的尽头现在位于游泳区中央。
+fish jump|I'm not taking my camera in there, Ben said. Besides, what if we get the new picture exactly right? Then nobody will see what changed.|我可不带相机下水，本说。况且，如果我们拍得一模一样，谁也看不出哪里变了。
+book two|Nora looked at the pictures again. She wrote the date under each one. Then she took a third picture of the bottle and the cup.|诺拉又看看照片，在每张下面写上日期。接着她拍了第三张，拍的是瓶子和杯子。
+box appear|She sent all three to the museum with a note for the next person who wanted to photograph the harbor.|她把三张照片都寄给博物馆，还给下一位想拍港口的人留了一张字条。
+shoe near|Please write down exactly where you're standing, it said. And if you take off your shoes, put them somewhere safe.|上面写着，请记下你站的确切位置。要是脱鞋，请把鞋放好。

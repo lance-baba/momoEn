@@ -109,11 +109,12 @@ function menu(id,names,selected,change,hint){
  showing=id;panel.setAttribute('data-menu',id);panel.hidden=false;panel.innerHTML=id=='stats'?progress():'';
  function add(name,k){
   var b=document.createElement('button');b.textContent=name;
-  if(id=='albums'&&k>=0){
+  var part=id=='longPlay'||(id=='chapters'&&!!sections[i]);
+  if((id=='albums'||part)&&k>=0){
    var info=name.split('\n'),details=document.createElement('small');
    b.textContent=info[0];details.textContent=info.slice(1).join('\n');b.appendChild(details)
   }
-  b.className=selected==k?'on':'';
+  b.className=(selected==k?'on':'')+(part&&k>=0?' part':'');
   b.onclick=function(){closePanel();if(k>=0)change(k)};panel.appendChild(b)
  }
  for(var j=0;j<names.length;j++)add(names[j],j);
@@ -187,10 +188,10 @@ el('practice').onclick=function(){
    if(left<=.025)end();else reviewStop=setTimeout(schedule,Math.max(20,left*1000))
   }
   function fail(){if(turn==serial&&showing=='practice')status.textContent='片段暂时无法播放，请重试。'}
-  if(useSpeech(edition=='full'||(edition=='hybrid'&&clip[0]>=536),clip[0]>=536)){
+  if(useSpeech(recordedClip(clip[0]),clip[0]>=536)){
    preview.onloadedmetadata=null;
    speech.speak(clip[3],0,1,{end:end,error:function(){
-    if(edition=='full'||(edition=='hybrid'&&clip[0]>=536))playClip();
+    if(recordedClip(clip[0]))playClip();
     else status.textContent=missingVoice
    }});
    return
@@ -264,7 +265,7 @@ function syncStory(){
   if(row[0].indexOf('lab:')===0)role=+row[0].split(':')[5];
   if(row[0].indexOf('talk:')===0)role=+row[0].split(':')[2];
   var tag=i>=526&&role?(role==1?'米娅':'利奥'):role==1?'对话 A':role==2?'对话 B':role>=3?'复盘':i>=536?'旁白':stages[level(i)];
-  el('title').textContent=lessons[i][0]+' · '+tag+' · '+(n+1)+'/'+(bank.length-1);
+  el('title').textContent=lessons[i][0]+' · '+(sections[i]?partTitle(i,n):tag)+' · '+(n+1)+'/'+(bank.length-1);
   el('fill').style.width=((n+1)/(bank.length-1)*100)+'%';
   el('en').textContent=row[1];el('cn').textContent=row[2];
   el('en').className=row[1].length>82?'long extended':row[1].length>38?'long':''

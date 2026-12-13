@@ -70,10 +70,20 @@ function familiarList(){
  state.frequent.forEach(function(k){if(q.indexOf(k)<0)q.push(k)});
  return filtered(q).filter(function(k){return !!familyTypes[k]})
 }
+function partTitle(k,n){
+ var parts=sections[k],p=0;
+ while(p+1<parts.length&&parts[p+1][0]<=n)p++;
+ return (p+1)+'/'+parts.length+' '+parts[p][1]
+}
+// Don't strand a TV with no local voice when an audio episode ends.
+function playableStories(q){
+ if(typeof speech=='undefined'||edition=='text'||speech.scan().length)return q;
+ return q.filter(function(k){return !textOnly[k]||k===i})
+}
 function listeningQueue(){
- if(state.album=='all')return collections[group(i)];
- if(state.album=='saved')return familiarList();
- if(albums[state.album])return albums[state.album][1];
+ if(state.album=='all')return playableStories(collections[group(i)]);
+ if(state.album=='saved')return playableStories(familiarList());
+ if(albums[state.album])return playableStories(albums[state.album][1]);
  return filtered(queue(i))
 }
 function openList(key,k,from){
@@ -110,9 +120,10 @@ function showFamily(){
  var saved=state.favorites.indexOf(i)>=0,album=albums[state.album],q=listeningQueue(),where=q.indexOf(i);
  el('favorite').textContent=saved?'★ 已收藏':'☆ 收藏';
  el('favorite').setAttribute('aria-pressed',saved?'true':'false');
- var total=collectionSeconds[group(i)];
+ var available=playableStories(collections[group(i)]),total=0;
+ available.forEach(function(k){total+=storySeconds(k)});
  el('flow').textContent='精选 '+Math.floor(total/60)+' 分';
- el('flow').title='从头连听本年龄组 '+collections[group(i)].length+' 集 · 原速 '+duration(Math.round(total));
+ el('flow').title='从头连听本年龄组 '+available.length+' 集 · 约 '+duration(Math.round(total));
  el('flow').setAttribute('aria-label',el('flow').title);
  el('series').textContent=(state.album=='all'?'本龄精选':state.album=='saved'?'常听故事':album?album[0]:'课程练习')+
   (where<0?'':'  '+(where+1)+' / '+q.length);
@@ -126,7 +137,8 @@ function showFamily(){
  el('resumeStudy').hidden=!catalog[state.lastTraining]||state.album==null;
  if(!el('resumeStudy').hidden)el('resumeStudy').title=catalog[state.lastTraining][0];
  el('savedStudy').hidden=!state.favorites.some(function(k){return !familyTypes[k]});
- el('chapters').hidden=!album&&state.album!='all';
+ el('chapters').hidden=!sections[i]&&!album&&state.album!='all';
+ el('chapters').textContent=sections[i]?'章节 ▾':'选集 ▾';
  el('settings').textContent=state.off?'纯听 · 设置':'播放设置'
 }
 function markFinished(){
@@ -181,7 +193,39 @@ function initFamily(){
   openList('all',collections[group(i)][0],0);
   if(!goal)timer(-1)
  };
+ el('longPlay').onclick=function(){
+  var order=[],names=[];
+  albums.forEach(function(album,n){
+   if(!sections[album[1][0]])return;
+   if(group(album[1][0])==group(i))order.unshift(n);else order.push(n)
+  });
+  order.forEach(function(n){
+   var album=albums[n],ids=album[1],age=['0–3','4–6','7–12','13–15'][group(ids[0])];
+   names.push(album[0]+' · '+age+' 岁\n'+albumInfo(n)+'\n'+introductions[ids[0]].split('。')[0])
+  });
+  menu('longPlay',names,order.indexOf(albumFor(i)),function(j){
+   var n=order[j],ids=albums[n][1],k=state.home[group(ids[0])];
+   if(ids.indexOf(k)<0||playableStories(ids).indexOf(k)<0)k=ids[0];
+   openList(n,k,storyPosition(k))
+  },'上下集连播，番外用本地美音。设备缺少美音时自动跳过番外。等级仅作选材参考。')
+ };
  el('chapters').onclick=function(){
+  if(sections[i]){
+   var album=albumFor(i,state.album),list=albums[album][1],items=[],targets=[],active=0;
+   list.forEach(function(k,j){
+    sections[k].forEach(function(part,p){
+     if(k===i&&current>=part[0])active=items.length;
+     var source=textOnly[k]||edition=='text'?'系统朗读':'高清录音';
+     items.push((j+1)+'.'+(p+1)+'  '+part[1]+'\n'+catalog[k][0]+' · '+source);
+     targets.push([k,part[0]])
+    })
+   });
+   menu('chapters',items,active,function(idx){
+    var target=targets[idx];
+    openList(state.album=='all'?'all':album,target[0],target[1])
+   },'选择章节可直接从该段开始听。番外需要设备提供本地美音。');
+   return
+  }
   var n=state.album,ids=listeningQueue();
   menu('chapters',ids.map(function(k,j){return (j+1)+'  '+catalog[k][0]+' · '+duration(Math.round(storySeconds(k)))}),
    ids.indexOf(i),function(j){openList(n,ids[j])},n=='all'?el('flow').title:albums[n][0]+' · '+albums[n][3])

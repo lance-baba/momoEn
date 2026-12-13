@@ -23,6 +23,26 @@ SERIES=[
  (3,1,7,'校园电台 · 失踪的掌声','校园推理','对比采访里不同人的记忆',4),
  (3,8,14,'周五的末班校车','校园协作','听懂时间安排和各方的理由',4)
 ]
+LONG=[
+ (0,33,35,'小熊船长','Pre-A1 · 睡前与起床','听懂身体动作和方位',0),
+ (1,24,26,'小树邮局 · 水下的信','A1 · 生活童话','听懂请求和解决问题的顺序',2),
+ (2,26,28,'诺拉的岛屿相册','A2 · 海岛探秘','跟着照片寻找证据，比较实验结果',3),
+ (3,15,17,'校园电台 · 夜班来信','B1–B2 · 采访纪实','区分证据、推断和人物视角',5)
+]
+PARTS=[
+ [(0,'出航'),(11,'船底的怪声'),(22,'小脚也搭船'),(30,'月亮去哪儿了')],
+ [(0,'醒来的船长'),(10,'香味从哪来'),(18,'篮子里的乘客')],
+ [(0,'果酱印'),(10,'洗不掉的红点')],
+ [(0,'云的地址'),(10,'一滴雨'),(16,'羽毛的秘密'),(23,'一池小鼻子')],
+ [(0,'云的回信'),(7,'沉下去的瓶子'),(13,'玻璃里的字'),(18,'生日礼物')],
+ [(0,'装声音的盒子'),(6,'落叶的声音'),(13,'城市的回礼')],
+ [(0,'照片里的疑点'),(11,'塔里的博物馆'),(19,'薯片袋实验'),(27,'三次闪光')],
+ [(0,'外公的暑假'),(10,'旅馆开张'),(17,'住客去哪了'),(25,'真正的城市')],
+ [(0,'移位的小岛'),(5,'餐桌实验'),(11,'两个码头')],
+ [(0,'两位来电者'),(12,'两次呼吸'),(20,'藏在尾音里的笑'),(28,'伞柄里的票'),(37,'三个人的留言')],
+ [(0,'一份请求'),(11,'找到西奥'),(22,'各自的心事'),(31,'给沉默留时间'),(39,'四十个答案')],
+ [(0,'纸飞机来信'),(7,'安静的教室'),(12,'听见和看见')]
+]
 EXTRAS=[
  ['放学后的计划',[77,86,94,100],'校园交流','跟上同学讨论时间和资料的细节',4],
  ['社区活动日',[82,96,98,95],'合作对话','听懂排练、采访和布展的分工',5],
@@ -58,9 +78,15 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
  index=defaultdict(list)
  start=len(catalog)
  assert start==536
- records={key:(g,title,summary,rows) for key,g,title,summary,rows in books(sorted(Path('tools/listen/books').glob('*.txt')))}
+ paths=Path('tools/listen')
+ extra=list(books(sorted((paths/'extra').glob('*.txt'))))
+ local={x[0] for x in extra}
+ entries=list(books(sorted((paths/'books').glob('*.txt'))+sorted((paths/'long').glob('*.txt'))))+extra
+ records={key:(g,title,summary,rows) for key,g,title,summary,rows in entries}
+ assert len(records)==len(entries)
+ sections={};text_only={}
  shelf=[]
- for g,lo,hi,name,genre,goal,rank in SERIES:
+ for g,lo,hi,name,genre,goal,rank in SERIES+LONG:
   ids=[]
   for n in range(lo,hi+1):
    key=f'r{g}-{n:02}'
@@ -70,11 +96,20 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
    ids.append(k)
    intro[k]=summary
    lesson=[title]+rows
-   marks=marks_for(key,g,[(int(cue.split(':')[-1]),en) for cue,en,_ in rows])
+   if k>=630:
+    sections[k]=PARTS[k-630]
+    assert all(x<len(rows) for x,_ in sections[k])
+   if key in local:
+    text_only[k]=True
+    marks=[0]
+    for _,en,_ in rows:
+     marks.append(round(marks[-1]+len(en.split())*60/[105,125,145,155][g]+.25,3))
+   else:
+    marks=marks_for(key,g,[(int(cue.split(':')[-1]),en) for cue,en,_ in rows])
    lessons.append(lesson)
    banks.append(marks)
    count(g,lesson,[marks])
-   catalog.append([title,key,[marks[-1]],len(rows),g,int(g>=2 and rows[0][0].endswith(':0')),0])
+   catalog.append([title,key,[marks[-1]],len(rows),g,(2 if g==3 and k>=630 else int(g>=2 and rows[0][0].endswith(':0'))),0])
    (root/(key+'.js')).write_text('registerLesson('+str(k)+','+compact(lesson)+',['+compact(marks)+']);')
    for j,(_,en,_) in enumerate(rows):
     for word in sorted(set(re.findall('[a-z]+',en.lower()))):
@@ -97,4 +132,4 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
   line=min((p for p in pool if p[0]==k),key=by_length)
   other=min((p for p in pool if p[0]!=k and clip(*p)[3]!=clip(*line)[3]),key=by_length)
   tasks.append(['听故事里的 '+word,word,clip(*line),clip(*other)])
- (root.parent/'studio.js').write_text('var studio='+compact(studio)+',shelf='+compact(shelf+EXTRAS)+',storyIntros='+compact(intro)+';')
+ (root.parent/'studio.js').write_text('var studio='+compact(studio)+',shelf='+compact(shelf[:len(SERIES)]+EXTRAS+shelf[len(SERIES):])+',sections='+compact(sections)+',textOnly='+compact(text_only)+',storyIntros='+compact(intro)+';')

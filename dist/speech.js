@@ -75,8 +75,11 @@ function useSpeech(recorded,featured){
  if(state.voice=='recorded'||featured)return false;
  return speech.scan().length>0
 }
+function recordedClip(k){
+ return !textOnly[k]&&(edition=='full'||(edition=='hybrid'&&k>=536))
+}
 function hasRecording(){
- return edition=='full'||(edition=='hybrid'&&(i>=536||!!cut()))
+ return recordedClip(i)||(edition=='hybrid'&&!!cut())
 }
 function updateVoice(){
  var list=speech.scan(),first=speech.pick(false),second=speech.pick(true);

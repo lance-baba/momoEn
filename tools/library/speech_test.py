@@ -23,7 +23,15 @@ def serve(route):
         errors.append(name)
         route.abort()
         return
-    route.fulfill(body=archive.read(name),content_type=mimetypes.guess_type(name)[0] or 'application/octet-stream')
+    body=archive.read(name)
+    hdr={'Accept-Ranges':'bytes','Content-Type':mimetypes.guess_type(name)[0] or 'application/octet-stream'}
+    requested=route.request.headers.get('range')
+    if requested:
+        offset=int(requested.split('=')[1].split('-')[0])
+        hdr['Content-Range']=f'bytes {offset}-{len(body)-1}/{len(body)}'
+        route.fulfill(status=206,body=body[offset:],headers=hdr)
+    else:
+        route.fulfill(body=body,headers=hdr)
 
 with sync_playwright() as api:
     browser=api.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--autoplay-policy=no-user-gesture-required'])
@@ -81,6 +89,22 @@ with sync_playwright() as api:
             wait("!reading && a.src.endsWith('/listen/526.mp3') && a.currentTime>0")
         else:
             assert js("lessonPaused() && !a.hasAttribute('src')")
+        js("state.voice='auto';timer(0);select(3,false,false,0,1)")
+        t.click('#longPlay')
+        t.locator('#panel button').first.click()
+        wait("i===633 && current===0 && !lessonPaused()")
+        t.click('#chapters')
+        t.locator('#panel button').nth(1).click()
+        wait("i===633 && current===10 && !lessonPaused()")
+        t.click('#chapters')
+        t.locator('#panel button').filter(has_text='城市的回礼').click()
+        wait("i===635 && current===13 && reading && said.text===el('en').textContent")
+        if edition=='hybrid':
+            js("voiceList=[];select(634,true,false,0,27)")
+            wait("i===634 && !reading && a.currentTime>0")
+            assert js("listeningQueue().join()=='633,634'")
+            js("a.currentTime=a.duration-.35")
+            wait("i===633 && !reading && a.currentTime>0")
         assert not errors,errors
         print(edition,'OK')
         t.close()

@@ -19,5 +19,5 @@ def check(track):
 if __name__=='__main__':
     with ThreadPoolExecutor(3) as pool:
         stats=list(pool.map(check,sorted(Path('dist/listen').glob('*.mp3'))))
-    assert len(stats)==len({s[1] for s in stats})==140
+    assert len(stats)==len({s[1] for s in stats})==148
     print(len(stats),'distinct recordings,',sum(s[0] for s in stats),'cues, peak',max(s[2] for s in stats))
