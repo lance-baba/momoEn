@@ -80,7 +80,67 @@ function playableStories(q){
  if(typeof speech=='undefined'||edition=='text'||speech.scan().length)return q;
  return q.filter(function(k){return !textOnly[k]||k===i})
 }
+// Today's plan is a snapshot. Finishing a story must not reshuffle the rest.
+var bands=['自动','Pre-A1','A1','A2','B1','B2'],bandRanks=[null,0,2,3,4,5];
+function familyTarget(g){
+ return bandRanks[state.band]!=null?bandRanks[state.band]:state.manual?null:state.storyLevel[g]
+}
+function calm(album){
+ return /晚安|小熊船长|魔法厨房|水下的信|海洋研究所|岛屿相册|青春友谊|夜班来信/.test(album[0])
+}
+function localReady(){return typeof speech=='undefined'||edition=='text'||speech.scan().length>0}
+function dailyList(g){
+ var plan=state.plans[g];
+ return plan&&plan.ids||[]
+}
+function dailyKey(g){
+ return [studyDay(),state.band,mode==1,localReady()].join('/')
+}
+function buildDaily(g){
+ var local=localReady(),target=familyTarget(g),choices=[],day=studyDay(),ids=[],seconds=0;
+ albums.forEach(function(a,n){
+  if(group(a[1][0])!=g||(!local&&textOnly[a[1][0]]))return;
+  var gap=target==null?0:Math.abs(a[4]-target);
+  var score=(mode==1&&!calm(a)?20:0)+gap*4+(sections[a[1][0]]?0:2)+(textOnly[a[1][0]]?0:1);
+  choices.push({n:n,score:score,tie:(n*13+day*11)%albums.length})
+ });
+ choices.sort(function(a,b){return a.score-b.score||a.tie-b.tie});
+ var pool=[],limit=[360,600,900,1200][g];
+ choices.forEach(function(c){
+  if((mode==1||state.band)&&c.score>=choices[0].score+4)return;
+  albums[c.n][1].forEach(function(k){
+   if((local||!textOnly[k])&&pool.indexOf(k)<0)pool.push(k)
+  })
+ });
+ function add(k){
+  if(pool.indexOf(k)<0||ids.indexOf(k)>=0)return false;
+  ids.push(k);seconds+=storySeconds(k);return true
+ }
+ var familiar=pool.filter(function(k){return !!state.plays[k]});
+ familiar.sort(function(a,b){return state.plays[a]-state.plays[b]});
+ state.favorites.concat(familiar).some(function(k){return !!state.plays[k]&&add(k)});
+ dueWords(g).some(function(card){return add(card.k)});
+ // Always leave room for a new episode, even after two long familiar ones.
+ var fresh=false;
+ pool.some(function(k){
+  if(!state.plays[k]&&add(k))fresh=true;
+  return fresh&&seconds>=limit
+ });
+ pool.some(function(k){if(seconds<limit)add(k);return seconds>=limit});
+ return ids
+}
+function startToday(){
+ var g=group(i),key=dailyKey(g),plan=state.plans[g],resume=plan&&plan.key==key;
+ if(!resume){
+  plan=state.plans[g]={key:key,ids:buildDaily(g)}
+ }
+ var ids=plan.ids,k=resume&&state.lists[g]=='today'?state.home[g]:null;
+ if(ids.indexOf(k)<0||finished)k=ids[0];
+ one=false;openList('today',k,storyPosition(k));
+
+}
 function listeningQueue(){
+ if(state.album=='today')return playableStories(dailyList(group(i)));
  if(state.album=='all')return playableStories(collections[group(i)]);
  if(state.album=='saved')return playableStories(familiarList());
  if(albums[state.album])return playableStories(albums[state.album][1]);
@@ -97,20 +157,22 @@ function pickAlbum(n){
 function resumeFamily(g){
  var k=state.home[g],key=state.lists[g];
  if(!familyTypes[k]||group(k)!=g){pickAlbum(g);return}
- if(key!='all'&&(key!='saved'||familiarList().indexOf(k)<0))key=albumFor(k,key);
+ if(!(key=='today'&&dailyList(g).indexOf(k)>=0)&&key!='all'&&(key!='saved'||familiarList().indexOf(k)<0))key=albumFor(k,key);
  openList(key,k,storyPosition(k))
 }
 function storyPosition(k){return state.storyResume[k]||0}
 // Prefer a different album for this age, balancing feedback with prior listening.
 function nextAlbum(k){
  var g=group(k),now=albumFor(k,state.album),rank=-Infinity,best=g;
- var target=state.manual?null:state.storyLevel[g];
+ var target=familyTarget(g),local=localReady();
  albums.forEach(function(album,n){
   if(n===now||album[1][0]===k)return;
   var gap=Math.abs(group(album[1][0])-g);
-  if(gap)return;
+  if(gap||(!local&&textOnly[album[1][0]]))return;
   var unseen=album[1].some(function(id){return !state.plays[id]});
   var score=(unseen?3:0)-gap*8-Math.min(4,state.visits[n]||0);
+  if(textOnly[album[1][0]])score+=2;
+  if(typeof mode!='undefined'&&mode==1&&calm(album))score+=10;
   if(target!=null)score-=Math.abs(album[4]-target)*5;
   if(score>rank){rank=score;best=n}
  });
@@ -120,12 +182,13 @@ function showFamily(){
  var saved=state.favorites.indexOf(i)>=0,album=albums[state.album],q=listeningQueue(),where=q.indexOf(i);
  el('favorite').textContent=saved?'★ 已收藏':'☆ 收藏';
  el('favorite').setAttribute('aria-pressed',saved?'true':'false');
- var available=playableStories(collections[group(i)]),total=0;
+ var available=localReady()?collections[group(i)]:collections[group(i)].filter(function(k){return !textOnly[k]}),total=0;
  available.forEach(function(k){total+=storySeconds(k)});
- el('flow').textContent='精选 '+Math.floor(total/60)+' 分';
+ el('flow').textContent='精选 '+Math.floor(total/60)+'分';
  el('flow').title='从头连听本年龄组 '+available.length+' 集 · 约 '+duration(Math.round(total));
  el('flow').setAttribute('aria-label',el('flow').title);
- el('series').textContent=(state.album=='all'?'本龄精选':state.album=='saved'?'常听故事':album?album[0]:'课程练习')+
+ el('today').title='优先听熟悉的故事、到期词所在的故事和新集';
+ el('series').textContent=(state.album=='today'?'今日陪听':state.album=='all'?'本龄精选':state.album=='saved'?'常听故事':album?album[0]:'课程练习')+
   (where<0?'':'  '+(where+1)+' / '+q.length);
  el('intro').textContent=introductions[i]||tasks[i][0];
  el('intro').hidden=!!state.hideIntro;
@@ -137,7 +200,7 @@ function showFamily(){
  el('resumeStudy').hidden=!catalog[state.lastTraining]||state.album==null;
  if(!el('resumeStudy').hidden)el('resumeStudy').title=catalog[state.lastTraining][0];
  el('savedStudy').hidden=!state.favorites.some(function(k){return !familyTypes[k]});
- el('chapters').hidden=!sections[i]&&!album&&state.album!='all';
+ el('chapters').hidden=!sections[i]&&!album&&state.album!='all'&&state.album!='today';
  el('chapters').textContent=sections[i]?'章节 ▾':'选集 ▾';
  el('settings').textContent=state.off?'纯听 · 设置':'播放设置'
 }
@@ -150,6 +213,14 @@ function markFinished(){
  }
 }
 function initFamily(){
+ state.plans=state.plans||{};state.band=state.band||0;
+ el('today').onclick=startToday;
+ function bandLabel(){el('difficulty').textContent='难度 · '+bands[state.band]+' ▾'}
+ bandLabel();
+ el('difficulty').onclick=function(){
+  menu('difficulty',bands,state.band,function(j){state.band=j;save();bandLabel()},
+   '今日陪听和听点新的会优先在本年龄组选最接近的难度。等级仅作选材参考，不影响正在播放的故事。')
+ };
  state.favorites=state.favorites||[];state.frequent=state.frequent||[];state.plays=state.plays||{};
  state.lists=state.lists||{};state.storyResume=state.storyResume||{};
  state.storyLevel=state.storyLevel||{};state.visits=state.visits||{};
@@ -169,7 +240,7 @@ function initFamily(){
  if(state.album==null&&familyTypes[state.lastFamily])g=group(state.lastFamily);
  i=familyTypes[state.home[g]]?state.home[g]:albums[g][1][0];
  state.album=state.lists[g];
- if(state.album!='all'&&(state.album!='saved'||familiarList().indexOf(i)<0))state.album=albumFor(i,state.album);
+ if(!(state.album=='today'&&dailyList(g).indexOf(i)>=0)&&state.album!='all'&&(state.album!='saved'||familiarList().indexOf(i)<0))state.album=albumFor(i,state.album);
  el('home').onclick=function(){resumeFamily(state.lastFamily==null?group(i):group(state.lastFamily))};
  function practiceAt(k){note('');select(k,true,false,state.resume[k]||0);playerFocus()}
  el('resumeStudy').onclick=function(){practiceAt(state.lastTraining)};
@@ -197,8 +268,9 @@ function initFamily(){
   var order=[],names=[];
   albums.forEach(function(album,n){
    if(!sections[album[1][0]])return;
-   if(group(album[1][0])==group(i))order.unshift(n);else order.push(n)
+   order.push(n)
   });
+  order.sort(function(a,b){return (group(albums[a][1][0])!=group(i))-(group(albums[b][1][0])!=group(i))||a-b});
   order.forEach(function(n){
    var album=albums[n],ids=album[1],age=['0–3','4–6','7–12','13–15'][group(ids[0])];
    names.push(album[0]+' · '+age+' 岁\n'+albumInfo(n)+'\n'+introductions[ids[0]].split('。')[0])
@@ -207,11 +279,11 @@ function initFamily(){
    var n=order[j],ids=albums[n][1],k=state.home[group(ids[0])];
    if(ids.indexOf(k)<0||playableStories(ids).indexOf(k)<0)k=ids[0];
    openList(n,k,storyPosition(k))
-  },'上下集连播，番外用本地美音。设备缺少美音时自动跳过番外。等级仅作选材参考。')
+  },'新系列与番外需安装本地美音，时长为估算。等级仅作选材参考。')
  };
  el('chapters').onclick=function(){
   if(sections[i]){
-   var album=albumFor(i,state.album),list=albums[album][1],items=[],targets=[],active=0;
+   var album=albumFor(i,state.album),list=state.album=='today'||state.album=='saved'?[i]:albums[album][1],items=[],targets=[],active=0;
    list.forEach(function(k,j){
     sections[k].forEach(function(part,p){
      if(k===i&&current>=part[0])active=items.length;
@@ -222,13 +294,13 @@ function initFamily(){
    });
    menu('chapters',items,active,function(idx){
     var target=targets[idx];
-    openList(state.album=='all'?'all':album,target[0],target[1])
-   },'选择章节可直接从该段开始听。番外需要设备提供本地美音。');
+    openList(state.album==null?album:state.album,target[0],target[1])
+   },'选择章节可直接从该段开始听。新系列与番外需要本地美音。');
    return
   }
   var n=state.album,ids=listeningQueue();
   menu('chapters',ids.map(function(k,j){return (j+1)+'  '+catalog[k][0]+' · '+duration(Math.round(storySeconds(k)))}),
-   ids.indexOf(i),function(j){openList(n,ids[j])},n=='all'?el('flow').title:albums[n][0]+' · '+albums[n][3])
+   ids.indexOf(i),function(j){openList(n,ids[j])},n=='today'?'今日陪听':n=='all'?el('flow').title:albums[n][0]+' · '+albums[n][3])
  };
  el('albums').onclick=function(){
   var order=[],names=[];

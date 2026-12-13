@@ -265,9 +265,9 @@ function syncStory(){
   if(row[0].indexOf('lab:')===0)role=+row[0].split(':')[5];
   if(row[0].indexOf('talk:')===0)role=+row[0].split(':')[2];
   var tag=i>=526&&role?(role==1?'米娅':'利奥'):role==1?'对话 A':role==2?'对话 B':role>=3?'复盘':i>=536?'旁白':stages[level(i)];
-  el('title').textContent=lessons[i][0]+' · '+(sections[i]?partTitle(i,n):tag)+' · '+(n+1)+'/'+(bank.length-1);
+  el('title').textContent=lessons[i][0]+' · '+(sections[i]?(i>=642?'段落 '+partTitle(i,n).split(' ')[0]:partTitle(i,n)):tag)+' · '+(n+1)+'/'+(bank.length-1);
   el('fill').style.width=((n+1)/(bank.length-1)*100)+'%';
-  el('en').textContent=row[1];el('cn').textContent=row[2];
+  el('en').textContent=row[1];el('cn').textContent=(i>=642?'本段 · ':'')+row[2];
   el('en').className=row[1].length>82?'long extended':row[1].length>38?'long':''
  }
  if(!state.off&&!document.hidden&&window.storyFrame){
@@ -315,7 +315,12 @@ function select(k,run,planned,from,album){
   state.lists[group(k)]=state.album;state.home[group(k)]=k;state.lastFamily=k;
   if(!planned&&albums[state.album])state.visits[state.album]=(state.visits[state.album]||0)+1
  }
- var g=group(k);i=k;state.lesson=k;state.recent[g]=k;state.level=state.abilities[g];save();last=0;
+ var g=group(k);i=k;
+ if(!planned&&album=='today'&&!goal){
+  var todayList=listeningQueue();
+  timer(-1);rounds=todayList.length-todayList.indexOf(i)
+ }
+ state.lesson=k;state.recent[g]=k;state.level=state.abilities[g];save();last=0;
  heard=0;tracked=false;showDue();showPath();el('title').textContent=catalog[k][0];el('en').textContent='';el('cn').textContent='';
  el('fill').style.width='0%';
  if(window.invalidateStory)window.invalidateStory();

@@ -116,6 +116,8 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
      if len(word)>=4:index[g,word].append((k,j))
   shelf.append([name,ids,genre,goal,rank])
  assert not records
+ from season import append_season
+ new=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact)
  for g,q in enumerate(groups):
   q.extend(k for k in range(start,len(catalog)) if catalog[k][4]==g)
   q.sort(key=lambda k:catalog[k][5])
@@ -132,4 +134,4 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
   line=min((p for p in pool if p[0]==k),key=by_length)
   other=min((p for p in pool if p[0]!=k and clip(*p)[3]!=clip(*line)[3]),key=by_length)
   tasks.append(['听故事里的 '+word,word,clip(*line),clip(*other)])
- (root.parent/'studio.js').write_text('var studio='+compact(studio)+',shelf='+compact(shelf[:len(SERIES)]+EXTRAS+shelf[len(SERIES):])+',sections='+compact(sections)+',textOnly='+compact(text_only)+',storyIntros='+compact(intro)+';')
+ (root.parent/'studio.js').write_text('var studio='+compact(studio)+',shelf='+compact(shelf[:len(SERIES)]+EXTRAS+shelf[len(SERIES):]+new)+',sections='+compact(sections)+',textOnly='+compact(text_only)+',storyIntros='+compact(intro)+';')

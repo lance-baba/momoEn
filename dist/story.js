@@ -148,7 +148,20 @@ function pencil(x,y){path(red,14,[x-37,y+37,x+35,y-35]);path(white,0,[x-32,y+42,
 function icon(name,x,y,size){
  c.save();c.translate(x,y);c.scale(size/100,size/100);
  var j,key='library/'+name;
- if(name=='robot'){
+ if(name=='dino'){
+  // Nina, the long-necked bus passenger.
+  path(green,0,[-50,-4,-22,9,-10,26,-29,21,-41,13]);
+  for(j=0;j<3;j++)path(gold,0,[-30+j*10,3,-26+j*10,-10,-19+j*10,1]);
+  path(green,17,[8,16,16,1,18,-26]);
+  oval(-6,15,29,21,green);
+  for(j=-1;j<=1;j+=2){
+   path(green,12,[-6+16*j,23,-6+16*j,40,-2+16*j,40]);
+   disc(-8+j*10,10,4,'#91d694')
+  }
+  oval(25,-29,20,14,green);oval(35,-25,15,10,green);
+  disc(21,-33,6,white);disc(23,-33,3,ink);disc(44,-27,1.5,ink);
+  path(white,2,[30,-24,34,-21,40,-21])
+ }else if(name=='robot'){
   path(ink,4,[0,-28,0,-42]);disc(0,-44,6,red);
   for(j=-1;j<=1;j+=2){
    box(j*32-5,-17,10,18,gold);disc(j*19,34,11,ink);disc(j*19,34,5,blue)

@@ -1,0 +1,61 @@
+恐龙小镇|A1|dino|station|跟着长脖子恐龙妮娜和小恐龙雷克斯坐公交，听懂问路、购物和出游用语。
+@尾巴坐哪里|小镇新开了一班公交车，第一位乘客的尾巴却上不了车。
+bus|There's a new blue bus in Dino Town. It has six big wheels and a little silver bell. Aunt Jo drives it. Every morning she goes around the lake. And every morning her nephew Rex runs out to ride with her.
+hat|Rex is a little red dinosaur with short arms and a big smile. He wears a blue hat just like Aunt Jo's. He has a job on the bus. He tells everyone the name of the next stop. Today is his first day.
+tree|Next stop, Tall Tree! calls Rex. At Tall Tree a long green neck comes down through the leaves. On the end of the neck is a small green head. Good morning, Nina! says Rex. Are you coming to the lake with us?
+leaf|Nina takes a last bite of her breakfast. I'd love to, she says. She walks down to the bus. She puts her head in first. Then she pulls in her long neck. It goes around the first seat and back around the second seat.
+chair|Nina sits down on the third seat. There, she says. I'm in! Aunt Jo looks in her mirror. Most of you, she says. What about the rest of you? Rex looks out the door. Half of Nina's tail is still on the sidewalk.
+bus|Nina gets off again. I can walk, she says. I always walk. But Rex knows how far it is to the lake. By the time Nina gets there, all her friends will be on the way home. Please wait, he says. Let me think.
+bus|A little brown bird walks up and down Nina's tail. It gets to the end and flies up to the roof of the bus. Even a bird can ride, says Nina with a sigh.
+hat|Rex takes off his hat. When he has a hard job to do, he likes to turn his hat around. He puts it on with the front at the back. Nina laughs. Do you want me to turn around too? That's it! says Rex.
+chair|This time Nina gets on tail first. She goes all the way to the wide back seat. Her tail fits under it. Her long neck goes up and over the seat in front. And her little head sits right next to Rex.
+bus|Aunt Jo shuts the door. Ding! Off they go. Rex is so happy he forgets to call the next stop. Nina gives him a little push with her nose. Oh! Next stop, Little Lake! he calls. Nina can already smell the water.
+ball|At the lake their friends are just getting ready for a game of ball. You're early! they call. How did you get here so fast? Nina turns around. She gives her long tail a little wave. This time, she says, I let my tail go first.
+@谁要一百个梨|公交车要送一百个梨去市场，可车上只有九十九个。
+pear|On Tuesday the blue bus stops at the farm. Grandpa Gus is waiting with ten baskets of pears. Can you take these to the market? he asks Aunt Jo. I have to stay here today. My baby grandson is just coming out of his egg!
+basket|Aunt Jo opens the big door at the back. Rex and Nina help Grandpa load the bus. Each basket holds ten pears. Ten, twenty, thirty, counts Nina. Rex joins in. Forty, fifty, sixty. By the last basket they're shouting. A hundred pears!
+bag|Who wants a hundred pears? asks Rex. A big green dinosaur in a yellow apron, says Grandpa. She'll meet you at the market. Give her this little bag too. Inside the bag there's a pair of tiny red socks. Are those for the big dinosaur?
+sock|Grandpa smiles. Ask her when you get there, he says. A little crack comes from inside the farmhouse. Then a loud peep! Grandpa runs back in. Oh, I wish we could stay, says Nina. I want to meet that baby!
+bus|The bus goes slowly down the farm road. There's a bump near the bottom of the hill. Up goes the bus. Up go the pears. Down comes the bus. Down come the pears. And something goes bump, bump, bump all the way to the front.
+pear|At the market a big green dinosaur in a yellow apron is waiting. It's Nina's mom! Mom, what are you going to do with all these pears? asks Nina. Make a hundred little pear pies, says Mom. One pear for each pie.
+basket|Mom lifts out the baskets. She counts the pears as she goes. Ninety seven, ninety eight, ninety nine. We're one short, she says. Rex looks in the empty baskets. Nina looks under the bus. Did a pear fall out on the way here?
+pear|One little dinosaur at the market looks worried. Does that mean one of us won't get a pie? he asks. Mom pats his head. We'll share mine if we have to, she says.
+hat|What went bump on the road? asks Aunt Jo. They go to the front of the bus. There's a round yellow pear in a little blue hat. Rex picks up the hat. I was looking for that! he says. I thought I left it at home.
+sock|Nina gives Mom the bag. What do you want with these? she asks. I made the socks for the baby, says Mom. I sent them to the farm yesterday. Why did Grandpa send them back? She puts a hand in the bag. There's a note!
+pear|Mom reads it out loud. Dear Rose, please send two more socks. This little one walks on all four feet! Nina looks down at her own four feet. He walks like me! she says. Can we take the socks to him tomorrow? And a pie for Grandpa?
+@一路上的怪声音|车里传来吱吱声，小恐龙们一路找到了农场。
+bus|On Wednesday Rex has two things to do. First he has to call out the stops. Then he has to carry a warm pear pie to Grandpa Gus. He sits up straight. Next stop, Tall Tree! he calls. A little voice says, Eek!
+tree|Nina gets on with the new socks in a bag. Did you say something? Rex asks her. Just good morning, says Nina. She puts the bag on her knees. The bus starts up. Eek! There it is again! It sounds like a little mouse.
+chair|Rex puts his ear against his seat. Eek! It's coming from under me, he says. At the next stop he moves to another seat. The bus starts again. Eek! It's still under me! Nina bends down to look. I don't see a mouse, she says.
+box|Maybe there's a mouse in the pie box! says Rex. Nina holds the box while Rex lifts the lid. There's the pie with a little leaf on top. All around the pie are little brown bits of sugar. Nothing has been in that box.
+shoe|Aunt Jo parks the bus by the farm gate. Rex gets up. Eek! He takes a step. Eek! Nina takes a step. Nothing. Rex takes two steps. Eek, eek! Nina starts to laugh. Your new shoes can talk, she says. Which one is it?
+shoe|Rex lifts his left foot and hops on his right foot. Eek, eek, eek! Now he hops on his left foot. All quiet. It's the right one, he says. He takes it off. A little round stone falls out of a hole in the bottom.
+shoe|Nina looks at the stone. Every time you took a step, that stone pushed air out of your shoe, she says. Rex gives the shoe a squeeze. A last little puff comes out.
+rock|Rex puts his shoe back on. He walks to the gate. No sound at all. He runs up the path. Still no sound. Then, just as he gets to the door, he hears a loud Eek! Oh no, he says. Now it's the other shoe!
+sock|Grandpa opens the door. At his feet there's a tiny green dinosaur in two red socks. Eek! says the baby. He lifts his two front feet. Nina takes the new socks out of the bag. Here you go, little guy. These are for you.
+pear|The baby's name is Bean. He sits on Grandpa's lap while Grandpa eats his pie. Rex tells them about the mouse on the bus. He makes the sound of his shoe. Eek! Bean looks up. Eek! he says. Rex tries a new sound. Ding!
+bus|Bean opens his mouth. Ding! he says. From the gate the bus bell answers him. Ding! Time to go, says Nina. As they walk back to the bus, they hear a little bell behind them. Bean wants a ride too, says Grandpa. How about Saturday?
+@给小豆找个车站|农场的路太颠了，妮娜发现一条绕过山丘的平路。
+rock|On Thursday Aunt Jo takes a good look at the bump in the farm road. It's a big rock under the road. Every time the bus goes over it, everyone goes up in the air. That's no fun for a baby, says Aunt Jo.
+bus|We need another way to the farm, says Rex. Nina puts her head out of the bus door. From down here all she can see is a hill. Let me get out, she says. I can see a lot more from up high.
+tree|Nina lifts her head above the trees. There's a road on the other side! she calls. It goes past the apple trees. It goes over a little bridge. And it comes out right by Grandpa's back door. We can take that road on Saturday!
+apple|Let's try it today, says Aunt Jo. They drive around the hill. They go past the apple trees. It's a nice flat road. Rex puts his hat on his knee. It stays right there. Then they get to the bridge. Aunt Jo stops.
+truck|A little farm truck comes over the bridge. There's just room for the truck. The blue bus is much wider. We can't go across, says Aunt Jo. Can we go through the water? asks Rex. Aunt Jo shakes her head. Buses like dry feet.
+leaf|They get out to have a snack. Nina eats some leaves. Rex eats an apple. Across the bridge they can hear Grandpa singing to Bean. He knows a lot of songs, says Nina. I know that one. She sings the next line with him.
+hat|Here comes Grandpa in his old brown hat. Well, hello! he says. I heard you singing. He walks over the bridge with Bean in his arms. Bean looks up at the blue bus. Ding! he says. Rex rings the little bell for him.
+bus|How long does it take you to walk here? asks Rex. About half a song, says Grandpa. Why? Because we can't get to your house this way, says Rex. But you can get to us! Can we put a bus stop right here?
+rock|Rex walks back and forth across the bridge. There's a flat stone on each side. He sits on one. It's just the right size for a little dinosaur who needs to rest his feet.
+apple|Grandpa likes the idea. We can wait under the apple trees, he says. What shall we call this stop? Little Bridge? asks Aunt Jo. Apple Road? asks Nina. Bean has an idea too. Ding! he says. He pats the side of the bus.
+tree|On Friday Grandpa puts up a sign by the apple trees. At the top there's a picture of a little silver bell. Under it are two words. Bell Stop. Rex tries it out on the way home. Next stop, Bell Stop! It's fun to say.
+@小豆的第一趟车|大家为第一次坐车的小豆准备了惊喜，可他一路都在睡觉。
+sun|Saturday morning is warm and sunny. All over Dino Town the little dinosaurs are getting ready for a picnic. They're going to meet Bean at the lake. Nina brings a big blanket. Rex brings a small one. It's for Bean to sit on.
+drum|At Tall Tree three friends get on with a drum. We have a song for Bean, they say. Would you like to hear it? Yes, please! says Nina. They beat the drum and sing. Four red socks on four green feet. Here's a friend we'd love to meet!
+bus|At the market Mom gets on with a basket of pear pies. At Bell Stop Grandpa gets on with Bean. Good morning, Bean! calls Rex. Bean puts his face against Grandpa's shirt. His eyes are shut. He fell asleep under the apple trees, says Grandpa.
+blanket|Rex gives Grandpa the little blanket. Nina tells her friends to save the song for later. Aunt Jo takes the flat road around the hill. Next stop, Little Lake, says Rex in a very quiet voice. Even the bell gets a rest today.
+ball|At the lake the children play ball. Bean sleeps. They play in the water. Bean sleeps. They sit on the big blanket to eat their lunch. A little green nose comes out from under the small blanket. Is he up? asks Nina. No, he's still asleep.
+pear|After lunch it's time to go. Mom packs up the last pie. Rex looks at the drum. We didn't get to sing our song, he says. Grandpa gives him a smile. Bean was up most of the night. I think he was waiting for the bus.
+blanket|Nina folds the big blanket. Rex picks up a red sock. Then he finds another one. Bean can do a lot in his sleep! Grandpa laughs and puts the socks back on the little green feet.
+bus|Back they go along the flat road. Rex gets ready to call out the next stop. He takes a deep breath. But before he can say a word, a loud voice calls out, Ding! A little green head pops up over Grandpa's arm.
+drum|Bean is awake! Nina starts the song. Four red socks on four green feet. Here's a friend we'd love to meet! The children tap the drum. Bean kicks his feet. When they get to the end, Bean gives a big happy shout. Ding!
+tree|Next stop, Bell Stop! calls Rex. Aunt Jo opens the door. Grandpa gets up to leave. Bean holds on to the little blanket. He looks at Rex. He looks at Nina. Then he puts his head down against Grandpa's shirt and shuts his eyes.
+hat|Is he asleep again? asks Nina. Rex puts his blue hat on Bean's head. One eye opens. I think he wants another ride, says Rex. Grandpa sits back down. Well, he says, how far is it around the lake? About ten songs, says Aunt Jo.

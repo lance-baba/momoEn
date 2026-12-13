@@ -121,3 +121,12 @@
 #panel button.part small{display:block;font-size:.85em;font-weight:normal;color:inherit;margin-top:.22em}
 @media(orientation:portrait){.family button{font-size:13px;line-height:1.15}}
 @media(max-width:365px){.family button{font-size:12px;padding:0}}
+.family button{width:16%;white-space:normal}
+#today{background:#21594c;color:white;border-color:#21594c}
+#flow{color:inherit;background:transparent;border-color:#95af9e}
+@media(orientation:portrait){
+ .family{flex-wrap:wrap}
+ .family button{width:32%;margin:2px 0;font-size:15px}
+ #preferences .learn{flex-wrap:wrap}
+ #voiceInfo{flex-basis:100%}
+}

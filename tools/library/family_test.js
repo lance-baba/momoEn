@@ -5,12 +5,12 @@ for(const f of ['catalog','dialogues','studio','family'])vm.runInNewContext(fs.r
 const {albums,familyTypes,state}=env;
 const approved=[0,1,2,3,4,6,7,8,9,11,32,34,36,38,42,46,48,50,72,73,85,88,97,99,526,527,528,529,530,531,532,533,534,535];
 approved.push(76,77,82,86,90,93,94,95,96,98,100,101);
-for(let k=536;k<642;k++)approved.push(k);
+for(let k=536;k<env.catalog.length;k++)approved.push(k);
 approved.sort((a,b)=>a-b);
 for(const [g,q] of env.collections.entries()){
  assert(q.every(k=>env.group(k)===g&&approved.includes(k)));
  assert.equal(q.length,new Set(q).size);
- assert(env.collectionSeconds[g]>=1800);
+ assert(env.collectionSeconds[g]>=7200);
  state.album='all';env.i=q[0];
  assert.deepStrictEqual(env.listeningQueue(),q);
  console.log(g,q.length,env.collectionSeconds[g]);
@@ -46,3 +46,53 @@ for(const [key,[first,start,marks]] of Object.entries(env.dialogues)){
  vm.runInNewContext(fs.readFileSync('dist/library/'+env.catalog[key][1]+'.js','utf8'),env);
 }
 console.log(albums.length,'albums,',approved.length,'stories, safe recommendations and dialogue cuts checked');
+
+// Audit the audio actually heard in family mode, excluding intro and practice lines.
+env.studyDay=()=>20601;
+env.mode=0;
+env.dueWords=()=>[];
+state.plans={};state.storyLevel={};state.favorites=[];
+for(const [g,q] of env.collections.entries()){
+ const seen=new Set(),stories=new Set();
+ let recorded=0,estimate=0,unique=0;
+ for(const k of q){
+  let rows=env.lessons&&env.lessons[k];
+  if(k<12){
+   if(!env.lessons)vm.runInNewContext(fs.readFileSync('dist/lessons.js','utf8'),env);
+   rows=env.lessons[k];
+  }else{
+   env.registerLesson=(id,data)=>{assert(id===k);rows=data};
+   vm.runInNewContext(fs.readFileSync('dist/library/'+env.catalog[k][1]+'.js','utf8'),env)
+  }
+  const clip=env.studio[k],bank=clip?clip[2]:null,offset=clip?clip[0]:0;
+  const text=rows.slice(1+offset,bank?bank.length+offset:undefined).map(r=>r[1].toLowerCase().replace(/[^a-z0-9]/g,''));
+  const story=text.join('');
+  assert(!stories.has(story));stories.add(story);
+  const seconds=env.storySeconds(k);
+  if(env.textOnly[k])estimate+=seconds;else recorded+=seconds;
+  let total=text.reduce((a,t)=>a+t.length,0);
+  text.forEach((t,j)=>{
+   if(!seen.has(t))unique+=bank?bank[j+1]-bank[j]:seconds*t.length/total;
+   seen.add(t)
+  });
+ }
+ console.log(g,'recorded',recorded.toFixed(1),'estimated',estimate.toFixed(1),'deduped',unique.toFixed(1));
+ assert(unique>=7200);
+ env.i=q[0];state.band=0;
+ const list=env.buildDaily(g);
+ assert(list.every(k=>q.includes(k))&&new Set(list).size==list.length);
+ state.plays[q[0]]=1;state.favorites=[q[0]];
+ env.dueWords=()=>[{k:q[1]}];
+ assert.deepEqual(Array.from(env.buildDaily(g).slice(0,2)),q.slice(0,2));
+ state.favorites=[];env.dueWords=()=>[];
+ env.mode=1;
+ assert(env.buildDaily(g).every(k=>env.calm(albums[env.albumFor(k)])));
+ env.mode=0;
+ env.edition='hybrid';env.speech={scan:()=>[]};
+ for(state.band=0;state.band<6;state.band++){
+  const ids=env.buildDaily(g);
+  assert(ids.length&&ids.every(k=>!env.textOnly[k]&&q.includes(k)));
+  assert(!env.textOnly[albums[env.nextAlbum(q[0])][1][0]])
+ }
+ delete env.speech
+}

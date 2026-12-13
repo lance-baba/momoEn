@@ -68,7 +68,7 @@ var speech=(function(){
 })();
 
 var reading=false,narrating=false,lineIndex=0,lineStart=0,lineProgress=0,lineSpeed=1;
-var missingVoice='没有可用的本地美音。请安装英语（美国）离线语音包，或使用完整版录音。';
+var missingVoice='没有可用的本地美音。请安装英语（美国）离线语音包，或选择带录音的精选故事。';
 function useSpeech(recorded,featured){
  if(!recorded)return true;
  if(state.voice=='local')return true;
@@ -131,7 +131,8 @@ function readLine(){
  var parts=row[0].split(':'),role=parts[0]=='lab'?parts[5]:parts[0]=='talk'?parts[2]:speakers[i]?speakers[i].charAt(n):0;
  var requested=Date.now();
  lineStart=0;lineProgress=0;lineSpeed=rate();paint();
- speech.speak(row[1],role,lineSpeed,{
+ var pace=/^v15-/.test(catalog[i][1])?[.58,.66,.78,.84][group(i)]:1;
+ speech.speak(row[1],role,lineSpeed*pace,{
   begin:function(){lineStart=Date.now();updateVoice();paint()},
   word:function(fraction){lineProgress=fraction},
   error:function(reason){
@@ -142,7 +143,7 @@ function readLine(){
     note('系统朗读不可用，已切换到录音。');start()
    }else{
     note(reason=='missing'?missingVoice:'朗读中断，请点播放从本句重试。');
-    if(reason=='missing')el('title').textContent='需安装美国英语离线语音，或使用完整版';
+    if(reason=='missing')el('title').textContent='需安装美国英语离线语音，或选择带录音的故事';
     el('play').textContent='▶ 重试'
    }
   },
