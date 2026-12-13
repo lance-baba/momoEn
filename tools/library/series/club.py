@@ -57,6 +57,12 @@ windmill There's the whistle! The air blows across the top of the bottle. 哨声
 book Should we cut that sound from our radio show? 要把那个声音从电台节目里剪掉吗？
 bottle No, Leo. Let's tell everyone how we solved the mystery! 别剪，利奥。咱们给大家讲讲是怎么破案的吧！"""]
 
+from . import adventures
+
+def band(n):
+ if n<6:return 2+n//3
+ return int(adventures.episodes[n-6].split('|',1)[0])
+
 def lessons():
  for episode,text in enumerate(scripts):
   title,*dialog=text.splitlines()
@@ -67,3 +73,4 @@ def lessons():
    scene='park' if icon=='tree' else 'books'
    rows.append(line(scene,icon,'book','talk',en,cn,2-(n+int(episode in (1,3)))%2))
   yield unit(*title.split('|'),rows)
+ yield from adventures.lessons()

@@ -27,7 +27,7 @@ def expand(root,catalog,groups,lessons,banks,tasks,count,preview):
   added=[]
   for n,u in enumerate(gen()):
    title,goal,word,rows=u
-   band=g if g<4 else 2+n//3
+   band=g if g<4 else club.band(n)
    name=f's{g}-{n:03}'
    meta=root/'us'/(name+'.json')
    if not meta.exists() and preview:marks=[3*x for x in range(len(rows)+1)]
@@ -37,6 +37,9 @@ def expand(root,catalog,groups,lessons,banks,tasks,count,preview):
     assert marks[0]==0 and len(marks)==len(rows)+1 and all(.55<b-a<14 for a,b in zip(marks,marks[1:])),name
     assert meta.with_suffix('.mp3').stat().st_size>10000
    if g==0 and n>=90:title=base.themes[n%10]+'配对 · 听顺序'
+   if g==2:
+    title='综合听辨 · '+str(n+1)
+    goal='听线索做判断 · 16 组小任务'
    lesson=[title]+[[decorate(g,key,en),clean(en),cn] for key,en,cn in rows]
    k=len(catalog);goals[k]=goal
    banks.append(marks);lessons.append(lesson);count(band,lesson,[marks])
@@ -67,7 +70,7 @@ def expand(root,catalog,groups,lessons,banks,tasks,count,preview):
  for k in range(start,len(catalog)):
   g=catalog[k][4]
   for n,(_,en,cn) in enumerate(lessons[k][1:]):
-   vocabulary={'balloon','car','straight','whistle','recording','bottle'} if catalog[k][1].startswith('s4-') else keys[g]
+   vocabulary={'balloon','car','straight','whistle','recording','bottle','star','voice','sound'} if catalog[k][1].startswith('s4-') else keys[g]
    for w in sorted(vocabulary.intersection(re.findall('[a-z]+',en.lower()))):
     index[g,w].append((k,n))
     options[k].append((w,n))

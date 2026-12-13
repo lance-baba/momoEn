@@ -81,6 +81,11 @@ def puzzle(kind,a,b):
    (f'If {name} sells {z[cost]} before lunch,|how many {obj} postcards remain?',f'如果{name}午饭前卖掉{cost}张，还剩多少张{cn}明信片？'),
    (f'After selling {z[cost]} of the {z[start]} cards,|there are {z[end]} {obj} postcards left.',f'{start}张卖了{cost}张，还剩{end}张{cn}明信片。')]
  elif kind==10:
+  # A transit destination has to be somewhere a public exhibit can take place.
+  venues=[('library','图书馆'),('city museum','市博物馆'),('exhibition hall','展览馆'),
+          ('science center','科学中心'),('community center','社区中心'),('museum','博物馆'),
+          ('fairgrounds','展览场'),('park','公园'),('station','车站'),('convention center','会展中心')]
+  loc,u=venues[i]
   rows=[
    (f'{name} takes route {z[a+1]}|to see the {obj} exhibit at the {loc}.',f'{name}乘{a+1}路车到{u}看{cn}展。'),
    (f'Which route should {name} recommend|to someone visiting the {obj} exhibit?',f'有人要去看{cn}展，{name}该推荐哪路车？'),

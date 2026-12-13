@@ -68,3 +68,7 @@ for g,ids in enumerate(groups):
 (dist/'catalog.js').write_text('var catalog='+compact(catalog)+',groups='+compact(groups)+';')
 
 (dist/'practice.js').write_text('var tasks='+compact(tasks)+';')
+if not preview:
+ from dialogues import export
+ clips=export(root,catalog,all_lessons,us_tracks)
+ (dist/'dialogues.js').write_text('var dialogues='+compact(clips)+';')

@@ -148,7 +148,21 @@ function pencil(x,y){path(red,14,[x-37,y+37,x+35,y-35]);path(white,0,[x-32,y+42,
 function icon(name,x,y,size){
  c.save();c.translate(x,y);c.scale(size/100,size/100);
  var j,key='library/'+name;
- if(name=='table'){
+ if(name=='robot'){
+  path(ink,4,[0,-28,0,-42]);disc(0,-44,6,red);
+  for(j=-1;j<=1;j+=2){
+   box(j*32-5,-17,10,18,gold);disc(j*19,34,11,ink);disc(j*19,34,5,blue)
+  }
+  box(-30,-32,60,59,green);box(-26,-28,52,51,'#93ded4');box(-23,-22,46,24,ink);
+  disc(-11,-11,5,white);disc(11,-11,5,white);path(ink,3,[-7,9,0,13,7,9]);
+  box(-33,21,66,8,gold)
+ }else if(name=='mic'){
+  path(ink,7,[-22,39,22,39,0,39,0,15]);
+  path(green,5,[-27,-11,-27,2,-18,14,0,19,18,14,27,2,27,-11]);
+  disc(0,-30,18,ink);box(-18,-30,36,22,ink);disc(0,-8,18,ink);
+  for(j=-31;j<-9;j+=7)path('#b2e5dd',3,[-10,j,10,j]);
+  disc(0,-2,3,red)
+ }else if(name=='table'){
   box(-40,-4,9,43,wood);box(30,-4,9,43,wood);box(-49,-17,98,17,wood);box(-48,-20,96,7,'#e5ad69')
  }else if(name=='pillow'){
   box(-40,-26,80,52,white);
@@ -424,16 +438,24 @@ function roll(name,x,y,z,t){
  }
 }
 // Reuse the current backdrop and cached sprites. Only the foreground changes.
-function lab(parts,t){
+function lab(parts,t,club){
  var a=parts[2],b=parts[3],act=parts[4],role=+parts[5];
  var p=t*t*(3-2*t),hop=Math.sin(t*Math.PI),sx=94,sy=163,x=263,y=163,size=108,z=108;
  var first=Math.sin(Math.min(1,t*2)*Math.PI),second=Math.sin(Math.max(0,2*t-1)*Math.PI);
  if(act=='talk'){
-  speaker(62,208,role==1,1,t);speaker(298,208,role==2,-1,t);
-  var pos=role==1?62:298;
+  var onLeft=club?role==2:role==1;
+  speaker(62,208,onLeft,1,t);speaker(298,208,!onLeft,-1,t);
+  var pos=onLeft?62:298;
   disc(pos,104,19,green);label('···',pos,110,22,white);
   oval(180,225,65,9,'rgba(0,0,0,.12)');
-  icon(a,180,155-6*hop,120);
+  if(a=='robot')icon(a,157+46*p,155-3*hop,116);
+  else{
+   icon(a,180,155-6*hop,120);
+   if(a=='mic')for(var j=-1;j<=1;j+=2)for(var h=0;h<3;h++){
+    var x0=180+j*(43+9*h),dy=4+11*Math.abs(Math.sin(t*10+h));
+    path(green,4,[x0,134-dy,x0,134+dy])
+   }
+  }
   if(parts[6]){box(96,37,168,38,ink);label(parts[6],180,62,16,white)}
   return
  }
@@ -567,7 +589,7 @@ function activity(id,key,t,cue){
 }
 
 function draw(id,k,t,cue){
- if(id>=102){lab(k.split(':'),t);return}
+ if(id>=102){lab(k.split(':'),t,id>=526&&id<=535);return}
  if(id>=12){activity(id,k,t,cue);return}
  var u=Math.min(1,t*1.4),p=u*u*(3-2*u),bounce=Math.sin(t*Math.PI),beat=Math.abs(Math.sin(t*2*Math.PI)),j,x,y,s;
  var night=id==2,wet=k=='rain'||k=='clear';

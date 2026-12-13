@@ -62,3 +62,43 @@
  .seek{width:100%}
  .learn{width:100%}
 }
+#preferences,#study{border-top:1px solid #bdd5c8;margin-top:12px;padding-top:6px}
+#preferences .learn button{flex:auto;margin:2px;padding:0 .38em}
+#preferences p{margin:.5em auto;text-align:left}
+#panel[data-menu=albums] button:not(:last-of-type){width:47%;vertical-align:top;text-align:left;padding:12px 14px;line-height:1.5}
+#panel[data-menu=albums] small{display:block;white-space:pre-line;font-size:.89em;font-weight:normal}
+#panel[data-menu=albums] .on small{color:inherit}
+#panel button.on{border:2px solid #1c6656}
+#chapters{font-size:.92em;margin-left:.5em;background:transparent;color:inherit;border:0;padding:0 .2em;min-height:2em}
+#chapters:hover,#hint:hover{text-decoration:underline}
+.remote{display:flex;align-items:center;justify-content:space-between}
+.remote button{float:none;font-size:1em;background:transparent;color:inherit}
+#browse[aria-expanded=true]{background:#21594c;color:white}
+#settings[aria-expanded=true]{background:#21594c;color:white}
+#study .learn{flex-wrap:wrap}
+#study .learn button{flex:auto}
+#study h2{clear:both}
+@media(orientation:landscape){
+ .remote{margin-top:.6vh}
+ .remote span{margin-left:auto}
+ #home{margin-left:.6vw}
+ #preferences .learn button{min-height:6.8vh}
+ .family{margin:1.7vh auto}
+ main>p{margin:1.5vh auto}
+ #kind{font-size:1em}
+}
+@media(orientation:portrait){
+ #preferences{order:-3}
+ #preferences .learn button{font-size:14px;min-height:42px}
+ #panel[data-menu=albums] button:not(:last-of-type){width:95%;font-size:17px}
+ #panel[data-menu=albums] small{font-size:14px}
+ .remote{margin-top:6px}
+ .remote span{display:none}
+ #browse,#home{font-size:14px;min-height:40px}
+ #study{width:100%}
+ #study .learn button{min-height:44px}
+ #kind{display:none}
+ #series{margin-right:auto}
+ .lead{font-size:14px}
+ #hint,#chapters{min-height:36px;font-size:14px}
+}

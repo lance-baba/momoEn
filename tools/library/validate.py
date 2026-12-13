@@ -18,11 +18,16 @@ def validate(m):
   assert kind in ['flag','play','game','tile','pair','talk','lab']
   assert en.strip() and cn.strip()
   assert 'on next monday' not in en.lower(),(m,en)
+  if 'exhibit at the ' in en:
+   venue=en.split('exhibit at the ')[1].split(',')[0].rstrip('.')
+   assert venue in ('library','city museum','exhibition hall','science center','community center','museum','fairgrounds','park','station','convention center'),(m,en)
   icons=[icon]
   if kind=='lab':icons=rest[:2]
   if kind in ['game','tile']:icons.append(rest[-1])
   if kind in ['play','pair'] and len(rest)>1:icons.append(rest[0])
-  for name in icons:assert (root/'icons'/(name+'.png')).is_file(),name
+  for name in icons:
+   if name in ('mic','robot'):continue  # Canvas drawings
+   assert (root/'icons'/(name+'.png')).is_file(),name
   assert .5<end-start<12,(m,en)
  raw=subprocess.check_output(['ffmpeg','-threads','1','-loglevel','error','-xerror','-i',str(audio),'-f','s16le','-ar','22050','-ac','1','-'])
  assert abs(len(raw)/44100-marks[-1])<.035,m
@@ -32,4 +37,4 @@ if __name__=='__main__':
  with concurrent.futures.ThreadPoolExecutor(2) as pool:
   duration=sum(pool.map(validate,tracks))
  print('Verified',len(tracks),'tracks,',round(duration),'seconds')
- if '--partial' not in sys.argv:assert len(tracks)==520
+ if '--partial' not in sys.argv:assert len(tracks)==524

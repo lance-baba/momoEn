@@ -5,7 +5,7 @@ for (let file of ['catalog','practice','spacing'])
 let day=20400;
 player.studyDay=()=>day;
 const {tasks,groups,catalog,dueWords,rateWord,hearWord}=player;
-assert.equal(catalog.length,532);
+assert.equal(catalog.length,536);
 assert.equal(tasks.length,catalog.length);
 assert.equal(new Set(groups.flat()).size,catalog.length);
 for(const [k,task] of tasks.entries()){
