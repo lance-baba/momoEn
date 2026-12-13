@@ -1,5 +1,5 @@
 """Append immutable batch IDs after the original lessons. Never reorder stored IDs."""
-from . import base,age1,age2,age3
+from . import base,age1,age2,age3,club
 from pathlib import Path
 from collections import Counter,defaultdict
 import re,json,hashlib
@@ -23,10 +23,11 @@ def decorate(g,key,en):
 def expand(root,catalog,groups,lessons,banks,tasks,count,preview):
  start=len(catalog)
  goals={}
- for g,gen in enumerate([base.little,age1.lessons,age2.lessons,age3.lessons]):
+ for g,gen in enumerate([base.little,age1.lessons,age2.lessons,age3.lessons,club.lessons]):
   added=[]
   for n,u in enumerate(gen()):
    title,goal,word,rows=u
+   band=g if g<4 else 2+n//3
    name=f's{g}-{n:03}'
    meta=root/'us'/(name+'.json')
    if not meta.exists() and preview:marks=[3*x for x in range(len(rows)+1)]
@@ -38,10 +39,16 @@ def expand(root,catalog,groups,lessons,banks,tasks,count,preview):
    if g==0 and n>=90:title=base.themes[n%10]+'配对 · 听顺序'
    lesson=[title]+[[decorate(g,key,en),clean(en),cn] for key,en,cn in rows]
    k=len(catalog);goals[k]=goal
-   banks.append(marks);lessons.append(lesson);count(g,lesson,[marks])
-   catalog.append([title,name,[marks[-1]],len(rows),g,0,0])
+   banks.append(marks);lessons.append(lesson);count(band,lesson,[marks])
+   catalog.append([title,name,[marks[-1]],len(rows),band,0,0])
    (root/(name+'.js')).write_text('registerLesson('+str(k)+','+compact(lesson)+',['+compact(marks)+']);')
    added.append(k)
+  if g==4:
+   for band in (2,3):
+    q=groups[band]
+    q[3:3]=[k for k in added if catalog[k][4]==band]
+    for j,k in enumerate(q):catalog[k][6]=round(3*j/(len(q)-1),4)
+   continue
   # Sort by increasing spoken load. The youngest group follows a gesture progression.
   if g:
    def load(k):
@@ -60,7 +67,8 @@ def expand(root,catalog,groups,lessons,banks,tasks,count,preview):
  for k in range(start,len(catalog)):
   g=catalog[k][4]
   for n,(_,en,cn) in enumerate(lessons[k][1:]):
-   for w in sorted(keys[g].intersection(re.findall('[a-z]+',en.lower()))):
+   vocabulary={'balloon','car','straight','whistle','recording','bottle'} if catalog[k][1].startswith('s4-') else keys[g]
+   for w in sorted(vocabulary.intersection(re.findall('[a-z]+',en.lower()))):
     index[g,w].append((k,n))
     options[k].append((w,n))
  def clip(k,n):

@@ -176,7 +176,7 @@ def lessons():
     old,new=points[b],points[m];first,last=places[b],places[m]
    for r,s in enumerate(lines):
     text,zh=s.split('/')
-    text=text.replace('@',en).replace('#',old).replace('%',new)
+    text=text.replace('@',en).replace('#',old).replace('%',new).replace('on next Monday','next Monday')
     text=re.sub(r'\ba ([aeiou])',r'an \1',text)
     zh=zh.replace('@',cn).replace('#',first).replace('%',last)
     rows.append(line(scene,obj,'clock','talk',text,zh,1+r%2))

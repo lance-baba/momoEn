@@ -1,6 +1,13 @@
 # 小耳朵英语 · momoEn
 
-四个年龄段共 526 课。只提供美式英语，共 526 条课程录音和 36 条小测录音。使用静态服务器托管 dist，或把整个 dist 复制到设备上，在支持本地文件的浏览器中打开 index.html。无需构建、账号或密钥。
+四个年龄段共 532 课。只提供美式英语，共 532 条课程录音和 36 条小测录音。使用静态服务器托管 dist，或把整个 dist 复制到设备上，在支持本地文件的浏览器中打开 index.html。无需构建、账号或密钥。
+
+## 家庭陪听
+
+- 首次使用从六集“小动物的一天”开始。八张精选专辑可以跨组选择。原有用户恢复上次的课程和句子。手动点课程、难度和“听点新的”会切回分龄列表。专辑、简介和需要配图的课程规则在 dist/family.js。纯听过滤用于自动连播，手选课程仍会播放。
+- “常听”包含本机收藏，以及最多八条近期反复听完的课程。每次需播放至结尾且累计经过至少 65% 的音频，两次才入选。这个阈值只用于整理列表。重听不改变“听懂”的自评。记录只存在当前浏览器。
+- 睡前可切换原速。定时可选“本集播完停止”。系统支持 Media Session 时，可用媒体控件播放、暂停和换集。电话中断后由用户恢复。锁屏和后台行为要在目标设备验证。
+- 新增两个三集校园故事，编号 526–531。制作批次 4 使用原有分角色美音流程。发布前检查新旧字幕与录音时间轴、场景和人物一致性，抽听语气与衔接，特别留意日期与替换词。机器校验不能替代逐条审听。
 
 ## 播放
 
@@ -32,10 +39,10 @@
 |---|---:|---:|---:|---:|
 | 0–3 | 123 | 7136 | 6996 | 5:10:15 |
 | 4–6 | 143 | 6656 | 6656 | 5:29:14 |
-| 7–12 | 131 | 5930 | 5477 | 5:33:59 |
-| 13+ | 129 | 5336 | 5331 | 6:07:30 |
+| 7–12 | 134 | 5954 | 5501 | 5:34:49 |
+| 13+ | 132 | 5360 | 5355 | 6:08:16 |
 
-新增 424 课是组合式听辨训练。制作时在自然分句处合成并复用语音短语，每课编码为一条连续 MP3。整句去重保留更换物品、地点、金额和日期的句型变体，不代表等量独立故事。各组分别侧重动作指认、四句小情境、线索推理、双人协商。低龄组从简单手势过渡到多步指令，其他新增课程按句长和每秒词数分档，放在同阶段基础课之后。完整顺序和每课重点词见 [课程清单](tools/library/series.csv)。
+其中 424 课是组合式听辨训练。制作时在自然分句处合成并复用语音短语，每课编码为一条连续 MP3。整句去重保留更换物品、地点、金额和日期的句型变体，不代表等量独立故事。各组分别侧重动作指认、四句小情境、线索推理、双人协商。低龄组从简单手势过渡到多步指令，其他新增课程按句长和每秒词数分档，放在同阶段基础课之后。完整顺序和每课重点词见 [课程清单](tools/library/series.csv)。
 
 “今日课”按本地日期在当前组和阶段轮换。每课的重点句实际播放累计达到 75% 后将单词加入复习表。按年龄组和单词去重，初次间隔一天，按时答对依次延长到 3、7、14、30 天，没听懂则回到一天。间隔是可迭代的练习安排。到期提醒不打断播放，复习片段复用原音频，不计入课程总时长。
 
@@ -51,7 +58,7 @@ python tools/library/build.py us /path/to/en_US-lessac-medium.onnx
 python tools/library/voice.py us /path/to/en_US-lessac-medium.onnx /path/to/en_GB-vctk-medium.onnx
 python tools/library/voice.py us /path/to/en_US-lessac-medium.onnx /path/to/en_GB-vctk-medium.onnx --extra
 python tools/library/voice.py --join
-for group in 0 1 2 3; do
+for group in 0 1 2 3 4; do
   python -m tools.library.series.render "$group" /path/to/en_US-lessac-medium.onnx /path/to/en_GB-vctk-medium.onnx /tmp/momo-us-phrases
 done
 python tools/library/pack.py
@@ -61,6 +68,7 @@ python tools/library/quality.py
 python tools/validate.py
 python tools/library/validate.py
 python tools/library/browser_test.py
+python tools/library/background_test.py
 ```
 
 - pack.py 生成 catalog.js 和各课小脚本。它检查文本哈希、时间轴和去重后最低时长。validate.py 解码音频、核对实际时长和图片引用。浏览器测试需安装 Playwright 和 Chromium。新内容还应审听重音、连读、角色区分、口音和断句，并检查句意与图示是否相符。

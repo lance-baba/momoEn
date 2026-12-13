@@ -10,7 +10,7 @@ def build(folder):
     expected = ({f'{i}.mp3' for i in range(12)} |
                 {f'checks/{i}-0.mp3' for i in range(36)} |
                 {f'library/us/{p.stem}.mp3' for p in (root / 'library/us').glob('*.json')})
-    assert len(expected) == 562
+    assert len(expected) == 568
     with zipfile.ZipFile(target, 'w', zipfile.ZIP_DEFLATED) as z:
         for f in sorted(root.rglob('*')):
             if f.is_file() and f.suffix != '.json':

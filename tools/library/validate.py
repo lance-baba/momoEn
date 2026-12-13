@@ -17,6 +17,7 @@ def validate(m):
   kind,icon,*rest=key.split(':')
   assert kind in ['flag','play','game','tile','pair','talk','lab']
   assert en.strip() and cn.strip()
+  assert 'on next monday' not in en.lower(),(m,en)
   icons=[icon]
   if kind=='lab':icons=rest[:2]
   if kind in ['game','tile']:icons.append(rest[-1])
@@ -31,4 +32,4 @@ if __name__=='__main__':
  with concurrent.futures.ThreadPoolExecutor(2) as pool:
   duration=sum(pool.map(validate,tracks))
  print('Verified',len(tracks),'tracks,',round(duration),'seconds')
- if '--partial' not in sys.argv:assert len(tracks)==514
+ if '--partial' not in sys.argv:assert len(tracks)==520

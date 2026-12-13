@@ -3,7 +3,7 @@ var a=el('audio'),ages=document.querySelectorAll('nav button'),panel=el('panel')
 var state={},one=false,mode=0,showing='',last=0,current=-1,frameTimer=0,goal=0,remaining=0,rounds=0,finished=false;
 try{state=JSON.parse(localStorage.momo||'{}');if(state.lesson==null)state.lesson=Number(localStorage.lesson)}catch(e){}
 var i=catalog[state.lesson]?Number(state.lesson):0,page=0;
-var pending={},cache=[],resumeAt=0;
+var listened=0,pending={},cache=[],resumeAt=0;
 state.resume=state.resume||{};
 state.words=state.words||{};
 state.recent=state.recent||[0,3,6,9];
@@ -199,18 +199,18 @@ el('practice').onclick=function(){
  queue=dueWords(group(i));openWord(queue.length?queue[0].k:i)
 };
 function timer(min){
- goal=min;remaining=Math.max(0,min*60);rounds=min==-1?queue(i).length:0;
- el('timer').textContent=rounds?'仅听一轮':min?min+' 分钟':'练习时长';
+ goal=min;remaining=Math.max(0,min*60);rounds=min==-2?1:min==-1?listeningQueue().length:0;
+ el('timer').textContent=min==-2?'本集后停':rounds?'仅听一轮':min?min+' 分钟':'定时';
  if(min)one=false;
  el('repeat').textContent=one?'单课循环':'列表循环'
 }
 function finish(){
- finished=true;timer(0);a.pause();save();note('这次练习完成啦，休息一下吧。')
+ finished=true;timer(0);a.pause();save();note('已按定时停止。')
 }
 function groupLength(){
  var q=queue(i),sum=0;
  for(var n=0;n<q.length;n++)sum+=catalog[q[n]][2][0];
- return duration(Math.round(sum/([1,.88,1.12][mode])))
+ return duration(Math.round(sum/rate()))
 }
 function showLength(){
  el('groupTitle').textContent=queue(i).length+' 课';
@@ -218,16 +218,21 @@ function showLength(){
 }
 el('timer').onclick=function(){
  var g=group(i),mins=[2,5,10,15][g];
- menu('timer',['只听一轮',mins+' 分钟','30 分钟','取消计划'],-2,function(k){
-  timer([-1,mins,30,0][k]);note(k==3?'已取消计划':k?'按实际播放计时，听完当前句再停':'从本课开始，每课听一次');
-  if(k==0)select(i,true,true,0);else if(k!=3&&a.paused)start()
- },['家长陪听，2 岁以下建议关画面，面对面做动作。','试着听指令找图、模仿动作。','听完后，试着说出地图上的城市或题目的答案。','先听对话，再回答复盘问题。'][g]+' 本组 '+queue(i).length+' 课，当前语速约 '+groupLength()+'。时长可选。')
+ menu('timer',['只听一轮',mins+' 分钟','30 分钟','取消定时','本集播完停止'],goal&&goal!=20?[-1,mins,30,0,-2].indexOf(goal):-2,function(k){
+  timer([-1,mins,30,0,-2][k]);note(k==4?'本集播完自动停止':k==3?'已取消定时':k?'按实际播放计时，听完当前句再停':'从本课开始，每课听一次');
+  if(k==0)select(i,true,true,0,state.album);else if(k!=3&&a.paused)start()
+ },'当前列表共 '+listeningQueue().length+' 集。按实际播放时间计时，暂停时不计时。')
 };
-function speed(){try{a.playbackRate=[1,.88,1.12][mode]}catch(e){}}
+function rate(){return mode==1&&state.normal?1:[1,.88,1.12][mode]}
+function speed(){
+ try{a.playbackRate=rate()}catch(e){}
+ el('normal').hidden=mode!=1;el('normal').textContent=state.normal?'睡前慢速':'睡前原速'
+}
+el('normal').onclick=function(){state.normal=!state.normal;speed();showLength();save()};
 el('mode').onclick=function(){menu('mode',modes,mode,function(k){
  mode=k;document.body.className=['','night','sport'][k];el('mode').textContent=modes[k]+' ▾';
  speed();showLength();if(k==1){timer(20);el('timer').textContent='20 分钟后停'}else timer(0);paint()
-},'通勤正常连播 · 睡前降速暗屏，20 分钟停 · 运动加速，大播放键')};
+},'通勤正常连播 · 睡前暗屏，可选原速，20 分钟停 · 运动加速，大播放键')};
 function syncStory(){
  var bank=timings[0][i],time=a.currentTime,n=Math.max(0,current);
  if(!bank||!lessons[i])return;
@@ -240,7 +245,7 @@ function syncStory(){
   var role=speakers[i]?Number(speakers[i].charAt(n)):0;
   if(row[0].indexOf('lab:')===0)role=+row[0].split(':')[5];
   if(row[0].indexOf('talk:')===0)role=+row[0].split(':')[2];
-  var tag=role==1?'对话 A':role==2?'对话 B':role>=3?'复盘':stages[level(i)];
+  var tag=catalog[i][1]&&catalog[i][1].indexOf('s4-')===0?(role==1?'米娅':'利奥'):role==1?'对话 A':role==2?'对话 B':role>=3?'复盘':stages[level(i)];
   el('title').textContent=lessons[i][0]+' · '+tag+' · '+(n+1)+'/'+(bank.length-1);
   el('fill').style.width=((n+1)/(bank.length-1)*100)+'%';
   el('en').textContent=row[1];el('cn').textContent=row[2];
@@ -261,15 +266,16 @@ function paint(){
  if(!a.paused&&a.readyState>=3&&!document.hidden&&!state.off&&mode!=1&&window.storyRate)
   frameTimer=setInterval(syncStory,Math.round(1000/window.storyRate))
 }
-document.addEventListener('visibilitychange',function(){if(!document.hidden)showDue();paint()});
-function start(){var r=a.play();if(r&&r.catch)r.catch(function(e){if(e.name!='AbortError')el('play').textContent=e.name=='NotAllowedError'?'▶ 开始听':'▶ 重试'})}
+document.addEventListener('visibilitychange',function(){if(document.hidden)remember();else showDue();paint()});
+function playLabel(){return resumeAt||state.resume[i]||a.currentTime>0&&!a.ended?'▶ 继续听':'▶ 开始听'}
+function start(){var r=a.play();if(r&&r.catch)r.catch(function(e){if(e.name!='AbortError')el('play').textContent=e.name=='NotAllowedError'?playLabel():'▶ 重试'})}
 function renderPage(num){
  resetMap();
  var q=queue(i),pages=Math.ceil(q.length/6),root=el('courses');
  page=(num+pages)%pages;root.innerHTML='';
  for(var j=page*6;j<Math.min(q.length,(page+1)*6);j++)(function(n){
   var k=q[n],b=document.createElement('button'),d=Math.round(catalog[k][2][0]);
-  b.innerHTML='<b>'+(n<9?'0':'')+(n+1)+'</b><span>'+catalog[k][0]+'</span><small>'+stages[level(k)]+'<br>'+Math.floor(d/60)+':'+('0'+d%60).slice(-2)+'</small>';
+  b.innerHTML='<b>'+(n<9?'0':'')+(n+1)+'</b><span>'+catalog[k][0]+'</span><small>'+stages[level(k)]+' · '+(needsPicture(k)?'看图':'纯听')+'<br>'+Math.floor(d/60)+':'+('0'+d%60).slice(-2)+'</small>';
   if(k==i)b.className='on';
   b.onclick=function(){note('');select(k,true,false,0);playerFocus()};
   root.appendChild(b)
@@ -278,29 +284,38 @@ function renderPage(num){
 }
 el('earlier').onclick=function(){renderPage(page-1);el('courses').firstChild.focus()};
 el('later').onclick=function(){renderPage(page+1);el('courses').firstChild.focus()};
-function select(k,run,planned,from){
+function select(k,run,planned,from,album){
  if(showing=='practice'){reviewResume=false;closePanel()}
- if(!planned&&goal&&(rounds||group(i)!=group(k))){timer(0);note('已切换课程，原练习计划已结束')}
+ if(!planned&&rounds){timer(0);note('已切换内容，原定的按集停止已取消')}
  if(k!=i)remember();
- current=-1;resumeAt=from||0;
+ current=-1;resumeAt=from||0;listened=0;
+ state.album=album==null?null:album;
+ state.lists[group(k)]=state.album;
  var g=group(k);i=k;state.lesson=k;state.recent[g]=k;state.level=state.abilities[g];save();last=0;
  heard=0;tracked=false;showDue();showPath();el('title').textContent=catalog[k][0];el('en').textContent='';el('cn').textContent='';
  el('fill').style.width='0%';
  if(window.invalidateStory)window.invalidateStory();
  fetchText(k);
  a.src=sourceFor(k);
- speed();showLength();
+ speed();showLength();showFamily();mediaTitle();
 
  for(var j=0;j<4;j++)ages[j].className=j==g?'on':'';
  var cards=el('courses');
  if(planned&&cards.contains(document.activeElement)){
   for(j=0;j<cards.children.length;j++)cards.children[j].className=queue(i)[page*6+j]==i?'on':''
  }else renderPage(Math.floor(position(k)/6));
- if(run)start();else el('play').textContent='▶ 开始听';
+ el('play').textContent=playLabel();if(run)start();
  paint()
 }
 function step(n,planned){
- var q=queue(i);select(q[(position(i)+q.length+n)%q.length],true,planned)
+ var q=listeningQueue(),p=q.indexOf(i);
+ if(n==0){select(i,true,planned,0,state.album);return}
+ if(p<0){
+  var all=queue(i),pos=position(i);q=filtered(all);
+  do{pos=(pos+n+all.length)%all.length}while(q.indexOf(all[pos])<0);
+  select(all[pos],true,planned);return
+ }
+ select(q[(p+q.length+n)%q.length],true,planned,0,state.album)
 }
 function difficulty(k){return catalog[k][6]}
 function vote(score){
@@ -335,37 +350,49 @@ el('hard').onclick=function(){vote(0)};el('fit').onclick=function(){vote(.7)};el
 function autoLabel(){el('auto').textContent='智能选课 · '+(state.manual?'关':'开')}
 el('auto').onclick=function(){state.manual=!state.manual;save();autoLabel();note(state.manual?'按课程顺序播放':'点击难度反馈，自动匹配同龄组下一课')};
 for(var j=0;j<4;j++)(function(k){
- ages[k].onclick=function(){var next=state.recent[k];note('');select(next,true,false,state.resume[next]||0)}
+ ages[k].onclick=function(){
+  var next=state.recent[k],list=state.lists[k];note('');
+  if(list===undefined){pickAlbum(k);return}
+  if(list=='saved'&&familiarList().indexOf(next)<0)list=null;
+  select(next,true,false,state.resume[next]||0,list)
+ }
 })(j);
 a.ontimeupdate=function(){
  var prev=last,delta=a.currentTime-last;last=a.currentTime;
  var marks=timings[0][i];
- if(delta>0&&delta<2&&!a.seeking){
+ if(delta>0&&!a.seeking){
+  listened+=delta;
   hearWord(i,prev,last);
   if(goal>0){
    remaining-=delta/(a.playbackRate||1);
    if(marks&&remaining<=0)for(var j=1;j<marks.length;j++)if(prev<marks[j]-.21&&last>=marks[j]-.21){finish();break}
   }
   var key=day(0);state.days[key]=(state.days[key]||0)+delta/(a.playbackRate||1);
-  if(Math.floor(last/5)!=Math.floor((last-delta)/5))remember()
+  if(Math.floor(last/5)!=Math.floor(prev/5)){syncStory();remember()}
  }
  if(!frameTimer||a.paused||a.seeking)syncStory()
 };
 a.onended=function(){
- state.resume[i]=0;save();if(finished)return;
- if((rounds&&!--rounds)||(goal>0&&remaining<=0)){finish();return}
+ state.resume[i]=0;markFinished();save();if(finished)return;
+ if((rounds&&!--rounds)||(goal>0&&remaining<=0)){showFamily();finish();return}
  note('');step(one?0:1,true)
 };
-a.onseeked=syncStory;
+a.onseeking=function(){last=a.currentTime};
+a.onseeked=function(){last=a.currentTime;syncStory()};
 a.onplaying=paint;
 a.onwaiting=function(){clearInterval(frameTimer);frameTimer=0};
-a.onplay=function(){finished=false;if(el('notice').textContent.indexOf('这次练习完成')===0)note('');el('play').textContent='Ⅱ 暂停';speed()};
-a.onpause=function(){clearInterval(frameTimer);frameTimer=0;remember();if(a.paused)el('play').textContent='▶ 继续听'};
+a.onplay=function(){finished=false;if(el('notice').textContent.indexOf('已按定时停止')===0)note('');el('play').textContent='Ⅱ 暂停';speed()};
+a.onpause=function(){clearInterval(frameTimer);frameTimer=0;remember();if(a.paused)el('play').textContent=playLabel()};
 a.onerror=function(){note('音频暂时无法播放，请重试');el('play').textContent='▶ 重试'};
 el('play').onclick=function(){if(showing=='practice'){reviewResume=false;closePanel()}if(a.paused){if(a.error)a.load();start()}else a.pause()};
 el('prev').onclick=function(){step(-1)};el('next').onclick=function(){step(1)};
 el('repeat').onclick=function(){if(rounds)timer(0);one=!one;this.textContent=one?'单课循环':'列表循环'};
-el('visual').onclick=function(){state.off=!state.off;save();paint()};
+el('visual').onclick=function(){state.off=!state.off;
+ if(state.off&&needsPicture(i)){
+  state.album=state.lists[group(i)]=null;note('本集建议看图，下一集起跳过看图练习。')
+ }else note('');
+ if(goal==-1)timer(-1);
+ save();showFamily();paint()};
 function subtitles(){
  var k=state.subtitle||0;
  el('caption').textContent=['双语字幕','英文字幕','隐藏字幕'][k];
@@ -378,7 +405,7 @@ subtitles();
 // Group by visual row. Use horizontal centres only within adjacent rows.
 function playerFocus(){
  el('play').focus();
- if(window.innerWidth>window.innerHeight)window.scrollTo(0,0)
+ window.scrollTo(0,0)
 }
 el('browse').onclick=function(){
  (el('courses').querySelector('.on')||el('courses').firstChild).focus();
@@ -430,7 +457,7 @@ document.onkeydown=function(e){
  var back=k==27||k==4||k==461||k==10009||k==8||e.key=='BrowserBack';
  var ok=k==13||k==23||k==66||e.key=='Select';
  var media=k==179||e.key=='MediaPlayPause'||e.key=='MediaPlay'||e.key=='MediaPause'||k==176||k==177||e.key=='MediaTrackNext'||e.key=='MediaTrackPrevious';
- if(k==9&&showing=='practice'){
+ if(k==9&&showing){
   e.preventDefault();var opts=panel.querySelectorAll('button:not([hidden]):not([disabled])');
   opts[(Array.prototype.indexOf.call(opts,active)+(e.shiftKey?opts.length-1:1))%opts.length].focus();return
  }
@@ -455,7 +482,7 @@ document.onkeydown=function(e){
 window.addEventListener('pagehide',remember);
 // Guide links enter a specific exercise regardless of the previous resume point.
 var exercise={'#blanket':[20,49],'#picnic':[38,0],'#coins':[53,0],'#platform':[72,0]}[location.hash];
-autoLabel();
+initFamily();autoLabel();
 if(exercise)select(exercise[0],true,false,exercise[1]);
-else select(i,true,false,state.resume[i]||0);
+else select(i,true,false,state.resume[i]||0,state.album);
 if(innerWidth>innerHeight)playerFocus()

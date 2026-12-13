@@ -18,7 +18,7 @@ def audio(arg):
  f=Path(sys.argv[4])/hashlib.sha256(str(arg).encode()).hexdigest()
  if not f.exists():
   v=multi if role==2 else main
-  cfg=Config(speaker_id=v.config.speaker_id_map.get('p311') if role==2 else None,length_scale=[1.15,1.09,1.055,1.035][g],noise_scale=.36,noise_w_scale=.48)
+  cfg=Config(speaker_id=v.config.speaker_id_map.get('p311') if role==2 else None,length_scale=[1.15,1.09,1.055,1.035][min(g,3)],noise_scale=.36,noise_w_scale=.48)
   raw=b''.join(c.audio_int16_bytes for c in v.synthesize(text,cfg))
   x=np.frombuffer(raw,dtype='<i2').astype('float32')
   ix=np.flatnonzero(abs(x)>80);assert len(ix)>100,text
@@ -42,7 +42,7 @@ def produce(arg):
   for j,part in enumerate(en.split('|')):
    if j:buf.extend(bytes(2*int(22050*.055)))
    buf.extend(audio((g,role,part)))
-  buf.extend(bytes(2*int(22050*([.39,.31,.24,.17][g]+(.14 if en.endswith('?') else 0)))))
+  buf.extend(bytes(2*int(22050*([.39,.31,.24,.17][min(g,3)]+(.14 if en.endswith('?') else 0)))))
   marks.append(round(len(buf)/44100,3))
  subprocess.run(['ffmpeg','-v','error','-y','-f','s16le','-ar','22050','-ac','1','-i','-','-b:a','40k',str(root.with_suffix('.mp3'))],input=buf,check=True)
  meta.write_text(json.dumps([digest,marks]))
@@ -50,7 +50,8 @@ def produce(arg):
 if __name__=='__main__':
  g=int(sys.argv[1]);Path(sys.argv[4]).mkdir(exist_ok=True)
  from importlib import import_module
- series=[little] if not g else [getattr(import_module('.age'+str(g),__package__),'lessons')]
+ from . import club
+ series=[club.lessons] if g==4 else [little] if not g else [getattr(import_module('.age'+str(g),__package__),'lessons')]
  with concurrent.futures.ProcessPoolExecutor(4,initializer=init) as pool:
   total=0
   for n,duration in enumerate(pool.map(produce,[(g,n,u) for n,u in enumerate(series[0]())])):
