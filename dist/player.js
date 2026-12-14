@@ -30,9 +30,9 @@ for(var s=0;s<3;s++)(function(t){
 })(s);
 // Stable daily rotation within the current level, independent of the device clock time.
 el('daily').onclick=function(){
- var list=queue(i),available=[];
+ var list=playableCourses(queue(i)),available=[];
  for(var n=0;n<list.length;n++)if(list[n]>=102&&level(list[n])==level(i))available.push(list[n]);
- if(!available.length)return;
+ if(!available.length){note('本阶段没有可用的今日课，试试听专辑。');return}
  var k=available[studyDay()%available.length];
  select(k,true,false,state.resume[k]||0);playerFocus();note('今日课 · '+tasks[k][0])
 };
@@ -283,7 +283,9 @@ function paint(){
  document.querySelector('article').className=state.off?'listen':'';
  syncStory();
  if((reading?narrating&&lineStart:!a.paused&&a.readyState>=3)&&!document.hidden&&!state.off&&mode!=1&&window.storyRate)
-  frameTimer=setInterval(syncStory,Math.round(1000/window.storyRate))
+  frameTimer=setInterval(syncStory,Math.round(1000/window.storyRate));
+ else if(reading&&narrating&&lineStart&&readingSpan&&!document.hidden)
+  frameTimer=setInterval(syncStory,170)
 }
 document.addEventListener('visibilitychange',function(){if(document.hidden)remember();else showDue();paint()});
 function playLabel(){return resumeAt||bookmark()[i]||(reading?lineIndex>0:a.currentTime>0&&!a.ended)?'▶ 继续听':'▶ 开始听'}
@@ -342,7 +344,8 @@ function step(n,planned){
  if(p<0){
   // A changed saved list must never fall through to the exercise queue.
   if(state.album!=null){pickAlbum(group(i));return}
-  var all=queue(i),pos=position(i);q=filtered(all);
+  if(!q.length){note(missingVoice);return}
+  var all=queue(i),pos=position(i);
   do{pos=(pos+n+all.length)%all.length}while(q.indexOf(all[pos])<0);
   select(all[pos],true,planned);return
  }
@@ -365,22 +368,20 @@ function vote(score){
  if(!state.manual){
   var k=recommend(score);
   if(k==i){
-   select(i,true,true);note('已是本组第一课，可以跟着再听一次。');return
+   select(i,true,true);note('可以接着重听本课。');return
   }
   select(k,true);note('已选'+stages[level(k)]+'课「'+catalog[k][0]+'」')
  }else note('已记录本课反馈')
 }
 function recommend(score){
  var q=queue(i),pos=position(i),target=state.level,dir=score==0?-1:1;
- var best=-Infinity,k=i;
- for(var d=1;d<=(score==.7?1:3);d++){
-  var candidate=q[pos+d*dir];if(candidate==null)continue;
+ var best=-Infinity,k=i,local=localReady(),considered=0,limit=score==.7?1:3;
+ for(var j=pos+dir;j>=0&&j<q.length&&considered<limit;j+=dir){
+  var candidate=q[j];
+  if(!local&&!recordedClip(candidate))continue;
+  considered++;
   var value=-Math.abs(difficulty(candidate)-target)-(state.votes[candidate]!=null ? .08:0);
   if(value>best){best=value;k=candidate}
- }
- if(k==i&&dir==1){
-  for(var n=q.length-2;n>=0;n--)if(state.votes[q[n]]!==1)return q[n];
-  return stageStart(group(i),2)
  }
  return k
 }
@@ -410,7 +411,8 @@ a.onended=function(){if(!reading)completeLesson()};
 function completeLesson(){
  bookmark()[i]=0;markFinished();save();if(finished)return;
  if((rounds&&!--rounds)||(goal>0&&remaining<=0)){showFamily();finish();return}
- note('');step(one?0:1,true)
+ // The episode ended. Do not save its last subtitle again while switching queues.
+ current=-1;note('');step(one?0:1,true)
 };
 a.onseeking=function(){if(!reading)last=a.currentTime};
 a.onseeked=function(){if(reading)return;last=a.currentTime;syncStory()};

@@ -1,4 +1,4 @@
-"""Season 15. Each illustrated paragraph is a seek point, short utterances are subtitles."""
+"""Season 15 and later. Each illustrated paragraph is a seek point, short utterances are subtitles."""
 from pathlib import Path
 import re
 base=Path(__file__).parent/'season'
@@ -21,37 +21,58 @@ def illustration(hero,prop,en,j):
  action=next((a for a,pattern in actions if re.search(r'\b('+pattern+r')(s|ed|ing)?\b',en,re.I)),'side' if j else 'arrive')
  return prop,action
 
+def wrap_caption(text):
+ words=text.split()
+ while len(' '.join(words))>150:
+  cut=max(n for n in range(1,len(words)) if len(' '.join(words[:n]))<=150)
+  phrase=' '.join(words[:cut])
+  if phrase.rfind(',')>=65:
+   cut=len(phrase[:phrase.rfind(',')+1].split())
+  yield ' '.join(words[:cut])
+  words=words[cut:]
+ if words:yield ' '.join(words)
+
 def episodes(p):
  head,*stories=p.read_text().strip().split('\n@')
  title,level,hero,scene,guide=head.split('|')
+ sentence_break=r'(?<=[.?!]) +' if p.parent==base else r'(?<=[.?!]) +|(?<=[.?!][”’]) +'
  for story in stories:
   h,*paras=story.splitlines()
   name,summary=h.split('|')
   rows=[];chapters=[]
   for para in paras:
-   icon,txt=para.split('|')
+   fields=para.split('|')
+   if len(fields)==2:
+    icon,txt=fields
+    role='0'
+   else:
+    icon,role,txt=fields
+    assert role in ('1','2'),(p,role)
    chunks=[]
-   for sent in re.split(r'(?<=[.?!]) +',txt):
+   for sent in re.split(sentence_break,txt):
     if chunks and len(chunks[-1])+len(sent)<[55,85,115,128][int(p.stem[0])]:chunks[-1]+=' '+sent
     else:chunks.append(sent)
+   if p.parent!=base:
+    chunks=[piece for chunk in chunks for piece in wrap_caption(chunk)]
    chapters.append((len(rows),icon))
    for j,en in enumerate(chunks):
     assert hero in icons and icon in icons,(hero,icon)
     prop,action=illustration(hero,icon,en,j)
-    cue=':'.join(['lab',scene,hero,prop,action,'0'])
+    cue=':'.join(['lab',scene,hero,prop,action,role])
     rows.append((cue,en))
   yield name,summary,rows,chapters
 if __name__=='__main__':
- for p in sorted(base.glob('*.txt')):
+ for p in sorted(base.glob('*.txt'))+sorted(base.with_name('season16').glob('*.txt')):
   g=int(p.stem[0]);a=list(episodes(p));w=sum(len(en.split()) for _,_,rows,_ in a for _,en in rows);n=sum(len(rows) for _,_,rows,_ in a)
-  print(p.stem,len(a),w,n,round(w*60/[95,110,130,140][g]+.25*n))
+  print(p.parent.name,p.stem,len(a),w,n,round(w*60/[95,110,130,140][g]+.25*n))
 
 WPM=[95,110,130,140]
 RANK={'Pre-A1':0,'A1':2,'A2':3,'B1':4,'B2':5}
 
-def append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact):
+def append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,version=15):
  albums=[]
- for p in sorted(base.glob('*.txt')):
+ folder=base if version==15 else base.with_name(f'season{version}')
+ for p in sorted(folder.glob('*.txt')):
   g=int(p.stem[0])
   title,level,hero,scene,guide=p.read_text().splitlines()[0].split('|')
   hints=iter(p.with_suffix('.zh').read_text().splitlines())
@@ -59,7 +80,7 @@ def append_season(root,catalog,lessons,banks,count,intro,sections,text_only,inde
   for n,(name,summary,rows,parts) in enumerate(episodes(p),1):
    k=len(catalog)
    ids.append(k)
-   key=f'v15-{p.stem}-{n:02}'
+   key=f'v{version}-{p.stem}-{n:02}'
    intro[k]=summary
    text_only[k]=True
    sections[k]=[(j,next(hints)) for j,_ in parts]
@@ -68,7 +89,7 @@ def append_season(root,catalog,lessons,banks,count,intro,sections,text_only,inde
    marks=[0]
    for j,(cue,en) in enumerate(rows):
     if j in captions:zh=captions[j].strip()
-    assert zh and len(en)<260,(key,en)
+    assert zh and len(en)<360,(key,en)
     lesson.append([cue,en,zh])
     marks.append(round(marks[-1]+len(en.split())*60/WPM[g]+.25,3))
     for word in sorted(set(re.findall('[a-z]+',en.lower()))):
@@ -80,5 +101,5 @@ def append_season(root,catalog,lessons,banks,count,intro,sections,text_only,inde
    (root/(key+'.js')).write_text('registerLesson('+str(k)+','+compact(lesson)+',['+compact(marks)+']);')
   assert next(hints,None) is None,p
   albums.append([title,ids,level+' · 设备朗读',guide,RANK[level]])
- assert len(albums)==16
+ if version==15:assert len(albums)==16
  return albums

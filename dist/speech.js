@@ -15,13 +15,17 @@ var speech=(function(){
  function pick(second){
   var first,other,female=/female|samantha|zira|jenny|ava\b|joanna|allison/i;
   var male=/\b(male|alex|david|mark|guy|tom|daniel|fred|aaron)\b/i;
-  voices.forEach(function(v){
+  var preferred=voices.slice().sort(function(a,b){
+   function quality(v){return /premium|enhanced|natural|neural|高质量|增强/i.test(v.name)?1:0}
+   return quality(b)-quality(a)
+  });
+  preferred.forEach(function(v){
    if(!first&&female.test(v.name))first=v;
    if(!other&&male.test(v.name))other=v
   });
-  first=first||voices.filter(function(v){return v!==other})[0]||voices[0];
+  first=first||preferred.filter(function(v){return v!==other})[0]||preferred[0];
   if(!second)return first;
-  return other&&other!==first?other:voices.filter(function(v){return v!==first})[0]||first
+  return other&&other!==first?other:preferred.filter(function(v){return v!==first})[0]||first
  }
  function stop(){
   clearTimeout(alarm);
@@ -29,7 +33,7 @@ var speech=(function(){
   active=null;
   try{engine.cancel()}catch(e){}
  }
- function speak(text,role,speed,events){
+ function speak(text,role,speed,events,expressive){
   stop();
   function fail(reason){stop();events.error(reason)}
   function launch(){
@@ -38,6 +42,10 @@ var speech=(function(){
    try{
     var u=new SpeechSynthesisUtterance(text);
     active=u;u.lang='en-US';u.voice=pick(role==2);u.rate=speed;
+    if(expressive&&role){
+     if(role==1)u.pitch=1.06;
+     else if(u.voice===pick(false))u.pitch=.94
+    }
     u.onstart=function(){
      if(u!==active)return;
      clearTimeout(alarm);
@@ -45,7 +53,7 @@ var speech=(function(){
      if(events.begin)events.begin()
     };
     u.onboundary=function(e){
-     if(u===active&&events.word&&e.charIndex>=0)events.word(e.charIndex/text.length)
+     if(u===active&&events.word&&e.charIndex>=0)events.word(e.charIndex/text.length,e.charIndex)
     };
     u.onend=function(){
      if(u!==active)return;
@@ -67,7 +75,7 @@ var speech=(function(){
  return {stop:stop,speak:speak,scan:scan,pick:pick}
 })();
 
-var reading=false,narrating=false,lineIndex=0,lineStart=0,lineProgress=0,lineSpeed=1;
+var reading=false,narrating=false,lineIndex=0,lineStart=0,lineProgress=0,lineSpeed=1,readingSpan=null;
 var missingVoice='没有可用的本地美音。请安装英语（美国）离线语音包，或选择带录音的精选故事。';
 function useSpeech(recorded,featured){
  if(!recorded)return true;
@@ -87,17 +95,21 @@ function updateVoice(){
  var label=edition=='text'?'系统朗读':state.voice=='local'?'系统朗读':state.voice=='recorded'?'优先录音':'自动选择';
  el('voice').textContent='语音 · '+label+' ▾';
  el('voiceInfo').textContent=version+' · 当前使用'+(reading?'系统朗读':(cut()||i>=536)?'高清美音':'课程录音')+' · '+
-  (list.length?first.name+(first!==second?' / '+second.name:'（单声）'):'未检测到本地美音')
+  (list.length?first.name+(first!==second?' / '+second.name:'（单音色）'):'未检测到本地美音')
 }
 function lessonPaused(){return reading?!narrating:a.paused}
 function pauseLesson(){
  if(!reading){a.pause();return}
- if(narrating)speech.stop();
- narrating=false;lineStart=0;lineProgress=0;
+ if(narrating){
+  syncStory();
+  if(readingSpan&&lineStart&&current>=lineIndex)lineIndex=current;
+  speech.stop()
+ }
+ readingSpan=null;narrating=false;lineStart=0;lineProgress=0;
  paint();remember();el('play').textContent=playLabel()
 }
 function loadSound(){
- reading=useSpeech(hasRecording(),state.album!=null||i>=536);
+ readingSpan=null;reading=useSpeech(hasRecording(),state.album!=null||i>=536);
  if(reading){
   if(a.hasAttribute('src')){a.removeAttribute('src');a.load()}
   lineIndex=resumeAt;resumeAt=0;lineProgress=0;lineStart=0
@@ -109,12 +121,18 @@ function speechTime(bank){
  var n=Math.min(lineIndex,bank.length-2),len=bank[n+1]-bank[n];
  // Animate inside the current line only. The engine alone advances the caption.
  var elapsed=lineStart?(Date.now()-lineStart)*lineSpeed/1000:0;
+ if(readingSpan&&lineStart){
+  var span=readingSpan;
+  if(span.boundary!==null)return span.boundary;
+  // Some offline engines supply no word events. Keep captions moving using the cue clock.
+  return Math.min(bank[span.end]-.001,bank[n]+elapsed)
+ }
  return bank[n]+len*Math.min(.995,Math.max(lineProgress,elapsed/len))
 }
 function seekLine(n){
  var resume=narrating;
  if(resume)speech.stop();
- lineIndex=n;lineProgress=0;lineStart=0;syncStory();remember();
+ readingSpan=null;lineIndex=n;lineProgress=0;lineStart=0;syncStory();remember();
  if(resume)readLine()
 }
 function beginReading(){
@@ -123,18 +141,43 @@ function beginReading(){
  el('play').textContent='Ⅱ 暂停';note('');
  readLine()
 }
+function makeReadingSpan(rows,bank,start,role,parts){
+ var text=rows[start+1][1],end=start+1,offsets=[0];
+ while(end<bank.length-1&&bank[end+1]-bank[start]<=13){
+  var row=rows[end+1],next=row[0].split(':');
+  if(next[0]!='lab'||Number(next[5])!==role||next[1]!==parts[1]||text.length+row[1].length>230)break;
+  offsets.push(text.length+1);
+  text+=' '+row[1];end++
+ }
+ return {text:text,end:end,offsets:offsets,boundary:null}
+}
 function readLine(){
  if(!narrating||!lessons[i])return;
  var bank=timeline(),track=cut();
  lineIndex=Math.min(lineIndex,bank.length-2);
  var n=lineIndex+((track&&track[0])||0),row=lessons[i][n+1];
  var parts=row[0].split(':'),role=parts[0]=='lab'?parts[5]:parts[0]=='talk'?parts[2]:speakers[i]?speakers[i].charAt(n):0;
- var requested=Date.now();
+ var requested=Date.now(),startIndex=lineIndex;
+ var story=/^v1[56]-/.test(catalog[i][1]);
+ // A short span keeps natural phrasing while limiting how long engines must speak at once.
+ var span=story&&(goal<=0||remaining>15/rate())&&parts[0]=='lab'?makeReadingSpan(lessons[i],bank,lineIndex,Number(role),parts):null;
+ readingSpan=span;
  lineStart=0;lineProgress=0;lineSpeed=rate();paint();
- var pace=/^v15-/.test(catalog[i][1])?[.58,.66,.78,.84][group(i)]:1;
- speech.speak(row[1],role,lineSpeed*pace,{
+ var pace=story?[.58,.66,.78,.84][group(i)]:1;
+ speech.speak(span?span.text:row[1],role,lineSpeed*pace,{
   begin:function(){lineStart=Date.now();updateVoice();paint()},
-  word:function(fraction){lineProgress=fraction},
+  word:function(fraction,offset){
+   lineProgress=fraction;
+   if(!span||offset<=0)return;
+   var j=span.offsets.length-1;
+   while(j>0&&offset<span.offsets[j])j--;
+   var n=startIndex+j,next=span.offsets[j+1]||span.text.length;
+   var progress=Math.min(.995,(offset-span.offsets[j])/(next-span.offsets[j]));
+   var previous=current;
+   span.boundary=bank[n]+(bank[n+1]-bank[n])*progress;
+   syncStory();
+   if(current!==previous)remember()
+  },
   error:function(reason){
    pauseLesson();
    if(hasRecording()){
@@ -149,20 +192,21 @@ function readLine(){
   },
   end:function(){
    var seconds=Math.max(0,(Date.now()-(lineStart||requested))/1000);
-   var from=bank[lineIndex],to=bank[lineIndex+1],key=day(0);
+   var endIndex=span?span.end:startIndex+1;
+   var from=bank[startIndex],to=bank[endIndex],key=day(0);
    listened+=to-from;
    if(!track||track[1])hearWord(i,from,to,track&&track[1]);
    state.days[key]=(state.days[key]||0)+seconds;
    if(goal>0)remaining-=seconds;
-   lineStart=0;lineProgress=0;
-   if(lineIndex+2>=bank.length){
+   readingSpan=null;lineStart=0;lineProgress=0;
+   if(endIndex>=bank.length-1){
     narrating=false;lineIndex=0;completeLesson();return
    }
-   lineIndex++;syncStory();remember();
+   lineIndex=endIndex;syncStory();remember();
    if(goal>0&&remaining<=0){finish();return}
    readLine()
   }
- })
+ },story)
 }
 function voiceMenu(){
  var items=edition=='text'?['系统朗读']:['自动选择','系统朗读','优先录音'];

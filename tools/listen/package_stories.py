@@ -1,7 +1,7 @@
 """Append original stories without moving any saved lesson or album ID."""
 from pathlib import Path
 import json,re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from stories import books
 from render import existing, EXTRA, transcript_hash
 
@@ -118,6 +118,8 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
  assert not records
  from season import append_season
  new=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact)
+ assert len(catalog)==720
+ new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,16)
  for g,q in enumerate(groups):
   q.extend(k for k in range(start,len(catalog)) if catalog[k][4]==g)
   q.sort(key=lambda k:catalog[k][5])
@@ -126,10 +128,34 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
   return [k,banks[k][n],banks[k][n+1],*lessons[k][n+1][1:]]
  # Bind each review to two different scenes and to their own recordings.
  focus=json.loads(Path('tools/listen/words.json').read_text())
+ # Keep existing review keys stable. New stories share a short core vocabulary.
+ core = """light sound window door table chair rain water warm cold slowly hold
+ garden street bridge school friend house book carry listen story room
+ help voice name hand green black white blue open yellow left
+ right follow walk reach bring turn quiet count wait watch ready morning
+ night floor step stayed instead clock train letter stop
+ play smile rest blanket picture remember together answer question plan
+ pocket boat river hill tree leaves world alone found work hope
+ wind path town time food clean shoes moon asleep heard learn find
+ team reason note record signal change idea share show check back
+ shadow corner empty first home phone under behind
+ sing stand read press bell roof shelf field gate
+ safe around soft hard dark early late music bright square
+ stone small short after before strong color silent""".split()
+ used = Counter()
  for k in range(start,len(catalog)):
   _,key,_,_,g=catalog[k][:5]
-  word=focus[key]
+  if key in focus:
+   word=focus[key]
+  else:
+   words=set(re.findall(r'[a-z]{4,}', ' '.join(row[1].lower() for row in lessons[k][1:])))
+   candidates=[w for w in core if w in words and any(id!=k for id,_ in index[g,w])]
+   if not candidates:
+    candidates=sorted(w for w in words if any(id!=k for id,_ in index[g,w]))
+   word=min(candidates,key=lambda w:(used[g,w],-len(index[g,w])))
+   used[g,word]+=1
   pool=index[g,word]
+  if k<720:pool=[p for p in pool if p[0]<720]
   by_length=lambda p:len(lessons[p[0]][p[1]+1][1])
   line=min((p for p in pool if p[0]==k),key=by_length)
   other=min((p for p in pool if p[0]!=k and clip(*p)[3]!=clip(*line)[3]),key=by_length)

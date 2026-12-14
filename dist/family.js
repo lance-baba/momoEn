@@ -89,12 +89,13 @@ function calm(album){
  return /晚安|小熊船长|魔法厨房|水下的信|海洋研究所|岛屿相册|青春友谊|夜班来信/.test(album[0])
 }
 function localReady(){return typeof speech=='undefined'||edition=='text'||speech.scan().length>0}
+function playableCourses(q){return localReady()?q:q.filter(recordedClip)}
 function dailyList(g){
  var plan=state.plans[g];
  return plan&&plan.ids||[]
 }
 function dailyKey(g){
- return [studyDay(),state.band,mode==1,localReady()].join('/')
+ return [studyDay(),state.band,mode==1,localReady(),catalog.length].join('/')
 }
 function buildDaily(g){
  var local=localReady(),target=familyTarget(g),choices=[],day=studyDay(),ids=[],seconds=0;
@@ -144,9 +145,10 @@ function listeningQueue(){
  if(state.album=='all')return playableStories(collections[group(i)]);
  if(state.album=='saved')return playableStories(familiarList());
  if(albums[state.album])return playableStories(albums[state.album][1]);
- return filtered(queue(i))
+ return playableCourses(filtered(queue(i)))
 }
 function openList(key,k,from){
+ if(!localReady()&&textOnly[k]){note(missingVoice);return}
  el('study').hidden=true;el('browse').setAttribute('aria-expanded','false');
  el('preferences').hidden=true;el('settings').setAttribute('aria-expanded','false');
  note('');select(k,true,false,from||0,key);playerFocus()
@@ -182,10 +184,11 @@ function showFamily(){
  var saved=state.favorites.indexOf(i)>=0,album=albums[state.album],q=listeningQueue(),where=q.indexOf(i);
  el('favorite').textContent=saved?'★ 已收藏':'☆ 收藏';
  el('favorite').setAttribute('aria-pressed',saved?'true':'false');
- var available=localReady()?collections[group(i)]:collections[group(i)].filter(function(k){return !textOnly[k]}),total=0;
+ var local=localReady(),available=local?collections[group(i)]:collections[group(i)].filter(function(k){return !textOnly[k]}),total=0;
  available.forEach(function(k){total+=storySeconds(k)});
  el('flow').textContent='精选 '+Math.floor(total/60)+'分';
- el('flow').title='从头连听本年龄组 '+available.length+' 集 · 约 '+duration(Math.round(total));
+ el('flow').title='从头连听本年龄组 '+available.length+' 集 · 约 '+duration(Math.round(total))+
+  (local?'（含朗读估算）':'（可直接播放的录音）');
  el('flow').setAttribute('aria-label',el('flow').title);
  el('today').title='优先听熟悉的故事、到期词所在的故事和新集';
  el('series').textContent=(state.album=='today'?'今日陪听':state.album=='all'?'本龄精选':state.album=='saved'?'常听故事':album?album[0]:'课程练习')+
@@ -283,7 +286,16 @@ function initFamily(){
  };
  el('chapters').onclick=function(){
   if(sections[i]){
-   var album=albumFor(i,state.album),list=state.album=='today'||state.album=='saved'?[i]:albums[album][1],items=[],targets=[],active=0;
+   var album=albumFor(i,state.album),ids=albums[album][1],items=[],targets=[],active=0;
+   var byEpisode=/^v16-/.test(catalog[i][1])||state.album=='today'||state.album=='saved';
+   var list=byEpisode?[i]:ids;
+   if(byEpisode&&state.album===album&&ids.length>1){
+    ids.forEach(function(k,j){
+     if(k===i)return;
+     items.push('第 '+(j+1)+' 集 · '+catalog[k][0]+'\n'+duration(Math.round(storySeconds(k))));
+     targets.push([k,0])
+    });
+   }
    list.forEach(function(k,j){
     sections[k].forEach(function(part,p){
      if(k===i&&current>=part[0])active=items.length;

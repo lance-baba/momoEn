@@ -1,0 +1,65 @@
+门边的小黄椅|Pre-A1|dog|room|跟小狗基特和爸爸在家做小事，听懂方位、请求和轮流时常用的话。
+@椅子给谁坐|小狗基特发现自己的黄椅子上坐着一位不会说话的客人。
+chair|Kit is a little dog. He has a yellow chair by the door. He sits in it when Dad helps him put on his shoes. Today Kit comes to the door with one shoe. There is someone in the chair. It is his little sister Bea's doll. The doll has no shoes at all.
+doll|Bea comes with a sock. She puts the sock right by the doll. Kit puts his shoe next to it. The sock is too big for the doll. Kit puts one little foot in, and there is room for his whole foot. Then he takes his foot out and gives Bea back the sock.
+chair|1|Can I sit here?
+doll|2|Yes. Hold my doll, please.
+sock|Kit sits in the yellow chair with the doll on his lap. Dad comes over with the other shoe. Dad puts one shoe on Kit's left foot. He puts the other shoe on Kit's right foot. Bea puts the big sock over the doll's feet. Now it is a tiny blanket.
+dog|Dad opens the door. Kit stands up and gives the doll to Bea. The doll's sock falls off. Kit picks it up before he goes out. He puts it in Bea's hand. Bea wraps the doll up again. This time she holds the doll with one hand and the sock with the other.
+dog|Out on the step, Kit looks back. His yellow chair is empty. Bea sets her doll in it and sits down on the floor beside it. Kit pats the step next to him. Bea comes out with the doll. Now there is a place for all three of them to sit in the sun.
+@小手够不到|挂衣服的钩子太高，基特想给自己的外套找个地方。
+coat|Kit comes in from the yard in his blue coat. Dad takes off his own coat and puts it on a hook by the door. Kit takes off his coat, too. He holds it up with both hands. He can see the hook, but even on his toes he can't reach it.
+chair|Kit looks at his yellow chair. It is low enough for him to sit on all by himself. He puts his blue coat on the seat. Then he sits right on top of it to take off a shoe. The coat slides down with him. Soon Kit and his coat are both on the floor.
+coat|1|My coat needs a place.
+chair|2|Let's find a low hook.
+shoe|Dad points to the side of the shoe rack. There is a little hook there. Kit gets up and walks over to it. This time he does not have to stand on his toes. He holds the coat by the little loop at the top. The loop falls right over the hook.
+coat|Bea comes inside with a red hat. Kit can see that the hat has a little loop, too. He shows Bea the low hook. Bea puts the hat right on the hook, in front of Kit's coat. Now all they can see is a big red hat. The blue coat is hiding behind it.
+chair|Dad finds a second low hook on the other side of the shoe rack. Bea takes her hat there. Now Kit can see his blue coat again. He pats the yellow chair to check it. Nothing is on the seat. He sits down to take off his other shoe. This time he stays right where he is.
+@两条小路|基特和妹妹用软软的积木铺出两条路，看看小车会去哪里。
+block|There are soft blocks on the floor by the yellow chair. Kit makes a line with blue blocks. His little sister Bea makes a line with green blocks. Both lines start at the chair. Kit's line goes to the rug. Bea's line goes to the door. Dad brings over two little toy cars.
+car|Kit puts a car next to the blue blocks. He pushes it a little at a time. It gets to the rug and stops. Bea pushes a car next to the green blocks. It goes all the way to the door. It bumps the door with a small tap. Bea laughs and taps it again.
+car|1|My car is here.
+block|2|Can my car come, too?
+block|Kit wants his car to go to the door with Bea's car. He picks up one blue block to join the two roads. The block is too short. He gets another one and puts it right next to the first one. Now the two little cars can go from one road to the other.
+car|Dad sits at the far end by the door. Bea pushes her car over to him. Kit's car takes the new road and comes up right behind her car. Dad puts both hands down flat on the floor. One little car rolls into each hand. Dad makes a little beep for each car.
+chair|It is almost time for lunch. Kit backs both cars up to the yellow chair. Bea puts the blocks away in a low box. Dad puts the cars under the chair with their wheels on the floor. When the children come back, their cars will be there and ready for a new road.
+@爸爸的围裙口袋|基特帮爸爸把桌子摆好，围裙口袋里还剩一样东西。
+napkin|Dad ties on his apron for lunch. There are two big pockets in the front. Kit sits in the yellow chair while Dad brings three plates to the table. Then Dad points to one pocket. Kit puts his hand inside and feels something soft. He pulls out a red napkin and takes it to the table.
+plate|Kit brings out one more napkin. He puts it by the next plate. He brings out a third one for the last plate. Bea is already in her seat at the table. She opens her napkin wide and puts it on her lap. Kit says there is more room in the pocket now.
+napkin|1|Is the other pocket empty?
+spoon|2|Put your hand in and see.
+spoon|Kit can feel something hard in the second pocket. One end is round, and one end is long. He takes it out. It is a little spoon. Bea holds up her own little spoon. Dad sets a bowl of soft pears by Kit's plate. Now Kit knows just what his spoon is for.
+pear|Kit tries to pick up a piece of pear. The first time it slides off the spoon. He puts the spoon in the bowl again and takes a smaller piece. That piece stays on the spoon all the way to his mouth. He likes how soft the pear is. He holds up an empty spoon for Dad to see.
+napkin|After lunch Bea has a drop of pear juice on her chin. Kit points to his own chin. Dad brings a clean napkin and wipes Bea's chin. Kit takes the napkin to the basket with the other used napkins. Then Kit runs to check both of Dad's pockets. This time both pockets really are empty.
+@从椅子底下滚出来|球滚进了黄椅子底下，基特伸手时碰到了另一件东西。
+ball|Kit and Bea sit on the floor with Dad. They are rolling a soft red ball to each other. Dad rolls the ball to Kit. Kit rolls it to Bea. Bea gives it a big push. It rolls past Dad and goes under the yellow chair. They can see one little red spot in the dark.
+chair|Kit puts his cheek down on the floor. The ball is far under the chair. Kit reaches in, but all he can touch is a chair leg. Bea gets down low next to him. She can see the red ball, too. She can also see something blue behind it, right up by the wall.
+ball|1|I can see it.
+chair|2|I'll move the chair.
+block|Dad moves the chair just a little. Kit puts his hand under it again. Something hard touches his fingers. It is one of the blue blocks from their road. Kit puts the block in Bea's hand. Dad moves the chair one more time. Now Bea can reach the ball without putting her whole arm under the chair.
+ball|Kit makes a little wall with two of the soft blocks. He puts the wall in front of the chair. Dad rolls the ball again. This time it stops right at the wall. Bea picks up the ball and takes it back to the middle of the floor. The game can go on.
+chair|Dad rolls the ball to Bea. She rolls it to Kit. Kit rolls it back with two hands. It goes right to Dad without touching a thing. When they are done, Kit takes away the little wall. Bea puts the ball on the yellow chair, right in the middle where anyone can see it.
+@门口的小画展|妹妹带着画来到门口，基特帮她找一个大家都看得见的位置。
+dog|Bea brings a piece of paper to the yellow chair. She wants to show Kit what she drew. Kit sees a black line and a big yellow spot. Then he sees two little feet at the bottom. Bea points to the feet and then to Kit. It is a picture of Kit in his yellow chair.
+chair|Kit puts the picture on the seat and takes a step back. He can see it from where he stands. Dad comes over with a bag in one hand and a box in the other. Dad sets the box on the empty part of the seat. Now the picture has gone under the box.
+dog|1|Can you see my picture?
+box|2|Where did it go?
+box|Dad lifts the box. Bea pulls out the picture, and Kit holds it up for Dad. Dad gets a bit of tape. He asks Kit to hold the picture on the wall next to the chair. Kit holds it low, just where Bea can see the little feet. Dad sticks down the top.
+chair|The paper moves when the door opens. The bottom of the picture goes up and down in the air. Bea pushes the bottom corners down with one finger on each side. Kit takes a piece of tape from Dad. They stick the corners down and open the door again. The picture stays flat against the wall.
+dog|Dad sits beside the chair to look at the picture. Kit sits on the chair and puts his feet right where they are in the picture. Bea looks at the feet on the paper, then at Kit's real feet. She runs to get more paper. Now she wants to draw Dad beside the chair.
+@给鞋子找搭档|爸爸把干净的鞋带回门口，几双鞋却混在了一起。
+shoe|Dad sets a basket of clean shoes by the door. He took them outside to brush off the dirt. Now he needs to put them away. Kit sits on his yellow chair and picks up one little shoe. It is red, with a white stripe. There must be another one just like it.
+basket|Kit takes a big shoe out of the basket. It has a white stripe, but the shoe is black. He puts it next to the little red one. Bea picks up another red shoe. It is small like the first one, and it has a white stripe. Kit puts both red shoes together on the floor.
+shoe|1|These two go together.
+basket|2|Can you find two for me?
+shoe|Dad picks up the big black shoe. Kit looks in the basket again. He finds a black shoe with a white stripe. It is big, just like the shoe Dad is holding. Kit puts the two shoes toe to toe to see how big they are. Then Dad puts the shoes on his own feet.
+boot|Bea pulls out the last two shoes. They are little brown boots with no stripes. One boot is lying on its side. Bea puts it up next to the other one. She pushes her toes right into them. One foot goes in, and then the other foot goes in. Kit claps for her.
+chair|Now there is nothing in the basket. Dad puts his big shoes by the door. Bea puts her boots next to Dad's shoes. Kit puts his shoes neatly next to her boots. He goes back to the yellow chair and looks at the row of shoes. The big black ones look like they are leading the way.
+@有客人来敲门|奶奶来家里做客，基特想给她找一张合适的椅子。
+dog|Kit is waiting in his yellow chair. Grandma said she would come after lunch. Kit hears two little taps at the door. Dad opens it, and there is Grandma with a bag of big green apples. Kit stands up and holds the door for her while Dad takes the apples to the kitchen.
+chair|Grandma takes off her shoes. Kit gives her his yellow chair. Grandma starts to sit down, but her knees come way up. She laughs and stands up again. Kit looks at Grandma's long legs. Then he looks at his own short legs and the short legs of his chair. She needs a taller chair.
+chair|1|I can get you a big chair.
+dog|2|Thank you, Kit.
+chair|There is a big chair near the kitchen table. Dad brings it over, and Grandma sits down. Her feet are flat on the rug. Kit stays on his yellow chair. Bea comes to the door with her doll. Kit moves his chair a little closer to Grandma so Bea can sit by them on the rug.
+apple|Dad brings a plate of apple slices and sets it on the table by Grandma's chair. Grandma takes one slice. Kit takes another one. Bea holds a slice up by her doll's face. Then she takes a bite herself. Grandma takes a bite at the same time. Both bites make the same little crunch.
+chair|After the apples, Grandma gets up to go home. The big chair goes back to the kitchen table. Kit opens the door with Dad to wave. Grandma waves back all the way down the walk. Then Kit brings his yellow chair close to the window. His feet are flat on the floor while he waves one more time.

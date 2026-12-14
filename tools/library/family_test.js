@@ -1,7 +1,7 @@
 // Curated family listening must remain closed over every transition and difficulty.
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
 const env={duration:n=>String(n),state:{plays:{},visits:{},storyLevel:{}},group:k=>env.catalog[k][4]};
-for(const f of ['catalog','dialogues','studio','family'])vm.runInNewContext(fs.readFileSync('dist/'+f+'.js','utf8'),env);
+for(const f of ['catalog','dialogues','studio','family','marks'])vm.runInNewContext(fs.readFileSync('dist/'+f+'.js','utf8'),env);
 const {albums,familyTypes,state}=env;
 const approved=[0,1,2,3,4,6,7,8,9,11,32,34,36,38,42,46,48,50,72,73,85,88,97,99,526,527,528,529,530,531,532,533,534,535];
 approved.push(76,77,82,86,90,93,94,95,96,98,100,101);
@@ -10,7 +10,7 @@ approved.sort((a,b)=>a-b);
 for(const [g,q] of env.collections.entries()){
  assert(q.every(k=>env.group(k)===g&&approved.includes(k)));
  assert.equal(q.length,new Set(q).size);
- assert(env.collectionSeconds[g]>=7200);
+ assert(env.collectionSeconds[g]>=18000);
  state.album='all';env.i=q[0];
  assert.deepStrictEqual(env.listeningQueue(),q);
  console.log(g,q.length,env.collectionSeconds[g]);
@@ -56,28 +56,27 @@ for(const [g,q] of env.collections.entries()){
  const seen=new Set(),stories=new Set();
  let recorded=0,estimate=0,unique=0;
  for(const k of q){
-  let rows=env.lessons&&env.lessons[k];
+  let rows=env.lessons&&env.lessons[k],marks=env.timings[0][k];
   if(k<12){
    if(!env.lessons)vm.runInNewContext(fs.readFileSync('dist/lessons.js','utf8'),env);
    rows=env.lessons[k];
   }else{
-   env.registerLesson=(id,data)=>{assert(id===k);rows=data};
+   env.registerLesson=(id,data,tracks)=>{assert(id===k);rows=data;marks=tracks[0]};
    vm.runInNewContext(fs.readFileSync('dist/library/'+env.catalog[k][1]+'.js','utf8'),env)
   }
-  const clip=env.studio[k],bank=clip?clip[2]:null,offset=clip?clip[0]:0;
-  const text=rows.slice(1+offset,bank?bank.length+offset:undefined).map(r=>r[1].toLowerCase().replace(/[^a-z0-9]/g,''));
+  const clip=env.studio[k],bank=clip?clip[2]:marks,offset=clip?clip[0]:0;
+  const text=rows.slice(1+offset,bank.length+offset).map(r=>r[1].toLowerCase().replace(/[^a-z0-9]/g,''));
   const story=text.join('');
   assert(!stories.has(story));stories.add(story);
   const seconds=env.storySeconds(k);
   if(env.textOnly[k])estimate+=seconds;else recorded+=seconds;
-  let total=text.reduce((a,t)=>a+t.length,0);
   text.forEach((t,j)=>{
-   if(!seen.has(t))unique+=bank?bank[j+1]-bank[j]:seconds*t.length/total;
+   if(!seen.has(t))unique+=bank[j+1]-bank[j];
    seen.add(t)
   });
  }
  console.log(g,'recorded',recorded.toFixed(1),'estimated',estimate.toFixed(1),'deduped',unique.toFixed(1));
- assert(unique>=7200);
+ assert(unique>=18000);
  env.i=q[0];state.band=0;
  const list=env.buildDaily(g);
  assert(list.every(k=>q.includes(k))&&new Set(list).size==list.length);

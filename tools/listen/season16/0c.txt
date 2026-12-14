@@ -1,0 +1,65 @@
+诺里去海边|A1|seal|sea|和小海豹诺里在海边听声音、摸沙子、和朋友一起玩，听懂大小、远近和简单的邀请。
+@沙子挤进鞋里|诺里第一次光脚踩沙子，发现沙子有两种不同的感觉。
+seal|Nori is a little seal. She comes to the beach with Aunt June and Sam, her penguin friend. Nori is wearing two little blue shoes. They walk over the dry sand, and the sand goes right into her shoes. She stops by the big rock and sits on a towel Aunt June puts down.
+shoe|Aunt June helps Nori take off a shoe. Nori turns it over and shakes it. A little pile of sand falls on the ground. Sam helps hold the towel so it does not move. Nori takes off her other shoe and shakes it, too. Another little pile falls right next to the first.
+shoe|1|Can I take both shoes off?
+seal|2|Yes. Put them on the towel.
+towel|Nori stands beside the towel in her bare feet. The dry sand feels warm and soft. Her feet go down a little when she steps. Sam takes his shoes off, too. Aunt June walks with them to a place where the sand is darker. Nori takes one step and makes a little dark print.
+seal|The dark sand feels cool. It holds the shape of her feet. Sam puts his foot next to Nori's print. His foot is a little wider. Nori takes one more step and Sam takes one more step. Now there are two sets of prints side by side. Aunt June steps next to them and makes a third set.
+shoe|Back at the big rock, Aunt June brushes the last grains of sand off Nori's feet. Nori slips them into her shoes, and Sam puts his shoes on, too. This time, on the way to the steps, they walk across the wooden boards. When they get to the top, Nori shakes a shoe. Only one tiny grain falls out.
+@帽子翻了个跟头|一阵风把诺里的帽子吹跑了，山姆看到它停在了哪里。
+hat|Nori wears a yellow hat to the beach. She and Sam are sitting near the low fence, looking at the water from far back. Aunt June sits with them. A little wind lifts the side of Nori's hat. Nori pulls it down. Then a bigger wind comes and takes the hat right off her head.
+hat|The hat rolls across the dry sand. It goes over once, then over again. Nori holds Aunt June's hand while they walk after it. Sam comes with them. He sees the yellow hat stop for a second by a rock. Then it moves again. Nori looks past the rock and can't see the hat anymore.
+hat|1|Where did my hat go?
+rock|2|Look on the other side of the rock.
+leaf|There is a little plant behind the rock. A leaf is moving in the wind. The yellow hat is still there, held by one of the little branches. Aunt June moves the branch a tiny bit. Nori takes her hat with both hands. It is cool inside, and there is a bit of sand around the edge.
+hat|Nori shakes the hat. She puts it on and holds the front down with one hand. Aunt June shows her the little strap under the hat. Nori holds still while Aunt June fixes it under her chin. Sam has a hat with a strap, too. He checks it with a finger to make sure it is flat.
+seal|The three friends walk back to the fence. The wind comes again. It moves Nori's hat a little, but the strap keeps the hat on her head. She takes her hand off the front of it. Sam takes his hand off the front of his, too. Now they both have two hands free to wave at a boat far away.
+@毛巾要铺在哪里|三张毛巾要并排铺好，诺里找到了防止它们翻起来的办法。
+towel|Nori brings her blue towel, Sam brings his green towel, and Aunt June brings a striped towel. They find a flat place to sit near the big rock. Nori opens her towel wide. A little wind lifts one whole corner. She puts her hands on two corners, but she can't reach the others.
+rock|Sam opens his green towel. One corner folds right back over when he lets go. Aunt June finds a smooth rock and shows Nori how to set it on the corner of the towel. Nori leans back a little. The wind comes again, but that corner stays flat, even when she takes her hand away.
+towel|1|Can you hold this corner?
+rock|2|I have it. Get one more rock.
+towel|Aunt June helps Nori find another smooth rock. They put the rock on the far corner of the green towel. Sam puts his hand on the near corner. Nori does the same on her own towel, and Aunt June sits down between them on her striped towel. Now they are all sitting in one row.
+seal|Aunt June takes three soft pieces of bread out of a box. Nori takes one for herself and hands one to Sam. They can hear the wind, and they can see tiny grains of sand move right by the towels. Nori looks at the corners again. All the corners are still where they should be.
+towel|When they are ready to go, Aunt June picks up the empty box. Nori and Sam lift the rocks off one by one. They put the rocks back where they found them. Then they shake the sand off the towels and hold them close as they walk. Nori has all four corners of her towel in one hand.
+@小杯子的节拍|诺里敲了两下，山姆听出来，小杯子换了个地方就变了声音。
+cup|Nori brings a small empty cup to play with on the dry part of the beach. She turns it over on the sand and taps it with her fingers. Tap, tap. The sound is soft. She taps it a little harder. Sam hears her and gets a second cup out of his bag.
+rock|Sam puts his cup upside down on a flat rock. He taps it with one finger. The sound is a little louder. Nori brings her cup over to the same rock. She taps the top with her fingers again. This time it sounds more like Sam's cup. Aunt June can hear both of them from her towel.
+cup|1|Listen to my cup.
+drum|2|It sounds like a little drum.
+cup|Nori taps once. Sam waits and taps once. Nori taps twice. Sam taps twice. Aunt June comes close and listens. She puts both hands on her legs. Then she makes the same little beat with her hands. Nori taps once more and everyone can hear the sound stop. It is Sam's turn to start.
+rock|Sam taps three times very slowly. Nori taps three times with him. Then a bird calls from the fence. Nori takes her fingers off her cup. Sam sits still. The bird calls once more, and Aunt June makes a small sound with her mouth. The bird turns its head and flies away.
+cup|Nori takes her cup off the rock, and Sam does the same. The two cups go back into the bag. On the way home, Nori taps the side of her leg with her hand. Sam taps his leg, too. They can still play the same little tune with their empty hands all the way up the steps.
+@两个影子挨在一起|诺里移动一步，发现自己的影子也会跟着走。
+sun|Nori and Sam stand on the dry sand with the sun behind them. Nori looks down and sees a dark shape in front of her. It has a round top just like her head. When she puts one hand up, the shape has a hand up, too. She puts her hand down to check.
+seal|Sam stands a step away from Nori. He sees his own shadow on the sand. He lifts his arms wide apart. The shadow's arms go wide, too. Aunt June moves up beside them. Her shadow is long, and it goes all the way past a little rock. Nori walks close to look.
+sun|1|My shadow came with me.
+seal|2|Mine goes where I go, too.
+rock|Nori takes one step closer to Sam. On the sand, the edges of the two shadows touch. Sam reaches for Nori's hand. Now the shadows have only one dark line between them. Nori lets go of Sam's hand and steps away. The shadows come apart again, and there is a little strip of yellow sand in between.
+cloud|A small cloud goes in front of the sun. Nori looks down. The dark shapes on the ground grow very light until she can't see them. Sam stands very still. Aunt June looks up and points to the edge of the cloud. There is a bright spot in the sky, and the sand is getting brighter again.
+sun|Soon the sun is out. Nori can see two shadows on the sand again, one with her round head and one with Sam's little arms. Aunt June asks the children to come for a drink of water. Nori walks back to the towel and looks down to see her shadow walk along beside her.
+@木板路上的小水洼|雨后的木板路上有个浅浅的水洼，诺里想看看里面有什么。
+raindrop|Rain fell on the wooden walk to the beach last night. This morning Nori comes with Sam and Aunt June. There is a shallow puddle near the first step. The water is still. Nori bends down over it. She can see a bit of blue sky and part of her face right there in the puddle.
+leaf|Sam bends over the puddle, too. His face comes into view beside Nori's face. A small leaf drops out of the air. It lands near the edge of the water. Little rings go out from the leaf. The two faces break into bits. Nori watches until the rings go all the way to the edge.
+raindrop|1|I could see my face.
+seal|2|Wait a little and look again.
+raindrop|They wait with their feet still. The little rings are gone soon. The two faces come back into view, one close to the leaf and one farther away. Sam opens his mouth. His face in the puddle opens its mouth, too. Nori gives the puddle a little wave without putting her hand into the water.
+leaf|Aunt June points to a bit of dry board beside the puddle. They walk around the water on that side. The small leaf stays in the puddle. Sam looks back from the next step. There is no face in the water now. All he can see from the step is the little leaf and a piece of sky.
+seal|When they come back after their walk, the sun has made the puddle much smaller. The leaf is on the wood now, right at the edge of the water. Nori walks around the little wet patch with Sam. She can still see a tiny bit of blue sky in the water before she goes up the last step.
+@给小沙屋留扇门|诺里和山姆做了两座沙屋，可小木片进不去。
+cup|Nori and Sam look for sand that holds its shape. Aunt June helps them get a cup of damp sand from a dark patch well away from the water. Sam turns the cup over. He pulls it up slowly. A small round mound stays on the ground. Nori pats the top with one finger.
+rock|Nori fills the cup a second time. She turns it over next to Sam's mound and lifts it. Now there are two small shapes in a row. Sam calls them houses. He puts a little piece of wood on the sand and calls it his toy boat. He wants the boat to go inside his sand house.
+boat|1|How can my boat get in?
+cup|2|Let's make a little door.
+boat|Nori uses her finger to make a little space at the foot of one house. Some sand falls into the space. Aunt June shows them how to take out a little sand at a time. Sam takes a little more from the bottom. Soon the piece of wood can sit under a roof made of sand.
+cup|Nori wants a door in her house, too. Sam lends her the piece of wood to see if it will fit. Nori makes a wide space that is not very deep. The boat fits halfway inside. Sam thinks it looks like a boat just about to leave. They put two small stones in front to make a path.
+boat|Aunt June says it is time to go. Sam takes the piece of wood out first. Nori scoops up the sand and tips it into the spaces. Sam pulls the empty cup through the sand to make the ground flat again. He keeps his little boat in his hand as they walk back to the steps together.
+@壳里的小住户|诺里看到一枚漂亮的贝壳，凑近了才发现它还会动。
+shell|Nori and Sam walk on the sand with Aunt June. Nori sees a small pale shell next to a rock. There are lines on the shell from one end to the other. Nori gets down low and looks around the big rock. She sees a second shell there, but this one is brown.
+shell|Nori is about to point to the small pale shell when it moves. Two little legs come out, and it moves a bit farther from the rock. Sam holds still. Nori holds still, too. Aunt June comes beside them and sits down. A small crab is using the shell to cover its soft body.
+crab|1|Is that a little crab?
+shell|2|Yes. That's where it lives.
+rock|The little crab stops by the rock for a long moment. Nori can only see the shell now. Then a leg comes out again. The crab takes a few tiny steps. Sam looks at the brown shell. That one stays in the same place, with its open side up, and there is nothing inside it.
+shell|Aunt June asks them to look at the shapes with her. The pale shell is round, like the top of Nori's hat. The brown shell is wide and flat, like a little fan. Sam holds his hands wide to show the shape he sees. Nori puts two hands together to show the round shape of the shell that moves.
+crab|The little crab goes into a dark space under the rock. Nori can see one pale bit of shell for a while, then the whole shell is out of sight. Sam and Nori stand up and move away from the rock. They leave the empty shell on the sand and take the path back up to the steps.

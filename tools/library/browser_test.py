@@ -71,10 +71,10 @@ with sync_playwright() as p:
     assert t.evaluate('goal==30')
     t.evaluate('remaining=.15');t.wait_for_function('finished&&a.paused',timeout=6500)
     t.click('#timer');t.locator('#panel button').first.click()
-    assert t.evaluate('rounds==groups[0].length')
+    assert t.evaluate('rounds==listeningQueue().length')
     t.wait_for_function('Number.isFinite(a.duration)&&!a.paused')
     t.evaluate('a.currentTime=a.duration-.4')
-    t.wait_for_function('i==groups[0][4] && !a.paused && rounds==groups[0].length-1',timeout=5500)
+    t.wait_for_function('i==groups[0][4] && !a.paused && rounds==listeningQueue().length-1',timeout=5500)
     t.click('#play')
     for k in [1,2,3]:
         t.locator('nav button').nth(k).click()
@@ -109,9 +109,9 @@ with sync_playwright() as p:
     t.click('#test');t.keyboard.press('Escape')
     t.wait_for_function('!a.paused && document.getElementById("quiz").hidden')
     t.click('#play')
-    assert t.evaluate('''()=>groups.every(q=>q.every((k,j)=>{
+    assert t.evaluate('''()=>groups.map(playableCourses).every(q=>q.every((k,j)=>{
       i=k;state.level=difficulty(k);
-      return (!j||position(recommend(0))<j)&&(j==q.length-1||position(recommend(1))>j)
+      return (!j||q.indexOf(recommend(0))<j)&&(j==q.length-1||q.indexOf(recommend(1))>j)
     }))''')
     old=page(1280,'Android 6.0')
     assert old.evaluate('storyRate==6')

@@ -1,0 +1,65 @@
+绵羊莉拉的晚安屋|Pre-A1|sheep|night|跟着莉拉做睡前小事，听懂身体、衣物和房间里的方位词。
+@送小兔回床|玩具兔的床在房间里，莉拉要找出最合适的位置。
+sheep|Lila is a little sheep. She lives with Grandma Sheep in a small house. At night the house is quiet. Lila has a soft toy bunny in her arms. Grandma has a little box. Lila wants the bunny to have a bed. Grandma sets the box down on the floor.
+box|Lila puts Bunny in the box. She sits down on the floor beside it. The floor feels cool under her feet. Is the bunny cool too? Lila picks up the box and puts it on a chair. The chair is nice and warm. Now Lila cannot reach Bunny from her bed.
+bunny|Grandma brings the box back down for Lila. Lila holds Bunny close and looks around the room. There is a low table next to her bed. She can touch the table from her bed. There is room for the box right there. Lila pats the table with one little hand.
+box|1|Can Bunny sleep here?
+sheep|2|Yes. Right by your bed.
+blanket|Grandma sets the box on the low table. Lila puts Bunny in it again. She has a small towel for a blanket. She folds the towel and puts it over Bunny. Bunny has two long ears. Lila lets both ears stick out. Now she can see them from her bed.
+bed|Lila climbs into bed. Grandma pulls up her blanket. Lila puts one hand on the edge of Bunny's box. Her other hand is warm under her own blanket. She gives Bunny one last little pat. Grandma turns out the light. The two beds are close together. Lila can close her eyes now.
+@口袋里的小袜子|洗好的袜子只有一只，奶奶带莉拉摸摸自己的睡衣口袋。
+sock|It is time for Lila to put on her socks. Grandma gives her a warm sock from the basket. Lila puts it on her left foot. She puts her right foot up in the air. Grandma looks in the basket again. There is no sock there for the right foot.
+basket|There is a shirt in the basket. Lila lifts it out and puts it on the bed. There is a towel in the basket too. Grandma lifts it out and folds it in half. They look in the basket one more time. They can see the bottom of the basket now.
+shirt|Lila puts the shirt back. Then she puts the towel back. She leans over to push the towel down. Something soft bumps her hand. It is in the big pocket on the front of her pajamas. Lila puts her hand in the pocket. Out comes a little sock in a ball.
+sock|1|I found it, Grandma.
+sheep|2|It was in your pocket.
+sheep|Grandma put it there when Lila helped her carry the laundry. They both forgot about it. Lila rolls the sock open. This sock is yellow, just like the sock on her left foot. Lila puts it on her right foot. Now the little toes on both feet are warm again.
+bed|The basket goes by the door. Lila sits on the side of her bed and lifts her feet. She gives one foot a little wiggle. She gives the other foot a little wiggle too. Grandma tucks both feet under the blanket. The laundry can wait there by the door until morning.
+@一盏灯照两本书|莉拉和奶奶各拿一本书，试着一起坐进灯光里。
+book|Lila gets a book with a duck in it. Grandma gets a book with a cow in it. They sit on the big chair together. The lamp stands on one side of the chair. Lila can see her duck very well. Grandma's cow is on the other side of the light.
+lamp|Grandma holds up her book. Now she can see the cow. But the book is in front of the lamp. Lila can hardly see the duck at all. Grandma puts her book down again. Lila moves her book to the middle of the chair. There is light right between the two of them.
+chair|Grandma puts one arm around Lila. The books have room on their knees now. Lila holds her book at the bottom. Grandma holds her own book at the top. Both books get a little bit of light. Lila points to the page with the duck. Here is the duck at last.
+duck|1|Can we see the duck first?
+sheep|2|Yes. Then we can see the cow.
+cow|The little duck gets into a pond. The little duck gets out of the pond. Lila closes her book with a soft pat. Grandma opens her book a little wider. The cow eats some grass. The cow lies down on the grass. Lila leans her head on Grandma's arm and listens.
+lamp|Grandma closes the second book. She puts both books on the little table. Lila gets down from the chair. She walks to her bed and pulls up the blanket. Grandma turns off the lamp. The duck and the cow can stay in their books. In the morning Lila can find them again.
+@月亮枕头要站稳|莉拉想让小月亮陪自己睡，圆圆的月亮总往下滑。
+pillow|Lila has two pillows. One is white and flat. Her head goes on that one. The other one looks like a little yellow moon. Lila wants the moon to sit up by her feet. She puts it on the end of the bed and gets down to take a long look.
+moon|The moon pillow sits up for a moment. Then it falls over on its side. Lila puts it up again. It slides down onto the blanket. Grandma comes in and sees Lila looking down at the moon. Lila holds it up to show Grandma where she wants it to go.
+blanket|Grandma sits down on the end of the bed. She folds the blanket at the bottom. A little part of the blanket stays up by her knee. Lila tries putting the moon there. The fold is soft. The moon falls over again. Lila puts one hand behind it to hold it up.
+moon|1|It needs something to lean on.
+sheep|2|Come look by your white pillow.
+bed|Lila climbs up to the top of the bed. There is a short wall of wood behind her white pillow. Lila puts the yellow moon next to the white pillow. She lets the moon lean on the wood. Grandma waits to see what it will do. It stays right there.
+pillow|Now Lila can lie down under the moon. She puts her head on the white pillow. The moon is up above one ear. Grandma touches the tip of the moon with one finger. Then she gives Lila a kiss. The moon stays where Lila put it. So does Lila's little head.
+@两只杯子去接水|一大一小两只杯子，莉拉要把水稳稳送到桌上。
+cup|Lila likes a little water before bed. She goes to the kitchen with Grandma. There is a big cup on the kitchen table. There is a small cup next to it. Grandma fills the big cup halfway. She puts just a little water in the small cup for Lila to carry.
+raindrop|Lila picks up her cup with one hand. The water goes to one side. Lila bumps the table with her knee. A drop of water falls onto the table. Grandma puts her own cup down and gets a towel. Lila holds still while Grandma wipes up the little drop of water.
+cup|Grandma shows Lila how she holds her cup. One hand goes on this side. The other hand goes on that side. Lila puts both hands on the small cup. Now she can keep it very still. They carry their cups down the hall. Grandma takes little steps and Lila does too.
+table|1|Here is my little table.
+sheep|2|Set your cup down slowly.
+cup|Grandma puts her big cup in the middle of the table. Lila sets down her little cup near the big cup. She sits on the bed and takes a small drink. Grandma takes a small drink too. Lila can feel the cool water in her mouth. Both cups sit still on the little table.
+bed|Grandma takes her cup back to the kitchen. Lila keeps her cup by the bed. She gets under the blanket and listens to Grandma's feet in the hall. Grandma comes back in and sits on the bed. Lila gives her hand a little squeeze. Soon there is nothing they need to carry.
+@给影子一个晚安|墙上多了一只大绵羊，莉拉伸出手和它道别。
+lamp|Lila and Grandma are getting ready for bed. Grandma turns on the little lamp. Lila stands up to get her blanket from her chair. A big shape moves on the wall. Lila stops. The shape stops too. Lila turns her head to look at it. The shape turns its head.
+sheep|Grandma stands next to Lila. A second shape comes up on the wall. It is even bigger than the first shape. Grandma lifts one hand. The big shape lifts one hand too. Lila lifts both her hands. The little shape waves to her from the wall. Lila gives a soft laugh.
+lamp|Grandma shows Lila where the light comes from. The lamp is right behind them. Lila takes a step to the side, away from the light. Her shadow leaves the wall. Lila steps right back in front of the lamp. Her shadow comes back. Lila makes one little ear with her hand.
+sheep|1|Good night, little shadow.
+lamp|2|It's time to turn off the light.
+blanket|Lila takes her blanket from the chair. The shadow seems to pick up a blanket too. Lila gives one small wave and then walks to the bed. The shadow goes away when she gets under her blanket. Grandma sits by her for a moment. The little lamp shines on the empty wall.
+bed|Grandma switches off the lamp. She finds Lila's hand in the dark. Lila knows just whose hand is there. It is warm and soft like the hand that waved on the wall. Grandma lets go and smooths the blanket once. Lila listens to her own quiet breath and goes to sleep.
+@把雨声轻轻关小|雨落在窗沿上，莉拉和奶奶试试把窗子轻轻关上。
+raindrop|Rain falls outside Lila's window. A little ledge sticks out below the window. The rain lands on it. Tap, tap, tap. Lila sits on her bed and listens. She likes the little sound. Tonight the window is open a bit. The taps sound very close to her bed.
+towel|Grandma comes in with a small towel. She feels the bottom of the window with her hand. There are a few drops on the wood inside. Grandma wipes them up. Lila comes to stand by her. She puts a finger on the dry wood. She can still hear the rain outside.
+raindrop|A little wind blows in through the open window. Lila feels it on her warm cheek. Grandma puts one hand on the window and slides it down a bit. The sound gets softer. Lila can still hear it. Grandma stops so Lila can listen. A drop lands on the wood outside.
+sheep|1|Can you close it all the way?
+raindrop|2|Yes. We can listen from your bed.
+bed|Grandma shuts the window. Now Lila hears a very soft tap. She puts her hand on the glass. It feels cool. There are drops of rain on the other side. Lila takes her hand away and goes to her bed. Grandma pulls the blanket up over her hands and her feet.
+blanket|Lila lies still for a little while. She can hear rain when she listens hard. One soft tap comes from the window. Then there are two more. Grandma sits close and holds the towel in her lap. Lila closes her eyes. Soon all she hears is the soft sound of the rain.
+@早安留到早上说|睡前最后一句话原来可以留到明早，莉拉还要给晨光腾个位置。
+sheep|Lila is ready to get into bed. She says good night to the little table. Then she says good night to the door. She looks at the dark window and almost says good morning. She thinks about the sun. In the morning the sun comes right in through that window.
+chair|The big chair is in front of the window tonight. Lila and Grandma sat there to read. Now Lila can see that the chair covers the bottom of the window. She wants the sun to come all the way to her little bed in the morning. She points to the chair.
+sheep|1|Can we move the chair?
+chair|2|Yes. A little bit will do.
+chair|Grandma takes the chair by the back. She slides it to one side. Lila stands by her bed and looks. Now she can see the whole window again. Grandma turns the chair so it faces the bed. Lila puts her toy bunny on the chair to wait for the sun too.
+bed|Lila climbs into bed and Grandma covers her up. Lila waves to Bunny in the chair. She says good night to the dark window. She will say good morning when she sees the sun. Grandma sits on the end of the bed. Lila lets her feet get still under the blanket.
+sun|In the morning Lila opens her eyes. There is a warm bit of sun on the end of her bed. The bunny has a sunny ear too. Lila gets to say what she saved the night before. She says good morning to the window. Grandma comes to the door and says good morning back.
