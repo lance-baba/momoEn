@@ -1,0 +1,73 @@
+露露的纸城|A1|box|room|露露和哥哥欧文从一个空纸盒开始，和邻居齐娅一起搭起一座能玩故事的小城。
+@盒子里先有什么|露露想用旧纸盒搭城镇，她和欧文先给每个人最喜欢的地方找位置。
+box|Lulu puts an empty shoe box on the kitchen table. Mom says she can keep it if she has a plan for it. Lulu has a plan for a whole town. The box will be the ground. When she takes the top off, she can put houses, streets, and people inside. Her brother Owen comes over to look.
+box|Owen holds up a small toy person. It is his favorite little toy. He asks where this person would live. Lulu says all the houses will be on the left. She has already put a strip of red paper there to mark the place. Owen sets the person on the paper. There is no house yet, so the person cannot go inside.
+box|1|Where should we put the park?
+tree|2|Let's see if it can go near the homes.
+leaf|On the right side of the box there is enough room for Lulu's whole hand. She puts a green piece of paper there. That can be the grass. Owen pushes the little person along the bottom of the box. He makes the person take one step onto the grass. Then he puts a finger on the box wall.
+box|In a real town, someone can walk out of the park and keep going. In the paper town, the high sides of the box are in the way. Lulu looks inside from the top. To see the person, she needs to stand up. Owen puts his head down by the table. From there, he cannot see the person at all.
+lid|Mom sits down with a pair of scissors. She offers to make an opening in the side. Lulu tries taking the lid off the table first. It is flat except for a very low edge. If they put the paper on the inside of the lid, they can see the town from any seat. The big box can hold the pieces when they stop playing.
+box|1|Can our town have a place for bread?
+bowl|2|Yes. Let's leave room for a bakery door.
+tree|They put the red paper on the left and the green paper on the right. Between the two, Lulu leaves a wide place for a street. She does not paste anything down yet. At the front of the lid, she puts down two scraps for steps. Now Owen can walk his little person from the table right into the town.
+lid|When they are done for the day, they put the scraps and the person inside the big box. Lulu puts the lid on top with her town facing up. It fits this way, too. From her chair she can see exactly where they want to start next time. There is a blank spot just off the street, ready for the bakery.
+@面包店开门啦|兄妹用纸做了个门，试着让推着小车的客人也能进去。
+box|Lulu finds a small tea box in the bag of clean things for making crafts. It already has a top and four sides. She takes it to the little town on the kitchen table. It fits in the blank spot beside the street. Owen rolls a toy wagon over to the front of the box. The bakery could sell bread from there.
+bowl|Owen makes three little rolls from soft brown paper. He puts one in the wagon, then tries a second one. All three fit. Lulu makes a paper baker who stands beside the tea box. She wants the baker to carry bread from the inside of the shop to the wagon outside. Right now the tea box has no door.
+box|1|Where can we make the door?
+bag|2|Let's put it right where the wagon stops.
+leaf|Lulu draws a door with a green pencil. Mom helps cut along the top and down one side, then along the bottom. Lulu folds the other side like the cover of a book. The door opens out. When she tries it with the wagon in front, the door hits the wagon. Owen moves the wagon back. Now it is too far from the door for the baker to reach.
+box|Lulu tries to fold the door in. This time the wagon can stand very close. But the paper baker is standing just inside and falls over when the door comes open. Lulu moves the baker, then sees that no one can stand near this door when it moves. She asks Owen how the door on their bus works.
+bus|Owen uses two pieces of thin paper to show how the bus doors move apart. Lulu wants to try a door that slides, too. Mom helps them remove the cut piece. They make a larger door from thick paper and stick a small paper loop above the opening. The new door slides through the loop. It moves up and down without touching the wagon.
+box|1|Try it now. Is there room to bring in the bread?
+bowl|2|There is. I can put the whole wagon by the door.
+bowl|They play bakery until Dad comes home. Owen puts two paper rolls in his wagon and holds one out to him. Dad takes a pretend bite. Then he asks if the bakery will be open in the morning. Lulu looks at the door standing up from the box. It needs a hand to stay up. If she lets go, it shuts by itself.
+box|Owen lays a small paper fork across the top of the loop. Lulu adds a small fold to the door that can rest on the fork. Now the door can stay open until night comes to the paper town. At night Owen takes the fork away and Lulu lowers the door. There are no rolls left at the bakery today.
+@给对面的朋友留一条路|齐娅的新纸屋放到街对面，三个人发现两边都需要宽一点的路。
+box|Lulu's friend Zia knocks on the kitchen door on a rainy day. She has a little house made from a paper milk box. It has a flat roof and a blue front door. Lulu asked her to make something for the town last week. Zia has come to see where her house could go. Owen gets the paper town from the shelf.
+tree|Zia tries the spot on the green paper. It is close to the park, where she thinks her paper family would like to live. Then Lulu tries to move the house nearer the bakery. The house and the bakery stand with their doors facing each other. There is just one narrow street between them. Owen tries to roll the wagon through it.
+box|1|Can your wagon get through?
+bag|2|Only if I turn it on its side.
+block|Lulu moves the bakery back. There is no space behind it. She tries taking a paper step away from the house so she can push the house farther into the park. Zia keeps one finger on her blue door. She made a step to fit that door at home. She does not want her front door to open onto the grass without it.
+tree|They take the house off the town for a moment. Lulu asks Zia to show them the step. It is wider than the blue door. That makes a nice place for the paper people to sit. Its back slips under the bottom of the house. They turn the house sideways, so the long step goes along the street instead of across it.
+bag|Owen tries the wagon again. This time it can roll by. But if someone is coming out of the bakery, the wheel would touch a foot. Lulu thinks they can make a second path behind the house. There is already a little room by the far edge of the green paper. Zia puts a strip of paper there to try it.
+tree|1|Who wants to take the path through the park?
+bowl|2|My paper family will. They can go to the bakery on foot.
+box|They try a little trip from the blue door. Zia takes a paper person down the step and around the side of the house. The person follows the green path and comes out next to the bakery. At the same time, Owen moves the wagon down the street. They both get to the bakery without ever getting in each other's way.
+bowl|Zia puts a green mark on the back of the step to help her find the path the next time. Lulu makes a small sign for the wagon to go along the street. Owen parks it in front of the bakery, leaving space for people to walk by. Zia's house has a place to stay, and the paper park has a new way in.
+@树为什么站不直|纸做的高树总是倒下来，三个人试着在树脚下找办法。
+tree|Lulu wants a big tree for the park. At home there is a tree where she likes to sit on very hot days. She wants the paper people to have a cool place to sit, too. She makes a wide top from green paper and puts it on a long brown strip. Then she holds her paper tree up beside the little blue house.
+leaf|Owen sticks the bottom of the brown strip to the green paper with a little tape. The tree leans to one side. When he takes his hand away, the green top falls over. It covers the narrow path through the park. Zia lifts it gently and tries holding the strip in a curve. That keeps it up until she lets go.
+tree|1|Does it need a thicker bottom?
+block|2|Maybe it needs a wider place to stand.
+box|Owen brings over a piece of stiff brown paper. When he bends it in half, it makes two sides like a tent. He sets it up on the table. Lulu puts the paper tree on top. This time it stands, but the two sides are so wide that the tree has to sit in the middle of the path.
+tree|Zia sets the tree in an empty piece of the park where there is more room. Everyone sits down to look. The tree stands, but it is so high that it hides the blue house from Lulu's seat. Lulu wants to see the house. She holds the tree by the middle instead of the bottom. The green top looks good at that height.
+leaf|Lulu takes the top off and folds the brown strip in half. When she puts the green top back on, the tree is short and the brown part has two layers of paper in it. Owen presses the brown part against the small tent. He lets go slowly. The new tree stays straight, and the blue door is easy to see.
+tree|1|Can we bring the paper people under it?
+bag|2|Yes. They can get there from the path.
+chair|Lulu makes a low seat out of one more little fold of paper. She puts it under the tree, just far enough back that it cannot hit the tree when someone moves it. Zia puts two paper people on the seat. Owen tries taking his wagon past them. The path stays open on both sides.
+tree|When it is time to put the town away, the short tree fits inside the shoe box. The long tree would have had to lie down. Lulu puts the tree beside the paper seat. She sees a leaf shake just a little when she carries the box. The tree stands all the way to the shelf by the window.
+@送得出去的纸信|纸城里有了第一封信，露露、欧文和齐娅做了一个他们都够得到的信箱。
+bag|Zia brings a tiny note to the paper town. She folded it into four parts and wrote a small O on the outside. It is a note to Owen from her paper family. Owen wants to open it, but his wagon is still on the other side of the town. He asks Zia to leave the note somewhere he can find it.
+box|Zia tries to slip the note under the blue door. When Owen looks through the door, he can see one corner. His paper person can reach under the door in a picture, but his real fingers are too big. Lulu tries to lift the house to get to the note. The little front step comes loose and falls over.
+bag|1|Could we put a mail box by the street?
+box|2|Yes, and I want to reach inside without moving a house.
+box|They fold a strip of red paper into a small box with a wide top. Lulu leaves the top open so Owen can get the letters out. He puts in the little note and tries to take it out. His fingers can go in, but the note lies as flat as the bottom of the box. He has nothing to hold.
+bag|Zia slides a wide piece of paper under the note. She pulls one end of the paper up. The note comes with it. Lulu makes a little tray that can slide right out of the box. They leave part of the tray sticking out at the front. Now there is always an end for someone to pull.
+box|Owen goes to set the new mail box by the blue house. Zia asks him to try it near the middle of the town. Sometimes she has a letter for the bakery, too. Lulu puts the box where the street meets the path to the park. They can all reach it from where they sit around the table.
+bag|1|Who has a letter for the bakery?
+bowl|2|I do. I want to ask for three rolls tomorrow.
+box|Owen opens his first note at last. Inside, Zia has drawn a wagon with a little flower in it. Owen goes to the craft bag to find a thin green piece of paper. He makes a long stem and uses a yellow scrap for the top. Then he puts the paper flower in the back of his wagon.
+bowl|Before Zia leaves, she puts a second letter in the tray with a B on it for bakery. The letter stays there at the end of the day when the street and the park go quiet. Lulu knows what to do the next time she takes the town off the shelf. There will be an order for three rolls waiting to be made.
+@纸城来了一位新客人|齐娅的妹妹也想玩纸城，可她的玩具太大，三个人给新客人换了座位。
+doll|Zia brings her little sister Nia to the kitchen on Saturday. Nia has a soft doll with a purple shirt. She wants to take the doll down the street in the paper town. The doll is as long as the whole red street. If she puts it down, its feet will be inside the bakery and its head will be in the park.
+box|Lulu moves the big box a little closer so Nia can see the street. Nia keeps the doll in her lap. She puts its hand near the steps at the edge of the lid. The hand fits there. She tries to take the doll up the steps anyway. Its foot pulls one of the little green pieces out of place.
+doll|1|Does my doll have to stay outside?
+tree|2|We can bring some of the town out to her.
+blanket|Lulu gets a small green towel from Mom. She puts it on the table next to the lid, with one end right by the park path. Nia puts her doll on the towel. Now it can sit on the grass next to the paper park. The doll can see the tree without putting its feet in the street.
+bag|Owen comes over with his wagon. It still has the yellow flower in it. Zia is at the bakery with three paper rolls to pick up. She walks along the little path and puts the rolls in the wagon. Owen rolls it out of the town and up to the edge of the towel. There is room for both the wagon and the doll.
+doll|The doll has turned its face toward the wagon. Nia tells Owen that her doll would like one roll. She is careful to take the paper with her own fingers so the soft doll stays on the grass. Zia brings the baker to the edge of the park. The baker says the next rolls will be ready after lunch.
+doll|1|Can she come back to the park next time?
+box|2|Yes. I can keep the towel with the town.
+tree|Nia puts the first roll down by the doll's foot. She tells the doll to look at the tree and the house while it eats. Lulu sits beside her and shows her how to move a little paper person on the path. Nia holds it between two fingers. With one small step at a time, it walks all the way around the blue house.
+box|When they put the town away, Lulu folds the green towel and puts it in the bottom of the box. The tree and the house go on top. The mail box and the wagon fit beside them. Nia holds the lid for Lulu. It is the same size it always was. Now their town can be as wide as the towel whenever Nia comes to play.

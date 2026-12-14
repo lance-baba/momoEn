@@ -133,6 +133,12 @@ with sync_playwright() as api:
         assert js("current===roleTurn && said.voice.name==='David' && said.text.startsWith(el('en').textContent)")
         js("voiceList=[{lang:'en-US',localService:true,name:'Samantha'}];seekLine(roleTurn)")
         assert js("said.voice.name==='Samantha' && said.pitch===.94")
+        js("timer(0);window.firstBook=volumeAlbum(storyChains[0][0]);window.finalChapter=albums[firstBook][1].slice(-1)[0];select(finalChapter,true,false,0,firstBook)")
+        wait("i===finalChapter && current===0 && said")
+        js("timer(-2);seekLine(timeline().length-2);said.onend()")
+        assert js("i===finalChapter && lessonPaused() && finished")
+        js("start();seekLine(timeline().length-2);said.onend()")
+        wait("i===storyChains[0][1] && state.album===nextVolume[firstBook] && current===0 && said")
         if edition=='hybrid':
             js("voiceList=[];select(634,true,false,0,27)")
             wait("i===634 && !reading && a.currentTime>0")

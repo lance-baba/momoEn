@@ -1,0 +1,65 @@
+艾达的小小搭建|Pre-A1|dog|room|跟小狗艾达搭积木、套杯子、搬小盒子，听懂上下、宽窄和放在一起。
+@小楼先从哪块搭|艾达把大积木放在小积木上，小楼一下倒在了地毯上。
+dog|Ada is a little dog. Her cousin Lee comes to play with her on the rug. Uncle Lou brings three big foam blocks for them. One is wide and green. One is blue, and one is a little red square. Ada puts the red block on the rug first. She likes to start with the red one.
+block|Ada lays the blue block across the red one. One end of the blue block is hanging out in the air. Ada puts her finger on that end. The blue block tips down and falls onto the rug. Lee picks it up for her. Uncle Lou moves the green block close so she can see how wide it is.
+block|1|Should this big one go under?
+dog|2|Try it and see how it feels.
+block|Ada lays the wide green block flat on the rug. She puts the blue block right in the middle of it. There is a little green space on each side of the blue block. Ada puts one finger near the end of the blue block. It stays flat against the top of the green block. She takes her hand away again.
+block|Lee gives Ada the little red block. She puts it on top of the blue block. Now the red one is easy to see. It looks like a little hat for the other two blocks. Lee gets low so his eyes are near the rug. From there he can see the three different colors, one above the next.
+dog|Ada sits down beside Lee and looks from the green block at the bottom to the red one at the top. She takes the red one off and gives it to him. He puts it back in the middle of the blue block. Both ends of the blue block stay flat. This time they can put the red block on and take it off as often as they like.
+@小杯住进大杯|收拾套杯时，艾达发现一个杯子能住进另一个杯子里。
+cup|Ada plays with three cups on the floor. They are wide and round, all a different size. There is a big yellow cup, a blue cup, and a little green cup. Ada puts the green cup down with the opening at the top. She tries to put the blue cup inside it. The blue cup stays on top.
+cup|Lee turns his head to look at the space between the two cups. The wide top of the blue cup sticks out on both sides of the little green cup. Ada takes it away. She puts the two cups side by side. Uncle Lou brings the yellow cup closer. Its wide opening is bigger than both of the other openings.
+cup|1|Can the green cup go in the blue one?
+dog|2|Try it with both tops facing up.
+cup|Ada sets the blue cup upright. She lifts the little green cup and lowers it into the blue one. The top edge of the green cup stays just above the blue edge. Ada puts a finger inside the green cup. She can still get hold of it, even though it is down inside the blue cup.
+cup|Lee sets the yellow cup upright. Ada lifts the blue cup with the green one still in it. She lowers both cups into the yellow cup. Now they have one cup shape on the floor, with three colored edges. Ada touches each edge with her finger, starting with yellow on the outside and ending with green in the middle.
+dog|Uncle Lou asks if all the cups are ready to go back on the low shelf. Lee lifts the yellow cup from the bottom. The others come with it. Ada goes to the shelf with him and shows him the open place where it can go. Next time she can find three cups waiting there, all inside the same yellow cup.
+@会滚的纸筒|几只空纸筒放在架上会滚，艾达换个方向就把它们放稳了。
+box|Uncle Lou brings three short cardboard tubes to the rug. They are wide enough for Ada to look through. Ada puts one on the rug and rolls it to Lee. Lee rolls a second one right next to it. The tubes turn over and over. When they stop, Ada picks up all three and puts them on the low shelf.
+dog|One tube rolls forward and lands on the rug. Then a second tube rolls forward, too. Lee picks them up while Ada holds the last one still on the shelf. Ada looks at the end of the tube. It is round and flat around the edge. She touches that edge all the way around with her finger.
+box|1|How can they stay on the shelf?
+dog|2|Stand this one up on its end.
+box|Ada turns the tube up on one end. The round edge sits flat on the shelf. She lets go slowly. It stays where she puts it. Lee brings the other two tubes back. He puts one up on its end, and Ada turns the third one up beside it. Now all three are standing in a row.
+dog|Ada taps the shelf with one finger. The tubes stay upright. Lee puts his hand up over the nearest one without touching it. He looks through the opening at the top and can see the shelf at the bottom. Ada looks through the top of her tube, too. She can see a little mark on the shelf.
+box|Lee takes one tube back down so they can roll it to each other one more time. The other two stay on the shelf. Uncle Lou rolls the tube gently to Ada on the rug. She stops it with both hands and carries it back. This time she sets it down on its end as soon as she gets there.
+@小车穿过桥下面|积木桥的一头总往下掉，艾达和李要给桥的两头都找个地方放。
+car|Ada puts a little toy car on the rug. Lee parks his car beside hers. Ada wants to make a bridge so they can push the cars under it. Uncle Lou brings a long foam block. Ada holds one end of it while Lee holds the other. They can see both cars under the block while they hold it up.
+block|Ada puts a short, square block under Lee's end of the long block. Lee lets go, and that end stays up. Ada puts her own end down on the rug. Now the bridge is low beside her. She pushes her car toward it. The top of the car touches the bridge, and the car stops before it can go under.
+car|1|My end needs to go up, too.
+block|2|Find one more short block.
+block|Uncle Lou brings the box of blocks close. Ada looks for a block that is just as high as the one at Lee's end. She finds one and sets it next to Lee's block to check. Their tops come up to the same place. Lee brings the new block to Ada's end and slips it under while she holds up the bridge.
+car|Ada lets go of the long block. Now the bridge is flat, with one short block under each end. She puts her car near the first opening and pushes it very gently. The car goes under the long block all the way to Lee. Lee puts his hand out for it, then sends his own car back the other way.
+block|The cars go under the bridge a few more times. Uncle Lou brings two fingers down to the rug and pretends they are little feet. Ada makes two little feet with her fingers, too. They walk under the bridge toward each other. Lee moves his car out of the way so the little feet can get to the other side.
+@抽出最下面的书|艾达想看的那本书在最下面，直接拉会把上面的书都带出来。
+book|Uncle Lou brings three light picture books to the rug and puts them down in a stack. Ada wants the one with a green bird. She can just see one green corner at the very bottom. Lee is looking at the blue book on top. Ada puts her fingers on the green corner and gives it a small pull.
+book|The top two books move a little when Ada pulls. Lee puts his hand on the top book to keep it still. Now the green book feels harder to pull. Ada stops and takes her hand away. Lee lifts his hand off the blue book. Uncle Lou points to a clear place on the rug next to the stack.
+book|1|Can we put the top ones here?
+dog|2|Yes. Take them off one at a time.
+book|Lee picks up the blue book from the top. He puts it on the empty spot beside his leg. Ada picks up the second book, which is red, and puts it beside the blue book. Now the green book is the only one left in the first place. Ada takes it with both hands and sets it on her lap.
+bird|Ada opens the book to a page with a big green bird. Lee can see the bird from where he sits. He opens his blue book and finds a picture of a little boat. Uncle Lou moves the red book so there is a space between them. Ada lays her book flat there to show Lee the bird's wide feet.
+book|When they are done, Ada closes the green book. She puts the blue book down first because it is the widest. Lee lays the red book on top. Ada puts the green book at the very top this time. She can see both corners and most of the green bird on the cover. It is easy to find for another look with Uncle Lou.
+@圆环找到了中间|大圆环在杆子上歪着，艾达把中间的洞对准就能放下去。
+block|Uncle Lou sets a little toy on the rug. It has a short round post and three soft rings. The rings have big holes in the middle. Ada picks up the red ring with both hands. She puts one edge against the side of the post. The ring tips, and the hole goes off to one side.
+dog|Lee takes the ring by the other edge to help Ada. They pick it up and hold it flat. Ada looks down through the big hole. She sees part of the rug next to the toy. The top of the post is still outside the hole. Lee holds still while Ada moves both hands a little to the left.
+block|1|I can see the top through the hole.
+dog|2|Now let the ring go down.
+block|Ada and Lee lower the red ring over the post. The ring slides down until it rests flat. Ada takes her hands away. There is still a bit of post sticking up over the red ring. Lee picks up the next ring and looks through its hole. He moves it right over the top and lets it slide down, too.
+dog|There is a little yellow ring left on the rug. Ada picks it up. She holds it close to her face and can see Lee's nose through the hole. Then she moves the ring down over the post. She can see the top of the post in the hole again. She lowers the yellow ring, and it lands softly on the other two.
+block|Uncle Lou sits close while Ada gives each ring a little turn. All three rings can turn around the post. Lee takes the yellow one off to look through it. Ada looks back through the yellow hole from the other side. Then he gives it to Ada, and she slips it back over the post so their toy is ready for next time.
+@小毛巾叠起来|毛巾中间高、两边低，艾达把它放平以后再往上叠。
+towel|Uncle Lou brings three dry washcloths to the low shelf. Ada takes the first one. She puts the ends together and lays it down. One little corner is curled into the middle. Ada pats the top. It feels like a small hill under her hand. Lee puts a second washcloth on top and sits back to look.
+towel|The second washcloth is flat, but it leans to one side on the little hill. Ada tries to put the third one on. The two on top slide over until their corners fall down against the shelf. Ada holds the top two while Uncle Lou lifts the first one. He opens it and shows Ada the corner that is curled inside.
+towel|1|Can we make this one flat?
+dog|2|Yes. Open the curled corner first.
+towel|Ada opens the corner flat on the shelf. She moves the ends together again. This time she checks the corners before she sets it down. She puts one hand across the top. There is no little hill under her hand now. Lee gives her the second cloth, and Ada lays it flat on the first one.
+dog|Uncle Lou gives Ada the third cloth. Ada puts it right in the middle of the other two. All three layers look even. Lee touches the three edges with one finger, all the way from the shelf to the top. The little stack stays up straight. Ada can see every layer from where she sits in front of the shelf.
+towel|Uncle Lou is going to use one cloth to wipe the table. Lee lifts just the top cloth and gives it to him. The other two stay flat on the shelf. Ada scoots a little closer and checks the two flat edges. Then she takes one cloth for her own hands, and Lee takes the very last one.
+@拖得动的小盒子|艾达有个空盒子要搬，她发现盒子在木地板上比在地毯上好推。
+box|Ada brings two empty boxes from the rug to the little play table. She sets the boxes together in a pile and pushes the bottom one. It moves a little, then sticks. The edge of the rug is right in front of the box. Lee puts his hands out to help, but Uncle Lou asks them to take the top box off first.
+box|Ada takes off the top box and gives it to Lee. She holds the bottom box on both sides. She pulls it toward the wooden floor with Uncle Lou right beside her. The box stops at the thick edge of the rug. Ada can see the wood just a little farther away. She wants to get the box past the edge.
+box|1|Can I lift it over this part?
+dog|2|Yes. It's light enough for you.
+box|Ada lifts the empty box with both hands. She moves it just onto the wood and puts it down. Then she gives it a tiny push. Now the box slides across the floor without getting stuck. She slides it slowly so it stays near her feet. Lee carries the other box over the rug and sets it down beside hers.
+dog|The two boxes are easy to push on the wood. Ada pushes one a short way, and Lee pushes his next to it. They stop when the boxes are beside the small table. Uncle Lou shows them the empty space under it where the boxes go. Ada slides her box the rest of the way, and Lee puts his box on top.
+box|Ada takes a step back and looks at the rug, then at the wood floor. She puts her empty hand on the rug. The cloth under her hand feels thick. She slides her hand onto the wood and feels the change. Lee comes over to try it, too. Then they lift two books from the table and sit together on the rug.

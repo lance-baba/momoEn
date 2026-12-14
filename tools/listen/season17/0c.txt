@@ -1,0 +1,65 @@
+麦克斯动一动|Pre-A1|bear|room|跟小熊麦克斯在屋里钻、转、伸手和迈步，听懂高低、里外和停走。
+@小球先进布隧道|麦克斯想带小球钻过布隧道，可两只手都要撑着地。
+bear|Max is a little bear who likes to move. Aunt Jo opens a soft play tunnel in the living room. She sits by one end so Max can see her through it. His friend Remy sits down by the other end. Max goes down on his hands and knees. He has a soft red ball in one hand.
+ball|Max puts his free hand on the floor. Then he tries to move his other hand, but it is still holding the ball. The ball bumps the side of the tunnel. Max backs out a little so he can see his hand. Remy puts his own two hands on the floor to show Max how he can keep them both flat.
+ball|1|How can my ball go with me?
+bear|2|Roll it through first. Then you can crawl.
+ball|Max puts the ball on the floor and gives it a little push. It rolls into the tunnel. He gets down on both hands again and crawls. The ball is just in front of him. He gives it a pat to send it farther. It rolls to the end of the tunnel, where Aunt Jo is waiting on the rug.
+bear|One hand and then the other hand come out. Max puts a knee on the rug. Then he puts his other knee down next to it. He is out of the tunnel. Aunt Jo gives the ball back to him. Max sits beside her and turns it in his hands while Remy gets ready for a turn.
+ball|Remy goes to Aunt Jo's end for his turn. Max walks back to the other end with the ball. Remy crawls toward him. When Remy is out, Max gives him the red ball. Remy rolls it back through the tunnel. Aunt Jo catches it. This time only the ball goes through, and both friends watch it from outside.
+@线拐弯的地方|地板上的路到地毯边就弯了，麦克斯得转一转才走得过去。
+block|Aunt Jo puts a short line of blue tape on the floor. It goes from the door to the edge of the rug. Max walks along it in his bare feet. Remy puts a few soft blocks in the middle of the rug. He wants to make a little house. Aunt Jo adds more tape, but near the rug she turns the line sideways.
+bear|Max tries the longer line. He walks all the way to the place where it turns. His toes are still pointing toward the rug when he stops. Aunt Jo stands by the next part of the blue line. Remy puts one more block on his little house. Max points to the line going past the rug.
+bear|1|My feet are pointing this way.
+block|2|Turn your toes toward the new line.
+bear|Max lifts one foot and puts it down with his toes pointing the other way. He brings his second foot around next to it. Now both feet point past the edge of the rug. He walks along the new line, one step at a time. The blocks stay on the rug where Remy put them. Max walks all the way past them.
+block|Remy sits back to look at his house. Max stops at the end of the line and turns around. He walks back toward the rug. At the turn he stops again and moves his feet toward the door. This time both feet turn quickly. Aunt Jo walks behind him until they go all the way back to the door.
+bear|Remy wants to try the line, too. Max sits on the rug by the house so Remy has room. He watches Remy stop for the turn. Aunt Jo puts her own feet out so Remy can see which way they point. Remy turns and walks right past the house. Then he takes a seat beside Max without touching any of the blocks.
+@两只手抱大靠垫|大靠垫挡住了眼前的路，麦克斯要把它换个方向抱。
+pillow|Max and Aunt Jo are making a soft place to sit on the floor. Max picks up a big cushion from the couch. It is almost as wide as he is tall. He holds it up high with two hands. Now the cushion is right in front of his face. He can't see the place Aunt Jo is pointing to.
+bear|Aunt Jo comes close and puts one hand under the cushion. Max lowers it a little, but the top of it is still up by his nose. He turns his head. Now he can see one corner of the rug beside his cheek. Aunt Jo asks him to set the cushion down for a moment so they can see how big it is.
+pillow|1|Can I hold it the other way?
+bear|2|Yes. Put the long part across your arms.
+pillow|Aunt Jo helps Max turn the cushion. He puts one arm under each end and picks it up again. It still feels big, but the top of it is below his nose now. He can see the rug. Aunt Jo moves a small cushion out of the way while Max takes a few slow steps. He can see both feet now.
+bear|Max puts the cushion down on the rug and pats it once in the middle. Aunt Jo asks if he wants to bring the smaller cushion, too. Max picks it up and holds it in front of his tummy. He can see over the top of it without turning it. He sets the small one beside the big one.
+pillow|Aunt Jo brings a book and sits on the big cushion. Max sits on the small cushion. When she opens the book wide, Max can still see the pictures from where he sits. He moves his cushion just a little closer to look at a small bird on the page. Then he points out its feet for Aunt Jo.
+@围巾往上飞|麦克斯举起围巾再放手，试着接住它落下来的样子。
+scarf|Aunt Jo brings two soft scarves to the clear part of the living room. She gives Max a blue scarf and Remy a yellow one. The two friends stand far enough apart to open their arms wide. Max lifts his scarf over his head with one hand. Remy lifts his scarf, too. Both scarves hang softly from their hands.
+scarf|Max lets go. The blue scarf falls straight down in front of him. He lifts it again and gives his hand a little swing before he lets go. This time the scarf floats out a little and comes down slowly. Max reaches for it, but his hands are by his face and the scarf floats closer to the floor.
+scarf|1|Where should my hands go?
+bear|2|Hold them low and open.
+scarf|Max picks the blue scarf up again. Aunt Jo lifts it for him this time. She lets the scarf go, and Max opens his hands down by his knees. He watches it come all the way down. The blue scarf lands across both hands. Remy claps while Max lifts the scarf up slowly so Aunt Jo can take it.
+bear|Now Remy tries with the yellow scarf. Aunt Jo holds it up and Max watches from his own spot. The scarf moves to one side when it falls. Remy takes a tiny step sideways and holds his hands open. Only one corner touches his hand, but he can close his fingers around that corner and lift it back up.
+scarf|At the end of the game, Max and Remy lift both scarves up once more. They let them fall together. The blue scarf lands on the floor first, and the yellow one comes down right next to it. Max bends his knees and picks up both scarves. He puts them in Aunt Jo's open hands before they sit down for a drink.
+@小圆点上的两只脚|圆圈只够放两只脚，麦克斯试着站到中间再转身。
+bear|Aunt Jo puts a large round spot of tape on the clear floor for a game. She presses all the edges down flat. Max stands next to it in his bare feet. He puts one foot in the middle of the spot. His other foot is far out on the floor. He wants to fit both feet on the spot at once.
+bear|Max moves his second foot in. The middle of the spot is already full. His second foot is only half on it. Aunt Jo puts two fingers on the two edges of the spot to show Max how much room there is. Max studies the space. He picks his first foot up again and puts it closer to one edge.
+bear|1|Now my other foot can fit.
+shoe|2|Bring it close to the first one.
+bear|Max brings his second foot in beside his first foot. This time both feet fit. He puts both hands on his hips and looks down. He can see a little blue edge in front of his toes. Aunt Jo takes two steps around him. Max wants to turn to see where she is. He lifts one foot a tiny bit.
+shoe|He puts the foot down close to the edge. Then he lifts the second foot and sets it near the first again. Now he is facing Aunt Jo, and both feet are still on the spot. Aunt Jo smiles at him from the other side. Max lifts one foot out of the spot and puts it down on the floor.
+bear|Max brings the other foot out, too. Aunt Jo puts one foot on the spot to try the game. One of her big feet fills the whole spot. Max puts his two feet beside it on the floor. Then Aunt Jo moves out so Max can have another turn. He shows her how he turns with two little steps.
+@从椅边探出头|麦克斯藏在椅子旁，换一边探头就看见了不一样的人。
+chair|Remy and Max are playing by a big armchair. Aunt Jo sits on the rug where she can see both sides. Max sits behind the chair. Remy sits out in front of it. Max moves his head to one side of the chair and sees Remy's hand on the rug. If he moves back, he can only see the chair.
+bear|Max moves his head toward the hand again. Remy waves when he sees Max's ears. Max moves his head a little farther and sees Remy's face. He waves back. Then Max goes all the way behind the chair again. There is another side to look around. He moves over on his hands and knees so he can try it.
+bear|1|Will I see you on this side?
+chair|2|Look and see who's there.
+chair|Max peeks around the other side. This time he sees Aunt Jo's face first. She is sitting closer to that side of the chair. Max gives her a little wave. He moves his head a bit farther out and can see Remy, too. Now Remy is waving with both hands right next to Aunt Jo, and Max laughs.
+bear|Remy crawls behind the chair for a turn. Max comes around to the front and sits where Remy was. They wait. First Remy peeks out by Aunt Jo. He waves and goes back. Then he peeks out on Max's side. Max touches the floor with his palm. Remy touches the same spot with his palm.
+chair|Max and Remy both come around to the front of the big chair. Aunt Jo gets two books off the seat. She puts one by Max and one by Remy. Max opens his own book on the floor. There is a big chair in the first picture. Max taps it and shows Remy the place where he would hide.
+@鼓声停，脚也停|听见鼓声就走，声音一停，麦克斯要找到一个停住的办法。
+drum|Aunt Jo has a little drum on her lap. Max and Remy stand on the rug with their arms at their sides. Aunt Jo taps the drum two times. When she taps, Max and Remy take little steps. When she stops, they try to stop their feet. Max takes one extra step before he can stand still. Remy stops with one knee up.
+bear|Aunt Jo asks them to try again with slow steps. She taps the drum once and waits. They each take just one step. Then she taps again, and they take another. When the next tap does not come, Max stands with his toes pointing forward. Remy sets his knee down and stands with both feet on the rug.
+drum|1|Can I tell you when to walk?
+bear|2|Yes. I'll listen for your drum.
+drum|Aunt Jo gives Max the drum and stands up on the rug near Remy. Max sits with the drum on his lap. He taps it once with one hand. Aunt Jo takes a little step. Remy takes a little step, too. Max taps once more. Then he holds his hand over the drum without touching it, and both people stop.
+bear|Remy gets a turn with the drum. He taps it very softly. Max can still hear it from his place on the rug. He takes one little step and looks at Aunt Jo. When the drum is quiet, he keeps both feet down so he can stop. This time he does not need any extra step at the end.
+drum|Aunt Jo sits back down and puts the drum on the floor. Remy gives it a last little tap and takes his hands away. Max sits next to him. There is no drum sound now. They can hear Aunt Jo's hand pat her knee two times. Max and Remy pat their knees two times from where they sit.
+@蹲下来，站起来|麦克斯要把地上的小布袋一路送到矮架上。
+bag|Aunt Jo brings a bag of soft beanbags into the living room. She lets Max and Remy put the beanbags on the rug. Two of them fall near Max's toes. One is round and blue, and one is square and red. Aunt Jo points to an empty spot on a low shelf where they can put the beanbags away after they play.
+bear|Max leans down and reaches for the round one. His fingers touch it but slip off the top. He stands up and moves his feet a little closer. Aunt Jo gets down next to him and bends her knees. Max can see how close her hands are to the rug when she sits low with both feet still on the floor.
+bag|1|I can get low like that.
+bear|2|Bend your knees and reach down.
+bag|Max bends his knees. Now he can put both hands around the round bag. He holds it close to his tummy and stands up slowly. Remy puts one hand on the square bag and tries the same move. They both walk to the shelf. Max puts his round bag down first, and Remy moves his square bag in beside it.
+bear|There is one last beanbag by the edge of the rug. Remy lets Max pick it up. He bends his knees and reaches down with both hands. Then he stands up with the beanbag held close. It has a thin corner sticking out. He turns it so the corner points into the shelf where they keep their other beanbags.
+bag|Aunt Jo closes the empty bag and puts it on the shelf beside the beanbags. Remy comes to sit on the rug. Max bends his knees one more time and sits down near him. Now their hands are empty. Aunt Jo sits between them and shows them how to open their hands wide and then touch the rug with their fingertips.

@@ -1,0 +1,73 @@
+后院的小小设计师|A2|pot|room|内尔和爷爷给后院的香草找位置，试着用手边的东西解决会滑、太重和不好辨认的小麻烦。
+@三个盆先摆哪里|内尔想在门外种香草，爷爷请她先看看一天里哪里的太阳最多。
+pot|Nell and Grandpa have three clay pots and three small herb plants. Soon they will put mint, basil, and parsley in the pots, one plant to a pot. Right now they need a place to set everything outside. Nell would like the pots to stand beside the back door. From the kitchen, she could see a leaf every time she goes to get a drink.
+sun|Grandpa says the plants need light. The space beside the door gets a little bit of morning sun, but the wall may be in the way later in the day. Nell looks at the ground as if she could tell where the sun will be in the afternoon. Then she has an idea. They can try two places before they fill the pots.
+pot|1|Can we leave an empty pot in each place?
+sun|2|Yes. We can see which pot stays in the light longer.
+pot|Nell puts one pot by the back door. It fits close to the wall. Grandpa puts one at the edge of the brick path, with plenty of room for feet to go past. They leave the third pot inside. Before breakfast, both pots have light on them. At lunchtime, Nell can see one pot from her chair.
+chair|The pot by the door is in the shade. The one by the path is in a bright patch of light. Grandpa comes to the window to see. He says they should take another look before dinner. Nell wants to remember which is which without moving anything, so she draws one pot near the door and one near a square brick.
+sun|Before dinner, the pot by the path still has light on its top. The shade has reached the brick just behind it. The pot by the door has been cool since lunch. Nell touches the outside of each pot with the back of her hand. The one that sat in the sun feels a little warmer, even though both are made of the same kind of clay.
+pot|1|Let's put the plants by the path.
+sun|2|Good. We can leave a space between the pots and the path.
+pot|Before they add soil, they set all three pots in a row. Nell walks past them with her arms at her sides. Grandpa brings over a wide bucket to make sure he can walk past while carrying it. They move one pot back a little. Now Nell can see the top of all three from the kitchen without any pot coming too close to the path.
+leaf|Grandpa helps Nell fill the pots and put the little plants in. Nell puts both hands around the mint without squeezing it. It smells fresh when she loosens her hands. She leaves the last space in her drawing for a leaf over each pot. Tomorrow she wants to see which one gets the first sun of the morning.
+@给水一个慢一点的出口|内尔浇水总是一下倒太多，她试着让水分成几股细流。
+bottle|Nell takes a large bottle of water out to the plants. Grandpa told her to look and feel to see if they need water. She presses one finger down in the soil beside the mint. The top is dry and the soil just below it is a little dry, too. She pours a little water from the bottle.
+raindrop|The bottle lets a lot of water out at once. The water digs a small hole beside the plant and pools there. Nell sets the bottle down quickly. She can see a little bit of the plant's roots in the hole. Grandpa takes a spoon and gently brings the loose soil back over them, where it was before.
+bottle|1|Could we give the bottle a smaller hole?
+raindrop|2|Yes. Let's try it on an empty pot first.
+bottle|Grandpa has a smaller clean bottle with a lid. He makes three tiny holes in a spare lid while Nell waits. Then he puts a little water in the small bottle and screws on the lid. He gives the bottle to Nell. She turns it upside down over the empty pot. Three thin lines of water come out.
+pot|Nell moves the bottle from side to side. After a little while, the water slows down, even though there is still quite a bit in the bottle. She tips it upright for a moment. Air goes back in through the holes. When she turns the bottle over again, the water comes out well. Now she can water one small area at a time.
+leaf|Back at the row of plants, she tries it on the basil. She waters on both sides, far enough from the stem to keep the soil in place. She makes a circle of dark soil before she stops. Grandpa puts his finger near the outer edge of that circle. There is a little water just below the surface now.
+bottle|1|Could I keep this little bottle out here?
+pot|2|We can make a place for it where it won't tip over.
+box|They put the bottle in a low box with a handle under the back step. It stays on its side without rolling away. Grandpa gets a normal lid for it to use while it waits. Nell holds the lid with the small holes in her other hand. She puts it upside down in one corner of the box so she can see it easily.
+bottle|The next morning, Nell brings the little bottle to the kitchen to fill it. It is light enough for her to carry back by herself. She checks the plants before opening it. The soil is still wet enough today. She sets the bottle back in the box. There will be time to use it when the plants need a drink again.
+@让矮板凳在雨后站稳|砖路边有四只凳脚，内尔发现其中一只正好落在变软的土上。
+chair|Grandpa has a very low wooden stool that he uses beside his pots. He brings it out as Nell is looking at the youngest leaves. He wants to sit while he shows her which leaves are new. He puts the stool on a flat spot beside the brick path. When he puts one hand on it, a back leg moves a little.
+raindrop|It rained the night before. Three of the legs are on dry bricks. The fourth leg is on dirt that got soft in the rain. Grandpa picks up the stool before he tries to sit. Nell can see a small square where that leg started to sink. The spot looks flat until something presses down on it.
+chair|1|Could we turn the stool so all the feet go on bricks?
+pot|2|We can try. Let's see how much of the path stays open.
+chair|They turn it toward the middle of the path. Now all four legs are steady. Nell tries to walk past with the watering bottle. There is not enough space on this side. If she goes around the other side, her shoe goes into the soft dirt. She picks the stool up by the seat and brings it back near the edge.
+block|Grandpa finds a flat spare brick. He puts it in the soft place to see what will happen. It sinks a little, but it is wide enough to spread the weight over more of the ground. Then they notice the brick is too high for the other three legs. The stool tips the other way. Nell sits down on the step to think.
+chair|Nell can see an extra row of bricks near the back step. There is room there, but the row is too far from the plants for Grandpa to reach them. She brings the mint pot closer to the stool instead. Grandpa has to move it the last little bit because a pot full of soil is heavy. With the pot turned around, all the leaves are close to the seat.
+pot|1|Can we put it back after we look?
+chair|2|Yes. The stool can stay, and we can bring one pot over at a time.
+leaf|Grandpa sits on the stool and touches a small leaf near the center with a finger. The older leaves are bigger and darker. Nell brings her face closer until she can see the edge of the new leaf without moving the pot again. She can stand beside Grandpa with both feet on dry bricks.
+chair|When they are finished, Grandpa carries the mint back to its place in the sun. They leave the stool by the step, where it can be used when the ground is wet or dry. Nell walks past it with the bottle in her hand. The brick path is wide open, and there is no need to step near the mud.
+@每只盆都能认得出来|内尔会闻香草分辨品种，给别人看的标签还要经得起风和水。
+leaf|Nell knows which plant is mint by the way the leaves smell. Grandpa can tell that the basil and the parsley are different because one has a smooth leaf and one has an edge that goes up and down. Aunt Lee is coming to make lunch on Friday. She asked Nell if she could cut a little parsley while she is here.
+pot|Nell wants to mark the pots before Aunt Lee comes. She writes the name of each plant on a scrap of paper. She puts the scraps in front of the pots. When she checks again after lunch, all three have moved. One is behind the mint, and two are sitting together at the far end of the brick path.
+leaf|1|Can we make the signs heavy enough to stay?
+pot|2|We can, and they need to hold up if they get wet.
+rock|Grandpa brings a small flat stone from the dry part of the yard. Nell tries writing on it with a pencil. There is a little gray line, but she can only see it if she holds the stone very close. Then she finds three wide bits of old white plastic from a clean food lid Grandpa kept for crafts.
+leaf|Grandpa helps make the edges smooth. Nell writes the names in dark ink on the white pieces. She sets one piece flat on the soil of each pot. The names are easy to read until she waters the basil. A little soil gets on the sign. Then the sign slides down and almost covers the smallest leaves.
+pot|Nell thinks the signs could stand up near the sides of the pots. Grandpa finds three wooden sticks used for big plants last year. He holds each sign against a stick while Nell ties it on with a strong little piece of string. They put each stick down into the soil near the edge, away from the roots.
+leaf|1|Which side can Aunt Lee see from the path?
+pot|2|Turn the writing this way. Then you can try reading it from the door.
+leaf|Nell follows the path from the kitchen door. The first thing she reads is mint. Then she sees basil and parsley. She notices she can see the letters even when the pot is in shade. She draws a little leaf shape beside each word so a person who has heard the names but cannot read them yet can ask about them.
+pot|On Friday, Aunt Lee finds the parsley without help. She asks Nell to show her which leaves Grandpa said to cut. Nell points to two bigger outside leaves, and Aunt Lee uses the scissors. Then Nell tips the sign a little so it faces the path again. It is easy to turn without lifting the plant at all.
+@搬得动的三件小工具|水瓶、空碗和小刷子各有自己的样子，内尔要找个盒子把它们一起带出去。
+box|Nell usually carries the little watering bottle to the plants in one hand. Today she wants to take a bowl for dead leaves and a small brush for the soil on the path. She picks up the brush and the bowl with her other hand. When she tries to open the back door, she has no hand free.
+basket|Grandpa finds a basket with a handle. Nell puts the bowl in it and makes room for the small bottle. The brush goes on top. She holds the basket in one hand and opens the back door with the other. Then she takes a step down. The tools move when the basket tilts. The brush rolls out and lands by her shoe.
+brush|1|Where can the brush go so it stays put?
+bowl|2|Let's see which things could be held inside something else.
+bowl|They try putting the brush in the bowl. The bowl is round, and the brush can fit with the handle sticking up. The bottle goes next to the bowl. Both are light, but when Nell picks up the basket, the bottle slides to a corner. The basket hangs to one side and taps her leg. She sets it back on the step.
+basket|Nell puts a small folded cloth in the empty corner. Now the bottle stays near the center. Grandpa asks her to try lifting it very slowly. The basket feels steady. When she takes a bigger step, it still moves a little, but the cloth and the bowl stay where she put them. She tries a turn by the door.
+pot|With the basket in one hand, Nell brings all three tools to the path. She puts it beside the first pot. It is close enough to reach but not in the way of her shoes. She uses the brush to send a few bits of soil back toward the pot. Then she sets it on the cloth while she gathers two dry leaves in the bowl.
+bowl|1|Can I bring the basket in without the bowl?
+basket|2|Yes. Try moving the bottle into the middle again.
+leaf|Grandpa carries the bowl to the place where they keep old leaves for the garden. Nell moves the bottle into the middle, then sets the brush down on the folded cloth where it cannot roll. On the step, she has one hand to open the door. The basket swings once, but nothing goes over the side.
+basket|When the bowl comes back, Nell washes it and leaves it upside down until dry. She tells Grandpa where each thing goes next time. The little cloth has a place, too. It stays in the basket by the back step because it is part of how she carries the rest. She can show Aunt Lee how it works when she visits again.
+@最后一片留给谁|香草长出了许多新叶，内尔给晚饭选了几片，也留下一点给以后。
+leaf|Nell comes home hungry on Saturday. Dad has tomatoes and bread ready for lunch. He asks if there is a little basil they can put on the tomatoes. Nell runs to get her basket by the step. Then she slows down. Grandpa showed her where the new leaves grow. She wants to look at the plant before she decides how to cut any.
+pot|The basil is bigger than it was the day they put it in the pot. There are tiny leaves at the middle and several large leaves at the sides. One large leaf has a little round hole. Another bends over so far that it almost touches the label. Nell calls Grandpa to ask if the light is good on this side.
+leaf|1|Which leaves can we take for lunch?
+pot|2|Let's take two of the big ones and leave the small ones to grow.
+bowl|Grandpa shows Nell two leaves with room to reach them. She holds the clean bowl close while he cuts. The first leaf drops right into the bowl. The second leaf lands on its edge, and she tips the bowl a little so it slides in. She can smell both leaves when she holds the bowl near her chest.
+chair|Grandpa sits on the stool by the step while Nell takes another look at the plant. She is glad they did not cut every big leaf because there are still green sides around the new growth. She looks at the other plants. They have bigger leaves, too. There will be more to pick later in the week if Aunt Lee comes again.
+bowl|At lunch, Dad cuts one leaf into strips and puts them on the tomatoes. Nell asks him to leave the other leaf whole for a little while. She takes it to Grandpa's place by the table so he can smell it as he sits down. Dad tells Grandpa they could put a strip on each slice of tomato.
+leaf|1|Can we give some to Aunt Lee to take home next time?
+bowl|2|Yes, if we see enough big leaves when she comes.
+pot|After lunch Nell carries the empty bowl out again. She wants to collect another dry leaf, but there are none today. She checks the soil and finds it still a little damp. There is no need to water this time. She turns the pot just a little so the plant can get light on the other side tomorrow.
+sun|Before she goes back in, Nell stands on the path in the place she chose on the first morning. She can read every sign. Her shoes have room, and the stool is ready by the step. She puts the bowl back in its basket. There are still two little basil leaves she wants to come out and look at tomorrow.

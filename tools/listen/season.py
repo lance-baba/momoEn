@@ -62,9 +62,10 @@ def episodes(p):
     rows.append((cue,en))
   yield name,summary,rows,chapters
 if __name__=='__main__':
- for p in sorted(base.glob('*.txt'))+sorted(base.with_name('season16').glob('*.txt')):
-  g=int(p.stem[0]);a=list(episodes(p));w=sum(len(en.split()) for _,_,rows,_ in a for _,en in rows);n=sum(len(rows) for _,_,rows,_ in a)
-  print(p.parent.name,p.stem,len(a),w,n,round(w*60/[95,110,130,140][g]+.25*n))
+ for folder in (base,base.with_name('season16'),base.with_name('season17')):
+  for p in sorted(folder.glob('*.txt')):
+   g=int(p.stem[0]);a=list(episodes(p));w=sum(len(en.split()) for _,_,rows,_ in a for _,en in rows);n=sum(len(rows) for _,_,rows,_ in a)
+   print(p.parent.name,p.stem,len(a),w,n,round(w*60/[95,110,130,140][g]+.25*n))
 
 WPM=[95,110,130,140]
 RANK={'Pre-A1':0,'A1':2,'A2':3,'B1':4,'B2':5}

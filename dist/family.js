@@ -10,6 +10,29 @@ var albums=[
  ['旅途小插曲',[11,72,73,99],'旅行对话','能在较长对话中跟住地点和时间变化',5]
 ];
 albums=albums.concat(shelf);
+var nextVolume={},previousVolume={};
+function volumeAlbum(first){
+ for(var n=0;n<albums.length;n++)if(albums[n][1][0]===first)return n;
+ return -1
+}
+storyChains.forEach(function(chain){
+ for(var j=1;j<chain.length;j++){
+  var earlier=volumeAlbum(chain[j-1]),later=volumeAlbum(chain[j]);
+  nextVolume[earlier]=later;
+  previousVolume[later]=earlier
+ }
+});
+function volumeReady(n){
+ var prior=albums[previousVolume[n]];
+ var ids=albums[n][1],g=group(ids[0]);
+ return !prior||!!state.visits[n]||!!state.plays[prior[1][prior[1].length-1]]||
+  !!(state.home&&ids.indexOf(state.home[g])>=0)
+}
+function continueVolume(n,k){
+ var current=albums[n],next=albums[nextVolume[n]];
+ if(!current||!next||k!==current[1][current[1].length-1])return null;
+ return localReady()?nextVolume[n]:null
+}
 // Only reviewed stories and self-contained dialogues are eligible for family listening.
 // Picture dependence is a separate filter, never a proxy for story suitability.
 var familyTypes={};
@@ -100,9 +123,9 @@ function dailyKey(g){
 function buildDaily(g){
  var local=localReady(),target=familyTarget(g),choices=[],day=studyDay(),ids=[],seconds=0;
  albums.forEach(function(a,n){
-  if(group(a[1][0])!=g||(!local&&textOnly[a[1][0]]))return;
-  var gap=target==null?0:Math.abs(a[4]-target);
-  var score=(mode==1&&!calm(a)?20:0)+gap*4+(sections[a[1][0]]?0:2)+(textOnly[a[1][0]]?0:1);
+  if(group(a[1][0])!=g||(!local&&textOnly[a[1][0]])||!volumeReady(n))return;
+  var difficulty=target==null?Math.abs(a[4]-[0,2,3,3][g]):4*Math.abs(a[4]-target);
+  var score=(mode==1&&!calm(a)?20:0)+difficulty+(sections[a[1][0]]?0:2)+(textOnly[a[1][0]]?0:1);
   choices.push({n:n,score:score,tie:(n*13+day*11)%albums.length})
  });
  choices.sort(function(a,b){return a.score-b.score||a.tie-b.tie});
@@ -168,12 +191,13 @@ function nextAlbum(k){
  var g=group(k),now=albumFor(k,state.album),rank=-Infinity,best=g;
  var target=familyTarget(g),local=localReady();
  albums.forEach(function(album,n){
-  if(n===now||album[1][0]===k)return;
+  if(n===now||album[1][0]===k||!volumeReady(n))return;
   var gap=Math.abs(group(album[1][0])-g);
   if(gap||(!local&&textOnly[album[1][0]]))return;
   var unseen=album[1].some(function(id){return !state.plays[id]});
   var score=(unseen?3:0)-gap*8-Math.min(4,state.visits[n]||0);
   if(textOnly[album[1][0]])score+=2;
+  if(unseen&&/^v17-/.test(catalog[album[1][0]][1]))score+=.5;
   if(typeof mode!='undefined'&&mode==1&&calm(album))score+=10;
   if(target!=null)score-=Math.abs(album[4]-target)*5;
   if(score>rank){rank=score;best=n}
@@ -186,7 +210,8 @@ function showFamily(){
  el('favorite').setAttribute('aria-pressed',saved?'true':'false');
  var local=localReady(),available=local?collections[group(i)]:collections[group(i)].filter(function(k){return !textOnly[k]}),total=0;
  available.forEach(function(k){total+=storySeconds(k)});
- el('flow').textContent='精选 '+Math.floor(total/60)+'分';
+ var minutes=Math.floor(total/60);
+ el('flow').textContent='精选 '+(minutes<60?minutes+'分':Math.floor(minutes/60)+'小时');
  el('flow').title='从头连听本年龄组 '+available.length+' 集 · 约 '+duration(Math.round(total))+
   (local?'（含朗读估算）':'（可直接播放的录音）');
  el('flow').setAttribute('aria-label',el('flow').title);
@@ -287,7 +312,7 @@ function initFamily(){
  el('chapters').onclick=function(){
   if(sections[i]){
    var album=albumFor(i,state.album),ids=albums[album][1],items=[],targets=[],active=0;
-   var byEpisode=/^v16-/.test(catalog[i][1])||state.album=='today'||state.album=='saved';
+   var byEpisode=/^v1[67]-/.test(catalog[i][1])||state.album=='today'||state.album=='saved';
    var list=byEpisode?[i]:ids;
    if(byEpisode&&state.album===album&&ids.length>1){
     ids.forEach(function(k,j){
@@ -314,13 +339,23 @@ function initFamily(){
   menu('chapters',ids.map(function(k,j){return (j+1)+'  '+catalog[k][0]+' · '+duration(Math.round(storySeconds(k)))}),
    ids.indexOf(i),function(j){openList(n,ids[j])},n=='today'?'今日陪听':n=='all'?el('flow').title:albums[n][0]+' · '+albums[n][3])
  };
- el('albums').onclick=function(){
-  var order=[],names=[];
-  albums.forEach(function(album,n){if(group(album[1][0])==group(i))order.unshift(n);else order.push(n)});
-  var first=order.indexOf(group(i));order.unshift(order.splice(first,1)[0]);
+ var ageLabels=['0–3 岁','4–6 岁','7–12 岁','13–15 岁'];
+ function showAlbums(g){
+  var order=[],names=['切换年龄段\n正在浏览 '+ageLabels[g]],target=familyTarget(g),local=localReady();
+  albums.forEach(function(album,n){if(group(album[1][0])===g)order.push(n)});
+  function distance(n){
+   var a=albums[n],first=a[1][0],rank=target==null?[0,2,3,3][g]:target;
+   return Math.abs(a[4]-rank)+(!local&&textOnly[first]?10:0)+(volumeReady(n)?0:7)
+  }
+  order.sort(function(a,b){return distance(a)-distance(b)||b-a});
   order.forEach(function(n){names.push(albums[n][0]+'\n'+albumInfo(n))});
-  menu('albums',names,order.indexOf(state.album),function(n){pickAlbum(order[n])},'按听得懂的内容选专辑，可跨年龄收听。时长按原速计算。')
- };
+  var active=order.indexOf(state.album);
+  menu('albums',names,active<0?-2:active+1,function(n){
+   if(n){pickAlbum(order[n-1]);return}
+   menu('albums',ageLabels,g,function(k){showAlbums(k)},'选年龄只是浏览专辑。开始播放后才会切换年龄组。')
+  },'按听懂的程度选。续篇可以直接打开，连播时会接到下一卷。')
+ }
+ el('albums').onclick=function(){showAlbums(group(i))};
  el('familiar').onclick=function(){
   var ids=familiarList(),names=ids.length?['▶ 从头连播']:['听本组精选'];
   ids.forEach(function(k){names.push((state.favorites.indexOf(k)>=0?'★ ':'')+catalog[k][0])});

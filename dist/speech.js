@@ -158,7 +158,7 @@ function readLine(){
  var n=lineIndex+((track&&track[0])||0),row=lessons[i][n+1];
  var parts=row[0].split(':'),role=parts[0]=='lab'?parts[5]:parts[0]=='talk'?parts[2]:speakers[i]?speakers[i].charAt(n):0;
  var requested=Date.now(),startIndex=lineIndex;
- var story=/^v1[56]-/.test(catalog[i][1]);
+ var story=/^v1[5-7]-/.test(catalog[i][1]);
  // A short span keeps natural phrasing while limiting how long engines must speak at once.
  var span=story&&(goal<=0||remaining>15/rate())&&parts[0]=='lab'?makeReadingSpan(lessons[i],bank,lineIndex,Number(role),parts):null;
  readingSpan=span;

@@ -349,6 +349,8 @@ function step(n,planned){
   do{pos=(pos+n+all.length)%all.length}while(q.indexOf(all[pos])<0);
   select(all[pos],true,planned);return
  }
+ var sequel=n>0?continueVolume(state.album,i):null;
+ if(sequel!==null){select(albums[sequel][1][0],true,planned,0,sequel);return}
  select(q[(p+q.length+n)%q.length],true,planned,0,state.album)
 }
 function difficulty(k){return catalog[k][6]}

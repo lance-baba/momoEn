@@ -10,7 +10,7 @@ approved.sort((a,b)=>a-b);
 for(const [g,q] of env.collections.entries()){
  assert(q.every(k=>env.group(k)===g&&approved.includes(k)));
  assert.equal(q.length,new Set(q).size);
- assert(env.collectionSeconds[g]>=18000);
+ assert(env.collectionSeconds[g]>=36000);
  state.album='all';env.i=q[0];
  assert.deepStrictEqual(env.listeningQueue(),q);
  console.log(g,q.length,env.collectionSeconds[g]);
@@ -76,7 +76,7 @@ for(const [g,q] of env.collections.entries()){
   });
  }
  console.log(g,'recorded',recorded.toFixed(1),'estimated',estimate.toFixed(1),'deduped',unique.toFixed(1));
- assert(unique>=18000);
+ assert(unique>=36000);
  env.i=q[0];state.band=0;
  const list=env.buildDaily(g);
  assert(list.every(k=>q.includes(k))&&new Set(list).size==list.length);
@@ -95,3 +95,21 @@ for(const [g,q] of env.collections.entries()){
  }
  delete env.speech
 }
+
+// Sequels open in order, with an explicit exception for readers already in a later volume.
+for(const chain of env.storyChains){
+ for(let j=1;j<chain.length;j++){
+  const older=env.volumeAlbum(chain[j-1]),newer=env.volumeAlbum(chain[j]);
+  const list=albums[older][1],last=list.at(-1);
+  state.visits={};state.plays={};state.home={};
+  assert(!env.volumeReady(newer));
+  assert.equal(env.continueVolume(older,list[0]),null);
+  assert.equal(env.continueVolume(older,last),newer);
+  env.edition='hybrid';env.speech={scan:()=>[]};
+  assert.equal(env.continueVolume(older,last),null);
+  delete env.speech;
+  state.plays[last]=1;
+  assert(env.volumeReady(newer));
+ }
+}
+console.log('Verified both multi-volume listening orders and the local voice gate');

@@ -1,0 +1,65 @@
+艾丽丝和小跳兔|Pre-A1|sheep|room|跟小羊艾丽丝照顾布兔小跳，听懂轻拿轻放、借一下和表达喜欢的话。
+@湿草上的两只脚|布兔小跳坐过草地，两只布脚摸起来凉凉的。
+sheep|Iris is a little sheep. Her toy rabbit is named Hop. One morning Iris brings Hop outside with Pop. She sets the rabbit on the grass while she looks up at a bird on the fence. When she picks Hop up again, the fur on his feet is dark. One foot feels cool against her hand.
+bunny|Pop bends over and puts a finger on the grass. There are drops of water on it from the night before. Iris lifts Hop up to see his other foot. Both feet feel wet, but his back is dry. Pop brings a clean cloth outside. Iris holds Hop with both hands while he puts the cloth on the dry step.
+bunny|1|Hop has two wet feet.
+towel|2|Set him on the dry cloth.
+towel|Iris sets Hop down on the cloth. She pats one fuzzy foot with a dry corner. The cloth gets a little wet in the spot where his foot was. Iris finds a different corner and pats the other foot. Then she moves Hop onto the dry part of the cloth so his feet can finish drying in the air.
+sun|She and Pop sit beside Hop for a while in the morning sun. Iris can still see the bird on the fence. It turns, then flies to a tree. Iris looks back at Hop. His feet are lighter now. Pop helps her turn him around so the light can reach the back of his feet. They watch the bird a little longer.
+bunny|When Iris touches Hop's feet again, they feel dry and warm. She brushes them with her fingers so the fur stands up. Pop takes the cloth inside to hang it up. Iris carries Hop with both feet against her chest. They go back to the grass to look for the bird, but this time Hop stays in her arms.
+@让长耳朵露在外面|艾丽丝带小跳去取信，想给它留个能看见外面的地方。
+bag|Iris and Pop are going to get the mail. Iris wants Hop to come. Pop holds a small cloth bag with wide handles. Iris puts Hop into the bag with his feet out in front. The rabbit drops deep into the bag. Iris sees two soft ears and a little bit of one eye when she leans over the bag.
+bunny|Iris lifts Hop back up by putting both hands under him. She sets him in the bag in the other direction, looking out instead of in. He still slips right to the bottom. Iris holds one of his ears out for a moment, but it bends back into the bag. Pop puts the bag down and kneels beside her.
+bunny|1|Hop wants to see where we go.
+bag|2|Let's put something soft under him.
+towel|Pop folds a clean cloth and puts it in the bottom of the bag. Iris holds Hop up while Pop makes room for his feet. Then she sets him down on the cloth. His nose comes up over the side of the bag. She folds his two ears forward, and now both ears are easy to see, too.
+bag|Pop lifts the bag with his hand and walks slowly with Iris. The bag stays straight. Hop's little nose stays out. Iris shows him the steps and a plant beside the path. At the box for the mail, Pop gives her a letter. Iris keeps the letter in her own hands to leave more room for Hop in the bag.
+bunny|Back at the step, Pop puts the bag on the ground. Iris lifts Hop out and takes the folded cloth out, too. She puts the letter in the bag and carries Hop inside in her arms. Pop brings the letter to the table. Hop sits beside Iris while they look at the little green picture on the front of the letter.
+@野餐垫上的滑行|艾丽丝一拉垫子，小跳就滑了一小段，她想让它坐稳。
+blanket|Iris puts a small blanket on the floor for a pretend picnic. Pop sits down on one side. Iris puts Hop on the blanket with his two feet out. She puts an empty plate in front of Hop and gives Pop another one. Then she notices that one corner of the blanket is folded in close to her knee.
+bunny|Iris pulls that corner open. The blanket moves under Hop. Hop slides sideways, and his nose touches his plate. Iris lifts him up with both hands. She sits him down on the blanket again. Pop helps her put the plate back. Iris looks at the other corners and sees that another corner still needs to be opened.
+blanket|1|Hop slides when I pull this.
+bunny|2|Let's move him while we fix the blanket.
+blanket|Iris holds Hop in her lap. Pop moves the plates over to the floor. Together they pull the corners out until the blanket is flat. Iris puts one hand on the middle of the blanket and pats it. It stays flat. She sets Hop in the middle, then puts both plates back where they go.
+plate|Pop puts a little pretend sandwich on his plate with an empty hand. Iris moves her hand from her own plate to Hop's plate and pretends to give him a piece. Hop stays sitting this time because the blanket stays still. Pop makes a very small sound like he is taking a bite. Iris tries to make the same sound.
+bunny|Their pretend picnic is over. Iris moves Hop off the blanket first. Pop picks up the two plates. Iris takes hold of two corners of the empty blanket and brings them together. Then she and Pop fold the blanket one more time. Hop gets a seat on the soft blanket again, this time on top of a tidy little square.
+@长耳朵等一等|小跳的耳朵边开了一点线，艾丽丝等爸爸帮忙。
+bunny|One day Iris takes Hop down from the shelf and notices a little gap where one ear joins his head. She can see a bit of light cloth inside. She puts both hands under Hop's belly and takes him to Pop. Pop sits down and looks at the ear. The other ear still lies flat next to it.
+sheep|Pop says he can fix the little gap later. He puts Hop on a clear shelf to wait. Iris reaches up to give Hop a pat right on his tummy. She starts to take Hop back down, then lets go. She can see the open part of the ear from where she is standing. She wants Pop to know where it is.
+bunny|1|Can Hop stay close to me?
+sheep|2|Yes. Sit by him while I look again.
+chair|Pop moves a chair close to the shelf and sits with Iris. She tells Hop that Pop will help. Pop shows Iris an empty spot on the shelf for Hop to rest on his side. Iris lays him there with the loose ear up. Pop can see the little gap right away when he comes back to do the work.
+book|Iris goes to the table with a book while Pop fixes the ear in another room. She turns the pages to find a picture with a rabbit in it. The rabbit has two ears up like Hop. Iris puts one finger by a space on the page and waits there until Pop comes in with Hop in both hands.
+bunny|Pop puts Hop down next to the book. The gap is closed now. Iris runs a finger softly over the place it was. She points to the rabbit on the page and then to Hop's two ears. Pop sits down to read with her. Hop stays tucked in Iris's arm, with one soft ear near her shoulder.
+@小跳去了哪里|小跳没在平时的矮架上，艾丽丝想起了它刚才摸过的东西。
+bunny|Iris is ready to sit down with Hop after lunch. She looks on the shelf where he usually sits. The place is empty. She looks on the floor, but all she sees are her shoes. Pop comes over to help. He asks Iris which room she was in when she last held Hop in her hands.
+bunny|Iris remembers sitting by a basket of cloths. She remembers that she put Hop down when she wanted a green cloth. Pop walks with her back to the basket by the couch. There are clean cloths in it, but Iris can't see Hop when she looks over the edge. The green cloth is on top of a big white one.
+basket|1|I put him down right here.
+towel|2|Lift the green cloth and take a look.
+towel|Iris lifts one corner of the green cloth. There is still no Hop. She lifts the whole cloth and sets it on the couch. Pop lifts the white cloth below it. Now Iris can see a little brown ear at the bottom of the basket. She lifts one last white corner and finds Hop sitting there with both eyes open.
+bunny|Iris takes Hop out and pats the place where he was sitting. She remembers putting the green cloth back in the basket before lunch. Hop was already in the basket. Now she puts the green cloth back only after she sets Hop beside Pop. His ears are easy to see above Pop's hand when she looks up.
+basket|Pop gives Hop back to Iris. She puts him on his usual shelf while she brings Pop the basket. All the cloths are inside, one over the other. Hop is out where she can see him. When she sits down a little later, she reaches to his usual place on the shelf and finds him waiting for her.
+@两个人轻轻传|来做客的艾薇想抱小跳，两个孩子慢慢找到交接的办法。
+bunny|Iris has her toy rabbit on her lap. Her friend Evie sits next to her on the rug. Pop sits close and reads to them. When they get to a page with a rabbit, Evie holds out both hands. She looks at Hop. Iris lifts him a little, then brings him back down onto her lap to think.
+sheep|Evie puts her hands down again. She sits quietly while Iris makes up her mind. Iris wants Evie to see why she likes Hop. She turns him so Evie can see his soft brown nose. Evie touches the nose with one finger. Iris holds Hop with one hand under his belly and one hand under his back.
+bunny|1|Would you like to hold him?
+sheep|2|Yes, please. I'll use both hands.
+bunny|Evie puts both hands out, close together. Iris lowers Hop until his belly rests on one hand and his back rests on the other. For a moment four hands are holding him. Iris sees that Evie has him now. She takes her hands away. Evie keeps him close to her lap, where his head can rest against her arm.
+book|Pop turns another page. Evie holds Hop so the toy can look at the page, too. Iris points to a patch of green grass in the book. When Pop comes to the end, Evie asks Iris if she wants to hold Hop again. Iris puts two hands out, and Evie waits until Iris has him before she lets go.
+bunny|Iris puts Hop on the rug between the two friends. Evie pats one of Hop's feet. Iris pats one of his paws. Pop closes his book. The two children leave Hop right where he can see both of them, one on each side. Evie waves to the toy before she gets up to find another book with Pop.
+@唱给长耳朵听|艾丽丝给小跳唱歌，听见爸爸在她停下的地方接了一小句。
+bunny|Iris sets Hop on her lap and sings a song she made up. She sings that Hop has two brown ears. She sings that Hop has four soft feet. Then she stops because she can't think of the next part. Pop is folding a cloth beside her. He looks over at Hop and waits for a moment.
+sheep|Iris starts the song again. She sings about both ears and all four feet. When she stops, Pop makes up one more line in a soft voice. He sings that Hop has a round little nose. Iris looks down at the nose. It is round, and she can feel the soft cloth under her finger.
+bunny|1|Can we sing that part again?
+sheep|2|Yes. I'll wait for you to start.
+bunny|Iris starts again with the line about the ears. Pop lets her sing the line about the feet. Then they both sing the line about the nose. Iris makes her voice softer at the end. Pop sings softly, too. Iris can hear two voices at once, even when neither voice is loud. Hop stays right in her lap.
+sheep|Pop puts the cloth away and sits next to her. Iris bends close to Hop and sings the line about the ears very softly. Pop waits. Iris moves one of Hop's feet in the air when she sings about his feet. Then she touches her own nose while Pop sings the last line back to both of them.
+bunny|Iris sets Hop on the rug. She gives him a little pat where his ears meet his head and gets up for a drink of water. On her way to the kitchen, Pop sings the line about the round nose one last time. Iris can still hear it from the door, so she sings the last word with him.
+@真的兔子来了|艾丽丝抱着小跳看邻居家的真兔子，发现两只兔子有不一样的地方。
+bunny|Iris takes Hop next door with Pop. Their neighbor May has a pet rabbit named Dot. Dot is sitting in a low pen on the grass. May brings a small chair close to the pen so Iris can sit beside it. Iris keeps Hop on her lap. She can see two long ears through the side of the pen.
+sheep|Dot lifts her nose and moves it very quickly. Iris looks down at Hop. The toy's round nose stays right where it is. Dot takes a few small hops to a corner of the pen. Iris turns her head to keep looking at her. Hop's feet stay flat on Iris's knees. Iris holds him a little closer.
+bunny|1|Dot moves her nose by herself.
+sheep|2|Yes. Let's sit quietly and watch her.
+bunny|Iris keeps her chair still. Dot comes over to the side of the pen again. May puts a small piece of leaf inside for Dot to eat. Dot takes it and sits back to eat it. Iris puts one empty hand near Hop's mouth and pretends to give him a leaf, too. Hop waits in her lap like always.
+leaf|Dot finishes her leaf and goes to a piece of shade in the pen. Iris gives the real rabbit a little wave from her chair. She turns Hop around and lifts one soft paw to wave for him, too. May waves back. Then she and Pop watch Dot put both ears back and settle down on the grass.
+bunny|On the way home, Iris tells Hop what she saw. She holds him up so Pop can see his still little nose. Pop holds his own nose still for a moment and makes Iris laugh. Then Iris puts Hop back in the bend of her arm. She can carry him home while Dot stays next door in her own little home.

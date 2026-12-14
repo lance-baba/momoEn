@@ -1,0 +1,65 @@
+森妮洗洗擦擦|Pre-A1|duck|room|跟小鸭森妮和爸爸一起洗手、擦干和收拾，听懂湿、干、里面和外面。
+@大拇指也来洗|森妮的手心全是泡泡，可两根大拇指还没有洗到。
+duck|Sunny is a little duck. She just came in from playing in the yard. Dad is ready to make lunch with her, so he helps her stand at the sink. Sunny puts her hands under the warm water. Dad gives her some soap. Sunny rubs one palm over the other until she can see little white bubbles in the middle.
+raindrop|Sunny turns her hands over. She has white bubbles on both palms. There is a clear little spot on the side of each hand, right by her thumb. She puts her two thumbs up to show Dad. When she rubs her palms together again, the two little spots stay clear. Dad holds up one of his own thumbs.
+duck|1|My thumbs have no bubbles.
+raindrop|2|Give each one a little turn.
+raindrop|Dad wraps one hand around his thumb to show her how. Sunny puts her right hand around her left thumb and turns it a little. Soap goes all the way around. Then she puts her left hand around her right thumb. There are white bubbles on that thumb now, too. She rubs between her fingers before she rinses.
+towel|Dad turns the water on again. Sunny puts both hands under it. The bubbles slide down into the sink. Sunny turns her palms to face up, then down. She gives her thumbs a little turn in the water, too. When all the bubbles are gone, Dad turns the water off and brings the towel close to her.
+duck|Sunny pats her hands with the towel. She dries around one thumb, then the other. At the table she picks up her spoon with her clean hand. Dad puts his clean hands beside her hands. Their palms are dry, and all their thumbs are clean. Sunny holds two thumbs in the air before she takes a bite.
+@浴盆里的小瀑布|森妮把小杯子翻过来，听到浴盆里有水咕嘟响。
+bowl|It is bath time. Dad sits right by Sunny while she plays in the tub. There is a little yellow cup in the water. Sunny holds it with the open side up and puts it under. The water fills it. She lifts it and lets the water go back into the tub. It makes a soft sound, like rain.
+cup|Sunny turns the cup over so the open side faces down. She pushes it straight into the water. It wants to come back up. Dad helps her hold it for a moment. Then she turns the cup a little, and big bubbles come out of the edge. They make a sound right by her hand. Sunny turns her head to listen.
+cup|1|Where did those bubbles come from?
+bowl|2|There was air in your cup.
+cup|Sunny lifts the cup all the way out. She can see right inside it now. She turns it over and pushes it down the same way. Then she holds it still while Dad counts slowly to two. She tips the cup to one side. The big bubbles come up again. Sunny can hear them without putting her ear close.
+bowl|Dad holds a washcloth in the water beside the cup. Sunny fills the yellow cup with water one last time. She pours a little over the top of the cloth and watches it run down the sides. Then Dad helps her wash her arms with the soft cloth. Sunny holds them out, one arm and then the other.
+towel|Dad takes the cup out of the tub first. Sunny stands carefully with his hand close, and he wraps her in a dry towel. She can still hear the last drops fall from the yellow cup into the tub. They sound like very slow rain now. Dad sets the cup upside down where it can dry until the next bath.
+@泥点走到哪儿|森妮的雨靴踩了泥，爸爸和她一起把靴子洗干净。
+boot|Sunny has come in from a walk with Dad. She takes off her rain boots by the back door. There are little bits of mud on the bottom of both boots. One bit drops onto the floor. Dad puts down an old towel. Sunny moves the two boots onto the towel and looks for more bits that might fall.
+raindrop|Dad brings a shallow pan of water and a soft brush. Sunny puts one boot beside the pan and holds it with both hands. Dad dips the brush in the water. He wipes the bottom of the boot with it. Brown water drips into the pan, and most of the bottom turns yellow again. One brown spot stays in a little line.
+boot|1|There's mud in this line.
+brush|2|Let's brush right along the line.
+brush|Dad goes along the line with the end of the soft brush. Sunny turns the boot just enough to see it. The bit of mud comes out and goes down into the pan. They do the same thing with the second boot. Sunny does a little brushing with Dad's hand close to hers. The water in the pan gets darker.
+towel|Dad takes the pan away. Sunny wipes the clean boots with a dry corner of the old towel. She puts them upright so she can see both toes. There are a few wet marks on the towel. The floor around it stays dry. Dad puts a clean mat next to the door where the boots can sit while they dry.
+boot|Sunny picks up one boot in each hand. She sets them on the mat with both toes pointing toward the yard. Dad carries the old towel to the sink. Sunny looks out the window at the mud. She has dry feet now. The next time she goes outside, she will have two clean boots ready at the door.
+@袖口里面也要晾|森妮的袖口湿了，可外面看起来已经干了。
+shirt|Sunny helps Dad rinse a cup at the sink. One sleeve of her shirt comes down while she holds the cup. The end of the sleeve gets wet. Dad turns off the water. Sunny looks at the outside of her sleeve, then touches it to her arm. It feels cold inside. Dad helps her take off the wet shirt and put on a dry one.
+shirt|They lay the wet shirt on a clean towel, with the wet sleeve flat. Sunny presses it with her hand. A small wet mark shows up on the towel. The outside of the sleeve looks drier now. Sunny puts one finger into the opening and touches the inside. That part of the cloth is still wet and cool.
+shirt|1|It's wet inside, too.
+towel|2|We can turn the sleeve out.
+shirt|Dad holds the shirt open. Sunny puts her hand down one sleeve and takes hold of the end where it is wet. She pulls it back through the shirt. Now the inside of the wet sleeve is on the outside. She looks at both sides. There is a dark little ring where the water is still in the cloth.
+towel|Sunny puts the sleeve on a dry place on the towel. She pats it one time, then pats it again. The towel takes up some of the water. Dad hangs the shirt over the back of a chair with the sleeve out so air can get to it. Sunny walks past the chair without touching it while she and Dad have lunch.
+shirt|After lunch, Sunny touches the end of the sleeve again. The dark ring is gone, and the cloth feels dry. Dad helps her pull the sleeve back the way it goes. Sunny folds the dry shirt with Dad and puts it away. At the sink, she pushes up both sleeves of the shirt she is wearing so they stay out of the water.
+@两条毛巾分开晾|两条湿毛巾叠着挂，森妮发现夹在中间的地方很难干。
+towel|Sunny and Dad use two small towels to dry their hands before lunch. Sunny hangs her green towel on the bar by the sink. Dad puts his white towel over the green one. After lunch, Sunny comes back to the sink. She feels the end of the green towel. It is still wet where the other towel is on top.
+duck|Dad lifts the white towel a little. Sunny puts her finger on the end of it. That towel is wet on the inside, too. Sunny pulls the green towel out from under the white one. She holds it by two corners. It is wide when it is open. Dad moves his white towel across the bar until there is room.
+towel|1|Can mine hang beside yours?
+duck|2|Yes. Leave a little space.
+towel|Sunny puts her green towel on the free part of the bar. Dad keeps the white towel at the other end. They look at the two open towels. There is a little line of air between them. Sunny puts her hand in the space without touching either towel. Then she takes her hand away and goes back to the kitchen.
+sun|Later a bit of sun comes across the floor. Sunny and Dad come back to see how the towels feel. She touches the green towel near its bottom edge. That edge is dry. She checks where the white towel was before. The green towel feels dry there, too. Dad feels both ends of his white towel, then nods to her.
+towel|After dinner, Sunny washes her hands again. She reaches for the green towel. This time she opens it wide when she puts it back on the bar. Dad puts his white towel on the other end. Sunny shows him the little space in the middle. You can see the bar through the space, even with both towels hanging there.
+@镜子里的两排牙|森妮用镜子照照，发现上面和下面都有一排牙要刷。
+brush|Sunny stands with Dad at the sink before bed. There is a small blue toothbrush waiting in a cup. Dad puts a little toothpaste on it. Sunny opens her mouth wide. She can see her bottom teeth in the mirror, but her top teeth are behind her lip. Dad stands beside her so she can see his face in the mirror, too.
+duck|Dad smiles with his lips open. Sunny can see two rows of his teeth. She tries making the same face. Now she can see her top teeth and her bottom teeth. Sunny puts the brush against her bottom teeth first. Dad helps her make small moves while she looks at the blue handle in the mirror. They go slowly from one side to the other.
+brush|1|Now I see my top teeth.
+duck|2|Let's brush those, too.
+brush|Dad helps Sunny bring the brush up to the top row. They start on one side and move across to the other. Sunny can feel where the soft brush goes even when she can't see the back teeth. Dad takes a turn to reach those. After they finish all the little places, Sunny takes the brush out and spits into the sink.
+cup|Sunny holds the toothbrush under the water while Dad turns the tap on. The little bit of toothpaste on the brush washes away. Sunny shakes the brush once over the sink. Dad turns the tap off. She puts the brush back in its cup with the blue handle down. The top of the brush sticks up high so it can dry.
+duck|Sunny smiles at Dad in the mirror once more. He smiles back and hands her a clean cloth to pat her chin. She takes one more look at the cup before she goes. She can see the top of her brush waiting there. Tomorrow she can open her mouth wide again and find both rows all by herself.
+@一条布洗，一条布擦|水滴刚擦开，桌面怎么还亮亮的？森妮试着换一条布。
+table|Sunny and Dad have finished lunch. They carry their plates back to the sink. Sunny sees a little line of water on the table that came from her cup. Dad brings a wet cloth for wiping the table and a dry cloth for later. Sunny puts both cloths down on a clear part of the table where she can reach them.
+towel|Sunny takes the wet cloth first. She wipes the ring where her bowl sat. The ring goes away, but the place looks shiny. She wipes the line of water next. Now the shiny place looks bigger than it did before. Sunny pushes the wet cloth back the other way. The thin layer of water moves right along with it.
+table|1|This part is still wet.
+towel|2|Let's try the dry cloth now.
+towel|Dad helps Sunny put the wet cloth by the sink. Sunny opens the dry cloth and lays it right over the shiny place. She presses down with both hands. When she lifts the cloth, she can only see one little drop near the edge. She puts a dry corner of the cloth on that drop, and the drop is gone.
+table|Dad helps her look across the table from one end. The shiny line is gone, and the whole table looks dry. Sunny puts the dry cloth next to the wet one. She touches a corner of the first cloth and a corner of the second. Both feel damp now. The water that was on the table is in the second cloth.
+towel|They hang both cloths up by the sink with room between them. Sunny goes back to the table with a big piece of paper. Dad brings two crayons so they can draw together. Sunny lays the paper over the place where her cup was. The paper is still dry when she turns it over to draw on the back.
+@藏在指头边的蓝色|森妮画完画去洗手，指头边还留着几道蓝色。
+duck|Sunny paints with blue paint at the table. Dad spreads out a big piece of paper so she can use her fingers. When Sunny is done, she puts her clean hand up and asks Dad to help with the other one. He shows her the sink. She walks there with the blue fingers up where she can see them.
+raindrop|Warm water runs over Sunny's fingers. Most of the blue goes down the sink. Dad helps Sunny rub her hands with soap. She rinses them and then holds up the hand she used to paint. There are still two tiny lines of blue close to her nails. The rest of that hand is clean and looks like her other hand.
+duck|1|I see two little blue lines.
+brush|2|We can use the soft brush.
+brush|Dad brings a clean soft nail brush. Sunny puts her two fingers out. Dad moves the brush over the first line once or twice. Sunny rinses her finger again. The blue line has gone away. Sunny holds the brush for the other finger and makes two little moves with Dad's hand there to help her. She rinses one more time.
+towel|Dad turns off the water. Sunny pats both hands dry and opens them wide. The small blue lines are gone from her fingers. Dad rinses the brush and puts it where it can dry. Then they go back to the table. On the paper Sunny can see the wide blue marks that she made with all four fingers.
+duck|The paper is still a little wet, so Dad lifts it by the corners to set it out to dry. Sunny uses one clean finger to show Dad where her hand went first. She keeps the finger just above the blue paint and makes the same little move in the air. Dad follows it with his finger, too.

@@ -1,0 +1,76 @@
+晚安，芬恩熊|A1|bear|night|芬恩熊在家人陪伴下把傍晚的小事慢慢做完，听几句软软的话，就能安心休息。
+@小小的温毛巾|一天玩完了，芬恩学着用一条温毛巾慢慢洗脸，再跟爸爸道晚安。
+bear|Finn Bear comes in from the yard with Dad. He has a little dirt on one cheek and a dry mark on the end of his nose. Dad asks if he would like a clean cloth before bed. Finn has washed his face many times, but today he wants to hold the cloth by himself from the very start.
+towel|Dad gives Finn a little square cloth from the shelf. It feels light and dry in his hands. They go to the sink. Dad puts a small bowl down low where Finn can reach it. He adds a little warm water, then tests it with his finger. Finn tests it with the back of one hand. It feels warm without being hot.
+towel|1|Can I put the whole cloth in?
+bowl|2|Yes. Then lift it over the bowl so the water can go back in.
+bowl|Finn puts the cloth in. The outside floats up for a moment, then the middle gets wet and goes down. When he lifts it, water runs out of all four corners. He holds it over the bowl and waits for the long lines of water to turn into drops. Dad shows him how to press the cloth between two hands.
+bear|Finn puts the warm cloth against his first cheek and holds it there. Dad tells him he can leave it for a moment and take one slow breath before he moves it. Finn breathes in and out. His cheek feels a little cooler when the cloth comes away. He turns it over to find a clean part for the other side.
+towel|At the end, Finn uses one small corner on the end of his nose. He can feel it tickle a little. Dad has a dry towel ready. Finn pats his face once with it, then takes it away. The dirt is gone from his cheek, and the soft place under his nose is dry.
+bear|1|Can we leave the cloth here to dry?
+towel|2|Let's put it flat on the rail. It will dry better there.
+towel|They spread the little square over the low rail beside the sink. One part hangs down in front and another part hangs down at the back. Finn pushes a corner flat with two fingers. Dad pours the water out of the bowl. They leave it upside down near the sink, where it will also dry by morning.
+bowl|Dad asks Finn where he wants to keep the bowl tomorrow, once it is dry. Finn looks at the low shelf by the door. There is a place just big enough beside his comb. He likes that he could get the bowl off that shelf himself. Dad can put in the water when it is time to wash.
+bed|In bed, Finn touches his cheek. It is cool and clean. He puts his head on the pillow. Dad asks if he would like to wash his face the same way tomorrow. Finn gives a little nod. He can still remember the warm cloth and the way the drops went back into the bowl. Dad covers him gently, and the day comes to an end.
+@走廊里的慢脚步|芬恩去看刚搬来的姨妈睡得好不好，也找到夜里最轻的一种走法。
+bear|Aunt Lou is visiting Finn Bear and Dad. She came on a long bus ride and has been up since early morning. After dinner she goes to the small room at the end of the hall. Dad says she wants to lie down with a book. She might fall asleep before she gets to the next page.
+book|Finn has a card he made for her. He puts it on a flat part of his hand and walks toward her room. Halfway down the hall, the floor makes a small squeak. Finn stops. He has heard it many times during the day, but tonight the house is so quiet that the sound seems bigger.
+bear|1|Do you think I woke her up?
+book|2|Let's wait here a second and see what we hear.
+chair|They stand in the hall without moving. The room at the end stays quiet. Dad walks up beside Finn. This time he puts the front of each foot down before the back. There is one little sound by the wall, but it is much softer than the squeak in the middle. Finn looks at Dad's feet and tries it.
+shoe|Finn moves very slowly along the edge near the wall. He can feel where the floor is flat. He feels the front of his foot touch, then the rest of it. He keeps the card flat on his hand. One corner brushes his shirt. It makes the smallest sound of all. He stops when he gets to Aunt Lou's door.
+book|There is a little light under the door, but no voice comes out. Finn looks at Dad. Dad points to the small table in the hall. Finn could leave the card right there, where Aunt Lou can see it when she comes out in the morning. Finn puts it on the table with the drawing side up.
+chair|Finn wants Aunt Lou to know it is for her. He asks Dad how to write her name. Dad shows him with a finger on the wood of the table. Finn uses the pencil he made the card with. He writes the name right above the drawing, then leaves the pencil on the table beside the card.
+bear|1|Can I tell Aunt Lou what's on the card tomorrow?
+book|2|Yes. She'll have time to listen after breakfast.
+chair|On the way back, Finn makes no sound by the wall. Dad walks next to him with one hand on the rail. When they reach the place that squeaks, Finn leaves enough room so they can both pass without stepping on it. Dad points to the door of Finn's room. They listen one last time from there.
+bed|Finn gets into bed. He thinks of Aunt Lou finding the card on the table. In the picture, two bears are sitting side by side on a bus. There is a free seat next to one of them. Tomorrow Finn can tell her which seat he saved for her. Now he lets both feet rest on the soft part of his bed.
+@旧被子上的一块布|爸爸拿出一床旧被子，芬恩在摸不同的布时听到一个很短的家中故事。
+blanket|Finn Bear has one blanket on his bed. The night is a little colder than usual, so Dad brings a second blanket from the big cupboard. It is made from many pieces of cloth. Some pieces feel smooth and others have very small lines on them. Finn spreads a folded end over both of his knees.
+bear|There is one bright green piece close to his left hand. He rubs it with his thumb. Dad tells him the piece came from a shirt Aunt Lou wore when she was little. It was a shirt she could wear in the garden because it was already old. Finn holds the cloth close. He can still see part of a small button hole.
+blanket|1|Did she ever sleep in that shirt?
+bear|2|Once, after she helped to pick beans all afternoon.
+blanket|Dad says he was in the garden with Aunt Lou that day. Their basket was small, so they took the beans into the house two times. After the second trip, Aunt Lou sat on a low step to take off one shoe. She put her head on her hands and fell asleep before she took off the other shoe.
+shoe|Finn asks if someone took the other shoe off for her. Dad says their own dad came and sat down next to her. When Aunt Lou opened her eyes, he asked if she wanted to go inside or sleep a little longer in the warm place. She took off the second shoe and went inside with him.
+blanket|Finn looks for another piece that has a story. His fingers find a small square of blue. It is soft at the edges. Dad says that cloth came from a pillowcase that Finn slept on when he was a baby. Finn cannot remember the pillowcase. He can feel how soft it was, though, even now.
+bear|1|Could I keep the blue bit near my hand?
+blanket|2|Yes. I'll turn the blanket until you can reach it.
+blanket|Dad turns it so the soft blue piece is by Finn's hand. The green piece is down near his feet. Dad sits at the foot of the bed and smooths out that part, too. Finn leaves the edges of both covers a little loose so he can move one foot farther out if he gets too warm.
+pillow|Finn runs two fingers across the blue piece one more time. It feels almost like the pillow under his head. Dad tells him that there will be more stories in the blanket whenever he wants to find them. Tonight there is time for one more slow breath. Finn closes his eyes while Dad puts one hand on the green piece.
+@做完一半的木船|芬恩想睡前把木船拼完，爸爸陪他把剩下一步放到明早。
+boat|Finn Bear has a small wooden boat to make with Dad. It came in a box with a hull, two short sticks, and one sail. They put the hull on the table before dinner. After dinner Dad helps Finn put a stick in the top. The sail can go over it, but they have not put the sail on yet.
+clock|The clock in the hall makes one quiet sound. That is how Finn knows they should start getting ready for bed. He keeps holding the sail in his hand. He wants to see what the boat will look like when it is finished. At the same time, he can feel his head getting heavy when he looks down.
+boat|1|Will we have time to put this on tonight?
+clock|2|We can save that bit for the morning. I'll be here to help.
+box|Finn worries that the small sail might get lost if they leave it on the table. There are other things there, including a towel and the book Dad has just put down. Finn brings the box back over. The boat fits inside, but the stick stands up higher than the top. He does not want to pull it out again.
+boat|Dad finds a low shelf with no other things on it. He takes the boat there. Finn takes the sail and lays it beside the hull. Then he puts the spare stick next to it. The three things are right where he can see them if he stands by the shelf. Dad asks if he wants to put the little box there, too.
+box|Finn puts the box under the front end of the shelf, where it will be easy to get in the morning. Then he moves to the side to look at the boat as if it were already in the water. It stands very still. He tells Dad it is waiting at the edge of a pond. Dad sits down by the shelf to see it from there.
+boat|1|What do boats do when it's dark?
+bed|2|Some boats stay close to the bank until morning.
+book|Dad takes Finn's book to his room, and Finn comes along. As Dad reads, Finn notices there is a little boat in one of the last pictures. It has its sail rolled up. He does not have to see the boat in the daytime to know that it will be there when the town wakes up in the story.
+bed|When Dad closes the book, Finn is ready to put his head down. He lets his hands rest on top of the covers, one a little higher than the other. He thinks of his boat sitting high and dry on the shelf. In the morning he and Dad will have fresh eyes to see where to put the sail.
+@门口的一声轻哼|爸爸今晚晚一点回家，露姨陪芬恩听着安静的屋子等一等。
+bear|Finn Bear is spending the evening with Aunt Lou. Dad is bringing a bag of things to a friend across town. He said he might come in after Finn was ready for bed. Finn knows Dad sometimes hums a little tune when he puts his keys on the hook. He would like to hear it before he falls asleep tonight.
+chair|Aunt Lou sits in the chair by the window. She has a book in her lap but she can talk a little before she reads it. Finn asks if she knows Dad's tune. She hums three soft notes. Finn can tell the tune she knows is the same one. He hums the last note with her.
+bear|1|What happens if I'm already asleep when he gets back?
+book|2|He can leave you a little hello to find in the morning.
+chair|Finn asks what kind of hello someone could leave without talking. Aunt Lou says Dad could put his hand down on a piece of paper and draw around it. In the morning Finn could put his own hand inside the shape. But paper can sound very loud at night, so Aunt Lou offers to put it down on the hall table now.
+book|They leave a soft pencil beside the paper. Aunt Lou comes back and sits down in her chair. Finn lies still on his bed and listens. A car passes outside, but it keeps going past their door. The house is quiet again. Aunt Lou turns a page with one finger and rests her whole hand on it so it stays flat.
+chair|Aunt Lou tells Finn she wrote a few words in the top right corner of the paper. Dad will be able to read them from where he hangs his keys. They just ask for one hand on the paper. The rest of the sheet is blank, so Dad can choose how to set his hand down.
+bear|Finn is getting warmer under the blanket. He asks if he has to stay awake to listen for Dad. Aunt Lou says the hello will work whether he sleeps or keeps his eyes open for a little while. Finn shuts his eyes to see how it feels. The room sounds almost the same when he does.
+bear|1|Can you hum the first note again?
+book|2|Yes. I'll do it very softly from here.
+bed|Aunt Lou hums one note. Finn does not hum back this time. He puts his head in the wide part of the pillow. Down the hall, there is a small sound at the front door. Dad puts his keys on the hook. He sees the pencil at once and leans down to draw his hand on the paper.
+bear|By then Finn is asleep. Aunt Lou goes down the hall and asks Dad to come over to the open door for a moment. They can see Finn's two hands resting on the bed. Dad does not need to wake him. He leaves the paper on the table. His hand is open in the picture, ready for the morning hello.
+@把一件好事留给明天|芬恩跟爸爸把最想记住的一件小事放进碗里，等早上再打开。
+bowl|Finn Bear brings a small empty bowl to the table after dinner. He has one smooth stone from the yard in his hand. He puts it down beside the bowl. It is the stone he and Dad sat by while they watched Aunt Lou's bus go past the corner earlier that day. He would like to remember that part of the afternoon.
+rock|Dad remembers the way Aunt Lou gave them a little wave through the window. Finn remembers the sound the bus made as it went away. He asks Dad which part is the real thing to remember. Dad says they can begin with one part and see if the other part comes back when they think about it.
+bear|1|Can we leave the stone in the bowl for breakfast?
+bowl|2|Yes. Let's give it one small place to wait.
+rock|Finn holds the stone a little way above the bowl. When he lets it drop, it makes a click louder than he expected. He takes it out. He gets a small clean cloth and sets it in the bottom of the bowl before he puts the stone in again. This time the stone lands without any click at all.
+chair|Dad sits down at the table. He asks Finn if there is a sound from the day he would like to leave in the bowl, too. Finn thinks of the bus first. Then he remembers the soft sound of Aunt Lou turning a page. He thinks he can remember both sounds when he takes the stone out in the morning.
+bowl|They decide to put the bowl on the low shelf so they can use the table for breakfast. Finn brings it over with one hand on each side. The stone moves just a little on the cloth as he walks. When he has set it down, he turns the bowl until the corner of the cloth points toward his chair.
+bear|1|Will you tell me what you remember when we get it down?
+bowl|2|Yes, and I'll listen to the part you remember.
+bed|Finn goes to his room and gets into bed. He puts one arm out from under the blanket. Dad turns his chair a little so it faces the bed. Finn asks if they can be quiet for a while before the lights go down. He wants to hear how the room sounds when neither of them has to say anything more.
+moon|There is just a small sound from the chair when Dad gets up. Finn hears him go to the door, then stop. He knows where the bowl is and where his chair will be in the morning. He will have time to take the stone out with Dad after he wakes up. His arm goes back under the blanket, and all of him is ready to rest.

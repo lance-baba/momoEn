@@ -120,6 +120,14 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
  new=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact)
  assert len(catalog)==720
  new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,16)
+ assert len(catalog)==870
+ new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,17)
+ episode_ids={row[1]:k for k,row in enumerate(catalog)}
+ chain_keys=[
+  ['v16-2e-01','v17-2d-01','v17-2e-01','v17-2f-01'],
+  ['v16-3e-01','v17-3d-01','v17-3e-01','v17-3f-01'],
+ ]
+ story_chains=[[episode_ids[key] for key in keys] for keys in chain_keys]
  for g,q in enumerate(groups):
   q.extend(k for k in range(start,len(catalog)) if catalog[k][4]==g)
   q.sort(key=lambda k:catalog[k][5])
@@ -143,21 +151,24 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
  safe around soft hard dark early late music bright square
  stone small short after before strong color silent""".split()
  used = Counter()
+ legacy_index={key:[entry for entry in pool if entry[0]<870] for key,pool in index.items()}
+ v15_index={key:[entry for entry in pool if entry[0]<720] for key,pool in legacy_index.items()}
+
  for k in range(start,len(catalog)):
   _,key,_,_,g=catalog[k][:5]
+  story_index=v15_index if k<720 else legacy_index if k<870 else index
   if key in focus:
    word=focus[key]
   else:
    words=set(re.findall(r'[a-z]{4,}', ' '.join(row[1].lower() for row in lessons[k][1:])))
-   candidates=[w for w in core if w in words and any(id!=k for id,_ in index[g,w])]
+   candidates=[w for w in core if w in words and any(id!=k for id,_ in story_index.get((g,w),()))]
    if not candidates:
-    candidates=sorted(w for w in words if any(id!=k for id,_ in index[g,w]))
-   word=min(candidates,key=lambda w:(used[g,w],-len(index[g,w])))
+    candidates=sorted(w for w in words if any(id!=k for id,_ in story_index.get((g,w),())))
+   word=min(candidates,key=lambda w:(used[g,w],-len(story_index[g,w])))
    used[g,word]+=1
-  pool=index[g,word]
-  if k<720:pool=[p for p in pool if p[0]<720]
+  pool=story_index[g,word]
   by_length=lambda p:len(lessons[p[0]][p[1]+1][1])
   line=min((p for p in pool if p[0]==k),key=by_length)
   other=min((p for p in pool if p[0]!=k and clip(*p)[3]!=clip(*line)[3]),key=by_length)
   tasks.append(['听故事里的 '+word,word,clip(*line),clip(*other)])
- (root.parent/'studio.js').write_text('var studio='+compact(studio)+',shelf='+compact(shelf[:len(SERIES)]+EXTRAS+shelf[len(SERIES):]+new)+',sections='+compact(sections)+',textOnly='+compact(text_only)+',storyIntros='+compact(intro)+';')
+ (root.parent/'studio.js').write_text('var studio='+compact(studio)+',shelf='+compact(shelf[:len(SERIES)]+EXTRAS+shelf[len(SERIES):]+new)+',sections='+compact(sections)+',textOnly='+compact(text_only)+',storyIntros='+compact(intro)+',storyChains='+compact(story_chains)+';')
