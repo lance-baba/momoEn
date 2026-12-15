@@ -30,7 +30,7 @@ coat two|Eight green jackets climbed aboard. Behind them came the art club, thre
 clock high|The captain held up his stopwatch as he passed Elena. Three minutes and twelve seconds, he said. And exactly twelve balls.|队长经过时向埃琳娜举起秒表。三分十二秒，他说。正好十二个球。
 bag low|For the first time all year, Elena had to move her guitar off the seat beside her.|这一年来，埃琳娜头一次得把吉他从旁边座位上拿走。
 
-r3-14|最后一站之后|station|bus|车上坐满了一次就够了吗？两位朋友决定把真正有用的发现带给学校。
+r3-14|最后一站之后|station|bus|这回校车坐满了。一次满座，能让学校留下这班车吗？
 clock near|The following Monday, Jay and Elena brought their passenger count to the school office. They expected a quick decision about the bus.|下周一，杰伊和埃琳娜把乘客人数报给学校办公室。他们以为马上会有决定。
 book low|Instead, the principal asked a question. How many of those students would still take the bus on a sunny day?|校长却问了个问题。如果天气晴朗，那些学生里还有多少会坐车？
 sun high|Jay thought about his bike. He knew exactly what he'd do if the sun came out. He'd ride home along the river.|杰伊想到了自行车。他很清楚要是出太阳，自己会沿河骑车回家。

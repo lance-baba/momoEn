@@ -1,38 +1,38 @@
 妮娜和乔姨坐小火车|A1|cat|station|跟着妮娜在车站等候、上车、看窗外，听懂出行顺序和简短对话。
 @长椅空出一小块|妮娜和乔姨在车站等车，把长椅腾出一个可以坐下的位置。
-cat|Nina is a little cat. She is at the train station with Aunt Jo. They are going to see Uncle Ben, who lives two stops away. Nina has a bag with a book in it. Aunt Jo has a bag with a snack in it. The train is not here yet.
-chair|They sit on a long bench next to the wall. Nina puts her bag on the bench. Aunt Jo sits beside her. A man comes with a little girl. The girl is looking for a place to sit. There is an empty part of the bench between Nina's bag and the wall.
+cat|Nina is a little cat. She is at the train station with Aunt Jo. They're going to see Uncle Ben, who lives two stops away. Nina has a bag with a book in it. Aunt Jo has a bag with a snack in it. The train isn't here yet.
+chair|They sit on a long bench next to the wall. Nina puts her bag on the bench. Aunt Jo sits beside her. A man comes with a little girl. The girl is looking for a place to sit. Between Nina's bag and the wall there's a little bit of bench left.
 bag|Nina sees the girl try to climb up. She can only get one knee on the bench. The bag is in the way of her other knee. Nina picks up her bag. She holds it close and puts it on her lap. The girl gets both knees on the seat and turns to sit down.
 cat|1|Is that enough room?
 chair|2|Yes. Now she can sit with us.
-book|The girl looks at Nina's bag. A corner of the book sticks out. Nina takes the book out and opens it on her lap. There is a bird on the first page. The girl points to the bird. Nina turns the page slowly. They see a tree and a little house on the next page.
-train|The train comes in slowly. Aunt Jo stands up, and the girl stands up with her dad. Nina closes the book and puts it back in her bag. There is nothing left on the bench. The next person who comes will have room to sit. Aunt Jo takes Nina's hand and they go to the train.
+book|The girl looks at Nina's bag. A corner of the book sticks out. Nina takes the book out and opens it on her lap. There's a bird on the first page. The girl points to the bird. Nina turns the page slowly. They see a tree and a little house on the next page.
+train|The train comes in slowly. Aunt Jo stands up, and the girl stands up with her dad. Nina closes the book and puts it back in her bag. There's nothing left on the bench. The next person who comes will have room to sit. Aunt Jo takes Nina's hand and they go to the train.
 @两个人面朝同一边|上一回车窗里一闪而过的湖，这回妮娜想和乔姨一起看见。
 train|Nina and Aunt Jo get on the train. There are lots of empty seats. Nina sits by a big window. Aunt Jo sits in the seat across from her. Nina can see Aunt Jo's face. The train starts to move, and trees pass the window one by one. Nina wants to see the little lake today.
 tree|Last time they saw the lake for just a moment. It was between two trees. Nina looks for it again. Aunt Jo points to another window a little farther down. From that window they will see between the trees before the train goes past them. There are two empty seats next to that window.
-chair|The train comes to the first stop. Nina takes Aunt Jo's hand while they walk down the aisle. Nina slides into the seat next to the new window. Aunt Jo sits down right beside her. Both of them face the same way. They can see the same trees now, even before the train starts again.
+chair|The train comes to the first stop. Nina takes Aunt Jo's hand while they walk down the aisle. Nina slides into the seat next to the new window. Aunt Jo sits down right beside her. Now they're facing the same way. Nina points out a tree. Aunt Jo can see it from her seat, too.
 cat|1|Will the lake be on this side?
 tree|2|Yes. Look just past the next big tree.
 fish|The train moves again. A large tree comes up beside the window. Nina looks past it and sees the bright water. Aunt Jo can see it from her seat too. The train goes by an open part of the field. There are no trees in the way for a while. The lake is wide and blue.
 train|The trees come back. Now the lake is behind them. Nina puts her feet flat on the floor while she sits. Uncle Ben is waiting at the next stop. When the train stops again, Nina tells him about the lake. He holds his hands far apart to ask if it was big. Nina opens her arms wider.
 @书包上的黄带子|两只相似的包放在一起，一根黄色带子帮妮娜找回自己的包。
-bag|Nina and Aunt Jo put their bags under the seat on the train. Nina's bag is blue. Aunt Jo's bag is green. There is a third bag under the next seat. That bag is blue too. Nina can see just the bottom of it. It looks a lot like the bottom of her own bag.
-chair|At the next stop a man in the seat behind them leans down for his bag. Nina leans down too. Uncle Ben will be waiting soon. She reaches for one of the blue bags. Aunt Jo asks her to wait a little. Both blue bags are close to Nina's hand, but one of them is not hers.
-bag|Aunt Jo asks Nina to look at the handle on her bag. There is a little yellow strip of cloth on that handle. Aunt Jo put it there at home. Nina moves one blue bag a little bit. Its handle is all blue. The handle on the other bag has a little yellow strip of cloth.
+bag|Nina and Aunt Jo put their bags under the seat on the train. Nina's bag is blue. Aunt Jo's bag is green. There's a third bag under the next seat. That bag is blue too. Nina can see just the bottom of it. It looks a lot like the bottom of her own bag.
+chair|At the next stop a man in the seat behind them leans down for his bag. Nina leans down too. Uncle Ben will be waiting soon. She reaches for one of the blue bags. Aunt Jo asks her to wait a little. Both blue bags are close to Nina's hand, but one of them isn't hers.
+bag|Aunt Jo asks Nina to look at the handle on her bag. There's a little yellow strip of cloth on that handle. Aunt Jo put it there at home. Nina moves one blue bag a little bit. Its handle is all blue. The handle on the other bag has a little yellow strip of cloth.
 cat|1|Mine has the yellow strip.
 bag|2|Right. You can take that one.
-book|Nina pulls her own bag out. She opens it and sees the book she brought from home. Aunt Jo takes the green bag. The man gets up and takes the other blue bag by its blue handle. All three have their own things. Nina puts the book back and holds her bag by the yellow strip.
+book|Nina pulls her own bag out. She opens it and sees the book she brought from home. Aunt Jo takes the green bag. The man gets up and takes the other blue bag by its blue handle. All three have their own things. Nina slips the book back inside and grabs the handle with the yellow strip.
 train|The train stops again. Nina and Aunt Jo go to the door. Uncle Ben waves from outside. Nina walks up to him and shows him the yellow strip on her bag. He has a bag of his own, with two red strips on it. Nina counts them. The three of them walk out together with their bags.
 @车过小小的山洞|车里灯一直亮着，妮娜和乔姨数着两个山洞等太阳回来。
 train|Uncle Ben meets Nina and Aunt Jo at his station. Today he is coming back to their house with them. Nina shows him a seat by the window. He sits down, and she sits next to him. Aunt Jo sits across from them. They can all see a hill up ahead by the tracks.
-lamp|Uncle Ben points to the lights in the top of the train. They are on even though the sun is out. He tells Nina that the train goes through a little tunnel in the hill. It will be dark outside for a short time. Nina looks at her hands. She can see them well in the light.
-train|The hill gets close. There is a dark hole in the side of it. The train goes in. The sun goes away from the window. Nina can still see her hands. She holds them up, and Uncle Ben holds up his hands too. Aunt Jo puts her hands in the light and gives a little wave.
+lamp|Uncle Ben points to the lights in the top of the train. They're on even though the sun is out. He tells Nina that the train goes through a little tunnel in the hill. It will be dark outside for a short time. Nina looks at her hands. She can see them well in the light.
+train|The hill gets close. There's a dark hole in the side of it. Into the tunnel goes the train. In a blink, the sunlight is gone. Nina can still see her hands. She holds them up, and Uncle Ben holds up his hands too. Aunt Jo puts her hands in the light and gives a little wave.
 cat|1|I can still see your hands.
 lamp|2|Yes. The lights in here are on.
-sun|The sun comes back. The train is out of the tunnel. There is a smaller hill just ahead. Nina keeps her hands up as the sun goes away again. This tunnel is even shorter. Soon there is sunshine all over the side of her seat. Nina puts her warm hands back in her lap.
+sun|The sun comes back. The train is out of the tunnel. There's a smaller hill just ahead. Nina keeps her hands up as the sun goes away again. This tunnel is even shorter. Soon there is sunshine all over the side of her seat. Nina puts her warm hands back in her lap.
 cat|Uncle Ben asks how many times it got dark at the window. Nina holds up one finger for the first tunnel. Then she holds up one more for the second tunnel. When they get home she shows him two tunnels in her book. The train on the page is just coming out into the sun.
 @走到队伍最后边|车门快开了，乔姨和妮娜站到队尾，等车上的乘客先下来。
-train|Nina and Aunt Jo are at the station. Uncle Ben will meet them at the next stop. There are people waiting for the train. It is going to stop with a door right by their part of the platform. Nina sees a space near the front of the line. She stands with Aunt Jo behind everybody.
+train|Nina and Aunt Jo are at the station. Uncle Ben will meet them at the next stop. There are people waiting for the train. It's going to stop with a door right by their part of the platform. Nina sees a space near the front of the line. She and Aunt Jo take their place at the end of the line.
 cat|The train comes up to them slowly. It stops a little farther down than Nina thought it would. Now the door is near the end of the line. The people in front walk toward the door. Nina can see them from where she stands. Aunt Jo holds her hand while they wait.
 bag|The doors open. A woman carrying a big bag gets off first. She needs a little room to turn with her bag. The people in the line stand back and give her room. A boy and his dad get off next. Nina watches them go past. Now the space by the door is empty.
 cat|1|Can we go in now?
@@ -42,23 +42,23 @@ chair|Nina and Aunt Jo find two empty seats. Nina sits near the window. The last
 @不用抱着推车上楼|乔姨带着一辆折好的推车，妮娜发现车站里还有一条平缓的路。
 train|Nina is taking the train with Aunt Jo. After they get off, they will walk to the shop with Uncle Ben. Aunt Jo has a small folding cart. She can put things from the shop in it. Right now the cart is empty. Aunt Jo holds it flat by her side on the train.
 bag|Uncle Ben meets them when the train stops. Aunt Jo opens the cart and puts her bag in it. The wheels are small. They turn easily on the smooth floor. Uncle Ben carries Nina's book and Nina holds Aunt Jo's other hand. They walk along the platform to the way out.
-shoe|There are stairs at the end of the platform. They stop at the bottom. Aunt Jo puts a hand under the cart to see if she can lift it. It is heavier with the bag inside. Nina looks past the stairs. There is a wide path that goes up beside them, with no steps.
+shoe|There are stairs at the end of the platform. They stop at the bottom. Aunt Jo puts a hand under the cart to see if she can lift it. It's heavier with the bag inside. Nina looks past the stairs. Right beside the stairs is a wide path. It goes all the way up without a single step.
 cat|1|Can the wheels go up this way?
 bag|2|Yes. That path goes to the door too.
 bag|Aunt Jo puts the cart down on its wheels. She pulls it up the wide path beside the stairs. Nina and Uncle Ben walk on the same path with her. The cart stays on the ground all the way. At the top of the path, there is a big door to the street.
 apple|Uncle Ben holds the door. Aunt Jo rolls the cart outside. Then Nina holds the door with Uncle Ben until both wheels are through. At the shop they put apples and bread in the cart. After that they all go home on a flat sidewalk. Nina listens to the little wheels go round and round.
 @橙色小杯先坐稳|火车开动时，小杯也跟着晃，妮娜找到让杯底停稳的地方。
-cup|Nina has a little orange cup with a lid. Aunt Jo fills it with water before they get on the train. Nina takes a seat and puts the cup on her lap. Aunt Jo has a bottle in her bag. They are both going to have a drink when it is time for a snack.
+cup|Nina has a little orange cup with a lid. Aunt Jo fills it with water before they get on the train. Nina takes a seat and puts the cup on her lap. Aunt Jo has a bottle in her bag. They're both going to have a drink when it is time for a snack.
 train|The train pulls away from the station. The cup tips on Nina's lap. She puts both hands out to stop it. The lid is still on, and the water stays inside. Nina holds the cup on her lap again. At the first turn the cup tips the other way. Aunt Jo holds the cup with her.
-table|There is a little table by the window. Aunt Jo puts her bottle on the table. She shows Nina a round place on the table that is a little lower in the middle. Nina feels around the edge of this place. The bottom of the orange cup is round too. She puts the cup there.
+table|There's a little table by the window. Aunt Jo puts her bottle on the table. She shows Nina a round dip in the top of the table. Nina runs a finger all the way around the edge. The bottom of the orange cup is round too. She puts the cup there.
 cat|1|My cup fits right here.
 cup|2|Yes. That edge helps it stay.
 train|Nina sits back. The cup stays on the little table as the trees go past. Then the train stops again. Aunt Jo takes the lid off the cup, and Nina has a drink. Aunt Jo has a drink from her bottle. The train starts moving again, and Aunt Jo puts the lid back on the cup.
 bag|Before the next stop Nina picks up her cup. She puts it in the big pocket on the side of her bag. Aunt Jo puts her bottle away too. When they get to Uncle Ben's stop, they carry everything off with them. At his house Nina puts her cup down on a table that stays very still.
 @落在窗边的手套|下车前，妮娜学会回头看看有没有东西还在座位上。
-mitten|Nina has two red mittens. It is cold outside, and she wears them on the way to the train. Once they sit down, Aunt Jo opens Nina's bag. Nina takes off her left mitten. She puts it in the bag. She takes off the other mitten, but puts it on the window ledge.
+mitten|Nina has two red mittens. It's cold outside, and she wears them on the way to the train. Once they sit down, Aunt Jo opens Nina's bag. Nina takes off her left mitten. She puts it in the bag. Off comes the other mitten. This one goes on the ledge by the window.
 train|The train starts to go. Nina puts her hands in her lap. She looks out of the window and sees white snow in the grass. Aunt Jo opens a book about a dog in the snow. They look at all the pictures. Then Aunt Jo closes the book and puts it in the bag.
-bag|Their stop is coming. Nina takes a mitten from her bag. She puts it on her left hand. She looks in the bag for the other one. Aunt Jo helps her look. There is a book and a cup. Nina wiggles the hand that already has a mitten. Her other hand feels cold.
+bag|Their stop is coming. Nina takes a mitten from her bag. She puts it on her left hand. She looks in the bag for the other one. Aunt Jo helps her look. There's a book and a cup. Nina wiggles the hand that already has a mitten. Her other hand feels cold.
 cat|1|Where did I put the other one?
 mitten|2|Let's look around our seats.
 mitten|Nina looks down by her feet first. Aunt Jo looks under the seat. Nina turns to the window. The red mitten is right there on the ledge. Nina picks it up and puts it on her cold right hand. Now both hands have a mitten. Aunt Jo gives her the bag to hold.

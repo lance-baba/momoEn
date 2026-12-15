@@ -59,7 +59,7 @@ boot|No, I just found a nice dry place to play.|不是呀，我只是找了个�
 boot arrive|Here comes the farmer in his socks, looking for his boots.|农夫只穿着袜子，过来找靴子了。
 pig|Now they know who has the biggest feet on the farm!|这下大家知道谁的脚最大啦！
 
-r0-24|长长的午餐桌|cafe|chick|朋友带着午餐来了，小鸡的小桌子却放不下。
+r0-24|长长的午餐桌|cafe|chick|朋友们一个个来了。小鸡的桌子放得下这么多午餐吗？
 table|Chick has a little table, just right for two.|小鸡有张小桌子，刚好够两个人用。
 plate|She puts a plate at each end.|她在两头各放一个盘子。
 duck|Duck comes to lunch with a basket of pears.|小鸭提着一篮梨来吃午饭。

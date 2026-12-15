@@ -318,63 +318,63 @@ var lessons=[
   "下雨啦",
   [
    "rain",
-   "It's raining outside.",
-   "外面在下雨。"
+   "Hear that? It's raining!",
+   "听见了吗？下雨啦！"
   ],
   [
    "boots",
-   "Put on your boots.",
-   "穿上雨靴。"
+   "Time for rain boots!",
+   "该穿雨靴喽！"
   ],
   [
    "splash",
-   "Let's jump in the puddles!",
-   "我们去踩水坑吧！"
+   "Little puddle, little jump.",
+   "小水坑，轻轻跳。"
   ],
   [
    "puddle",
    "Look at that big puddle!",
-   "看那个大水坑！"
+   "看，好大一个水坑！"
   ],
   [
    "splash",
-   "Can you jump over it?",
-   "你能跳过去吗？"
+   "Can you jump all the way across?",
+   "你能一下跳过去吗？"
   ],
   [
    "splash",
-   "Oops, right in the middle!",
-   "哎呀，正好跳进了中间！"
+   "Splash! Right in the middle!",
+   "扑通！正好跳到水坑中间！"
   ],
   [
    "boots",
-   "My boots are all wet.",
-   "我的雨靴全湿了。"
+   "Good thing I wore my boots!",
+   "还好我穿了雨靴！"
   ],
   [
    "rain",
-   "It's still raining.",
-   "雨还在下。"
+   "Here comes more rain.",
+   "雨又大了。"
   ],
   [
    "umbrella",
-   "Let's share my umbrella.",
-   "我们一起撑我的伞吧。"
+   "Scoot over. We can share my umbrella.",
+   "挪一挪，咱俩一起撑伞吧。"
   ],
   [
    "clear",
-   "The rain is stopping.",
-   "雨快停了。"
+   "The rain's letting up.",
+   "雨小了。"
   ],
   [
    "sun",
-   "Here comes the sun!",
-   "太阳出来啦！"
+   "Hello, sunshine!",
+   "你好呀，阳光！"
   ],
   [
    "boots",
-   "Let's take our boots off.",
-   "把雨靴脱下来吧。"
+   "Off come the boots. Drip, drip, drip.",
+   "脱掉雨靴。滴答，滴答，滴答。"
   ]
  ],
  [
@@ -396,8 +396,8 @@ var lessons=[
   ],
   [
    "write",
-   "I need to finish this drawing first.",
-   "我得先完成这幅画。"
+   "I just need to finish this picture.",
+   "我还差一点就画完了。"
   ],
   [
    "mountain",
@@ -407,37 +407,37 @@ var lessons=[
   [
    "mountain",
    "A mountain with snow on top.",
-   "一座山顶有雪的山。"
+   "一座山，山顶上有雪。"
   ],
   [
    "tree",
-   "Why don't you add a tree?",
-   "要不再画棵树？"
+   "How about a tree down here?",
+   "在下面加棵树怎么样？"
   ],
   [
    "tree",
-   "Good idea, I'll put it right here.",
-   "好主意，我把它画在这儿。"
+   "A pine tree! Right by the mountain.",
+   "画棵松树！就画在山脚下。"
   ],
   [
    "write",
-   "There, I'm done!",
-   "好啦，我画完了！"
+   "There. Now it looks like winter.",
+   "好啦。这下有冬天的感觉了。"
   ],
   [
    "bell",
-   "That's the bell.",
-   "下课铃响了。"
+   "There's the bell!",
+   "铃响了！"
   ],
   [
    "return",
    "Here's your pencil back.",
-   "铅笔还给你。"
+   "铅笔还你。"
   ],
   [
    "wave",
-   "Thanks for helping me out.",
-   "谢谢你帮了我。"
+   "Thanks for the tree, too!",
+   "也谢谢你帮我想到了那棵树！"
   ]
  ],
  [
@@ -484,23 +484,23 @@ var lessons=[
   ],
   [
    "library",
-   "I see the library sign!",
-   "我看见图书馆的牌子了！"
+   "There it is! The library!",
+   "看到了！图书馆！"
   ],
   [
    "book",
    "What are you looking for?",
-   "你要找什么？"
+   "想找什么书？"
   ],
   [
    "book",
    "A book about trains.",
-   "一本关于火车的书。"
+   "一本讲火车的书。"
   ],
   [
    "train",
-   "Here's one about steam trains.",
-   "这儿有本介绍蒸汽火车的书。"
+   "Here's one. All aboard!",
+   "这儿有一本。上车喽！"
   ]
  ],
  [
@@ -512,58 +512,58 @@ var lessons=[
   ],
   [
    "collar",
-   "I found a phone number on its collar.",
-   "我在它的项圈上发现了一个电话号码。"
+   "There was a phone number on her collar.",
+   "她的项圈上有个电话号码。"
   ],
   [
    "meet",
-   "An hour later, its owner came to pick it up.",
-   "一小时后，主人来接它了。"
+   "I wondered who was looking for her.",
+   "我想，谁在找她呢？"
   ],
   [
    "dog",
-   "The dog's name was Pepper.",
-   "这只小狗叫佩珀。"
+   "I turned the tag over. Pepper!",
+   "我把名牌翻过来。佩珀！"
   ],
   [
    "collar",
-   "Her name was on the little red tag.",
-   "红色小牌子上写着她的名字。"
+   "That was her name, right there on the little red tag.",
+   "小红牌上写着她的名字。"
   ],
   [
    "phone",
-   "When I called, her owner sounded worried.",
-   "打电话时，主人听起来很着急。"
+   "I called the number. A worried voice answered.",
+   "我拨了那个号码。电话那头的声音很着急。"
   ],
   [
    "home",
-   "I told him she was safe at my house.",
-   "我告诉他，她在我家很安全。"
+   "Pepper's safe, I said. She's at my house.",
+   "我说，佩珀没事，她在我家。"
   ],
   [
    "water",
-   "I gave her a bowl of water while we waited.",
-   "等人的时候，我给了她一碗水。"
+   "I gave her some water while we waited.",
+   "等人的时候，我给她倒了点水。"
   ],
   [
    "dog",
    "She sat down beside me.",
-   "她在我旁边坐下了。"
+   "她挨着我坐下。"
   ],
   [
    "meet",
-   "Then she heard a familiar voice.",
-   "接着，她听到了熟悉的声音。"
+   "Then someone called, Pepper! Her ears went up.",
+   "这时有人喊，佩珀！她一下竖起了耳朵。"
   ],
   [
    "run",
-   "She ran straight into his arms.",
-   "她一下子扑进他怀里。"
+   "It was her owner! She ran right into his arms.",
+   "是她的主人！她一头扑进了他怀里。"
   ],
   [
    "bye",
-   "I waved as they headed home.",
-   "他们回家时，我挥手道别。"
+   "I waved. Pepper wagged her tail all the way home.",
+   "我挥挥手。佩珀一路摇着尾巴回家了。"
   ]
  ],
  [
@@ -615,18 +615,18 @@ var lessons=[
   ],
   [
    "early",
-   "Shall we meet at eight?",
-   "我们八点见好吗？"
+   "Does eight work for you?",
+   "八点方便吗？"
   ],
   [
    "train",
-   "Let's meet outside the station.",
-   "我们在车站外碰头吧。"
+   "Sure. Outside the station?",
+   "行。车站门口见？"
   ],
   [
    "sunday",
-   "Great, see you on Sunday!",
-   "好，周日见！"
+   "See you there on Sunday. Bring your boots!",
+   "周日见。记得带靴子！"
   ]
  ],
  [
@@ -737,22 +737,22 @@ var lessons=[
   [
    "early",
    "I still had ten minutes to spare.",
-   "我居然还剩十分钟。"
+   "我竟然还早到了十分钟。"
   ],
   [
    "phone",
-   "I sent my friend a quick message.",
-   "我赶紧给朋友发了条消息。"
+   "My friend texted me. How's the book?",
+   "朋友发来消息问，书好看吗？"
   ],
   [
    "home",
-   "I'm just around the corner.",
-   "我就在拐角附近。"
+   "So good I missed my stop!",
+   "好看到让我坐过了站！"
   ],
   [
    "book",
-   "Next time, I'll set an alarm before I read.",
-   "下次看书前我要先设个闹钟。"
+   "Next time, I'm setting an alarm.",
+   "下次我得先设个闹钟。"
   ]
  ]
 ]

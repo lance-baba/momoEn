@@ -6,17 +6,17 @@ towel|Mom lifts the boat by the string. Otis puts one hand under the boat. Water
 boat|1|Where can it sleep, Mom?
 turtle|2|On the low shelf by our door.
 boat|Otis holds the towel like a little bag. The boat lies in the middle. Mom walks beside him from the dock to their house. The little shelf is dry under the roof by the door. Otis opens the towel there. Mom lifts the boat out and puts it on the shelf.
-turtle|Mom hangs the towel up inside. Otis stands by the door for one more look. The little boat is still. Its string lies on the shelf beside it. Otis says good night to the boat. Then he steps inside with Mom, and they close the door very softly behind the two of them.
+turtle|Mom hangs the towel up inside. Otis stands by the door for one more look. The little boat is still. Its string lies on the shelf beside it. Otis says good night to the boat. Then he and Mom step inside. They close the door very softly. Good night, little boat.
 @给池边木凳擦擦脚|木凳脚上沾了泥，奥斯和妈妈把它洗净再回家。
-chair|Mom and Otis sit on a short wooden bench by the pond. They watch the last bit of sun on the water. There is a little mud under the bench. Otis gets up and looks. One leg is in the mud. Mom looks down at the other leg. It is dry.
-turtle|Mom pulls the bench back a short way. Its wet leg comes out of the mud. Otis can see where it was. There is a little hole in the ground, right where the leg went in. Mom takes Otis's hand. She shows him a dry place for the bench beside the path.
-bowl|Mom gets a bowl of water from their house. Otis puts an old towel in the bowl. He lifts it out and gives it to Mom. A few drops fall down onto the dirt. Mom holds up one end of the bench. Otis wipes the wet leg while Mom holds it up.
+chair|Mom and Otis sit on a short wooden bench by the pond. They watch the last bit of sun on the water. There's a little mud under the bench. Otis gets up and looks. One leg is in the mud. Mom looks down at the other leg. It's dry.
+turtle|Mom pulls the bench back a short way. Its wet leg comes out of the mud. Otis can see where it was. There's a little hole in the ground, right where the leg went in. Mom takes Otis's hand. She shows him a dry place for the bench beside the path.
+bowl|Mom gets a bowl of water from their house. Otis puts an old towel in the bowl. He lifts it out and gives it to Mom. A few drops fall down onto the dirt. Mom holds up one end of the bench. While Mom holds the bench steady, Otis wipes the leg all the way down to the bottom.
 turtle|1|Is it clean now?
 chair|2|Yes. I can see the wood again.
 chair|Mom lowers the bench. They move it back a little on the dry ground. Otis sits down first. The bench stays still. Mom sits down beside him. The bench is just the right height for their feet to reach the ground. Otis can see the pond just as well from here.
 towel|Otis takes the towel home in the bowl. Mom sets the bowl by the door, where it can dry. From the window they can see the bench on the path. It has four clean feet on dry ground. It will be there again when they come out to sit in the morning.
 @小蜗牛的叶子屋檐|池边小路要湿了，奥斯和妈妈看看小蜗牛会去哪里。
-snail|The pond is still tonight. Otis and Mom walk along the path to their door. A snail is on a flat rock next to the path. Otis stops to watch. The snail is moving slowly. Its little head is almost at the edge of the rock. Its shell moves with it.
+snail|The pond is still tonight. Otis and Mom walk along the path to their door. A snail is on a flat rock next to the path. Otis stops to watch. The snail is moving slowly. Its little head is almost at the edge of the rock. As the snail slides along, its whole house goes with it.
 raindrop|One drop of rain falls on the path. Then one drop falls on Otis's nose. Mom and Otis take one step back under the roof by the door. The snail keeps moving. Otis can see it from under the roof. A big green leaf hangs over the far end of the rock.
 leaf|The snail reaches the end of the rock. Now the leaf is over its shell. A drop lands on the top of the leaf. The leaf bends a little. The drop rolls off one side and falls down below the rock. Otis leans forward so he can see the snail again.
 snail|1|The snail has a roof too.
@@ -25,36 +25,36 @@ rock|They watch the snail go off the rock and into the grass. The long green lea
 turtle|Mom opens the door. Otis steps inside, out of the soft rain. He takes off his wet shoes and leaves them by the door. Mom gives him a towel for his nose. They stand at the window while the drops fall. Otis thinks of the little snail under all those leaves.
 @青蛙的最后一声|青蛙在暗下来的池边叫了一声，奥斯听见它换了位置。
 frog|Mom and Otis sit on a dry rock near the pond. The pond is getting dark. Otis can still see one little frog on a leaf. The frog gives a soft call. It sounds like a very small bell to Otis. He keeps his hands in his lap and looks at the leaf.
-leaf|The frog goes off the leaf and into the water. The leaf tips up, then comes down again. Otis watches the water move away from the leaf. He waits for the frog to come back. The water gets still. A bit of grass moves on the other side of the rock.
-frog|The little call comes again. It is near the grass now. Otis turns his head a little. Two small eyes show just above the water. The eyes go right past the grass. A little green head moves up onto the bank by the water. Otis points so Mom can see it too.
+leaf|Plop! The frog slips off the leaf into the water. The leaf tips up, then comes down again. Otis watches the water move away from the leaf. He waits for the frog to come back. The water gets still. A bit of grass moves on the other side of the rock.
+frog|The little call comes again. It's near the grass now. Otis turns his head a little. Two small eyes show just above the water. The eyes go right past the grass. A little green head moves up onto the bank by the water. Otis points so Mom can see it too.
 turtle|1|I can see it by the grass.
 frog|2|Yes. Let's give it some room.
-rock|Otis moves his feet back from the edge of the rock. Mom puts her hand down beside him. They wait there without moving. The frog goes over a low bit of dirt and under the grass. There is one last little call from under there. Then Mom hears the water again.
+rock|Otis moves his feet back from the edge of the rock. Mom puts her hand down beside him. They wait there without moving. The frog goes over a low bit of dirt and under the grass. There's one last little call from under there. Then Mom hears the water again.
 turtle|Otis and Mom get up from the rock. They walk home along the path far from the grass. Otis leaves the frog in its quiet place. At the door he turns his head a little, the same way he did by the pond. He can hear Mom's steps as she comes in.
 @水盆里的月亮|月亮好像躺在一盆水里，奥斯想看看把盆挪开会怎样。
-bowl|There is a wide bowl of water on the step. Mom used the water to wash a towel. Now the sky is dark. Otis comes out and bends down to look. In the water he sees a bright round spot. It looks just like the moon. It sits right there in the water.
-moon|Otis looks up from the bowl. He sees the real moon over the tree. He looks back at the water. There is that little bright spot again. Mom touches the side of the bowl. The water moves. The little moon moves too. The moon over the tree stays in the same place.
-bowl|Otis takes one short step to the left. When he looks down from this new place, he cannot see the moon in the bowl. He moves his head back. The bright spot comes back. Mom shows him where to stand so the moon in the bowl is right in front of his toes.
-moon|1|Do you see two moons too?
+bowl|There's a wide bowl of water on the step. Mom used the water to wash a towel. Now the sky is dark. Otis comes out and bends down to look. In the water he sees a bright round spot. It looks just like the moon. It sits right there in the water.
+moon|Otis looks up from the bowl. He sees the real moon over the tree. He looks back at the water. There's that little bright spot again. Mom touches the side of the bowl. The water moves. The little moon moves too. The moon over the tree stays in the same place.
+bowl|Otis takes one short step to the left. When he looks down from this new place, he can't see the moon in the bowl. He moves his head back. The bright spot comes back. Mom shows him where to stand so the moon in the bowl is right in front of his toes.
+moon|1|Mom, can you see both moons?
 turtle|2|I see the moon in the sky and its light in the bowl.
-bowl|Mom needs to empty the bowl. Otis helps her carry it to a tree. They pour the water onto the ground at the bottom of the tree. The ground gets dark and wet. Otis looks in the bowl. It is empty now. He looks up at the sky and finds the same bright moon.
+bowl|Mom needs to empty the bowl. Otis helps her carry it to a tree. They pour the water onto the ground at the bottom of the tree. The ground gets dark and wet. Otis looks in the bowl. It's empty now. He looks up at the sky and finds the same bright moon.
 tree|Mom and Otis leave the bowl upside down on the step to dry. Otis takes one more look at the sky. Then he comes inside and puts his wet hands in a towel. Mom leaves the curtain open a little. Otis can look through it from his bed and see the moon.
 @毛巾回到屋里|池边起了凉风，奥斯和妈妈把晾好的毛巾一条条收起来。
 towel|Three small towels hang on a low line. Mom put them there after lunch. One is blue. One is white. One is yellow. Otis stands under the line in the cool evening air. The blue towel brushes the top of his head. A little bit of wind moves it back and forth.
 basket|Mom puts a basket down on the porch floor. She takes the yellow towel off the line. She gives it to Otis. He folds it once and puts it in the basket. Mom takes the white towel down too. Otis folds that one and puts it just on top of the yellow one.
-towel|The blue towel is still on the line. Mom reaches for it. Otis holds the basket open. When the towel comes down, he can feel that one end is still wet. He holds the dry end and lets the wet end hang down. Mom touches the wet end with her hand.
+towel|The blue towel is still on the line. Mom reaches for it. Otis holds the basket open. When the towel comes down, he can feel that one end is still wet. He holds the dry end and lets the wet end hang down. Mom feels the end that hangs down. A drop of water lands on her finger.
 turtle|1|This one is still wet.
 towel|2|We can hang it inside tonight.
 basket|Otis carries the basket. Mom carries the blue towel. They go into the house. The two dry towels go on a low shelf in the room. Mom hangs up the blue towel near the door. Otis spreads the wet end out with both hands. Now the air can get to it.
 towel|Mom sets the basket back in its place by the wall. Otis takes the yellow towel off the shelf. He puts it by his bed so he can wash his face in the morning. Mom turns off the light in the room. The blue towel can take its time getting dry tonight.
 @贝壳里透进一点风|小贝壳可以放在耳边听，奥斯想听听微风从哪里来。
-shell|On the way home from the pond, Otis finds a small shell. It is empty inside. He gives it to Mom. She brushes the dirt off it with her hand. Then she gives it back to him. Otis holds the shell in his hand. The outside feels hard and cool.
-turtle|Mom shows Otis a way to hold the shell. He brings the open side close to his ear. There is a soft sound, a little like the wind. He takes the shell away. He hears the leaves above him. He holds the shell close again, and the sound of the leaves gets soft.
+shell|On the way home from the pond, Otis finds a small shell. It's empty inside. He gives it to Mom. She brushes the dirt off it with her hand. Then she gives it back to him. Otis holds the shell in his hand. The outside feels hard and cool.
+turtle|Mom shows Otis a way to hold the shell. He brings the open side close to his ear. There's a soft sound, a little like the wind. He takes the shell away. He hears the leaves above him. He holds the shell close again, and the sound of the leaves gets soft.
 shell|Otis brings the shell to the other side of his head. He can hear the soft sound there too. Mom opens her own hand and puts it over one ear. She can hear a little sound that way. Otis puts the shell in his lap and tries it with his hand.
 turtle|1|I hear it with my hand too.
 shell|2|Your hand and the shell both cover your ear.
 cup|At home Otis puts the shell in a little cup by the window. The open side points up. In the morning he can lift it to his ear again. He leaves the window open a little. Now the sound of the leaves comes in all by itself. He can hear it from his chair.
-bed|Mom closes the window before Otis gets into bed. The leaves sound far away now. Otis can still hear Mom's voice very well. She says good night and turns off the light. Otis puts a hand on his pillow and rests one ear on it. Soon his other hand goes still too.
+bed|Mom closes the window before Otis gets into bed. The leaves sound far away now. Otis can still hear Mom's voice very well. She says good night and turns off the light. Otis puts a hand on his pillow and rests one ear on it. He can hear his own soft breathing now.
 @把两只靴子头朝门口摆|短短的明早计划，让回到屋里的奥斯安心去睡觉。
 boot|Otis takes off his boots at the door. One boot falls over. The other boot stays up. Otis picks up the boot that fell. He puts it beside the one that is still up. The toes point in two different directions. He turns one boot so both toes point toward the pond.
 turtle|Mom comes to see what Otis is doing. He puts one hand at the top of each boot. He moves them a little farther from the door, so Mom can close the door. Now they stand side by side. Otis can put both feet in them easily when he comes to the door.
@@ -62,4 +62,4 @@ boot|Otis starts to go to bed. Then he sees Mom's boots on the other side of the
 turtle|1|Our boots are ready for morning.
 boot|2|Yes, all four of them.
 chair|Otis gets into his bed. He thinks about the two little boots and the two big ones. In the morning he will put his feet in the little ones. Mom will put her feet in the big ones. They can go to the pond together. For now the boots stand by the door.
-bed|Mom sits on the edge of the bed. Otis puts his bare feet down under the warm blanket. He can feel a flat place at the end of the bed, with room for every toe. Mom gives one foot a little pat through the blanket. Then she pats the other one. Both feet get still.
+bed|Mom sits on the edge of the bed. Otis puts his bare feet down under the warm blanket. He can feel a flat place at the end of the bed, with room for every toe. Mom gives one foot a little pat through the blanket. Then she pats the other one. One last wiggle, and even his toes are still.

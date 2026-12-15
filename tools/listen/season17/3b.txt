@@ -1,11 +1,11 @@
 四个人的一圈|A2|shoe|park|凯拉第一次参加接力就掉了棒。离下一场比赛只剩一周，她和队友得学会重新把手伸出去。
 @草地边的接力棒|凯拉一直等着队友喊她的名字，等她终于听见声音，接力棒已弹到跑道边上。
 ball|The baton hit the track and jumped once before it came to rest in the grass. Kayla had never heard anything like it. It was one small sound in a long race full of noise, and she could still hear it that night with her head down against her pillow.
-shoe|She was fifteen, and it had been her first race with her new school. In the four by one hundred relay, four people ran one lap together, one part at a time. Kayla was running third. As Caro came up behind her at full speed, Kayla was supposed to reach back and take the baton.
+shoe|She was fifteen, and it had been her first race with her new school. Her team had one lap to run. Four runners, a hundred meters each. Kayla was running third. As Caro came up behind her at full speed, Kayla was supposed to reach back and take the baton.
 mic|1|Did you call my name?
 mic|2|Twice. I could see you turn your head the second time.
 clock|They were sitting with Coach Diaz under the stands after the meet. The coach had given each of them a bottle of water they hadn't opened. Kayla did not remember turning her head. She remembered waiting for Caro to call and hearing a group from the other school right behind the fence.
-table|Caro had tried to put the baton in her hand even as she turned. Kayla had pulled her arm in. Both of their fingers hit the baton, and it fell. Caro picked it up, but the leading runners had already reached the other side of the track. The team finished in sixth place.
+table|Caro had tried to put the baton in her hand even as she turned. Kayla had pulled her arm in. For a second they both had a finger on the baton. Then neither of them did. Caro picked it up, but the leading runners had already reached the other side of the track. The team finished in sixth place.
 bag|That afternoon Tess, who ran the last part, waited by the school bus with the team bag. There were snack bars inside for everybody. Normally she tried to trade hers for a different flavor. She just gave it to Kayla this time. Kayla put it in her pocket and didn't eat it.
 bus|Caro took a seat at the front of the bus. They had been sitting together on the way out to meets, ever since Caro showed Kayla where the track team kept its spare shoes. Kayla stopped by the front seat. Then she went to sit with Tess. Neither one knew what to say.
 clock|Coach Diaz texted the team that night. There was one week before the last meet of the season. At the end of practice on Monday she would pick the runners for the relay. Everybody could try out, including the students who had been on the team before.
@@ -22,7 +22,7 @@ shoe|On Monday Kayla reached the track twenty minutes before practice. Caro was 
 mic|2|Do you remember the mark we used on Thursday?
 mic|1|The white one near the end of the straight part.
 clock|Caro put down the batons and took Kayla to the mark. Kayla was supposed to start running when Caro reached it. At practice they had always started with that mark. Caro had made it with the old third runner before Kayla joined the team. They hadn't changed it yet.
-shoe|They tried the handoff once at half speed. Kayla started as soon as Caro passed the white line. Caro called out a short word, and Kayla put up her hand. The baton landed right in her palm with enough time to close her fingers about it. Neither of them needed to stop.
+shoe|They tried the handoff once at half speed. Kayla started as soon as Caro passed the white line. Caro called out, “Hand!”, and Kayla put up her hand. The baton landed right in her palm with enough time to close her fingers around it. Neither of them needed to stop.
 mic|1|We know it works if we go slowly. What happens at race speed?
 mic|2|I'll run my part hard. Don't wait for me. Try the same mark again.
 ball|It went wrong in a new way that time. Kayla took off and kept running. Caro managed to get near her, but she couldn't quite reach her hand before the end of the area where they could pass the baton. Kayla felt her breathing get tight as she heard Caro of all people tell her to slow down.
@@ -30,9 +30,9 @@ book|At half speed, their usual mark had given Caro time to get to Kayla. At ful
 shoe|With the new mark, Kayla stayed still until Caro was much closer. Then she pushed off and let Caro catch her just after her third step. All she could hear was the rush of her own breathing. She felt a tiny touch at the back of her hand. She put her arm up a little higher.
 ball|They got it that time. Then they went back and missed. Caro's knee had come very close to touching Kayla's leg. Kayla could see a little red spot where a piece of tape had rubbed against her own finger. She realized she'd been pulling at it every time they waited to run.
 mic|2|Can we do the next one slower so I know the distance is right?
-mic|1|Sure. Let's both go the same speed as last time, but start from closer together.
+mic|1|How about we both go the same speed as last time, but start a little closer together?
 clock|Coach Diaz came out to the track and watched them try. She asked what had changed. Caro told her the new mark helped when they went fast. Kayla added that they had missed twice since moving it. The coach asked if they'd been testing one thing at a time.
-book|They hadn't. Sometimes they changed the mark. Other times Caro called louder or Kayla reached back sooner. The coach asked them to decide where Kayla's hand should be. Then they worked on putting it there twice. The first time was too late. The second time it was early enough to feel easy.
+book|They hadn't. Sometimes they changed the mark. Other times Caro called louder or Kayla reached back sooner. The coach asked them to decide where Kayla's hand should be. On the first try, Kayla reached back on step four. Too late. On the next try she counted out loud. One, two, three. Her hand went back. The baton was right there.
 tree|The others were coming around the path by the fence. Tess had a new roll of tape with every color you could think of. She said she had picked it up for less than a dollar because the package was open. Kayla chose a short strip of yellow and kept it to mark her place for the next race.
 clock|At the end of practice, Kayla's name was still on the list. Another runner named Jo would learn her part as well, in case anything happened. Kayla had hoped the coach would make a big deal of choosing her. Instead Coach Diaz just asked her to bring the tape back on Tuesday.
 bus|At the bus stop, Caro told Kayla she hadn't thought the team should take her out. Kayla thought about all the time she'd spent believing that. She wanted to ask why Caro had gone to sit at the front. Then Caro said she'd sat there because she didn't want anyone to see her cry.
@@ -42,7 +42,7 @@ cloud|Rain fell all day on Wednesday. At four the coach took them to the gym so 
 chair|Her ankle had been hurting since before the last meet. She had told herself it would stop when she had a day off. Over the weekend it had hurt walking down the bus steps. Now she had finally told the coach. She had already called her aunt to come and take her to get it checked.
 mic|1|Do they know when you'll be able to run again?
 mic|2|No. You can ask me about the race, though. I know that's what you want to know.
-bag|Kayla found a pair of dry socks in the bag. She set them down next to Tess and guessed that Coach Diaz would ask her to run the last part on Friday. Tess said Jo could do it. She told Kayla that leaving the track halfway through the season felt as if she'd walked out of a movie.
+bag|Kayla found a pair of dry socks in the bag. She set them down next to Tess and guessed that Coach Diaz would ask her to run the last part on Friday. Tess said Jo could do it. She told Kayla that missing the last race felt as if she'd walked out of a movie.
 clock|They watched practice from the bench. Jo took one pass as the third runner and another as the last runner. From where Tess sat, Jo looked much more ready for the last part. It was a straight run. Jo had the speed to do it, and she could see the finish from the start.
 shoe|Coach Diaz came over with her notebook and asked Kayla to stay a minute after practice. Kayla said she'd do the last part if the team needed her. The coach asked if she liked running on the curve. Kayla hadn't thought about it in a while. She liked how the track opened out in front of her.
 mic|2|Do you want to stay there, then?
@@ -53,7 +53,7 @@ ball|Jo stopped to pick it up. Kayla expected her to say they'd better leave mor
 mic|1|Can you open your whole hand for me?
 mic|2|I can. Tell me if I go back to doing it the old way.
 clock|Now they had one word to use, two marks of tape, and a whole hand to aim for. They ran three times and got the baton cleanly to the finish. No one called that good enough until Kayla knew how it felt to make a mistake and still keep running. She had to learn that part on purpose.
-shoe|They set up one more practice run. Caro put the baton too low on purpose so Kayla had to hold on another step before she got it. It was far from smooth. It did show Kayla that the world went on for one more step after a bad pass. She didn't have to turn around to know where Caro was.
+shoe|They set up one more practice run. Caro put the baton too low on purpose so Kayla had to keep her hand back one more step before she got it. It was far from smooth. It did show Kayla that the world went on for one more step after a bad pass. She didn't have to turn around to know where Caro was.
 chair|By the time they finished, Tess was putting away the chairs. Jo asked her to walk out with them. She waited while Tess put on her dry socks. Then she asked what Tess always thought about before the last run. Tess picked up the team bag and said there was one good thing about that straight part.
 sun|From that end of the track you could see the sun set between two apartment buildings. You weren't supposed to look, Tess said. On her best days she caught it anyway, just as she took the baton. Jo said she'd watch for it on Friday. Tess told her to watch for Kayla's hand first.
 @还有一步|末场比赛枪响时，同一个看台还是一样吵。凯拉这次不用等声音，也能接到卡罗递来的棒。
@@ -67,9 +67,9 @@ lamp|When the race was called, they walked back to their places. From Kayla's sp
 clock|The start was over an instant after Kayla heard it. Mia came around the curve with the first group. Kayla saw the white of Caro's shirt move away from the mark and lost sight of the baton. Then Caro was running toward her, a little behind the person on her right and a step ahead of the one on her left.
 shoe|As soon as Caro reached the yellow line, Kayla pushed off. She couldn't make out any words from the stands or anywhere else. As planned, she put her hand back when she felt the third step. Something touched the bottom of her palm. She held her hand where it was for one more step.
 ball|For a moment Kayla didn't know how tightly to hold the baton. Then her fingers closed around it and she swung her arm forward. She could pick up the sound of three sets of shoes. The one at her side moved ahead. Kayla looked past the runner, through the curve, toward the hand Jo was about to offer.
-shoe|Jo's hand opened wide enough for Kayla to see the shape of it. Kayla passed the baton. Both of them kept moving. When Jo reached the sun at the end of the track, she had already run past one person. She came through the finish in third, close enough to second for the people at the fence to stand up.
+shoe|Jo's hand opened wide enough for Kayla to see the shape of it. Kayla passed the baton. Both of them kept moving. Jo ran out of the shadow of the stands and into the sun. She passed one runner. She came through the finish in third, close enough to second for the people at the fence to stand up.
 mic|1|Did you see the sunset?
-mic|2|I couldn't. All I could see was a person in blue ahead of me.
+mic|2|I couldn't. All I could see was the back of that blue shirt.
 chair|Tess had the bag waiting on the other side of the gate. She asked Jo to tell her how it felt on the last straight. Jo did. Then she told Tess that since she had picked her own mark, she hadn't once been afraid of hitting the runner behind her.
 cup|The four runners took a bottle each and brought an extra one for Tess. They talked about the first handoff, which from the front row had looked easy. For Mia it had felt long enough to count each step. Caro hadn't seen her mom looking until the race was over. She'd stayed two minutes past seven.
 bag|Kayla knew the third-place ribbon would go on her wall. It was her first one from the new school. She asked Coach Diaz if she could take the yellow tape as well. Coach Diaz looked down at the track and said she'd better take it before somebody used it as a mark for the wrong race.

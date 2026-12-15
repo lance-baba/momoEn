@@ -21,21 +21,35 @@ def illustration(hero,prop,en,j):
  action=next((a for a,pattern in actions if re.search(r'\b('+pattern+r')(s|ed|ing)?\b',en,re.I)),'side' if j else 'arrive')
  return prop,action
 
+# Avoid artificial TTS pauses between a title or initial and a name.
+titles=('Mr','Mrs','Dr','Ms','St','Prof','Jr','Rev','Capt','Lt','Gen')
+guard=''.join(r'(?<!\b'+word+r'\.)' for word in (*titles,'[A-Z]'))
+sentences=re.compile(guard+r'(?:(?<=[.?!]) +|(?<=[.?!][”’]) +)')
+unfinished=set('a an the my your her his their our this that and or but as to of in on for at from by with if when than'.split())
+joins=set('and or but so because while when if before after until although who which where that'.split())
+
 def wrap_caption(text):
- words=text.split()
- while len(' '.join(words))>150:
-  cut=max(n for n in range(1,len(words)) if len(' '.join(words[:n]))<=150)
-  phrase=' '.join(words[:cut])
-  if phrase.rfind(',')>=65:
-   cut=len(phrase[:phrase.rfind(',')+1].split())
-  yield ' '.join(words[:cut])
-  words=words[cut:]
- if words:yield ' '.join(words)
+ text=' '.join(text.split())
+ while len(text)>150:
+  def score(pos):
+   left=text[:pos]
+   last=left.split()[-1]
+   following=text[pos+1:].split(' ',1)[0].lower()
+   bonus=60 if last.endswith((',',':',';','—')) else 35 if following in joins else 0
+   if last.lower() in unfinished:bonus-=80
+   if len(text)-pos<28:bonus-=60
+   return bonus-abs(119-pos)
+  options=[i for i,c in enumerate(text[:151]) if c==' ' and
+           not re.search(r'\b(?:'+'|'.join(titles)+r'|[A-Z])\.$',text[:i])]
+  cut=max(options,key=score)
+  yield text[:cut]
+  text=text[cut+1:]
+ if text:yield text
 
 def episodes(p):
  head,*stories=p.read_text().strip().split('\n@')
  title,level,hero,scene,guide=head.split('|')
- sentence_break=r'(?<=[.?!]) +' if p.parent==base else r'(?<=[.?!]) +|(?<=[.?!][”’]) +'
+ sentence_break=r'(?<=[.?!]) +' if p.parent==base else sentences
  for story in stories:
   h,*paras=story.splitlines()
   name,summary=h.split('|')
@@ -54,6 +68,7 @@ def episodes(p):
     else:chunks.append(sent)
    if p.parent!=base:
     chunks=[piece for chunk in chunks for piece in wrap_caption(chunk)]
+   assert ' '.join(chunks).split()==txt.split(),(p,name)
    icon,_,motion=icon.partition('@')
    assert motion in ('','cover','hidden','wag','reveal','rug'),(p,motion)
    chapters.append((len(rows),icon))

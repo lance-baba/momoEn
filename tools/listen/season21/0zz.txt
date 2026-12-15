@@ -4,7 +4,7 @@ blanket@rug|Dot is a little dog. Dot has a red blanket. It is soft. It is warm. 
 blanket@rug|1|Dad, look! I can hide.
 blanket@cover|Dot goes under the blanket. In go her ears. In go her feet. In goes her little black nose.
 blanket@hidden|2|Where is Dot? I see a red blanket. I see a little tail.
-blanket@wag|The tail goes up. The tail goes down. Now it goes very fast.
+blanket@wag|The tail goes up. The tail goes down. Now it wags very fast.
 blanket@wag|2|Hello, little tail. Is Dot here?
 blanket@reveal|Up comes a little black nose. Up come two ears. Out jumps Dot!
 blanket@rug|1|Here I am! How did you find me?

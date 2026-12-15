@@ -26,7 +26,7 @@ brush|Together they brushed a little paste around the holes and laid the pieces 
 bird|The patches looked like feathers. Nora added one more on the other wing, just for luck.|补丁像羽毛。诺拉在另一侧也加了一片，希望带来好运。
 clock|They left Bluebird on the table overnight. Tomorrow would be the first flight.|他们让蓝鸟在桌上晾一夜。明天就要第一次试飞了。
 
-r2-09|飞不高的蓝鸟|park|kite|风筝一飞起来就打转，外公建议先看看两条尾巴。
+r2-09|飞不高的蓝鸟|park|kite|蓝鸟刚飞起来就直打转。两条尾巴有什么不一样？
 tree|After breakfast, Nora and Grandpa walked to a wide field, far from the road and the trees.|早饭后，诺拉和外公来到远离道路和树木的空地。
 leaf|There was just enough wind to lift the leaves along the edge of the field.|风刚好能吹起空地边上的叶子。
 kite up|Nora held the string. Grandpa lifted Bluebird high above his head and let go.|诺拉握着线，外公把蓝鸟高高举过头顶，松开手。

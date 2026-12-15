@@ -28,7 +28,7 @@ drum tap|The drummer played a little tune to go with Crab's quick feet.|鼓手�
 bird|Even the birds stopped to watch. One landed right in the middle of the stage.|连小鸟都停下来看。一只落在舞台正中间。
 penguin|Penny looked at the bird and smiled. I think we just found our baby!|佩妮看着小鸟笑了。我想我们找到演宝宝的演员了！
 
-r1-15|红球漂走了|sea|seal|海浪冲走了演出用的红球，小螃蟹想到了一个完全不同的蛋。
+r1-15|红球漂走了|sea|seal|红球要到日落才能送回来。没了球，山姆他们怎么排练？
 ball|The next morning Sam took the red ball down to the beach for another practice.|第二天早上，山姆带着红球到沙滩上继续排练。
 rock|He left it on the flat rock while he went to find his friends.|他把红球放在平石头上，去找朋友们了。
 boat|When they came back, a wave was washing over the rock.|他们回来时，一道浪正漫过石头。
@@ -60,7 +60,7 @@ rock|Far down the beach, a row of friends was still sitting near the old rock.|�
 drum tap|The drummer began to play. Follow the music, everyone!|鼓手敲了起来。大家跟着音乐来吧！
 crab|Crab led the way to the new stage, walking sideways all the way.|螃蟹带大家去了新舞台，一路都是横着走的。
 
-r1-17|观众也上台|sea|penguin|小鸟怯场了，佩妮请观众来帮忙。
+r1-17|观众也上台|sea|penguin|轮到小鸟上台了，它却躲在伞后。台下的观众能帮上忙吗？
 drum|Three beats on the drum, and the show began.|三声鼓响，演出开始了。
 penguin|Penny came out with her flippers in the air. Oh dear! Where is my egg?|佩妮举着两只鳍走出来。哎呀！我的蛋在哪儿？
 seal|Sam looked behind his ears. He looked under his tail. No egg anywhere!|山姆看看耳朵后面，又找找尾巴下面。哪儿也没有蛋！

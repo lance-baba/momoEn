@@ -15,7 +15,7 @@ fish appear|Let's watch the next one together.|咱们一起看下一个吧。
 rainbow grow|A new bubble grows between them.|一个新泡泡在它们中间慢慢变大。
 rainbow|Two little rainbows shine in two pairs of eyes.|两双眼睛里映出了两道小彩虹。
 
-r0-10|排好队，过小桥|park|duck|三只小鸭过桥，有一只不敢走。
+r0-10|排好队，过小桥|park|duck|三只小鸭排好队。咦，怎么有一只还留在桥头？
 tree|Three little ducks come to a bridge.|三只小鸭来到桥边。
 duck two|One in front. One in the middle. One in back.|一只在前，一只在中间，一只在后。
 duck move|The first duck walks across. Step by step.|第一只小鸭走过了桥。一步一步。
@@ -83,7 +83,7 @@ bird move|Follow me past the rock and the log.|跟我来，经过石头，再绕
 tree|One more tree, and there's the water.|再经过一棵树，水面就在眼前。
 duck jump|Home again! Three friends wave goodbye.|到家啦！三个朋友挥手道别。
 
-r0-14|池塘里的月亮|night|duck|小鸭以为月亮掉进水里了。
+r0-14|池塘里的月亮|night|duck|天上一个月亮，池塘里怎么也有一个？
 moon high|It's almost bedtime at the pond.|池塘边快到睡觉时间了。
 moon low|Little Duck sees a round white moon in the water.|小鸭看见水里有一轮圆圆的白月亮。
 moon|Oh, Moon! Did you fall in?|哎呀，月亮！你掉进去了吗？

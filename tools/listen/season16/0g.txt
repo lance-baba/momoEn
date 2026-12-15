@@ -1,32 +1,32 @@
 基特和芬恩的公园小事|Pre-A1|bunny|park|跟两位朋友在公园轮流帮忙，听懂拿、放、推、等和简单的请求。
 @给拉车留条路|拉车走到小路上进退两难，基特和芬恩要让它顺利开过去。
 bunny|Kit is a little bunny. Finn is a little duck. The two friends meet at the park with Kit's dad. Today they have a small red wagon. It has four wheels and a long handle. Kit pulls it down the path. Finn walks next to the wagon to see the wheels turn.
-basket|Kit's dad puts a basket in the wagon. They are taking the basket to a table under a tree. Kit keeps pulling until the wagon stops. A wheel is next to a big stick that lies across the path. Kit pulls again. The wheel stays right where it is. Finn bends down to look.
-duck|There is room to walk around the top of the stick. Finn tries it with his feet. He can walk there easily. Kit turns the handle to bring the wagon that way too. The two wheels on one side go by the stick. The other two wheels are still right next to it.
+basket|Kit's dad puts a basket in the wagon. They're taking the basket to a table under a tree. Kit keeps pulling until the wagon stops. A wheel is next to a big stick that lies across the path. Kit pulls again. The wheel stays right where it is. Finn bends down to look.
+duck|Can they get around the end of the stick? Finn tries first. There's plenty of room for his feet. Kit turns the handle to bring the wagon that way too. The two wheels on one side go by the stick. The other two wheels are still right next to it.
 bunny|1|Can we move the stick?
 duck|2|Yes. I'll take this end.
 tree|Kit's dad helps them lift the stick. Finn holds one end, and Kit holds the other. Kit's dad holds the middle. All three take a step away from the path. They put the stick down in the grass. Nobody will need to go over it there. Kit goes back for the wagon.
 table|Finn asks if he can pull for a while. Kit gives him the handle. The red wagon rolls past the spot where the stick was. It gets all the way to the table under the tree. Kit and Finn lift the basket out together. Dad has a pear in it for each of them.
 @水坑边的三次停一停|小水坑把路变成了弯弯的，朋友们一起找干地。
-raindrop|It rained in the park this morning. Now the sun is out. Kit and Finn come to the path with Kit's dad. There is a wide puddle near the gate. Finn likes to get his feet wet. Kit likes to keep his shoes dry. Kit stops with his toes just before the water.
+raindrop|It rained in the park this morning. Now the sun is out. Kit and Finn come to the path with Kit's dad. There's a wide puddle near the gate. Finn likes to get his feet wet. Kit likes to keep his shoes dry. Kit stops. His toes are right at the edge of the water.
 rock|Finn sees three flat stones at the side of the puddle. The first one is close to Kit. Dad gives Kit his hand so Kit can take a little step onto it. Kit stops there. The water in the puddle is very still. He can see one of Finn's wings in it.
 duck|Finn goes around in the grass. He stands near the next stone. Kit can see there is a little space between the two stones. Dad holds his hand while Kit takes a bigger step. This stone is dry too. Kit stops again. Now there is just one more stone to go.
 bunny|1|Where should my foot go?
 duck|2|On the stone near my toes.
 shoe|Dad takes one more step with Kit. Both of Kit's shoes come down on the last stone. Then he steps onto the dry path. His shoes are still dry. Finn goes back to the start of the puddle. One of his webbed feet goes in the water. Then the other one goes in.
-duck|Finn walks right through the middle of the puddle. It is just deep enough to cover his toes. He comes out on the dry path where Kit is waiting. They walk to the gate with Dad. Kit's shoes leave no prints. Finn leaves two little wet footprints on the path, and then two more.
+duck|Finn walks right through the middle of the puddle. It's just deep enough to cover his toes. He comes out on the dry path where Kit is waiting. They walk to the gate with Dad. Kit's shoes leave no prints. Finn leaves two little wet footprints on the path, and then two more.
 @给矮桌搭一块桌布|野餐桌布总被风掀起来，两位朋友让手和水杯一起帮忙。
 table|Kit and Finn are going to have a snack at the park. Kit's dad gets a blue cloth out of the basket. He puts the cloth on a low picnic table. Kit holds a blue cup. Finn holds a green cup. A little wind lifts the cloth before either cup goes down.
-napkin|Kit takes one edge of the cloth with his free hand. Finn takes the other edge. The middle of the cloth goes up in the wind. Dad puts a plate in the middle. The cloth comes down under the plate. Finn takes his hand away, and his end goes up again.
+napkin|Kit takes one edge of the cloth with his free hand. Finn takes the other edge. The middle of the cloth goes up in the wind. Dad puts a plate in the middle. The cloth comes down under the plate. Finn lets go. Up goes his end again!
 cup|Dad has some water in a bottle. He pours water into Kit's blue cup. Kit puts the cup on one corner of the cloth. This corner stays down when Kit moves his hand. Dad fills Finn's cup too. Finn walks around the table so he can reach the corner across from Kit's.
 duck|2|Can I let go now?
 bunny|1|Yes. The cup can hold it.
-plate|Finn lets go and looks at the cloth. The plate sits in the middle. The cups sit on the two corners. There is just enough room for them to put their hands on the table. Dad puts some pieces of banana on the plate. All three of them sit down on the bench.
+plate|Finn lets go and looks at the cloth. The plate sits in the middle. The cups sit on the two corners. There's just enough room for them to put their hands on the table. Dad puts some pieces of banana on the plate. All three of them sit down on the bench.
 banana|Kit takes a piece of banana. Finn takes one too. Kit holds the corner of the cloth while Finn takes a drink. Then Finn holds it for Kit. After the snack Dad puts the cups away. Kit and Finn fold the cloth together and put it back in the basket before they walk home.
 @把球慢慢传过去|公园长椅下的小球够不着，基特和芬恩发现传球也可以很轻。
 ball|Kit has a soft green ball. Finn has a big basket. They put the basket on the grass. Kit rolls the ball to Finn, and Finn rolls it back. Then Finn tries to roll the ball right into the basket. The ball goes beside the basket and under a long low bench.
 chair|Kit gets down on his tummy. He can see the ball by the back of the bench. He puts out his hand. His hand is still a little too far from the ball. Finn goes to the other side. He lies down in the grass. Now he can reach the ball with one hand.
-ball|Finn gives the ball a big push. It rolls out the side of the bench and keeps going. Kit's dad stops it with his foot. He gives the ball to Finn. Finn wants to try again. This time Kit puts both hands down on the grass, right where he wants the ball to come.
+ball|Finn gives the ball a big push. It rolls out from under the bench and keeps right on going. Kit's dad stops it with his foot. He gives the ball to Finn. Finn wants to try again. This time Kit puts both hands down on the grass, right where he wants the ball to come.
 duck|2|Are your hands ready?
 bunny|1|Yes. Give it a little push.
 ball|Dad starts the ball under the bench again. Finn gives it just a little push. It moves very slowly. Kit stays close to the ground. The ball comes right to his hands and stops. Then Kit rolls the ball back under the bench to Finn. They can send it to each other this way.
@@ -38,11 +38,11 @@ cup|Kit carries the cup to the first pot. Finn holds a leaf up so Kit can see th
 bunny|1|Do you want me to hold this leaf?
 duck|2|Yes. Then I can see the dirt.
 flower|Finn pours the water and Kit lets go of the leaf. There are still two pots to water. They go back for more water. Kit carries the cup one more time, and Finn carries it one more time. Now the dirt in all four pots is wet. Each flower has had a drink.
-cup|Kit gives back the little cup. Finn watches the woman set it on the big can. The can is much lighter now. She picks it up and takes it to the shed. Kit and Finn walk to the fountain with Dad. This time the two friends are the ones who get a drink.
+cup|Kit gives back the little cup. Finn watches the woman set it on the big can. The can is much lighter now. She picks it up and takes it to the shed. Kit and Finn walk to the fountain with Dad. The flowers have had their turn. Now it's time for two thirsty friends to have a drink.
 @一片叶子去远足|基特选了一片大叶子，两位朋友给它安排了不同的旅行方式。
-leaf|Kit sees a big yellow leaf under a tree. It is as wide as his hand. Finn sees a small brown leaf next to it. They sit on the grass with the two leaves. A little wind comes along. Kit's leaf moves one way. Finn's leaf moves a different way, back toward the tree.
+leaf|Kit sees a big yellow leaf under a tree. It's as wide as his hand. Finn sees a small brown leaf next to it. They sit on the grass with the two leaves. A little wind comes along. Kit's leaf moves one way. But there goes Finn's leaf, flying right back toward the tree!
 tree|Kit puts his leaf flat on his hand. The leaf comes up at one edge. Kit holds it with his other hand. Now he needs both hands to keep it in place. Finn puts his little leaf on Kit's big leaf. He holds the little leaf down with one finger. They walk together very slowly.
-leaf|After a few steps Finn sees a flat piece of wood by the path. He asks Kit's dad if they can use it. Dad puts the piece of wood on the ground. Kit sets his yellow leaf on top. Finn puts his brown leaf on it again. There is enough room for both leaves.
+leaf|After a few steps Finn sees a flat piece of wood by the path. He asks Kit's dad if they can use it. Dad puts the piece of wood on the ground. Kit sets his yellow leaf on top. Finn puts his brown leaf on it again. There's enough room for both leaves.
 bunny|1|Can we carry it together?
 duck|2|I'll hold this end.
 leaf|Kit and Finn lift the wood a little bit. They keep it flat as they walk. They bring the two leaves over to Dad. At his feet they set the piece of wood down. The wind has stopped for a moment. Now Dad can see the shape of each leaf. He gives each one a gentle touch.
@@ -50,16 +50,16 @@ tree|A little more wind comes along. Kit picks up his leaf by the stem. Finn doe
 @让小车停在线后|两辆玩具车常常滚过头，基特和芬恩试着添一个软车库。
 car|Finn brings a toy car to the park. Kit brings one too. Finn's car is red. Kit's is blue. They find a wide piece of sidewalk where they can play next to Dad. Kit draws a white line with a piece of chalk. The line shows where the cars are going to stop.
 car|Finn pushes his red car from one end of the sidewalk. It goes right over the line. Kit pushes his blue car much more slowly. It goes over the line too, just a little bit. Finn walks to the other side and picks up both cars. He brings them back and sits beside Kit.
-block|Kit's dad has a little block in his bag. He puts it on the other side of the line. Finn rolls his car toward the block. The car bumps the block and tips to one side. Finn puts his car back on all four wheels. Kit feels the block with his hand. It is hard.
+block|Kit's dad has a little block in his bag. He puts it on the other side of the line. Finn rolls his car toward the block. The car bumps the block and tips to one side. Finn puts his car back on all four wheels. Kit taps the block. Knock, knock! No wonder the car tipped over.
 bunny|1|Could we try my soft hat?
 duck|2|Yes. Put it just past the line.
 hat|Kit takes off his hat and puts it down beyond the white line. It makes a soft little pile. Finn rolls his car again. The red car goes just over the line and into the edge of the hat. It stops on all four wheels. Kit rolls his blue car to the hat too.
 car|Dad calls them to get ready to go. Kit puts his hat on again. He and Finn pick up both toy cars. Finn puts his car in one pocket and Kit puts his car in the other. The toy cars can ride to the gate together. They will come back another day to roll again.
 @树荫跟着点心走|长椅慢慢晒热了，两个朋友给野餐找回一块凉地。
-tree|Kit and Finn find a bench under a tree. The leaves make a patch of shade. It is cooler there than on the path. Kit sits at one end of the bench. Finn sits in the middle. Kit's dad puts the basket on the far end. There is room for three on the bench.
+tree|Kit and Finn find a bench under a tree. The leaves make a patch of shade. It's cooler there than on the path. Kit sits at one end of the bench. Finn sits in the middle. Kit's dad puts the basket on the far end. There's room for three on the bench.
 apple|Dad gives each of them a piece of apple. Kit eats his slowly. He can feel the sun on his foot. Finn puts one wing out. The sun is on his wing too. A little bit of shade is still on the far side of the bench. The sun is coming across the wood.
 chair|Kit puts a hand on the sunny wood. It feels warm. Finn puts a hand in the shade. This part is cooler. They move a little way along the bench toward the basket. Dad puts his apple down and picks up the basket. Soon there is just a very small patch of shade left on the bench.
 bunny|1|I see more shade on the grass.
 duck|2|Let's put the basket there.
 blanket|Dad takes a small blanket out of the basket. He spreads it on the grass under the tree. Kit sits on one corner. Finn sits on the other corner. The blanket is wide enough for Dad in the middle. The basket sits on the grass in front of them, where everybody can reach it.
-apple|They finish the apple in the shade. Kit holds out one foot in a sunny spot. Finn holds out one foot beside him. Their feet get warm while the rest of them stays cool. Then they bring their warm feet back to the blanket and help Dad pack up the basket for the walk home.
+apple|They finish the apple in the shade. Kit holds out one foot in a sunny spot. Finn holds out one foot beside him. Their feet get warm while the rest of them stays cool. Back they go to the blanket, with warm feet and warm toes. They help Dad pack the basket for the walk home.

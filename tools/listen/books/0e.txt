@@ -18,7 +18,7 @@ bear|Come closer, says Bear. Grandma made it very long.|小熊说，靠近些，
 scarf|One end for Bear and one end for Cat.|围巾一头给小熊，一头给小猫。
 moon high|Two warm friends walk home under the moon.|两个暖和的小伙伴在月光下一起回家。
 
-r0-27|洗澡的小船|room|cat|小船总是歪向一边，小猫给玩具们换换座位。
+r0-27|洗澡的小船|room|cat|小猫的船歪啦！换个座位试试看。
 bowl|Mama fills a little blue tub with warm water.|妈妈往小蓝盆里装上温水。
 boat|Cat brings a yellow boat for the bath.|小猫带来一只洗澡时玩的黄色小船。
 duck|A toy duck wants a ride. In she goes.|玩具鸭想坐船。坐上去啦。

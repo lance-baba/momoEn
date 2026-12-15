@@ -3,13 +3,13 @@
 lamp|Nell is a little rabbit. Her bed is under the window. Mom turns on a small lamp by the bed when Nell puts on her pajamas. Nell brings her toy bear to the bed. She puts him on the pillow and looks at his face. He is lying on his tummy with his face in the pillow.
 bear|Nell turns the bear onto his back. Now she can see his face, but the light from the lamp is on his feet. She sits him up against the pillow. The bear falls onto Nell's elbow. Mom sits on the edge of the bed and waits while Nell tries once more to make him sit up.
 lamp|1|Can we leave the lamp on?
-bear|2|Yes. The bear needs a place to sit.
-pillow|Nell puts the bear near the wall, right between the two pillows. This time he stays up. He can see the bed, and the light shines right on his soft ears. Nell leans over and tells him about the lamp. It is a little light by the bed, she tells him. It will be there in the morning.
+bear|2|Sure. Let's find your bear a place to sit.
+pillow|Nell puts the bear near the wall, right between the two pillows. This time he stays up. He can see the bed, and the light shines right on his soft ears. Nell leans over and tells him about the lamp. It's a little light by the bed, she tells him. It will be there in the morning.
 bear|Mom puts the book she brought on her lap. Nell sits next to the bear. They look at a page with a big white duck. Nell helps hold the page close to the lamp so she can see the duck's little feet. Then she turns the page, and they read the rest of the story together.
 lamp|Mom closes the book. Nell looks at the bear one more time. She lies down beside him and says good night, little bear. Then she looks across at the lamp and says good night to it, too. Mom turns out the light. Nell can still feel the bear's soft ear right next to her cheek.
 @门外的三种声音|房间安静下来后，妮尔听见外面有轻轻的响声。
 bed|Nell is in bed. Mom is in the hall. The bedroom is quiet until Nell hears a tiny click outside her room. Mom comes back to the bed and sits down. She asks Nell to wait until it happens again. Then they both hear it. Click. It came from the hall, close to the floor.
-dog|Mom opens the door wide. Their dog Moss is walking back to his bed. His nails make little clicks on the floor. Nell can see his tail going slowly from side to side. When Moss lies down on his bed, the clicking stops. Nell waves to him from her own bed and makes a small wave with just two fingers.
+dog|Mom opens the door wide. Their dog Moss is walking back to his bed. His nails make little clicks on the floor. Nell can see his tail going slowly from side to side. When Moss lies down on his bed, the clicking stops. From her bed, Nell gives him a tiny wave. Just two fingers, back and forth.
 bunny|1|Is that Moss in the hall?
 dog|2|That's Moss walking to his bed.
 tree|Soon there is a soft brushing sound by the window. Mom looks at the curtain, then lifts it just a little. A leaf from the tree outside brushes the glass when the wind moves it. Nell sees the leaf come close and move away. She listens for the sound a third time before Mom lets the curtain down.
@@ -18,25 +18,25 @@ bed|Nell lies down with her toy bear. Moss is still on his bed. The leaf touches
 @被子的一角跑掉了|妮尔拉了拉被子，两只脚还是有一只露在外面。
 blanket|Nell gets into bed and pulls the blue blanket up to her chin. One foot feels warm under the blanket. The other foot feels cool. She puts her hand down and feels one little foot in the open air. She pulls the blanket to that side. Now her other foot is out in the air.
 bunny|Nell sits up and looks down at both feet. She can see both of them now. The bottom of the blanket is up by her knees, and the top is around her tummy. Mom comes to the bed with the toy bear. Nell shows her the corner of the blanket that is close to her pillow.
-blanket|1|My feet need more blanket.
+blanket|1|My toes are sticking out!
 bed|2|Let's pull this corner down.
 blanket|Mom takes the corner that is near the pillow. Nell takes the other corner. They spread the blanket across the bed. Nell puts her feet under it. This time the blanket goes all the way down to the end of the bed. Nell moves her toes, and the blanket moves a little on both sides.
 bear|Mom puts the toy bear beside Nell. His legs are short, and the blanket covers him right up to his nose. Nell folds one little bit of the blanket down so his nose can stick out. Then she folds the blanket down under her own chin. Now both noses are out, and all four feet are covered.
 bed|Mom turns down the lamp. Nell moves one foot slowly and then moves the other foot. She can feel the edge of the bed below her feet. Above them is nothing but her soft blanket. She puts one hand on the bear's tummy, leaves her feet right where they are, and says good night.
 @给小熊念一本书|妮尔拿出一本熟悉的图画书，今晚换她当讲故事的人。
 book|Mom usually reads to Nell before bed. Tonight Nell gets their book about a red boat. She knows what happens when the pages turn. She sits her toy bear up against the pillow and opens the book for him. Mom comes into the room just as Nell starts to say what she sees on the first page.
-boat|The red boat is beside a little dock. Nell points to the boat. Then she points to a black bird sitting on a post. The bird is looking at the boat. Mom sits near the end of the bed so Nell has plenty of room. Nell moves the book a little closer to the toy bear's face.
+boat|The red boat is beside a little dock. Nell points to the boat. Then she points to a black bird sitting on a post. The bird is looking at the boat. Mom sits near the end of the bed so Nell has plenty of room. Nell tilts the book toward her bear so he can see the pictures, too.
 book|1|Can I read to him tonight?
 bear|2|Yes. Show him the red boat.
 boat|On the next page the boat moves out from the dock. Nell puts a finger on the red boat and moves it along the line of the water. Then she turns two pages by mistake. The boat is already on its way home. Nell goes back one page, and there is the boat out on the water.
-bird|Nell shows the bear the bird from the first page. It is flying over the water now. Nell makes a small call for the bird. Mom makes one back. Then Nell turns the last page. The red boat is back at the dock. The bird is on the post with its head down and eyes closed.
+bird|Nell shows the bear the bird from the first page. It's flying over the water now. Nell makes a small call for the bird. Mom makes one back. Then Nell turns the last page. The red boat is back at the dock. The bird is on the post with its head down and eyes closed.
 book|Nell shuts the book so the bear knows the story is over. She puts it on the low shelf and comes back to the bed. Mom helps her put the bear's head down on the pillow. Nell looks at him for a moment. Then she puts her own head down, just like the little bird at the end of the book.
 @两扇亮着的窗|睡前从窗户往外看，妮尔和妈妈在对面发现了一点熟悉的灯光。
 lamp|Nell puts on her pajamas while Mom turns on the little lamp. The curtains are still open. A light comes on in a window across the yard. Nell goes to look with Mom. That is Grandma's kitchen window. Nell can see Grandma stand by the sink and hang a towel up where it can dry.
-bunny|Grandma comes to the window. She sees Nell and waves. Nell waves back. Mom waves, too. Their own little lamp shines through their window. Nell looks at the light from the kitchen. It is wide and bright. The light by Nell's bed is much smaller and softer, but Grandma can still see it across the yard.
+bunny|Grandma comes to the window. She sees Nell and waves. Nell waves back. Mom waves, too. Their own little lamp shines through their window. Nell looks at the light from the kitchen. It's wide and bright. The light by Nell's bed is much smaller and softer, but Grandma can still see it across the yard.
 bunny|1|Can we wave one more time?
 lamp|2|Yes. Grandma is still at the window.
-towel|Grandma takes the towel down again and gives it a little shake. Then she puts it back on its hook. Nell lifts her hand and gives a slow wave. Grandma waves once more, and this time she points down to where the kitchen light goes off. Nell watches it get dark in the window across the yard.
+towel|Grandma takes the towel down again and gives it a little shake. Then she puts it back on its hook. Nell lifts her hand and gives a slow wave. Grandma waves once more. Then she points to the light switch. Nell watches her reach for it. Across the yard, Grandma's kitchen window goes dark.
 lamp|A new light comes on in a window beside the kitchen. Mom says it is the lamp by Grandma's favorite chair. Grandma sits there to read when she is done in the kitchen. Nell can see part of the chair in the light. She puts one finger on the glass, right where the corner of the chair seems to be.
 bed|Mom closes their curtain most of the way. She leaves a little space so Nell can see Grandma's window from her pillow. Nell gets into bed and looks through the gap. Mom turns off the lamp by the bed. Grandma's little light stays on while Nell shuts her eyes and puts her cheek down on the pillow.
 @纽扣走错门|妮尔扣上睡衣才发现一边长，一边短。
@@ -44,7 +44,7 @@ shirt|Nell is trying to put on her pajama shirt by herself. One side has round b
 bunny|Mom comes over to look. She sits on the bed so her eyes are right by the top button. The little hole at the very top is empty. Mom puts a finger by it to show Nell. Nell opens the shirt again. First she takes out the bottom button, then she takes out the top one.
 shirt|1|I missed the top hole.
 bunny|2|We can start at the top together.
-shirt|Mom holds the top hole open just a little. Nell puts the button through and pulls it flat. She feels for the next empty hole with her finger. Then she puts the second button all the way through. This time she finds a hole for the last button, too. Both sides of the shirt come down to the same place.
+shirt|Mom holds the top hole open just a little. Nell puts the button through and pulls it flat. She feels for the next empty hole with her finger. Then she puts the second button all the way through. This time she finds a hole for the last button, too. Nell checks the bottom of her shirt. Both sides match at last.
 bear|Nell picks up her toy bear. He has a little shirt with no buttons. She puts him on her lap and shows him how you can feel a button through the soft cloth. Mom puts her finger on Nell's bottom button when Nell finds it. Nell counts each button softly from the bottom to the top.
 bed|At last Nell climbs into bed. She puts the bear on the pillow and covers him up. Mom smooths the blanket over Nell's legs. Then she reaches over to turn off the light. Nell touches the top button in the dark. It feels small and round, right where it should be.
 @小杯子放稳了|妮尔想把水杯放在床边，妈妈和她一起找个不容易碰倒的地方。
@@ -52,14 +52,14 @@ cup|Nell has brushed her teeth and is ready to climb into bed. Mom brings her a 
 raindrop|Nell's sleeve touches the cup. A drop of water comes over the top, then a second drop. The cup tips into Mom's hand. Most of the water is still in it. Mom holds up the cup and Nell takes a little cloth to dry the drops. She can see a wet spot by the edge of the table.
 cup|1|Can I keep my water here?
 table|2|Let's clear a space in the middle.
-book|There is a book on the table. Nell picks it up and puts it on the low shelf. She moves the toy bear onto her bed. Now there is a flat space in the middle of the table. Mom gives the cup back to Nell. Nell puts it down with two hands in the middle of that space.
-table|Nell reaches for her bear from the bed. She can pull him close without touching the table. She puts him back on the pillow and reaches for the cup again. There is room for her hand around it. Mom helps Nell take one little sip. Then Nell puts the cup right back in the same place.
-cup|Mom picks up the damp cloth. Nell gets under the blanket. The cup stays in the middle of the table, ready if she wants another drink. Nell puts her toy bear next to her and puts both hands on the blanket. She can see the round top of the cup until Mom turns off the little lamp.
+book|There's a book on the table. Nell picks it up and puts it on the low shelf. She moves the toy bear onto her bed. Now there is a flat space in the middle of the table. Mom gives the cup back to Nell. Nell puts it down with two hands in the middle of that space.
+table|Nell reaches for her bear from the bed. She can pull him close without touching the table. She puts him back on the pillow and reaches for the cup again. There's room for her hand around it. Mom helps Nell take one little sip. Then Nell puts the cup right back in the same place.
+cup|Mom picks up the damp cloth. Nell gets under the blanket. The cup stays in the middle of the table, ready if she wants another drink. Nell puts her toy bear next to her and puts both hands on the blanket. The rim of the cup makes a bright little ring. When Mom turns off the lamp, the ring goes dark.
 @晚安，慢慢走的月亮|窗边的月亮在躲猫猫，妮尔换个地方又看见了它。
 moon|Nell is looking out of her bedroom window. She can see the moon over the roof across the yard. It looks like a thin white smile. Nell moves her head closer to the glass. Now she can see the point at one end of the smile and the little point at the other end.
 tree|Mom comes to the window. Nell steps back so there is room for both of them. Now a tree branch is right in front of the moon. Nell moves her head a little to the left. She can see one point again. She moves it a little more, and the whole moon comes into view.
 moon|1|There it is again.
 bunny|2|Come stand here with me.
 moon|Mom is standing on the other side of the window. Nell takes two little steps toward her. From this side, the moon is just above the branch. They watch it in the same spot for a little while. A leaf moves. The moon looks like it is sitting in a little space between two leaves.
-pillow|Nell goes to get her toy bear. She holds him up for one look through the glass. Then she takes him back to the pillow. She tells him the moon is over the roof. Mom leaves the curtain open just a little, but from here the bright bit of moon is behind the side of the window.
+pillow|Nell goes to get her toy bear. She holds him up for one look through the glass. Then she takes him back to the pillow. She tells him the moon is over the roof. Mom leaves the curtain open just a little, but from her pillow Nell can't quite see the moon. It's hiding behind the window frame.
 moon|Nell puts one hand on the bear's back. Mom comes to the bed and bends close for a kiss. Nell says good night to Mom and good night to the bear. Then she says good night to the moon up over the roof. She closes her eyes and thinks of the little white smile between the leaves.

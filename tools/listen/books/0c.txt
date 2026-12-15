@@ -55,7 +55,7 @@ bunny near|Bunny gives the toy bear a hug.|小兔抱了抱玩具熊。
 bear near|Then she gives the big bear a hug, too.|然后又抱了抱大熊。
 scarf|Thank you for keeping my friend company.|谢谢你陪着我的朋友。
 
-r0-18|不想走的轮子|room|bear|玩具火车停住了，原来轮子上藏着一个小秘密。
+r0-18|不想走的轮子|room|bear|小熊的火车开不动了。哪只轮子不肯走？
 train drive|Round the rug goes Bear's toy train.|小熊的玩具火车绕着地毯跑。
 chair|Past the chair and under the table.|经过椅子，钻过桌底。
 train|Then it stops. Right in the middle of the track.|火车突然停了，就停在轨道中间。

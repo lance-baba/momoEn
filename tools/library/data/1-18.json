@@ -42,22 +42,22 @@
  ],
  [
   "play:pig:3",
-  "Pig has only two buttons left.",
-  "小猪只剩下两颗纽扣。"
+  "Pig finds two buttons in a pocket.",
+  "小猪从口袋里掏出两颗纽扣。"
  ],
  [
   "play:pineapple:banana:4",
-  "Which one can Pig buy today?",
-  "今天小猪能买哪一个呢？"
+  "One, two. Just enough for the pineapple!",
+  "一、二。正好够买菠萝！"
  ],
  [
   "play:pig:pineapple:0",
-  "Pig chooses the pineapple from the top shelf.",
-  "小猪选了最上层的菠萝。"
+  "Pig holds it out. Want half, Dog?",
+  "小猪把菠萝递过去。小狗，分你一半好吗？"
  ],
  [
   "play:dog:pig:1",
-  "Come back tomorrow, calls Dog.",
-  "小狗喊道，明天再来呀。"
+  "Dog flips the sign. Out to lunch!",
+  "小狗把招牌一翻。吃午饭去啦！"
  ]
 ]

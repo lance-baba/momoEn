@@ -13,7 +13,7 @@ bowl|When he rang the bell, there was enough soup for everyone, with one bowl le
 bear|I've been so busy feeding my friends, said Ben. I forgot to have lunch!|本说，我忙着招待朋友，忘了自己也要吃午饭！
 bowl near|Pip pulled up a chair. We saved that last bowl for you.|皮普拉过一把椅子。最后这碗是留给你的。
 
-r1-08|一张画出来的菜单|cafe|bear|小客人看不懂菜单，本给每道菜画了一幅画。
+r1-08|一张画出来的菜单|cafe|bear|小客人看不懂菜单。小熊本会想出什么办法呢？
 book|On the second day, Ben wrote a menu in his very best handwriting.|第二天，本用最工整的字写了一张菜单。
 apple|There was apple pie, hot soup and bread with butter.|有苹果派、热汤和黄油面包。
 pig|A little pig came in with his big sister. He turned the menu upside down.|一只小猪跟着姐姐进来，把菜单拿反了。
@@ -30,7 +30,7 @@ apple near|He brought the little pig an apple and gave him the paintbrush.|他�
 brush|By the time they finished, there were four things on the menu instead of three.|等他们画好，菜单上从三样变成了四样。
 pig|And the little pig could read every single one.|每一样小猪都看得懂。
 
-r1-09|长腿客人|cafe|bear|长颈鹿坐不进餐厅，大家想出了新的用餐方式。
+r1-09|长腿客人|cafe|bear|桌子只到长颈鹿的膝盖。本得把早餐摆在哪儿，她才够得着？
 tree|Ben was washing the windows when he saw two long legs outside.|本擦窗户时，看见外面有两条长长的腿。
 tree high|He looked up and up. A giraffe was looking down at him.|他抬头再抬头。一只长颈鹿正低头看他。
 bear|Good morning! Are you open for breakfast? she asked.|早上好！可以吃早饭了吗？她问。

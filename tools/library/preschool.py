@@ -33,17 +33,17 @@ A|Where will A hide this time?|这次甲会躲在哪里呢？
 
 神奇画笔
 A|A gets a new paintbrush.|甲得到一支新画笔。
-X|First comes a picture of a X.|先画了一幅丙的画。
-AX|A adds a little bit of blue.|甲添了一点蓝色。
-X|The X jumps off the page!|丙从画纸上跳了出来！
-B|B can't believe it.|乙简直不敢相信。
-BY|Can you draw a Y for me?|能帮我画一个丁吗？
+X|First, A paints a X.|甲先画了一个丙。
+AX|One last dab of blue.|最后点上一点蓝色。
+X|Pop! The X jumps off the page!|啵！丙从纸上跳了出来！
+B|B catches it just in time.|乙刚好接住了它。
+BY|Can you paint a Y, too?|还能画一口锅吗？
 A|A dips the brush in yellow paint.|甲把画笔蘸进黄色颜料里。
 Y|Here comes a bright yellow Y.|一个亮黄色的丁出现了。
-BY|B gives the picture a little shake.|乙轻轻晃晃画。
-XY|Now the X and the Y are dancing!|现在丙和丁一起跳舞啦！
-AB|A and B dance along.|甲和乙也跟着跳。
-A|What should A paint next?|甲接下来应该画什么呢？
+BY|B taps the Y. Clang!|乙敲敲锅。当！
+XY|The X jumps. The Y jumps, too!|碗跳了起来，锅也跟着跳！
+AB|Now A and B are dancing!|甲和乙也跳起舞来！
+A|One more dab of blue. Pop!|再点一点蓝色。啵！
 
 野餐布飞走了
 A|A packs a picnic for two.|甲准备了两人份的野餐。
@@ -52,12 +52,12 @@ AB|A gust of wind lifts the blanket.|一阵风把毯子吹起来了。
 A|Catch that blanket, A!|甲，快抓住毯子！
 X|It sails right over a X.|它从丙上方飞了过去。
 BX|B runs around the X.|乙绕着丙跑。
-Y|The blanket lands beside a Y.|毯子落在了丁旁边。
+Y|Down it comes, right beside a pillow.|它落下来了，就在野餐用的靠枕旁边。
 AY|A picks it up by one corner.|甲捏住一角把它捡起来。
 B|B takes the other end.|乙拉住另一端。
 AB|This time they sit on the corners.|这次它们坐在毯子的角上。
 AB|The wind blows, but the blanket stays put.|风又吹了，毯子却没动。
-B|Time for lunch, says B.|乙说，该吃午饭了。
+B|Hold on to your lunch, says B.|乙说，可得拿稳午饭呀！
 
 猜影子
 B|B has a flashlight and a white sheet.|乙带来了手电筒和白床单。
@@ -76,16 +76,16 @@ B|I know that shadow, laughs B.|乙笑着说，我认识那个影子。
 生日惊喜
 B|Today is B's birthday.|今天是乙的生日。
 A|A has a surprise ready.|甲准备了一个惊喜。
-X|There's a ribbon tied around a X.|丙上系着一条丝带。
-AX|A hides the X behind the sofa.|甲把丙藏在沙发后面。
-Y|A second ribbon leads to a Y.|第二条丝带一路通向丁。
-BY|B follows it all the way to the Y.|乙跟着丝带，一直走到丁旁边。
-B|Is there another ribbon somewhere?|哪里还有一条丝带呢？
-BX|B spots the end of it under the sofa.|乙在沙发下发现了丝带的一端。
-X|Out comes the X with a bow on top.|带着蝴蝶结的丙出现了。
-A|Happy birthday, dear B!|亲爱的乙，生日快乐！
-AB|B gives A a thank-you hug.|乙抱了抱甲表示感谢。
-XY|Which surprise did B find first?|乙先找到了哪份惊喜？
+X|There's a ribbon around a toy X.|一艘玩具船上系着丝带。
+AX|A hides the X behind the sofa.|甲把船藏在沙发后面。
+AX|A leaves the end of the ribbon on the floor.|甲把丝带的一头留在地板上。
+BY|B follows a different ribbon and finds a Y.|乙顺着另一条丝带，找到一个洋娃娃。
+B|Wait. What's that under the sofa?|等等，沙发底下是什么？
+BX|B gives the ribbon a tug.|乙轻轻一拉丝带。
+X|Out comes the little X!|小船滑出来了！
+A|Happy birthday, B!|乙，生日快乐！
+AB|B gives A a big hug.|乙紧紧抱住甲。
+XY|Guess who's riding in the X now. The Y!|猜猜谁坐上了小船？是洋娃娃！
 
 小小摄影师
 A|A wants to take a funny photo.|甲想拍一张有趣的照片。
@@ -102,18 +102,18 @@ AB|A shows B the funny face in the photo.|甲给乙看照片里的鬼脸。
 AB|They laugh until their tummies hurt.|它们笑得肚子都疼了。
 
 搭一座桥
-AB|A and B come to a little stream.|甲和乙来到小溪边。
-X|A X is on the other side.|丙在对岸。
-Y|A Y is on this side.|丁在这边。
-A|How can A get across without getting wet?|甲怎样才能不弄湿身体就过去呢？
+AB|A and B are having tea by the stream.|甲和乙在小溪边喝茶。
+X|The wind blows the X across the stream!|一阵风把杯盖吹到了对岸！
+Y|B holds on tight to the cup.|乙紧紧抓住杯子。
+A|My new shoes! says A. I can't get them wet.|甲说，我的新鞋可不能弄湿呀！
 B|B finds a long, flat piece of wood.|乙找到了一块又长又平的木板。
 AB|Together they make a bridge.|它们一起搭了一座桥。
 A|A crosses slowly, one step at a time.|甲一步一步慢慢走过去。
-AX|A reaches the X with dry feet.|甲走到丙旁边，脚还是干的。
-B|Now B tries the new bridge.|现在乙也来试试新桥。
-BX|B crosses to the side with the X.|乙走到有丙的那一边。
-Y|Where did they leave the Y?|它们把丁留在哪儿了？
-AB|They look back across the stream.|它们回头望向小溪对岸。
+AX|A picks up the X. Not a drop on those shoes!|甲捡起杯盖。鞋上一滴水都没有！
+B|Here comes B with the cup.|乙端着杯子过来了。
+BX|One more step. Easy does it.|还差一步。慢慢来。
+XY|Click! The X fits right back on the cup.|咔嗒！杯盖又盖回了杯子上。
+AB|They carry the tea back across the bridge. No spills!|它们端着茶过了桥，一滴也没洒！
 
 睡前的声音
 A|A is almost asleep.|甲快睡着了。
@@ -138,10 +138,10 @@ BX|How much is the X up there?|上面的丙多少钱？
 A|Just two buttons, says A.|甲说，只要两颗纽扣。
 BY|And how much for the Y down here?|下面的丁多少钱呢？
 A|That one costs three buttons.|那一个要三颗纽扣。
-B|B has only two buttons left.|乙只剩下两颗纽扣。
-XY|Which one can B buy today?|今天乙能买哪一个呢？
-BX|B chooses the X from the top shelf.|乙选了最上层的丙。
-AB|Come back tomorrow, calls A.|甲喊道，明天再来呀。"""
+B|B finds two buttons in a pocket.|乙从口袋里掏出两颗纽扣。
+XY|One, two. Just enough for the X!|一、二。正好够买菠萝！
+BX|B holds it out. Want half, A?|乙把菠萝递过去。甲，分你一半好吗？
+AB|A flips the sign. Out to lunch!|甲把招牌一翻。吃午饭去啦！"""
 import re
 def text(s,keys):
  for tag,(a,z),cn in zip('ABXY',keys,'甲乙丙丁'):

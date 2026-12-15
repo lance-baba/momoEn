@@ -7,28 +7,28 @@
  ],
  [
   "play:bowl:1",
-  "First comes a picture of a bowl.",
-  "先画了一幅碗的画。"
+  "First, Frog paints a bowl.",
+  "青蛙先画了一只碗。"
  ],
  [
   "play:frog:bowl:2",
-  "Frog adds a little bit of blue.",
-  "青蛙添了一点蓝色。"
+  "One last dab of blue.",
+  "最后点上一点蓝色。"
  ],
  [
   "play:bowl:3",
-  "The bowl jumps off the page!",
-  "碗从画纸上跳了出来！"
+  "Pop! The bowl jumps off the page!",
+  "啵！碗从纸上跳了出来！"
  ],
  [
   "play:dog:4",
-  "Dog can't believe it.",
-  "小狗简直不敢相信。"
+  "Dog catches it just in time.",
+  "小狗刚好接住了它。"
  ],
  [
   "play:dog:pan:0",
-  "Can you draw a pan for me?",
-  "能帮我画一口平底锅吗？"
+  "Can you paint a pan, too?",
+  "还能画一口锅吗？"
  ],
  [
   "play:frog:1",
@@ -42,22 +42,22 @@
  ],
  [
   "play:dog:pan:3",
-  "Dog gives the picture a little shake.",
-  "小狗轻轻晃晃画。"
+  "Dog taps the pan. Clang!",
+  "小狗敲敲锅。当！"
  ],
  [
   "play:bowl:pan:4",
-  "Now the bowl and the pan are dancing!",
-  "现在碗和平底锅一起跳舞啦！"
+  "The bowl jumps. The pan jumps, too!",
+  "碗跳了起来，锅也跟着跳！"
  ],
  [
   "play:frog:dog:0",
-  "Frog and Dog dance along.",
-  "青蛙和小狗也跟着跳。"
+  "Now Frog and Dog are dancing!",
+  "青蛙和小狗也跳起舞来！"
  ],
  [
   "play:frog:1",
-  "What should Frog paint next?",
-  "青蛙接下来应该画什么呢？"
+  "One more dab of blue. Pop!",
+  "再点一点蓝色。啵！"
  ]
 ]

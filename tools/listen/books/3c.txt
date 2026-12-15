@@ -9,7 +9,7 @@ bus move|At the first stop, the driver opened the doors for a line of students. 
 bike move|They go to our school, he said. I recognize those green team jackets. Why would they turn down a free ride home?|他说，他们是我们学校的。我认得那些绿色队服。他们为什么不愿意免费搭车回家？
 clock appear|Elena gave him a week to find out. Next Friday, she said, let's see if we can fill this bus.|埃琳娜给他一周找答案。她说，下周五，咱们试试看能不能坐满这辆车。
 
-r3-09|过期的路线图|books|bus|队员们宁愿走路去坐另一班车，杰伊发现他们手里拿着旧路线图。
+r3-09|过期的路线图|books|bus|明明有晚班校车，队员们为什么宁愿走远路坐另一班？
 coat near|On Monday Jay caught up with a student in a green jacket. His name was Max, and he played on the school soccer team.|周一杰伊追上一名穿绿外套的学生。他叫马克斯，是校足球队队员。
 ball move|After practice, Max explained, the team walked to the public bus stop by the grocery store. That bus went to the river.|马克斯解释说，训练后大家走到杂货店旁的公交站。那趟车开往河边。
 bus near|So does the school bus, Jay said. I saw the river from my window on Friday. We stopped right beside the bridge.|杰伊说，校车也去啊。周五我从车窗看到了河，还在桥边停了车。

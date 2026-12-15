@@ -9,7 +9,7 @@ plate move|They both turned to look at the empty chair. Sam remembered walking p
 bag near|But you were already sitting here when I came in, Nora said. I remember because I almost tripped over your backpack.|诺拉说，可我进来时你已经坐在这里了。我差点被你的双肩包绊倒，记得特别清楚。
 clock appear|Leo took out a pencil. Before we try that interview again, he said, can we figure out what day we're talking about?|利奥拿出铅笔。他说，再试一次采访之前，咱们能不能先弄清楚说的是哪一天？
 
-r3-06|星期二的汤|cafe|bowl|两个人都觉得是对方先帮了忙，一份菜单解开了误会。
+r3-06|星期二的汤|cafe|bowl|两个人都说是对方先帮了忙。星期二的菜单上藏着什么线索？
 book near|Mia drew a line down the middle of a page. On one side she wrote down everything Sam remembered about the lunch.|米娅在一页纸中间画了条线。一边写下萨姆对那顿午饭的全部记忆。
 apple appear|He'd bought an apple and a cheese sandwich. It was raining so hard that the windows looked like waterfalls.|他买了个苹果和一份奶酪三明治。雨下得很大，窗户看着像瀑布。
 sun high|On the other side she wrote down Nora's memories. Bright sunshine, a bowl of tomato soup, and a missing spoon.|另一边她记下诺拉的回忆。灿烂的阳光、一碗番茄汤，还有一把不见了的勺子。
@@ -20,7 +20,7 @@ bag low|Nora leaned back and thought for a moment. Does it matter? she asked. On
 chair two|And after that, neither of us had to wonder where to sit anymore.|从那以后，我们谁都不必再发愁坐哪儿了。
 mic appear|She reached across the table for the recorder. Can you ask me that question again? This time I know exactly what to say.|她伸手拿录音机。能再问我一次吗？这次我知道要说什么了。
 
-r3-07|十一秒的新结尾|books|mic|节目播出时，那十一秒里出现了诺拉自己的声音。
+r3-07|十一秒的新结尾|books|mic|节目就要播出了。那空出来的十一秒，最后留给了谁？
 clock low|With twenty minutes left before the show, Mia played the whole piece for Sam and Nora. The speech came first, just as Sam had given it.|离节目还有二十分钟，米娅给萨姆和诺拉播放完整片段。开头是萨姆当时的演讲原声。
 chair near|After his invitation, Mia explained that the audience had stood and cheered, but the microphone had been switched off.|在他的邀请之后，米娅解释观众曾起立欢呼，只是话筒已经关了。
 mic high|Then came the voice of the first person to stand up. Nora sounded almost surprised to hear herself on the recording.|随后响起第一个起立的人的声音。听到录音里自己的声音，诺拉似乎有些惊讶。

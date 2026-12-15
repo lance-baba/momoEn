@@ -34,7 +34,7 @@ duck arrive|Duck was waiting at her window. A letter for me? How nice!|鸭子正
 umbrella|She gave Pip a present before he left.|皮普临走前，她送给他一份礼物。
 bag|It was a little raincoat, just the right size for a mailbag.|是一件小雨衣，大小正好能套在邮包上。
 
-r1-03|送不到的生日礼物|room|bunny|有一件礼物大得过不了门，皮普决定把收礼物的人请出来。
+r1-03|送不到的生日礼物|room|bunny|礼物比门还大。皮普怎么把它送到寿星手里呢？
 box big|On Wednesday, Pip found a very big box outside the post office.|星期三，皮普在邮局门口发现一个大箱子。
 box|It had a yellow ribbon and a card that said, Happy birthday, Mouse!|箱子上系着黄丝带，卡片上写着“小老鼠，生日快乐！”
 bunny move|Pip pushed the box. He pulled the box. It moved about an inch.|皮普又推又拉，箱子才挪了约一英寸。

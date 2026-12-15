@@ -51,7 +51,7 @@ r2-03|安静的图书馆|books|talk|图书馆里静悄悄的，声音地图到�
 2 mic|I think we have our library sound. Shall we record the gym next?|图书馆的声音找到了。接下来录体育馆好吗？
 1 ball|Only if you promise to keep the recorder away from flying basketballs.|可以，但你得答应我，别让飞来的篮球碰到录音机。
 
-r2-04|体育馆的回声|books|talk|一个篮球听起来像两个，米娅想出了分辨的办法。
+r2-04|体育馆的回声|books|talk|体育馆里明明只有一个篮球，怎么听起来像有两个？
 2 ball|How many basketballs can you hear in this recording, Mia?|米娅，这段录音里你听得出有几个篮球吗？
 1 ball|It sounds like two. One is much quieter than the other.|听起来像两个。有一个声音小得多。
 2 ball|There was just one. I bounced it once and put it back on the shelf.|只有一个。我只拍了一下就放回架子上了。

@@ -10,7 +10,7 @@ clock low|But on the recording, Sam's last word was followed by eleven seconds o
 mic shake|Leo listened twice. If we play that, he said, everyone will think nobody clapped.|利奥听了两遍，说，这样播出去，大家会以为没人鼓掌。
 bag near|Mia looked at the clock. They had three hours to find out what had happened to the most important part of the speech.|米娅看了看钟。他们还有三个小时，得找出这段演讲里最重要的部分去了哪里。
 
-r3-02|倒着查的时间表|books|mic|利奥从椅子移动的声音往前查，意外找到了另一个目击者。
+r3-02|倒着查的时间表|books|mic|椅子挪动的声音录下来了，掌声却没有。利奥决定倒着查。
 clock move|Leo liked solving problems backward. He started with the last sound they could hear and tried to work his way back to the missing applause.|利奥喜欢倒着解决问题。他从能听见的最后一个声音开始，往回寻找消失的掌声。
 chair move|At the end of the recording, a chair scraped across the floor. Then a woman whispered something about a blue jacket.|录音结尾，一把椅子划过地板。随后一位女士小声提到一件蓝外套。
 coat near|That's my jacket, Mia said. I left it on the piano bench. Our music teacher handed it to me after the speech.|米娅说，那是我的外套。我把它落在钢琴凳上了。演讲结束后音乐老师把它递给了我。
@@ -21,7 +21,7 @@ clock near|Did the recorder ever stop? Leo checked the numbers on the screen. Ev
 lamp appear|Mia pointed to a tiny green light on their own desk. It went dark when she stopped talking and lit up when she spoke again.|米娅指着桌上的一盏小绿灯。她停下时灯灭了，再说话时又亮了。
 mic near|Maybe that light doesn't tell us whether we're recording, she said. Maybe it tells us whether the microphone can hear us.|她说，也许灯显示的并非有没有在录音，而是话筒能不能听见我们。
 
-r3-03|那只蓝色开关|books|mic|米娅重演了萨姆最后的动作。沉默又出现了，这次他们知道了原因。
+r3-03|那只蓝色开关|books|mic|米娅照着萨姆的样子重来了一遍。录音是从哪一刻开始没声的？
 box appear|The school kept three microphones in a padded box. Two had a silver ring around the handle. The third had a strip of blue tape.|学校把三支话筒放在软垫盒里。两支手柄上有银环，第三支贴了一圈蓝胶带。
 book near|Sam recognized the blue one immediately. He'd been so nervous on Friday that he'd spent the entire speech looking at that tape.|萨姆一眼就认出了蓝色的。周五他太紧张了，整个演讲都盯着那圈胶带。
 table low|Show us what you did when you finished, Mia said. Sam repeated his final sentence and set the microphone down on the table.|米娅说，演示一下你说完时做了什么。萨姆重复最后一句，把话筒放在桌上。

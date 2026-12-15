@@ -98,6 +98,8 @@ if '--starters' not in sys.argv:
   rows=json.loads(src.read_text())[1:]
   roles=[{'1':1,'2':2}.get(r[0].split(':')[-1],0) for r in rows]
   out=dist/'library'/accent/src.stem
-  marks=render(rows,roles,3,out.with_suffix('.mp3'))
   key=hashlib.sha256(json.dumps([r[1] for r in rows]).encode()).hexdigest()
+  if '--changed-only' in sys.argv and out.with_suffix('.mp3').exists() and out.with_suffix('.json').exists():
+   if json.loads(out.with_suffix('.json').read_text())[0]==key:continue
+  marks=render(rows,roles,3,out.with_suffix('.mp3'))
   out.with_suffix('.json').write_text(json.dumps([key,marks]))

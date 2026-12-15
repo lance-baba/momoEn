@@ -42,7 +42,7 @@
  ],
  [
   "talk:train:1",
-  "Is there enough time to go around by the lifts?",
+  "Do we have time to take the elevator?",
   "还有时间绕过去坐电梯吗？"
  ],
  [
@@ -62,13 +62,13 @@
  ],
  [
   "talk:train:1",
-  "Would you mind keeping an eye out for my stop?",
-  "能麻烦你帮我留意一下我要下的站吗？"
+  "If they move it again, will you let me know?",
+  "要是又换站台，能告诉我一声吗？"
  ],
  [
   "talk:train:2",
-  "Of course. I'm getting off there too.",
-  "当然，我也在那站下。"
+  "Sure. I'm going to Brighton, too.",
+  "当然。我也去布莱顿。"
  ],
  [
   "talk:train:3",

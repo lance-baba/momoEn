@@ -16,7 +16,7 @@ cat|Thank you, Cat. That one is mine.|谢谢小猫，那是我的。
 sock near|On it goes. Now both feet are warm.|穿好啦。现在两只脚都暖和了。
 bunny jump|Two little feet can hop to breakfast!|两只小脚可以蹦着去吃早饭了！
 
-r0-02|早餐的歌声|cafe|bunny|小兔和妈妈用早餐桌上的声音唱一首歌。
+r0-02|早餐的歌声|cafe|bunny|早餐摆好啦。听听小兔和妈妈用什么来唱歌。
 bowl|Bunny sits down. Mama sets out a bowl.|小兔坐下了，妈妈摆好碗。
 spoon|Here is a spoon, a little silver spoon.|这儿有把银色的小勺。
 bowl tap|Tap the bowl. Ting, ting, ting!|敲敲碗。叮，叮，叮！
@@ -52,7 +52,7 @@ shoe tap|One little shoe goes squeak with every step.|每走一步，有只小�
 shoe near|Bunny gives Daddy a big smile.|小兔朝爸爸咧嘴一笑。
 shoe jump|Let's go for a squeaky walk!|咱们一起去吱吱散步吧！
 
-r0-04|追影子|park|bunny|小兔发现一只总学自己做动作的小黑兔。
+r0-04|追影子|park|bunny|小兔动一动，小黑兔也动一动。它怎么总跟着小兔？
 sun high|Out in the sun, Bunny sees two long ears.|阳光下，小兔看见两只长耳朵。
 bunny shadow|Two dark ears, right there on the ground.|黑黑的两只耳朵，就在地上。
 bunny bow|Bunny bends down. The ears bend down, too.|小兔弯下腰，耳朵也弯下去。
