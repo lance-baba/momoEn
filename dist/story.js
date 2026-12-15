@@ -523,8 +523,143 @@ function roll(name,x,y,z,t){
   }
  }
 }
+// Overhead view keeps the direction of the nozzle and the turn visible together.
+function balloonRace(id,n,t){
+ var p=ease(t),x=180,y=111,turn=0,nozzle=0,air=0,inflate=1,j,k;
+ var body=true,balloon=true,mark=false;
+ if(id==526){
+  body=n<2||n==7;balloon=n>=2;
+  if(n==1||n==3)label('?',244,116,34);
+  if(n<5)inflate=n==4?.34+.66*p:.34;
+  if(n==5||n==6){
+   air=1;
+   var flight=(n-5+t)/2;
+   inflate=1-.73*flight;x=128+153*flight;
+   path(green,5,[x+36,y,x+54,y,x+46,y-8]);path(green,5,[x+54,y,x+46,y+8])
+  }
+ }else if(id==527){
+  nozzle=-.7*(n==7?1-p:1);
+  if(n<4){
+   var u=n<2?0:n==2?t:1;
+   x=97+(n==0?0:n==1?55*p:55)+84*Math.sin(u*1.15);
+   y=143-84*(1-Math.cos(u*1.15));turn=-1.15*u;
+   air=n==1||n==2;
+   icon('chair',258,48,59);
+   if(n==3){x-=6*Math.sin(t*Math.PI);rays(244,71,1-p)}
+  }
+  if(n==4||n==5){
+   mark=true;
+   label(n==4?'?':'OK',270,120,25,n==4?ink:green)
+  }
+  if(n>=6)air=1
+ }else{
+  // Keep the front bumper just short of the line until the last push.
+  var start=[112,112,112,128,207,233,242,270];
+  var travel=n==2?ease((t-.76)*4.2):n==4?1-(1-t)*(1-t):n==3?t:p;
+  x=start[n]+(n<7?start[n+1]-start[n]:0)*travel;
+  y=124;
+  air=n==1||n==2&&t>.76||n>=3&&n<7;
+  inflate=1-.66*(x-112)/158;
+  for(j=0;j<14;j++)for(k=0;k<2;k++)box(284+k*9,56+j*9,9,9,(j+k)%2?ink:'#ddd6ba');
+  label(n==2?['3','2','1','GO!'][Math.min(3,Math.floor(t*4))]:n>=6?'FINISH!':'FINISH',n==2?180:281,46,20,green);
+  if(n>=6)for(j=0;j<16;j++)box(48+j*12,41+(j*47+82*t)%136,5,8,[gold,green,red,blue][j%4])
+ }
+ c.save();c.translate(x,y);c.rotate(turn);
+ if(body){
+  for(j=-1;j<=1;j+=2)for(k=-1;k<=1;k+=2){
+   if(mark)disc(j*24,k*26,15+2*Math.sin(9*t),n==4?gold:green);
+   box(j*24-10,k*26-6,20,12,ink)
+  }
+  box(-39,-22,78,44,'#df8824');box(-36,-19,72,38,gold);
+  box(24,-16,7,32,ink);
+  for(j=-1;j<=1;j+=2)disc(35,j*13,4,white)
+ }
+ if(balloon){
+  if(id==526&&n==7)c.translate(-66*(1-p),-53*(1-p));
+  c.rotate(nozzle);
+  var tail=-32*inflate-10;
+  if(air){
+   var end=tail-34-6*t;
+   path(blue,4,[tail-5,0,end,0,end+7,-7]);path(blue,4,[end,0,end+7,7]);
+   for(j=-1;j<=1;j+=2)path(blue,3,[tail-6,j*6,tail-19-9*Math.sin(10*t),j*11])
+  }
+  path('#c34140',0,[tail,-6,tail+15,0,tail,6]);
+  oval(0,0,32*inflate,22*inflate,'#e34c48');
+  oval(9*inflate,-10*inflate,11*inflate,4*inflate,'#ffb7a0')
+ }
+ c.restore()
+}
+function radioMystery(id,n,t){
+ var p=ease(t),j,h;
+ if(id==531||id==530&&n>=5){
+  // Lower the bottle clear of the stream. The whistle follows its mouth.
+  var away=id==530?0:n==2?p:n==3?1:n==4?1-p:0;
+  var mouth=83+48*away,on=id==530&&n==5?p:1;
+  box(42,36,123,105,ink);box(48,42,111,93,'#bde6ef');
+  box(99,42,8,93,white);box(48,83,111,8,white);
+  path(ink,10,[102,110,102,173,75,173,129,173]);
+  disc(102,83,44,ink);disc(102,83,39,white);
+  c.save();c.translate(102,83);c.rotate(10*t*on);
+  for(j=0;j<3;j++){oval(0,-20,11,16,green);c.rotate(Math.PI*2/3)}
+  c.restore();disc(102,83,10,gold);
+  if(id==531||n>=6){
+   path(green,0,[224,mouth,244,mouth,244,mouth+15,257,mouth+25,257,mouth+57,211,mouth+57,211,mouth+25,224,mouth+15]);
+   box(216,mouth+27,36,25,'#ace2d3');box(221,mouth+30,5,17,white);
+   box(220,mouth-2,28,6,green);oval(234,mouth,10,3,ink);
+   if(away<.2&&id==531&&n>=1){
+    var top=44+5*Math.sin(t*12);
+    disc(237,top+16,6,red);path(red,4,[242,top+16,242,top,253,top+5]);
+    rays(216,65,.8)
+   }
+   if(id==531&&n==3)label('Quiet',234,55,20);
+   if(id==531&&n>=6)label(n==6?'Cut?':'ON AIR',297,57,15,red)
+  }
+  for(j=-1;j<=1;j++){
+   var front=155+on*(142+13*Math.sin(11*t+j)),y=71+j*7;
+   path(blue,3,[154,y,front,y,front-7,y-4])
+  }
+  return
+ }
+ var outside=id==529?n>=5:n<2;
+ var whistle=id==529?n<2:n==3;
+ var clock=id==529?n==3||n==7:n==0||n==4;
+ var bird=id==529?n==2:n==1;
+ // Compare the same recorder in the two locations.
+ box(44,74,138,91,ink);box(53,85,120,46,'#d8eee2');
+ for(j=0;j<17;j++){
+  h=(whistle?18:6)*(.35+.65*Math.abs(Math.sin(12*t-j*1.2)));
+  path(whistle?'#c34140':green,4,[57+7*j,108-h,57+7*j,108+h])
+ }
+ disc(65,147,8,red);path(white,0,[92,139,92,155,105,147]);
+ for(j=0;j<4;j++)box(131+10*j,141,4,12,white);
+ label(outside?'Outside':'Library',112,60,21);
+ if(clock){
+  disc(257,108,43,ink);disc(257,108,37,white);
+  for(j=0;j<12;j++)disc(257+31*Math.sin(j*Math.PI/6),108-31*Math.cos(j*Math.PI/6),2,ink);
+  path(ink,5,[257,108,257,83]);disc(257,108,5,red);
+  label('12:00',257,177,20)
+ }else{
+  icon(bird?'bird':outside?'tree':'book',254,115-4*Math.sin(t*Math.PI),94);
+  if(id==529&&(bird||n==5))label('?',300,76,30);
+  if(whistle){
+   rays(189,86,.85+.15*Math.sin(12*t));
+   var note=38+5*Math.sin(t*12);
+   disc(237,note+16,6,red);path(red,4,[242,note+16,242,note,253,note+5])
+  }
+ }
+}
+function schoolStory(id,n,t,role){
+ box(14,12,332,192,ink);box(20,18,320,180,white);
+ if(id<=528)balloonRace(id,n,t);
+ else radioMystery(id,n,t);
+ speaker(66,251,role==2,1,t);speaker(294,251,role==1,-1,t);
+ var x=role==2?127:233;
+ disc(x,237,18,green);
+ for(var j=-1;j<=1;j++)disc(x+j*9,237-3*Math.sin(16*t-j),2.6,white)
+}
 // Reuse the current backdrop and cached sprites. Only the foreground changes.
 function lab(parts,t,id,cue){
+ if(id>=526&&id<=531)return schoolStory(id,cue,t,+parts[5]);
  var a=parts[2],b=parts[3],act=parts[4],role=+parts[5];
  var p=t*t*(3-2*t),hop=Math.sin(t*Math.PI),sx=94,sy=163,x=263,y=163,size=108,z=108;
  var first=Math.sin(Math.min(1,t*2)*Math.PI),second=Math.sin(Math.max(0,2*t-1)*Math.PI);
@@ -917,12 +1052,13 @@ function draw(id,k,t,cue){
 function clearStage(){
  c.save();c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,canvas.width,canvas.height);c.restore()
 }
-window.invalidateStory=function(){lastFrame='';if(c)clearStage()};
+window.invalidateStory=function(){if(window.theater)window.theater.hide();lastFrame='';if(c)clearStage()};
 window.storyFrame=function(id,k,t,cue){
  if(!c||!bg||resize&&!fit())return;
  // Avoid repeated draws for still cards and repeated media clock ticks.
  if(reduced)t=.76;
  else if(id>=102&&/^(hide|big|low|frame|paper|bed|camera|box|shadow)$/.test(k.split(':')[4]))t=.76;
+ if(window.theater&&window.theater.frame(id,cue,t))return;
  var frame=id+'-'+cue+'-'+k+'-'+Math.round(t*1000);
  if(lastFrame==frame)return;
  var name=locationFor(id,k,cue);

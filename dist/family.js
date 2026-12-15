@@ -10,6 +10,13 @@ var albums=[
  ['旅途小插曲',[11,72,73,99],'旅行对话','能在较长对话中跟住地点和时间变化',5]
 ];
 albums=albums.concat(shelf);
+// Append without renumbering saved albums. The first bunny album already has all three films.
+var films=[0,albums.length,albums.length+1,albums.length+2];
+albums.push(
+ ['小动物 · 从卧室到雨天',[3,4,5],'场景动画','听懂藏在哪里、分享食物和一起避雨',1],
+ ['科学社 · 小车上赛道',[526,527,528],'场景动画','从气流和车轮看懂小车转弯的原因',3],
+ ['校园电台 · 瓶口的哨声',[529,530,531],'场景动画','比较室内外录音，跟着做对照实验',4]
+);
 var nextVolume={},previousVolume={};
 function volumeAlbum(first){
  for(var n=0;n<albums.length;n++)if(albums[n][1][0]===first)return n;
@@ -380,8 +387,8 @@ function initFamily(){
    var a=albums[n],first=a[1][0],rank=target==null?[0,2,3,3][g]:target;
    return Math.abs(a[4]-rank)+(!local&&textOnly[first]?10:0)+(volumeReady(n)?0:7)
   }
-  order.sort(function(a,b){return distance(a)-distance(b)||b-a});
-  order.forEach(function(n){names.push(albums[n][0]+'\n'+albumInfo(n))});
+  order.sort(function(a,b){return (a===films[g]?-1:b===films[g]?1:distance(a)-distance(b)||b-a)});
+  order.forEach(function(n){names.push((n===films[g]?'动画 · ':'')+albums[n][0]+'\n'+albumInfo(n))});
   var active=order.indexOf(state.album);
   menu('albums',names,active<0?-2:active+1,function(n){
    if(n){pickAlbum(order[n-1]);return}

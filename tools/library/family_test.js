@@ -3,7 +3,7 @@ const fs=require('fs'),vm=require('vm'),assert=require('assert');
 const env={duration:n=>String(n),state:{plays:{},visits:{},storyLevel:{}},group:k=>env.catalog[k][4]};
 for(const f of ['catalog','dialogues','studio','family','marks'])vm.runInNewContext(fs.readFileSync('dist/'+f+'.js','utf8'),env);
 const {albums,familyTypes,state}=env;
-const approved=[0,1,2,3,4,6,7,8,9,11,32,34,36,38,42,46,48,50,72,73,85,88,97,99,526,527,528,529,530,531,532,533,534,535];
+const approved=[0,1,2,3,4,5,6,7,8,9,11,32,34,36,38,42,46,48,50,72,73,85,88,97,99,526,527,528,529,530,531,532,533,534,535];
 approved.push(76,77,82,86,90,93,94,95,96,98,100,101);
 for(let k=536;k<env.catalog.length;k++)approved.push(k);
 approved.sort((a,b)=>a-b);

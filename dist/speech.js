@@ -105,7 +105,7 @@ function useSpeech(recorded,featured){
  return speech.scan().length>0
 }
 function recordedClip(k){
- return !textOnly[k]&&(edition=='full'||(edition=='hybrid'&&k>=536))
+ return !textOnly[k]&&(edition=='full'||(edition=='hybrid'&&(k>=536||k===5)))
 }
 function hasRecording(){
  return recordedClip(i)||(edition=='hybrid'&&!!cut())

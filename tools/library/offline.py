@@ -17,6 +17,7 @@ def build(folder, edition="full"):
     if edition == 'hybrid':
         expected = {name for name in expected if name.startswith('listen/')}
         assert len(expected) == 148
+        expected.add('5.mp3')  # Rain scene from the original course
     elif edition == 'text':
         expected = set()
     with zipfile.ZipFile(target, 'w', zipfile.ZIP_DEFLATED) as z:

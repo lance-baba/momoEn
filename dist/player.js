@@ -281,6 +281,7 @@ function syncStory(){
 }
 function paint(){
  clearInterval(frameTimer);frameTimer=0;
+ if(state.off)window.theater.hide();
  el('visual').textContent=state.off?'纯听 · 开':'画面 · 开';
  document.querySelector('aside').style.display=state.off?'none':'';
  document.querySelector('main').className=state.off?'audioOnly':'';
@@ -557,7 +558,12 @@ window.addEventListener('pagehide',remember);
 window.addEventListener('pagehide',function(){if(reading)pauseLesson();speech.stop()});
 // Guide links enter a specific exercise regardless of the previous resume point.
 var exercise={'#blanket':[20,49],'#picnic':[38,0],'#coins':[53,0],'#platform':[72,0]}[location.hash];
-initFamily();autoLabel();
-if(exercise)select(exercise[0],true,false,exercise[1]);
+initFamily();autoLabel();window.theater.init();
+var film={'#bunny':0,'#kitten':1,'#race':2,'#radio':3}[location.hash];
+if(film!=null){
+ if(history.replaceState)try{history.replaceState(null,'',location.href.split('#')[0])}catch(e){}
+ state.off=false;pickAlbum(films[film])
+}
+else if(exercise)select(exercise[0],true,false,exercise[1]);
 else select(i,true,false,storyPosition(i),state.album);
 if(innerWidth>innerHeight)playerFocus()
