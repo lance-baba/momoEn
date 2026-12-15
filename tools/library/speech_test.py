@@ -13,6 +13,7 @@ window.voiceList=[
 ];
 window.SpeechSynthesisUtterance=function(text){this.text=text};
 Object.defineProperty(window,'speechSynthesis',{value:{
+ addEventListener:(type,fn)=>{if(type==='voiceschanged')window.publishVoices=fn},
  getVoices:()=>voiceList, cancel:()=>{window.said=null},
  speak:u=>{window.said=u;u.onstart()}
 }});
@@ -123,6 +124,8 @@ with sync_playwright() as api:
         assert js("said.text.startsWith(el('en').textContent+' ')")
         js("window.oldUtterance=said;said.onboundary({charIndex:readingSpan.offsets[1]})")
         assert js("current===spanStart+1 && storyPosition(i)===current")
+        js("said.onboundary({charIndex:0});said.onboundary({charIndex:99999});said.onstart()")
+        assert js("current===spanStart+1 && readingSpan.boundary===timeline()[current]")
         js("pauseLesson();oldUtterance.onend()")
         assert js("current===spanStart+1 && lessonPaused() && !said")
         cue=js("current")
@@ -145,6 +148,35 @@ with sync_playwright() as api:
             assert js("listeningQueue().join()=='633,634'")
             js("a.currentTime=a.duration-.35")
             wait("i===633 && !reading && a.currentTime>0")
+        js("voiceList=[{lang:'en-US',localService:true,name:'Samantha'}];window.dot=catalog.findIndex(c=>c[1]==='v21-0zz-01');select(dot,true,false,0,albumFor(dot))")
+        wait("i===dot && current===0 && said")
+        assert js("readingSpan.end===1 && said.rate===.58 && said.text.indexOf('Dot is a little dog.')===0")
+        js("seekLine(lessons[i].findIndex(r=>r[0].includes(':cover:'))-1)")
+        assert js("readingSpan.end===5 && said.text.startsWith('Dot goes under') && el('cn').innerText.includes('耳朵')")
+        # Isolate engine tests from the player and mimic a late OS voice list.
+        js("""pauseLesson();speech.stop();window.said=null;voiceList=[];
+            window.testEvents={end:()=>{},error:e=>{throw Error(e)}};
+            window.installed=['Samantha','David','Ava Enhanced','Tom Enhanced','Zira Enhanced','Nathan Enhanced'].map(
+              name=>({name,lang:'en-US',localService:true}));
+            installed.push({name:'Cloud Premium',lang:'en-US',localService:false},
+                           {name:'Alex Premium',lang:'en-GB',localService:true});
+            speech.speak('Cancelled.',1,1,testEvents,true);speech.stop();
+            voiceList=installed;publishVoices()""")
+        assert js("!said")
+        js("""voiceList=[];speech.speak('Ready?',1,1,testEvents,true);
+            voiceList=installed;publishVoices()""")
+        assert js("said.voice.name==='Ava Enhanced' && said.rate===.96")
+        js("voiceList.reverse();speech.speak('Go!',2,1,testEvents,true)")
+        assert js("said.voice.name==='Nathan Enhanced' && said.rate===1.03")
+        js("speech.stop()")
+        assert js("""()=>{
+          const cue='lab:room:dog:shoe:side:0', parts=cue.split(':');
+          const rows=['Story',[cue,'Look.','A'],[cue,'Did you see','A'],
+            [cue,'the little dog?”','A'],[cue,'I did.','A'],[cue,'It ran.','B']];
+          const span=n=>makeReadingSpan(rows,[0,2,11,18,19,20],n,0,parts);
+          return span(0).end===1 && span(1).text==='Did you see the little dog?”'
+            && span(1).offsets[1]===12 && span(3).end===4
+        }""")
         assert not errors,errors
         print(edition,'OK')
         t.close()

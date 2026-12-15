@@ -1,0 +1,28 @@
+小狗豆豆的毯子|Pre-A1|dog|room|豆豆和爸爸玩藏猫猫。拿家里的小毯子盖住玩具，听听谁露出了尾巴。
+@尾巴藏不住|毯子底下有条尾巴。谁在摇尾巴呢？
+blanket@rug|Dot is a little dog. Dot has a red blanket. It is soft. It is warm. Dot likes to sit on it.
+blanket@rug|1|Dad, look! I can hide.
+blanket@cover|Dot goes under the blanket. In go her ears. In go her feet. In goes her little black nose.
+blanket@hidden|2|Where is Dot? I see a red blanket. I see a little tail.
+blanket@wag|The tail goes up. The tail goes down. Now it goes very fast.
+blanket@wag|2|Hello, little tail. Is Dot here?
+blanket@reveal|Up comes a little black nose. Up come two ears. Out jumps Dot!
+blanket@rug|1|Here I am! How did you find me?
+blanket@rug|Dad smiles. He pats her tail. Dot looks back. There it goes again!
+@爸爸的小山|爸爸躲起来了。毯子下面鼓起了一座小山。
+blanket|Now Dad wants to hide. Dot sits by the door. She puts her paws over her eyes.
+blanket|1|One, two, three. Here I come!
+chair|Dot looks under the chair. No Dad. She looks behind the door. No Dad there.
+blanket|On the rug is a big red hill. The hill is very still. Dot puts one paw on it.
+blanket|2|Oh! That tickles!
+blanket|Dot puts two paws on the hill. The hill shakes. Dot can hear a laugh.
+blanket|1|I know that laugh. It's Dad!
+blanket|Dad sits up. The blanket falls down. Dad opens his arms. Dot runs in for a hug.
+@给小熊留个角|小毯子盖不住三双脚，豆豆把它转了个方向。
+bear|Dad sits on the rug. Dot sits next to Dad. Bear sits next to Dot. Bear is a toy.
+blanket|Dot puts the blanket over Dad's feet. She pulls it over her feet, too. What about Bear?
+bear|1|Oh, Bear! Your feet are cold.
+blanket|Dot pulls a little more. Now Bear is warm. Dad wiggles his toes. His feet are out!
+blanket|2|Let's turn it. You take that end. I'll take this end.
+blanket|They lift the blanket. They turn it. Down it comes. The long side goes all the way across.
+bear|Dad is warm. Dot is warm. Bear is warm, too. Only one little tail is out. Wag, wag, wag.

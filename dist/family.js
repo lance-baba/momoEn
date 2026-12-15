@@ -117,40 +117,65 @@ function dailyList(g){
  var plan=state.plans[g];
  return plan&&plan.ids||[]
 }
+// A ten-slot cycle controls proportions by episode, never by cutting a story.
+var mixes=['均衡','多重听','多探索'],cycles=['0120010120','0102000100','0212021201'];
 function dailyKey(g){
- return [studyDay(),state.band,mode==1,localReady(),catalog.length].join('/')
+ return [studyDay(),state.band,state.mix||0,mode==1,localReady(),familyTarget(g),catalog.length].join('/')
 }
 function buildDaily(g){
  var local=localReady(),target=familyTarget(g),choices=[],day=studyDay(),ids=[],seconds=0;
+ var cycle=cycles[state.mix]||cycles[0],limit=[360,600,900,1200][g];
+ var bins=[[],[],[]],eligible={},selected={},familiarAlbums={},firstUnheard={};
  albums.forEach(function(a,n){
   if(group(a[1][0])!=g||(!local&&textOnly[a[1][0]])||!volumeReady(n))return;
-  var difficulty=target==null?Math.abs(a[4]-[0,2,3,3][g]):4*Math.abs(a[4]-target);
-  var score=(mode==1&&!calm(a)?20:0)+difficulty+(sections[a[1][0]]?0:2)+(textOnly[a[1][0]]?0:1);
-  choices.push({n:n,score:score,tie:(n*13+day*11)%albums.length})
+  var distance=Math.abs(a[4]-(target==null?[0,2,3,3][g]:target));
+  var score=(mode==1&&!calm(a)?100:0)+4*distance+(sections[a[1][0]]?0:2);
+  choices.push({n:n,score:score,tie:(n*13+day*11)%albums.length});
+  familiarAlbums[n]=a[1].some(function(k){return state.plays[k]||state.favorites.indexOf(k)>=0})
  });
  choices.sort(function(a,b){return a.score-b.score||a.tie-b.tie});
- var pool=[],limit=[360,600,900,1200][g];
  choices.forEach(function(c){
-  if((mode==1||state.band)&&c.score>=choices[0].score+4)return;
-  albums[c.n][1].forEach(function(k){
-   if((local||!textOnly[k])&&pool.indexOf(k)<0)pool.push(k)
+  if((mode==1||target!=null)&&c.score>=choices[0].score+4)return;
+  var n=c.n;
+  albums[n][1].forEach(function(k){
+   if((!local&&textOnly[k])||eligible[k]!=null)return;
+   eligible[k]=n;
+   if(state.plays[k])bins[0].push(k);
+   else{
+    if(firstUnheard[n]==null)firstUnheard[n]=k;
+    bins[familiarAlbums[n]||previousVolume[n]!=null?1:2].push(k)
+   }
   })
  });
  function add(k){
-  if(pool.indexOf(k)<0||ids.indexOf(k)>=0)return false;
-  ids.push(k);seconds+=storySeconds(k);return true
+  var n=eligible[k];
+  if(n==null||selected[k])return false;
+  // Keep new chapters in order even if a later chapter has a due word.
+  if(!state.plays[k]&&firstUnheard[n]!==k)return false;
+  selected[k]=true;ids.push(k);seconds+=storySeconds(k);
+  if(firstUnheard[n]===k)albums[n][1].some(function(id){
+   if(eligible[id]===n&&!state.plays[id]&&!selected[id]){firstUnheard[n]=id;return true}
+  });
+  return true
  }
- var familiar=pool.filter(function(k){return !!state.plays[k]});
- familiar.sort(function(a,b){return state.plays[a]-state.plays[b]});
- state.favorites.concat(familiar).some(function(k){return !!state.plays[k]&&add(k)});
- dueWords(g).some(function(card){return add(card.k)});
- // Always leave room for a new episode, even after two long familiar ones.
- var fresh=false;
- pool.some(function(k){
-  if(!state.plays[k]&&add(k))fresh=true;
-  return fresh&&seconds>=limit
+ var due=dueWords(g).map(function(card){return card.k});
+ bins[0].sort(function(a,b){
+  function rank(k){
+   return (state.favorites.indexOf(k)<0?100:0)+(due.indexOf(k)<0?20:0)+Math.min(10,state.plays[k])+(k*7+day*3)%11
+  }
+  return rank(a)-rank(b)
  });
- pool.some(function(k){if(seconds<limit)add(k);return seconds>=limit});
+ // Empty categories borrow from a nearby category. A cold start follows one album.
+ var fresh=false;
+ while(seconds<limit||ids.length<2||!fresh){
+  var type=+cycle.charAt(ids.length%cycle.length);
+  var order=type===0?[0,1,2]:type===1?[1,2,0]:[2,1,0];
+  if(seconds>=limit&&!fresh)order=[1,2];
+  var found=ids.length===1&&due.some(add);
+  if(!found)found=order.some(function(b){return bins[b].some(add)});
+  if(!found)break;
+  if(!state.plays[ids[ids.length-1]])fresh=true
+ }
  return ids
 }
 function startToday(){
@@ -197,7 +222,7 @@ function nextAlbum(k){
   var unseen=album[1].some(function(id){return !state.plays[id]});
   var score=(unseen?3:0)-gap*8-Math.min(4,state.visits[n]||0);
   if(textOnly[album[1][0]])score+=2;
-  if(unseen&&/^v17-/.test(catalog[album[1][0]][1]))score+=.5;
+  if(unseen&&/^v(17|21)-/.test(catalog[album[1][0]][1]))score+=.5;
   if(typeof mode!='undefined'&&mode==1&&calm(album))score+=10;
   if(target!=null)score-=Math.abs(album[4]-target)*5;
   if(score>rank){rank=score;best=n}
@@ -243,6 +268,14 @@ function markFinished(){
 function initFamily(){
  state.plans=state.plans||{};state.band=state.band||0;
  el('today').onclick=startToday;
+ state.mix=state.mix||0;
+ function mixLabel(){el('mix').textContent='陪听 · '+mixes[state.mix]+' ▾'}
+ mixLabel();
+ el('mix').onclick=function(){
+  menu('mix',['均衡 · 5 / 3 / 2','多重听 · 7 / 2 / 1','多探索 · 3 / 3 / 4'],state.mix,function(j){
+   state.mix=j;save();mixLabel();note('下次点“今日陪听”时生效。')
+  },'依次是熟悉的故事、熟悉系列的新集和新系列。按集搭配，短列表、到期复习和可选内容会影响比例。')
+ };
  function bandLabel(){el('difficulty').textContent='难度 · '+bands[state.band]+' ▾'}
  bandLabel();
  el('difficulty').onclick=function(){
@@ -312,7 +345,7 @@ function initFamily(){
  el('chapters').onclick=function(){
   if(sections[i]){
    var album=albumFor(i,state.album),ids=albums[album][1],items=[],targets=[],active=0;
-   var byEpisode=/^v1[67]-/.test(catalog[i][1])||state.album=='today'||state.album=='saved';
+   var byEpisode=/^v(1[67]|21)-/.test(catalog[i][1])||state.album=='today'||state.album=='saved';
    var list=byEpisode?[i]:ids;
    if(byEpisode&&state.album===album&&ids.length>1){
     ids.forEach(function(k,j){

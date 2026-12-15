@@ -1,0 +1,30 @@
+小猫的雨声剧场|Pre-A1|cat|rain|小猫想给奶奶演一场雨，试试用手指和双手做出不同的声音。
+@一滴雨|小猫想把雨声带回家，可装进杯子里的雨怎么这么安静？
+cup|Kit and Grandma liked to sit by the window when it rained. Today Grandma was coming over for lunch. Kit woke up to the sound of rain.
+raindrop|The rain went tap, tap, tap against the glass. Kit was happy. Then the sun came out. By the time Mom got up, the rain was over.
+cup|On the porch was a red cup. A little rain was still in it. Kit picked up the cup and carried it inside with both paws.
+cup|1|I saved some rain for Grandma. Listen!
+cup|Mom put her ear near the cup. Kit put his ear near it, too. They could hear the clock. They could hear a bird. They couldn't hear the rain.
+raindrop|2|What did the rain sound like this morning?
+table|Kit tapped one finger on the table. Tap. He did it again. Tap, tap. Mom closed her eyes.
+table|2|Oh, I hear a little rain now.
+cup|Kit looked at the cup. Then he looked at his paws. He had a much better way to save a rainy day.
+@屋顶上的大雨|小猫请妈妈帮忙，两个人一起下场大雨。
+table|Kit could make a little rain with one finger. But Grandma liked the big rain, too. The kind that made a lot of noise on the roof.
+table|Kit put all ten fingers on the table. He tapped as fast as he could. His fingers got tired before the big rain came.
+bowl|Mom was putting a big empty bowl on a towel. She turned the bowl upside down. Kit tapped it. The sound was low and loud.
+bowl|1|That's our roof! Can you play the roof, Mom?
+bowl|Mom tapped the bowl. Kit tapped the table. The rain got louder. Soon they could hardly hear the clock.
+clock|Mom stopped. Kit stopped. They looked at each other. Someone was still tapping!
+bird|Kit ran to the window. No rain. No bird. Then he heard a voice by the front door.
+bag|2|It's Grandma! I've got a bag in each hand. Can someone let me in?
+@奶奶带来了风|奶奶也有一个声音要送给小猫。
+bag|Grandma sat down by the window. Kit and Mom sat across from her. Kit asked Grandma to close her eyes.
+table|Kit tapped the table once. He waited. He tapped it twice. Mom started to tap the bowl. Here came the big rain on the roof!
+bowl|Grandma smiled. Then she held up one hand. Kit stopped. Mom stopped.
+bag|2|Can I be in the show? I think I have just the thing.
+bag|She took the apples out of a paper bag. She held the bag in her lap and rubbed the sides together very slowly.
+tree|Kit closed his eyes. He could almost see the tree outside moving back and forth.
+leaf|1|That's the wind in the leaves! Do it again, Grandma.
+leaf|This time the wind came first. Then came the little rain. Then the big rain. And when it was all over, Kit heard one more sound.
+apple|Crunch! Grandma had taken a bite of an apple. Kit laughed. That was a good sound for the end of a show.

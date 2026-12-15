@@ -424,20 +424,93 @@ function drink(x,y,scale,kind,t,fill){
  }
  path('#cee1dc',4,[-53,-114,53,-114]);path('#fff4dd',4,[-37,-87,-32,-25]);c.restore()
 }
+// All poses use normalized cue time, including after a seek or image load.
+function ease(t){
+ t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)
+}
+function rays(x,y,p){
+ if(p<=0)return;
+ for(var j=-1;j<=1;j++){
+  var a=j*.68,dx=Math.sin(a),dy=-Math.cos(a),r=7+10*p;
+  path(ink,3,[x+dx*r,y+dy*r,x+dx*(r+12*p),y+dy*(r+12*p)])
+ }
+}
 function speaker(x,y,active,side,t){
  c.save();c.translate(x,y);c.scale(side,1);
  var shirt=side==1?green:'#875090',hair=side==1?'#54312b':'#382932',skin=side==1?'#ffc493':'#bd7850';
+ var gesture=Math.sin(Math.PI*t),nod=active?Math.sin(13*t)*gesture:Math.sin(Math.PI*ease((t-.48)*3));
  oval(0,39,30,5,'rgba(34,49,52,.2)');
  path(ink,10,[-13,34,-9,6,9,6,12,34]);
  path(shirt,13,[-21,8,-15,-14,12,-14,23,0]);
- box(-17,-22,34,38,shirt);disc(0,-43,23,hair);disc(3,-39,20,skin);
+ box(-17,-22,34,38,shirt);path(gold,3,[-15,7,15,7]);
+ c.save();c.translate(0,-20);c.rotate(.09*nod);c.translate(0,20+3*nod);
+ disc(0,-43,23,hair);disc(3,-39,20,skin);
  if(side==-1)disc(-14,-63,12,hair);
  path(hair,0,[-19,-50,-3,-64,19,-56,0,-51,-13,-41]);
- disc(2,-41,2,ink);disc(15,-41,2,ink);
+ var blink=Math.abs(t-(active ? .34 : .68))<.035;
+ for(var j=2;j<=15;j+=13){
+  if(blink)path(ink,2,[j-2,-41,j+2,-41]);
+  else{disc(j,-41,3.6,white);disc(j+1,-41,2.2,ink)}
+  var brow=-46-(active?2*gesture:nod);
+  path(hair,1.6,[j-3,brow,j,brow-1,j+2,brow])
+ }
  if(active)oval(10,-31,4,1+3*Math.abs(Math.sin(t*18)),ink);
- else path(ink,2,[6,-31,10,-30,14,-32]);
- var hand=active?-19-10*Math.sin(t*6.28):9;
- path(shirt,10,[22,1,31,hand]);disc(31,hand,6,skin);c.restore()
+ else path(ink,2,[6,-31,10,-29,15,-32]);
+ c.restore();
+ var hand=active?-8-19*gesture+4*nod:9;
+ path(shirt,10,[22,1,31,hand]);disc(31,hand,6,skin);
+ if(active)path(skin,4,[33,hand,40,hand-4]);
+ c.restore()
+}
+// The face sprites use 72-unit coordinates. Keep paws and feet independent
+// of head motion so a character can point, blink, walk and settle.
+var faces={
+ dog:['#d99e82',10,-4,green],cat:['#ffcc4d',12,4,'#356590'],
+ pig:['#f4abba',22,-2,'#735491'],bunny:['#99aab5',10,13,red],
+ frog:['#77b255',21,-21,'#316979']
+};
+function puppet(name,t,act,beat,walk){
+ var head=sprite('library/'+name,'library/icons/'+name+'.png');
+ if(!head.naturalWidth)return;
+ var face=faces[name],fur=face[0],shirt=face[3],sleep=act=='sleep';
+ var reach=sleep?0:beat,step=walk?Math.sin(4*Math.PI*t):0;
+ for(var j=-1;j<=1;j+=2){
+  oval(j*(14+5*step),45-7*Math.max(0,j*step),11,7,fur);
+  var x=j*(31+(j>0?16*reach:0)),y=26-(j>0?27*reach:6*beat);
+  path(shirt,12,[j*15,8,j*27,16,x,y]);disc(x,y,8,fur)
+ }
+ oval(0,18,23,25,shirt);box(-21,27,42,6,gold);
+ c.save();c.translate(3*beat,-22+3*beat-4*Math.abs(step));c.rotate(sleep? .22:.13*beat);
+ c.drawImage(head,-40,-40,80,80);
+ c.scale(80/72,80/72);
+ for(j=-1;j<=1;j+=2){
+  var ex=face[1]*j,ey=face[2];
+  oval(ex,ey,6,7,fur);
+  if(sleep||Math.abs(t-.38)<.035)path(ink,2,[ex-4,ey,ex,ey+2,ex+4,ey]);
+  else{
+   disc(ex,ey,5.6,white);
+   disc(ex+1.7,ey+(act=='high'?-2:act=='low'?2:0),3.6,ink);
+   disc(ex+2.6,ey-1,1,white)
+  }
+ }
+ c.restore()
+}
+// A spread for narrated books. The page turns over the illustration.
+function spread(name,t,beat,cue){
+ oval(180,242,158,11,'rgba(36,69,82,.18)');
+ box(24,66,312,173,green);box(31,62,298,168,'#ead4a4');
+ box(34,57,292,166,white);box(177,57,6,166,'#e9dcb8');
+ path(red,0,[58,57,76,57,76,99,67,91,58,99]);
+ for(var j=0;j<6;j++){
+  var y=117+j*15;
+  path(j?blue:green,5,[56,y,152-(j*23+cue*7)%34,y])
+ }
+ icon(name,254,142-6*beat,115);
+ if(t<.42){
+  var angle=Math.PI*ease(t/.42),x=180+144*Math.cos(angle),lift=24*Math.sin(angle);
+  path(x>180?'#f8edcd':'#fff4da',0,[180,57,x,57-lift,x,223-lift,180,223]);
+  path('#dfc896',2,[x,57-lift,x,223-lift])
+ }
 }
 function roll(name,x,y,z,t){
  oval(x,y+z*.41,z*.46,z*.055,'rgba(36,69,82,.2)');
@@ -451,15 +524,21 @@ function roll(name,x,y,z,t){
  }
 }
 // Reuse the current backdrop and cached sprites. Only the foreground changes.
-function lab(parts,t,club){
+function lab(parts,t,id,cue){
  var a=parts[2],b=parts[3],act=parts[4],role=+parts[5];
  var p=t*t*(3-2*t),hop=Math.sin(t*Math.PI),sx=94,sy=163,x=263,y=163,size=108,z=108;
  var first=Math.sin(Math.min(1,t*2)*Math.PI),second=Math.sin(Math.max(0,2*t-1)*Math.PI);
+ var place=parts[1],cards=parts[7]=='cards',story=id>=536;
+ var drawing=act=='grow'&&place=='books'&&!cards&&!story;
+ var bookPop=act=='pop'&&place=='books';
+ var beat=cue%2?first+.4*second:.4*first+second;
  if(act=='talk'){
-  var onLeft=club?role==2:role==1;
+  var onLeft=id>=526?role==2:role==1;
   speaker(62,208,onLeft,1,t);speaker(298,208,!onLeft,-1,t);
   var pos=onLeft?62:298;
-  disc(pos,104,19,green);label('···',pos,110,22,white);
+  path(green,0,[pos-8,118,pos+6,118,pos+3,129]);
+  disc(pos,104,19,green);
+  for(var dot=-1;dot<=1;dot++)disc(pos+dot*9,104-3*Math.sin(16*t-dot),2.7,white);
   oval(180,225,65,9,'rgba(0,0,0,.12)');
   if(a=='robot')icon(a,157+46*p,155-3*hop,116);
   else{
@@ -475,61 +554,158 @@ function lab(parts,t,club){
  if(act=='clue'||act=='ask'||act=='check'){
   var color=act=='check'?green:act=='ask'?'#ab512c':ink;
   box(41,48,278,200,color);box(47,54,266,188,white);
-  icon(a,132,149-4*hop,127);
+  var reveal=ease(t*3);
+  c.save();c.translate(132,149-8*hop);c.rotate(-.09*first);
+  icon(a,0,0,127);c.restore();
   disc(248,145,42+3*hop,color);
-  if(act=='check')path(white,8,[227,143,242,158,271,129]);
-  else label(act=='ask'?'?':parts[6]||'…',248,159,40,white);
+  if(act=='check'){
+   var short=Math.min(1,3*reveal),long=Math.max(0,(3*reveal-1)/2);
+   path(white,8,[227,143,227+15*short,143+15*short]);
+   if(long)path(white,8,[242,158,242+29*long,158-29*long]);
+   rays(248,100,second)
+  }else{
+   c.save();c.translate(248,145);
+   if(act=='ask')c.rotate(.18*(first-second));
+   label(act=='ask'?'?':parts[6]||'…',0,14,40+7*first,white);c.restore()
+  }
   if(parts[7])label(parts[7],180,227,17,color);
   return
  }
- if(act=='tap'){sy-=28*first;y-=28*second}
+ if(b=='blanket'&&/^(rug|cover|hidden|wag|reveal)$/.test(act)){
+  // The rug folds up around the puppet. Keep a wagging tail visible as a clue.
+  var cover=act=='rug'?0:act=='cover'?p:act=='reveal'?1-p:1;
+  var wiggle=Math.sin((act=='wag'?24:8)*t);
+  var lift=act=='reveal'?40*hop:0;
+  oval(182,227,120,10,'rgba(36,69,82,.18)');
+  path('#9a5940',13,[226,197,264,195,281,179,292+12*wiggle,163-11*wiggle]);
+  disc(292+12*wiggle,163-11*wiggle,7,white);
+  c.save();c.translate(177,152+7*cover-lift);
+  puppet(a,t,act,beat,false);c.restore();
+  blanket(175,211-58*cover,210,34+104*cover,.14+.14*hop,6*t,2,2);
+  return
+ }
+ if(story&&a=='book'&&b!=a&&act=='side'){
+  spread(b,t,beat,cue);return
+ }
+ var walk=act=='move'||act=='bag'||(cards&&act=='near');
+ var solo=story&&a==b&&(act=='arrive'||act=='side');
+ if(solo){
+  sx=act=='arrive'?86+94*p:180;
+  size=145;z=0;walk=act=='arrive'
+ }
+ if(act=='tap'){
+  sy-=28*first;y-=28*second;
+  rays(sx,sy-54,first);rays(x,y-54,second)
+ }
  if(act=='bye'){sy-=20*first;x+=157*Math.max(0,2*p-1)}
- if(act=='one'){size+=18*hop;z-=24*p}
+ if(act=='one'){
+  if(cards){size+=18*hop;z-=24*p;rays(sx,sy-size/2,hop)}
+  else{y=226;sx+=45*p;rays(x,y-54,hop)}
+ }
  if(act=='up'){sy-=72*p;y+=65*p}
  if(act=='move')sx+=49*hop;
- if(act=='big'||act=='grow'){var factor=act=='big'?1:p;size+=49*factor;z-=54*factor}
+ if(act=='big'||act=='grow'&&!drawing){var factor=act=='big'?1:p;size+=49*factor;z-=54*factor}
  if(act=='low')y=226;
  if(act=='high')y=155-83*p;
- if(act=='side'||act=='two'){sy-=9*first;y-=9*second}
- if(act=='near'||act=='arrive')x-=65*p;
+ if(act=='side'||act=='two'){
+  sy-=9*first;y-=9*second;
+  if(!cards&&!solo)sx+=15*beat
+ }
+ if(cards&&act=='near')sx+=65*p;
+ else if(act=='near'||act=='arrive')x-=65*p;
  if(act=='drive')x=306-147*p;
  if(act=='roll'){
   icon('basket',277,193,124);
   x=275-109*p;y=159-77*hop+66*p;z=68
  }
  if(act=='shake'){sy+=13*first*Math.sin(38*t);y+=13*second*Math.sin(38*t)}
- if(act=='jump')sy-=60*hop;
+ if(act=='jump'){
+  var flight=Math.max(0,1-Math.pow((t-.5)/.38,2));
+  sy+=7*Math.sin(t*Math.PI*3)-55*flight
+ }
  if(act=='fall'||act=='drift'){y=65+161*p;x+=24*Math.sin(6.28*t)}
- if(act=='spin'){sx+=43*Math.sin(6.28*t);sy+=24*Math.cos(6.28*t);y=85}
- if(act=='appear'&&t<.47)z=0;
+ if(act=='spin'){
+  sx=180+72*Math.sin(6.28*t);sy=207+18*Math.cos(6.28*t);x=180;y=76
+ }
+ if(act=='appear'){z*=ease((t-.44)*5);y-=16*second}
  if(act=='gone')z*=1-Math.min(1,1.9*p);
  if(act=='hide'){if(parts[7]=='cards')size=0;else z=0}
- if(act=='bag'||act=='box'||act=='pop'){y=act=='pop'?189-84*p:180;x=234;z=80}
- if(act=='frame'||act=='small'||act=='paper'){
-  box(178,62,162,175,wood);box(185,69,148,161,white);x=259;
-  z=act=='small'?66:act=='paper'?0:113
+ if(act=='bag'){sx+=62*p;x=sx+88;y=169-6*hop;z=76}
+ if(act=='box'||act=='pop'){
+  x=234;y=act=='pop'?189-84*p-25*hop:180;z=80;
+  if(bookPop)book(x,217,true);
+  if(act=='pop')rays(x,y-42,second)
  }
- if(act=='bed'||act=='sleep'){box(43,202,275,24,wood);box(38,190,284,19,white);if(act=='sleep')label('Z z',99,86-30*p,25,white)}
+ if(act=='frame'||act=='small'||act=='paper'||drawing){
+  box(178,62,162,175,wood);box(185,69,148,161,white);x=259;
+  z=drawing?66+47*p:act=='small'?66:act=='paper'?0:113
+ }
+ if(act=='bed'||act=='sleep'){
+  box(43,202,275,24,wood);box(38,190,284,19,white);
+  if(act=='sleep'){
+   sy+=11;label('Z',122+10*p,87-30*p,23,white);label('z',147+14*p,65-25*p,16,white)
+  }
+ }
  if(act=='shadow'||act=='shade')oval(x,228,act=='shade'?37+47*p:56,14,ink);
+ if(act=='wobble')sx+=38*first;
  if(act=='wobble'||act=='edge'){x=act=='edge'?281:241;box(179,218,108,12,wood);box(226,227,11,35,wood)}
- if(act=='camera'||act=='snap'){box(119,158,56,36,ink);disc(147,176,14,white);disc(147,176,10,blue)}
+ if(act=='snap')x+=37*p;
+ if(act=='share'){x-=52*p;z=92}
+ if(size>1&&act!='bed'&&act!='sleep'&&act!='up'){
+  var floorY=(act=='spin'?sy:163)+size*.52;
+  oval(sx,floorY,size*.42-Math.max(0,163-sy)*.22,6,'rgba(36,69,82,.18)')
+ }
  if(size>1){
   c.save();c.translate(sx,sy);if(act=='bow')c.rotate(hop*.62);
-  icon(a,0,0,size);c.restore()
+  if(!cards&&faces[a]){
+   c.scale(size/108,size/108);puppet(a,t,act,beat,walk)
+  }else{
+   if(act=='side'&&!cards)c.rotate((cue%2?-.11:.11)*beat);
+   if(act=='sleep')c.rotate(.25*p);
+   icon(a,0,0,size)
+  }
+  c.restore()
  }else label('?',sx,181,60,green);
- if(act=='two'){icon(b,x,105,76);icon(b,x,205,76);return}
+ if(act=='sleep'){
+  box(36,184,124,35,'#5278aa');
+  path('#a2d4e8',8,[37,184,158,184]);
+  for(var star=53;star<=148;star+=28)disc(star,201,4,gold)
+ }
+ if(act=='two'){icon(b,x,105-9*second,76);icon(b,x,205-9*second,76);return}
+ if(act=='camera'||act=='snap'){
+  box(119,158,56,36,ink);box(128,152,18,8,ink);
+  disc(147,176,14,white);disc(147,176,10,blue);disc(144,173,3,white)
+ }
+ if(act=='share'){
+  for(var half=-1;half<=1;half+=2){
+   c.save();c.translate(x+half*12*p,y);c.beginPath();c.rect(half<0?-46:0,-46,46,92);c.clip();
+   icon(b,0,0,z);c.restore()
+  }
+  return
+ }
  if(z>1){
   c.save();c.translate(x,y);
-  if(act=='spin'||act=='roll')c.rotate(6.28*p);
+  if(act=='spin'||act=='roll')c.rotate((act=='roll'?-1:1)*6.28*p);
+  if(act=='fall'||act=='drift')c.rotate(.27*Math.sin(6.28*t));
+  if(act=='side'&&!cards)c.rotate(-.12*second);
   if(act=='wobble'||act=='edge')c.rotate(.32*Math.sin(t*15));
-  if(act=='drive'||act=='arrive')roll(b,0,0,z,t);else icon(b,0,0,z);
+  if(act=='drive'||act=='arrive')roll(b,0,0,z,t);
+  else{
+   if(act=='small'||drawing){c.beginPath();c.rect(-z/2,-z/2,z*ease(t*1.6),z);c.clip()}
+   icon(b,0,0,z)
+  }
   c.restore()
  }
- if(act=='bag')icon('bag',x,229,85);
- if(act=='box'||act=='pop'){box(x-58,188,116,63,wood);box(x-8,188,16,63,gold)}
+ if(act=='small'||drawing){
+  c.save();c.translate(x+z*(ease(t*1.6)-.5),y+18*Math.sin(18*t));c.scale(.41,.41);
+  pencil(49,-49);c.restore()
+ }
+ if(act=='bag')icon('bag',x,y+43,85);
+ if(act=='box'||act=='pop'&&!bookPop){
+  box(x-58,188,116,63,wood);box(x-8,188,16,63,gold);box(x-61,188,122,9,'#da9352')
+ }
  if(act=='snap'&&t>.43&&t<.6)disc(147,176,24,white);
- if(act=='roll'&&t<.22)icon('basket',277,193,124);
- if(act=='share')path(white,4,[x,y-45,x,y+45])
+ if(act=='roll'&&t<.22)icon('basket',277,193,124)
 }
 function activity(id,key,t,cue){
  var a=key.split(':'),kind=a[0],first=a[1],r=+a[2],n=+a[3],second=a[4];
@@ -602,7 +778,7 @@ function activity(id,key,t,cue){
 }
 
 function draw(id,k,t,cue){
- if(id>=102){lab(k.split(':'),t,id>=526);return}
+ if(id>=102){lab(k.split(':'),t,id,cue);return}
  if(id>=12){activity(id,k,t,cue);return}
  var u=Math.min(1,t*1.4),p=u*u*(3-2*u),bounce=Math.sin(t*Math.PI),beat=Math.abs(Math.sin(t*2*Math.PI)),j,x,y,s;
  var night=id==2,wet=k=='rain'||k=='clear';
@@ -745,7 +921,8 @@ window.invalidateStory=function(){lastFrame='';if(c)clearStage()};
 window.storyFrame=function(id,k,t,cue){
  if(!c||!bg||resize&&!fit())return;
  // Avoid repeated draws for still cards and repeated media clock ticks.
- if(id>=102&&/^(hide|big|low|frame|paper|bed|camera|box|bag|share|small|shadow)$/.test(k.split(':')[4]))t=.76;
+ if(reduced)t=.76;
+ else if(id>=102&&/^(hide|big|low|frame|paper|bed|camera|box|shadow)$/.test(k.split(':')[4]))t=.76;
  var frame=id+'-'+cue+'-'+k+'-'+Math.round(t*1000);
  if(lastFrame==frame)return;
  var name=locationFor(id,k,cue);

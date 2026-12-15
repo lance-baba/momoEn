@@ -33,6 +33,8 @@ function hearWord(k,from,to,focus){
  heard+=Math.max(0,Math.min(to,b0)-Math.max(from,a0));
  if(heard>=(b0-a0)*.75){
   tracked=true;
+  state.exposure=state.exposure||{};
+  state.exposure[k]=true;
   if(!state.words[wordKey(k)])rateWord(k,false)
  }
 }

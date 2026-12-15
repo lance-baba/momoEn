@@ -54,15 +54,18 @@ def episodes(p):
     else:chunks.append(sent)
    if p.parent!=base:
     chunks=[piece for chunk in chunks for piece in wrap_caption(chunk)]
+   icon,_,motion=icon.partition('@')
+   assert motion in ('','cover','hidden','wag','reveal','rug'),(p,motion)
    chapters.append((len(rows),icon))
    for j,en in enumerate(chunks):
     assert hero in icons and icon in icons,(hero,icon)
     prop,action=illustration(hero,icon,en,j)
+    if motion:prop,action=icon,'hidden' if motion=='cover' and j else 'rug' if motion=='reveal' and j else motion
     cue=':'.join(['lab',scene,hero,prop,action,role])
     rows.append((cue,en))
   yield name,summary,rows,chapters
 if __name__=='__main__':
- for folder in (base,base.with_name('season16'),base.with_name('season17')):
+ for folder in (base,base.with_name('season16'),base.with_name('season17'),base.with_name('season21')):
   for p in sorted(folder.glob('*.txt')):
    g=int(p.stem[0]);a=list(episodes(p));w=sum(len(en.split()) for _,_,rows,_ in a for _,en in rows);n=sum(len(rows) for _,_,rows,_ in a)
    print(p.parent.name,p.stem,len(a),w,n,round(w*60/[95,110,130,140][g]+.25*n))

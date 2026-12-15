@@ -10,7 +10,7 @@ approved.sort((a,b)=>a-b);
 for(const [g,q] of env.collections.entries()){
  assert(q.every(k=>env.group(k)===g&&approved.includes(k)));
  assert.equal(q.length,new Set(q).size);
- assert(env.collectionSeconds[g]>=36000);
+ assert(env.collectionSeconds[g]>=72000);
  state.album='all';env.i=q[0];
  assert.deepStrictEqual(env.listeningQueue(),q);
  console.log(g,q.length,env.collectionSeconds[g]);
@@ -76,7 +76,7 @@ for(const [g,q] of env.collections.entries()){
   });
  }
  console.log(g,'recorded',recorded.toFixed(1),'estimated',estimate.toFixed(1),'deduped',unique.toFixed(1));
- assert(unique>=36000);
+ assert(unique>=72000);
  env.i=q[0];state.band=0;
  const list=env.buildDaily(g);
  assert(list.every(k=>q.includes(k))&&new Set(list).size==list.length);
@@ -112,4 +112,31 @@ for(const chain of env.storyChains){
   assert(env.volumeReady(newer));
  }
 }
-console.log('Verified both multi-volume listening orders and the local voice gate');
+console.log('Verified multi-volume listening orders and the local voice gate');
+
+// Make the first ten slots visible even in a short session. One old episode
+// in a series makes its unplayed sequels related, without unlocking later books.
+state.plays={};state.visits={};state.home={};state.favorites=[];state.band=0;
+const realTime=env.storySeconds;
+env.storySeconds=()=>35;
+for (const [g,q] of env.collections.entries()){
+ const pool=albums.filter(a=>env.group(a[1][0])===g && !env.previousVolume[albums.indexOf(a)]);
+ const known=new Set(),done=new Set();
+ for(const a of pool){
+  if(done.size>=8 && known.size-done.size>=5)break;
+  for(const k of a[1])known.add(k);
+  for(const k of a[1].slice(0,Math.max(1,a[1].length-2))){
+   done.add(k);state.plays[k]=1
+  }
+ }
+ for (let m=0;m<3;m++){
+  state.mix=m;
+  const list=Array.from(env.buildDaily(g));
+  const categories=list.slice(0,10).map(k=>done.has(k)?0:known.has(k)?1:2);
+  assert.equal(categories.join(''),env.cycles[m]);
+  assert.equal(new Set(list).size,list.length);
+  assert(list.every(k=>q.includes(k)));
+ }
+}
+env.storySeconds=realTime;
+console.log('All three mixes verified for each age group');

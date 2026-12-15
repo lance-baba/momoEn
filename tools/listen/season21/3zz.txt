@@ -1,0 +1,32 @@
+校园电台 · 无名点歌单|A2|mic|books|校园电台收到一张没有歌名的点歌单。听懂采访里的细节，跟着米娅和利奥找到收信人。
+@给最后一个离开的人|听众想把一首歌送给最后一个离开学校的人，却没有写名字。
+mic|Every Thursday, Mia and Leo opened the little wooden box outside the school radio room. Students could put song requests in it all week. The rule was simple. Write down the name of a song, who it's for, and why.
+box|This week, there was a square of yellow paper at the bottom of the box. It had just two lines on it. “For the last person to leave school. Thanks for waiting for me on Tuesday.”
+mic|2|No song, no name. We could ask the office who locked up on Tuesday.
+clock|The office manager checked the calendar. Mr. Reed had locked the front doors at six. He was easy to find. Every day at noon, he took his lunch to a bench by the basketball court.
+ball|When Mia read the note to him, he shook his head. The girls' basketball team had still been practicing when he went home. They always used the side door.
+shoe|The coach remembered Tuesday very well. The team had stayed late because the gym floor was wet. They'd spent half an hour drying it before they could start. But even after practice, she could hear music upstairs.
+mic|1|Who practices music at eight on a Tuesday night?
+lamp|Leo knew who usually did. His sister played the violin in the community orchestra. On Tuesdays, they used the school music room. But when he called her, she said their practice had been canceled that week.
+book|Back in the radio room, Mia turned the yellow note over. On the other side was half a printed word. All she could read was “turn.”
+@半张到期单|一个残缺的单词把他们带到了图书馆，那里有一架旧钢琴。
+book|Leo had seen that word on yellow paper before. He opened the book in his backpack and pulled out a slip of paper. At the top, in big letters, it said, “Please return by Friday.”
+book|The school library was right above the gym. On Tuesday nights it was open to the whole neighborhood. Near the windows stood an old piano. Anyone could play it, as long as they used headphones.
+mic|1|If everyone wears headphones, how did the coach hear music downstairs?
+book|The librarian laughed. The piano was electric, and the headphones had broken on Monday. On Tuesday a student had offered to play a few quiet songs while people picked out books.
+clock|At eight thirty, the library closed. The librarian left with the last few visitors. The student was still outside on the steps, sitting next to a younger boy. Both of them were waiting for a ride.
+mic|2|Do you know the student's name?
+book|She did. But instead of giving it to them, she offered to pass along a message. The next morning, a ninth grader named Sam came to the radio room.
+bus|Sam's bus had been due at eight forty. The boy's dad was running late, so Sam had called home and decided to catch the next bus. They'd passed the time trying to remember how a song went.
+mic|1|Was it one of the songs you played in the library?
+mic|Sam nodded. He could remember the first part perfectly. He still had no idea how it ended.
+@周五的接力曲|萨姆在电台弹起前半段，没想到有人带着后半段来了。
+mic|On Friday, Mia set up a microphone next to the library piano. Sam had agreed to play what he remembered of the song. He had also asked them to leave his name out of the show.
+mic|Leo read the note on the air. Then he told the audience about two people waiting on the school steps, trying to find the last few notes of a tune.
+book|Sam played the first part twice. The second time, just as he reached the place where his memory stopped, somebody knocked on the library window from the hall.
+bag|It was the younger boy. He was holding a music book open with both hands. A yellow slip of paper marked the page. Mia turned off the microphone and went to let him in.
+mic|2|I didn't know the title when I wrote the note. My dad and I found it last night. Can I show him?
+book|The boy sat on the piano bench beside Sam. He could play the last part, but only with his right hand. Sam could play the first part, but he needed both hands for that.
+mic|Mia asked if they wanted to play together on the radio. They tried it once with the microphone off. Then the boy gave her a nod.
+mic|This time, when Sam reached the familiar gap, he lifted his right hand. The boy put his own hand in the same spot and carried the tune all the way home.
+box|On Thursday, there was another yellow slip in the request box. This one had a title, two names, and a reason. “My dad missed the show. Could you play it again?”

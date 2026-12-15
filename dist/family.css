@@ -130,3 +130,12 @@
  #preferences .learn{flex-wrap:wrap}
  #voiceInfo{flex-basis:100%}
 }
+#panel h3{margin:.6em auto;text-align:center}
+#panel[data-menu=profile] p,#panel[data-menu=stats] p{line-height:1.6;font-size:1em}
+#panel[data-menu=profile] button{padding:0 1em}
+#preferences .learn{flex-wrap:wrap}
+@media(orientation:portrait) and (max-width:420px){
+ header svg{display:none}
+ .tools button,#timer{padding:0 4px;font-size:12px}
+ header{font-size:16px}
+}

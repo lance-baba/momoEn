@@ -1,7 +1,7 @@
 // Only use installed American voices. No default voice or network synthesis.
 var edition=document.documentElement.getAttribute('data-edition')||'full';
 var speech=(function(){
- var engine,voices=[],active=null,alarm=0;
+ var engine,voices=[],active=null,alarm=0,pending=null;
  try{if(window.SpeechSynthesisUtterance)engine=window.speechSynthesis}catch(e){}
  function scan(){
   voices=[];
@@ -12,23 +12,33 @@ var speech=(function(){
   }catch(e){}
   return voices
  }
+ function quality(v){
+  var name=v.name+' '+(v.voiceURI||'');
+  if(/premium|neural|natural|臻选|自然/i.test(name))return 3;
+  if(/enhanced|high[ -]?quality|高质量|增强/i.test(name))return 2;
+  return /compact|espeak|novelty|精简/i.test(name)?0:1
+ }
+ function voiceKey(v){return v.voiceURI||v.name}
+ function choose(first){
+  var female=/female|samantha|zira|jenny|ava\b|joanna|allison|susan|aria\b/i;
+  var male=/\b(male|alex|david|mark|guy|tom|fred|aaron|evan|nathan)\b/i;
+  function gender(v){return female.test(v.name)?1:male.test(v.name)?-1:0}
+  var wanted=first?(gender(first)||1)*-1:1;
+  // Prefer fidelity, then contrast between speakers. Engines can reorder voices on each scan.
+  function score(v){return 4*quality(v)+wanted*gender(v)}
+  var best;
+  voices.forEach(function(v){
+   if(first&&voiceKey(v)===voiceKey(first))return;
+   if(!best||score(v)>score(best)||score(v)===score(best)&&voiceKey(v)<voiceKey(best))best=v
+  });
+  return best||first
+ }
  function pick(second){
-  var first,other,female=/female|samantha|zira|jenny|ava\b|joanna|allison/i;
-  var male=/\b(male|alex|david|mark|guy|tom|daniel|fred|aaron)\b/i;
-  var preferred=voices.slice().sort(function(a,b){
-   function quality(v){return /premium|enhanced|natural|neural|高质量|增强/i.test(v.name)?1:0}
-   return quality(b)-quality(a)
-  });
-  preferred.forEach(function(v){
-   if(!first&&female.test(v.name))first=v;
-   if(!other&&male.test(v.name))other=v
-  });
-  first=first||preferred.filter(function(v){return v!==other})[0]||preferred[0];
-  if(!second)return first;
-  return other&&other!==first?other:preferred.filter(function(v){return v!==first})[0]||first
+  var first=choose();
+  return second&&first?choose(first):first
  }
  function stop(){
-  clearTimeout(alarm);
+  clearTimeout(alarm);pending=null;
   if(!active)return;
   active=null;
   try{engine.cancel()}catch(e){}
@@ -37,23 +47,32 @@ var speech=(function(){
   stop();
   function fail(reason){stop();events.error(reason)}
   function launch(){
-   clearTimeout(alarm);
+   if(pending!==launch)return;
+   clearTimeout(alarm);pending=null;
    if(!scan().length){fail('missing');return}
    try{
     var u=new SpeechSynthesisUtterance(text);
     active=u;u.lang='en-US';u.voice=pick(role==2);u.rate=speed;
-    if(expressive&&role){
+    if(expressive&&Number(role)){
+     // Keep the punctuation intact for native prosody and give dialogue a little room.
+     if(/[?]["”’']*$/.test(text))u.rate=speed*.96;
+     else if(/!["”’']*$/.test(text))u.rate=speed*1.03;
      if(role==1)u.pitch=1.06;
      else if(u.voice===pick(false))u.pitch=.94
     }
+    var started=false,lastOffset=-1;
     u.onstart=function(){
-     if(u!==active)return;
+     if(u!==active||started)return;
+     started=true;
      clearTimeout(alarm);
      alarm=setTimeout(function(){if(u===active)fail('timeout')},Math.max(30000,text.length*280));
      if(events.begin)events.begin()
     };
     u.onboundary=function(e){
-     if(u===active&&events.word&&e.charIndex>=0)events.word(e.charIndex/text.length,e.charIndex)
+     if(u!==active||!events.word||!(typeof e.charIndex=='number'&&e.charIndex>lastOffset&&e.charIndex<text.length))return;
+     lastOffset=e.charIndex;
+     if(!started)u.onstart();
+     if(u===active)events.word(lastOffset/text.length,lastOffset)
     };
     u.onend=function(){
      if(u!==active)return;
@@ -65,11 +84,13 @@ var speech=(function(){
    }catch(e){fail('failed')}
   }
   // Some browsers publish the local voice list asynchronously.
+  pending=launch;
   if(engine&&!scan().length)alarm=setTimeout(launch,1200);
   else launch()
  }
  if(engine&&engine.addEventListener)engine.addEventListener('voiceschanged',function(){
-  scan();if(typeof updateVoice=='function'&&typeof state=='object')updateVoice()
+  if(scan().length&&pending)pending();
+  if(typeof updateVoice=='function'&&typeof state=='object')updateVoice()
  });
  scan();
  return {stop:stop,speak:speak,scan:scan,pick:pick}
@@ -123,7 +144,11 @@ function speechTime(bank){
  var elapsed=lineStart?(Date.now()-lineStart)*lineSpeed/1000:0;
  if(readingSpan&&lineStart){
   var span=readingSpan;
-  if(span.boundary!==null)return span.boundary;
+  if(span.boundary!==null){
+   // Sentence-only events can be many seconds apart. Resume estimation after a gap.
+   var drift=Math.max(0,Date.now()-span.boundaryAt-1000)*lineSpeed/1000;
+   return Math.min(bank[span.end]-.001,span.boundary+drift)
+  }
   // Some offline engines supply no word events. Keep captions moving using the cue clock.
   return Math.min(bank[span.end]-.001,bank[n]+elapsed)
  }
@@ -143,9 +168,15 @@ function beginReading(){
 }
 function makeReadingSpan(rows,bank,start,role,parts){
  var text=rows[start+1][1],end=start+1,offsets=[0];
- while(end<bank.length-1&&bank[end+1]-bank[start]<=13){
+ function complete(t){return /[.!?…]["”’')]*$/.test(t)}
+ while(end<bank.length-1){
   var row=rows[end+1],next=row[0].split(':');
-  if(next[0]!='lab'||Number(next[5])!==role||next[1]!==parts[1]||text.length+row[1].length>230)break;
+  if(next[0]!='lab'||Number(next[5])!==role||next[1]!==parts[1]||row[2]!==rows[start+1][2])break;
+  // A caption may end mid-sentence. Give its continuation extra room, but avoid
+  // starting a new fragment after a full stop or running through a question.
+  var closed=complete(text);
+  if(closed&&(!complete(row[1])||/[?!…]["”’')]*$/.test(text)))break;
+  if(bank[end+1]-bank[start]>(closed?13:19)||text.length+1+row[1].length>(closed?230:300))break;
   offsets.push(text.length+1);
   text+=' '+row[1];end++
  }
@@ -158,9 +189,9 @@ function readLine(){
  var n=lineIndex+((track&&track[0])||0),row=lessons[i][n+1];
  var parts=row[0].split(':'),role=parts[0]=='lab'?parts[5]:parts[0]=='talk'?parts[2]:speakers[i]?speakers[i].charAt(n):0;
  var requested=Date.now(),startIndex=lineIndex;
- var story=/^v1[5-7]-/.test(catalog[i][1]);
+ var story=/^v(1[5-7]|21)-/.test(catalog[i][1]);
  // A short span keeps natural phrasing while limiting how long engines must speak at once.
- var span=story&&(goal<=0||remaining>15/rate())&&parts[0]=='lab'?makeReadingSpan(lessons[i],bank,lineIndex,Number(role),parts):null;
+ var span=story&&(goal<=0||remaining>21/rate())&&parts[0]=='lab'?makeReadingSpan(lessons[i],bank,lineIndex,Number(role),parts):null;
  readingSpan=span;
  lineStart=0;lineProgress=0;lineSpeed=rate();paint();
  var pace=story?[.58,.66,.78,.84][group(i)]:1;
@@ -174,6 +205,7 @@ function readLine(){
    var n=startIndex+j,next=span.offsets[j+1]||span.text.length;
    var progress=Math.min(.995,(offset-span.offsets[j])/(next-span.offsets[j]));
    var previous=current;
+   span.boundaryAt=Date.now();
    span.boundary=bank[n]+(bank[n+1]-bank[n])*progress;
    syncStory();
    if(current!==previous)remember()

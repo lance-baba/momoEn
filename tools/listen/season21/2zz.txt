@@ -1,0 +1,30 @@
+科学社 · 消失的鼓声|A1|drum|books|米娅和利奥组建了一支人人都能跟上的小乐队。听懂先后顺序，试着跟上节拍。
+@只有第一排在拍手|米娅给一年级的小朋友敲鼓，为什么后面两排总是慢半拍？
+drum|On Friday morning, Mia brought a little red drum to school. The first graders were going to play in the school show. She and Leo had a week to teach them a song.
+drum|1|You don't have to sing this song. Your hands can do it all. Listen to my drum. When I stop, clap twice.
+chair|She played four slow beats. The children in the front row clapped twice. Then the children behind them clapped twice. At the very back, one boy was still waiting.
+drum|Mia tried again. This time she played louder. The first row clapped. The second row clapped. The boy at the back stood up on his toes.
+chair|Leo went to the back of the room and sat next to him. He closed his eyes. He could hear every beat. When he opened his eyes, all he could see was the back of a big green hat.
+hat|2|Can you hear the drum back here?
+drum|1|Sure. But I don't know when she's going to stop.
+drum|Leo looked over the hat. Just before the last beat, Mia lifted her drumstick high in the air. The children in front got ready to clap. The children at the back had to wait for the sound of the first clap.
+chair|At lunch, Leo drew three rows of chairs on a piece of paper. He put a little red dot in front of them. Then he drew a line from the last row to the dot. The line went through two heads and a hat.
+@鼓手坐在中间|把椅子围成一圈，每个人都看得见了，可舞台放得下吗？
+chair|On Monday, Leo had an idea. He moved the chairs into a big circle. Mia sat in the middle with her drum. Now every child could see her hand go up.
+drum|One, two, three, four. Clap, clap! The sound of all those hands together was so loud that the music teacher came in from the hall.
+chair|She liked the circle. She liked the song. But the show was in the lunchroom, and the stage was only as wide as a long table.
+table|2|Let's go see how many chairs we can fit up there.
+chair|Six chairs fit across the stage. They needed eighteen. Leo sat in the last chair. Mia sat at the other end. He couldn't see her at all.
+drum|Mia put the drum on her lap. She played three soft beats and one very loud one. Leo clapped twice.
+drum|1|Wait. How did you know when to clap? You couldn't see me.
+drum|2|That big sound at the end. It sounded like you were saying, “Now!”
+drum|Mia played the four beats again. Soft, soft, soft, loud. This time she turned her back to Leo. He still came in right on time.
+@演出里的空白|最后一遍鼓声突然消失了，台下却传来了熟悉的节拍。
+drum|On Friday night, eighteen children sat in three rows on the little stage. Mia stood on the floor beside them. Leo sat with the families. He had promised to keep his hands in his pockets.
+drum|Mia played three soft beats and one loud beat. Eighteen children clapped twice. No one was late. The boy in the back row had his eyes closed and a big smile on his face.
+drum|The song got faster. Then it got slower. On the last loud beat, the end of Mia's drumstick caught in her sleeve. There was no sound at all.
+shoe|From the back row came a loud thump. The little boy had put his foot down hard on the stage. All the children clapped twice. Then everyone in the room clapped for a long time.
+coat|After the show, Mia found Leo by the door. He pulled both hands out of his pockets.
+drum|2|Did you hear that last beat? We have a new drummer.
+shoe|The little boy came over to return his green hat to his dad. Mia offered him the drumsticks. He looked down at his shoes.
+shoe|1|Thanks, but I already have two.

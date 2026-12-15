@@ -122,10 +122,15 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
  new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,16)
  assert len(catalog)==870
  new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,17)
+ assert len(catalog)==1114
+ new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,21)
  episode_ids={row[1]:k for k,row in enumerate(catalog)}
  chain_keys=[
   ['v16-2e-01','v17-2d-01','v17-2e-01','v17-2f-01'],
-  ['v16-3e-01','v17-3d-01','v17-3e-01','v17-3f-01'],
+  ['v16-3e-01','v17-3d-01','v17-3e-01','v17-3f-01']+
+   [f'v21-3{part}-01' for part in 'abcdefgh'],
+  [f'v21-2{part}-01' for part in 'abcd'],
+  [f'v21-2{part}-01' for part in 'ef'],
  ]
  story_chains=[[episode_ids[key] for key in keys] for keys in chain_keys]
  for g,q in enumerate(groups):
@@ -151,12 +156,13 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
  safe around soft hard dark early late music bright square
  stone small short after before strong color silent""".split()
  used = Counter()
- legacy_index={key:[entry for entry in pool if entry[0]<870] for key,pool in index.items()}
+ v17_index={key:[entry for entry in pool if entry[0]<1114] for key,pool in index.items()}
+ legacy_index={key:[entry for entry in pool if entry[0]<870] for key,pool in v17_index.items()}
  v15_index={key:[entry for entry in pool if entry[0]<720] for key,pool in legacy_index.items()}
 
  for k in range(start,len(catalog)):
   _,key,_,_,g=catalog[k][:5]
-  story_index=v15_index if k<720 else legacy_index if k<870 else index
+  story_index=v15_index if k<720 else legacy_index if k<870 else v17_index if k<1114 else index
   if key in focus:
    word=focus[key]
   else:
