@@ -1,7 +1,14 @@
 // A single optional WebGL layer. Audio and Canvas never wait for a download.
 (function(){
- var layers=['bunny','bunny','bunny','kitten','park','park'];
- function sceneName(id){return layers[id]||(id>=526&&id<=528?'race':id>=529&&id<=531?'radio':'')}
+ // Separate shot lists from the shared stage and prop constructors.
+ var packs={bunny:[0,1,2],kitten:[3],park:[4,5],race:[526,527,528],radio:[529,530,531],
+  school:[6,7,8],trip:[11,72,73,99],pets:[32,34,38,48],bear:[550,551,552,553,554,555],
+  science:[532,533],sound:[534,535]};
+ var layers={};
+ Object.keys(packs).forEach(function(name){
+  packs[name].forEach(function(id){layers[id]=name})
+ });
+ function sceneName(id){return layers[id]||''}
  var canvas,engine,failed=false,requested={},draws={},latest=null;
  var weak=/Android [2-7](?:\.|\b)/.test(navigator.userAgent)||navigator.hardwareConcurrency<=2||navigator.deviceMemory<=2;
  function load(name,done){
@@ -11,7 +18,11 @@
   script.async=false;
   script.src='theater/'+name+'.js';
   script.onload=function(){done();refresh()};
-  script.onerror=function(){failed=true;hide()};
+  script.onerror=function(){
+   // A failed episode download must not disable the other albums.
+   if(packs[name])draws[name]=false;else failed=true;
+   if(!packs[name]||latest&&sceneName(latest[0])===name)hide()
+  };
   document.head.appendChild(script)
  }
  function hide(){
@@ -23,10 +34,16 @@
  }
  function frame(id,n,t){
   var name=sceneName(id),quality=state.graphics||0;
-  if(!name||failed||quality===1||quality===0&&weak||!window.WebGLRenderingContext){hide();return false}
+  if(!name||draws[name]===false||failed||quality===1||quality===0&&weak||!window.WebGLRenderingContext){hide();return false}
+  // Some courses have an introduction and a review around the family dialogue.
+  if(state.album==null&&studio[id]&&studio[id][0]){
+   n-=studio[id][0];
+   if(n<0||n>=studio[id][2].length-1){hide();return false}
+  }
   latest=[id,n,t];
   if(!window.THREE)load('three.min',function(){});
   else if(!window.momoTheater)load('stage',function(){});
+  else if(!window.momoProps)load('props',function(){});
   else if(!draws[name])load(name,function(){draws[name]=window.momoScene});
   else try{
    if(!canvas){

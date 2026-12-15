@@ -18,6 +18,11 @@ albums.push(
  ['校园电台 · 瓶口的哨声',[529,530,531],'场景动画','比较室内外录音，跟着做对照实验',4]
 );
 var nextVolume={},previousVolume={};
+// Stable album IDs for the additional fully animated collections.
+var animationAlbums=[10,1,5,7,2,3];
+function animationPriority(n){
+ return animationAlbums.indexOf(n)>=0?0:films.indexOf(n)>=0?1:2
+}
 function volumeAlbum(first){
  for(var n=0;n<albums.length;n++)if(albums[n][1][0]===first)return n;
  return -1
@@ -387,8 +392,8 @@ function initFamily(){
    var a=albums[n],first=a[1][0],rank=target==null?[0,2,3,3][g]:target;
    return Math.abs(a[4]-rank)+(!local&&textOnly[first]?10:0)+(volumeReady(n)?0:7)
   }
-  order.sort(function(a,b){return (a===films[g]?-1:b===films[g]?1:distance(a)-distance(b)||b-a)});
-  order.forEach(function(n){names.push((n===films[g]?'动画 · ':'')+albums[n][0]+'\n'+albumInfo(n))});
+  order.sort(function(a,b){return animationPriority(a)-animationPriority(b)||distance(a)-distance(b)||b-a});
+  order.forEach(function(n){names.push((animationPriority(n)<2?'动画 · ':'')+albums[n][0]+'\n'+albumInfo(n))});
   var active=order.indexOf(state.album);
   menu('albums',names,active<0?-2:active+1,function(n){
    if(n){pickAlbum(order[n-1]);return}

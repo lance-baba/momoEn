@@ -54,6 +54,10 @@ window.momoTheater=function(canvas){
  function animal(p,kind,x,y,z,size){
   var body=group(p,x,y,z),cat=kind=='cat',dog=kind=='dog',bunny=kind=='bunny';
   var fur=cat?0xff9b42:dog?0xda915b:cream,coat=cat?0x287e83:dog?0x4785c3:0xff7657;
+  var bird=kind=='duck'||kind=='chick'||kind=='bird',pig=kind=='pig',sheep=kind=='sheep';
+  var palette={bear:[0xbb7040,0xdd423c],pig:[0xffb0ad,0x5685df],sheep:[0xffdfb9,0x57ac8f],
+   duck:[cream,0x3973d6],chick:[0xffd338,0xffb21c],bird:[0x56bde6,0x2b8dac]};
+  if(palette[kind]){fur=palette[kind][0];coat=palette[kind][1]}
   body.scale.setScalar(size||1);
   var head=body.head=group(body,0,1.55,0),ears=[],eyes=[],paws=[],feet=[];
   ball(body,coat,0,.72,0,.61,.59,.51);
@@ -66,7 +70,15 @@ window.momoTheater=function(canvas){
   for(var j=0;j<2;j++){
    var s=j?1:-1;
    var ear=group(head,s*(bunny ? .39:.55),.42,0);ears.push(ear);
-   if(bunny){
+   if(kind=='bear'||pig){
+    ball(ear,fur,0,.15,0,.27,.29,.18);
+    ball(ear,pig?0xef747a:0x7b402e,0,.15,.12,.16,.165,.085)
+   }else if(sheep){
+    ball(ear,0xab7656,s*.24,-.2,0,.23,.37,.2);
+    for(var l=0;l<5;l++)ball(head,cream,s*.81*Math.sin(l*.56),.64*Math.cos(l*.56),.19,.255)
+   }else if(bird){
+    if(kind!='duck')ball(head,fur,s*.065,.75,0,.085,.185,.085).rotation.z=-s*.48
+   }else if(bunny){
     ball(ear,fur,0,.52,0,.225,.69,.2);
     ball(ear,pink,0,.56,.136,.12,.48,.07)
    }else if(cat){
@@ -77,12 +89,19 @@ window.momoTheater=function(canvas){
    ball(eye,ink,0,0,0,.09,.119,.054);
    ball(eye,0xffffff,-.022,.045,.046,.029);
    ball(head,pink,s*.56,-.155,.538,.13,.068,.045);
-   ball(head,cream,s*.10,-.18,.66,.14,.11,.065);
+   if(!pig&&!bird)ball(head,cream,s*.10,-.18,.66,.14,.11,.065);
    if(cat)for(var k=0;k<2;k++)ball(head,0x733e32,s*.77,-.21-k*.09,.5,.206,.014,.016).rotation.z=s*(.18-k*.32);
    paws.push(ball(body,fur,s*.53,.65,.42,.17,.235,.18));
-   feet.push(ball(body,fur,s*.29,.17,.19,.245,.18,.34))
+   feet.push(ball(body,bird?0xff832e:fur,s*.29,.17,.19,.245,.18,.34))
   }
-  ball(head,dog?ink:0x7d3d35,0,-.105,.735,.087,.062,.045);
+  body.paws=paws;body.feet=feet;body.eyes=eyes;
+  if(pig){
+   ball(head,0xf47d8a,0,-.14,.698,.234,.149,.13);
+   for(j=-1;j<=1;j+=2)ball(head,0x903949,j*.092,-.14,.82,.032,.06,.018)
+  }else if(bird){
+   ball(head,0xff8516,0,-.13,.75,kind=='duck'?.32:.19,.095,.198);
+   ball(head,0xe45321,0,-.194,.756,kind=='duck'?.264:.14,.069,.163)
+  }else ball(head,dog?ink:0x7d3d35,0,-.105,.735,.087,.062,.045);
   if(cat)for(j=-1;j<=1;j++)ball(head,0xdf622e,j*.2,.56,.39,.057,.16,.09).rotation.z=j*.25;
   body.pose=function(q){
    head.rotation.set(0,q.look||0,q.tilt||0);
@@ -136,7 +155,8 @@ window.momoTheater=function(canvas){
   B(head,hair,-.14,.658,.43,.55,.234,.275).rotation.z=.21;
   if(!mia)B(head,hair,.24,.86,.06,.32,.165,.19).rotation.z=.52;
   var mouth=B(head,0x812f3d,0,-.213,.772,.115,.05,.03);
-  return function(u,x,z,focus,talk,gesture,run,jump){
+  act.model=p;act.body=body;act.arms=arms;act.feet=feet;act.head=head;return act;
+  function act(u,x,z,focus,talk,gesture,run,jump){
    p.position.set(x,0,z);
    var k=mia?1:-1,step=sin(u*14)*run,bob=sin(13*u);
    body.position.y=.03+.025*sin(u*6+k)+Math.abs(step)*.13+jump;
@@ -171,7 +191,8 @@ window.momoTheater=function(canvas){
    var used={};
    scene.traverse(function(o){
     if(o.geometry&&!used[o.geometry.uuid]){o.geometry.dispose();used[o.geometry.uuid]=true}
-    if(o.material&&o.material!==shadowMat&&!used[o.material.uuid]){o.material.dispose();used[o.material.uuid]=true}
+    if(o.material&&o.material!==shadowMat&&!used[o.material.uuid]){if(o.material.map)o.material.map.dispose();
+     o.material.dispose();used[o.material.uuid]=true}
    });
    materials={};shapes={}
   }
@@ -180,8 +201,10 @@ window.momoTheater=function(canvas){
   var light=new T.DirectionalLight(0xfff2df,.51);light.position.set(-4,7,5);scene.add(light);
   floor=box(scene,new T.MeshLambertMaterial(),0,-1,53,160,2,120);
   sky(0x69cddf,0xffedba,0xffd998);
-  animate=factory({T:T,root:root,group:group,mesh:mesh,shade:shade,ball:ball,box:box,tube:tube,ring:ring,animal:animal,kid:kid,
-   sky:sky,view:view,ease:function(v){v=Math.min(1,Math.max(0,v));return v*v*(3-2*v)}},id);
+  var h={T:T,root:root,group:group,mesh:mesh,shade:shade,ball:ball,box:box,tube:tube,ring:ring,animal:animal,kid:kid,
+   sky:sky,view:view,ease:function(v){v=Math.min(1,Math.max(0,v));return v*v*(3-2*v)}};
+  if(window.momoProps)window.momoProps(h);
+  animate=factory(h,id);
   active=id;last=''
  }
  window.addEventListener('resize',function(){dirty=true});

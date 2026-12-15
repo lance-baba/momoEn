@@ -559,10 +559,11 @@ window.addEventListener('pagehide',function(){if(reading)pauseLesson();speech.st
 // Guide links enter a specific exercise regardless of the previous resume point.
 var exercise={'#blanket':[20,49],'#picnic':[38,0],'#coins':[53,0],'#platform':[72,0]}[location.hash];
 initFamily();autoLabel();window.theater.init();
-var film={'#bunny':0,'#kitten':1,'#race':2,'#radio':3}[location.hash];
+var film={'#bunny':films[0],'#kitten':films[1],'#race':films[2],'#radio':films[3],
+ '#bear':10,'#pets':1,'#school':5,'#trip':7,'#science':2,'#sound':3}[location.hash];
 if(film!=null){
  if(history.replaceState)try{history.replaceState(null,'',location.href.split('#')[0])}catch(e){}
- state.off=false;pickAlbum(films[film])
+ state.off=false;pickAlbum(film)
 }
 else if(exercise)select(exercise[0],true,false,exercise[1]);
 else select(i,true,false,storyPosition(i),state.album);

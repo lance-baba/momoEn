@@ -16,6 +16,16 @@
 
 系统按句意合并同一角色的短句。字幕跟随语音事件，句内画面参考单词边界和时间估算。暂停、切课或打开练习会取消未完成朗读，恢复时重播当前句。定时与听力时长按读完的句子实际用时结算。运行 `python tools/library/speech_test.py /tmp/momo-bundles` 在 Chromium 中测试两个精简包，使用模拟语音事件。真机仍需验证引擎发声、音质与锁屏播放。
 
+## 第 23 版 · 共享动画素材
+
+六组新入口覆盖小熊的火车（#bear）、小动物的一天（#pets）、上学路上（#school）、旅途小插曲（#trip）、科学社（#science）和校园电台（#sound）。新增 21 集逐句编排，连同原来的短篇，10 张专辑去重后共 33 集。其余课程沿用轻量场景。
+
+在 dist/theater.js 的 packs 中登记课号。每个分镜脚本导出 window.momoScene(h,id)，初始化一次后返回函数 (n,t)，按家庭对话的句子序号和句内进度 0 到 1 设置绝对姿态，保证倒退、跳句或暂停后重绘一致。课程模式的片头和复习由播放器分开处理。
+
+共享舞台提供 h.kid 和 h.animal。dist/theater/props.js 的 h.prop(name,parent,x,y,z,scale,color) 用底部中心定位，返回可独立移动的组。24 种道具包括 train、bus、bike、boat、bag、book、pencil、ball、apple、box、chair、table、bed、shelf、clock、lamp、window、rug、tree、bush、cloud、flower、house、school。用 h.label 添加标牌。无需逐集下载模型或视频。
+
+运行 python tools/library/theater_test.py 验证 WebGL、移动端尺寸变化、纯听、老设备和上下文丢失回退。
+
 ## 第 22 版 · 跟着台词看动作
 
 四个年龄段各有一个三集动画专辑。入口为「听专辑」中的首张专辑，亦可在首页使用 #bunny、#kitten、#race 和 #radio。原有《雨天》课程加入家庭精选，混合版另带 5.mp3。
