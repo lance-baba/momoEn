@@ -13,13 +13,13 @@ var lessons=[
   ],
   [
    "sun",
-   "Look at the sun!",
-   "看看太阳！"
+   "Sunshine on your nose!",
+   "阳光照到你的小鼻子啦！"
   ],
   [
    "ears",
-   "Wiggle your ears.",
-   "动动耳朵。"
+   "Wiggle those ears.",
+   "动动那对长耳朵。"
   ],
   [
    "hop",
@@ -34,32 +34,32 @@ var lessons=[
   [
    "double",
    "Two big hops!",
-   "用力跳两下！"
+   "高高跳两下！"
   ],
   [
    "sun",
-   "Hello, sunshine!",
-   "你好，阳光！"
+   "Good morning, sunshine!",
+   "早呀，阳光！"
   ],
   [
    "cloud",
-   "Here comes a cloud.",
-   "飘来一朵云。"
+   "Oh! Here comes a cloud.",
+   "咦，飘来一朵云。"
   ],
   [
    "cloudout",
-   "There it goes.",
-   "它飘走了。"
+   "Bye-bye, cloud!",
+   "小云朵，再见！"
   ],
   [
    "sun",
-   "The sun is back!",
-   "太阳又出来了！"
+   "There's the sun again!",
+   "太阳又出来啦！"
   ],
   [
    "wave",
-   "Wave hello, Bunny.",
-   "小兔，挥挥手吧。"
+   "Give the sun a wave, Bunny.",
+   "小兔，向太阳挥挥手吧。"
   ]
  ],
  [
@@ -72,32 +72,32 @@ var lessons=[
   [
    "tap",
    "Tap your toes.",
-   "点点脚尖。"
+   "脚尖点点地。"
   ],
   [
    "hug",
-   "Now give me a hug!",
-   "现在抱抱我！"
+   "Now give yourself a hug!",
+   "现在抱抱自己！"
   ],
   [
    "wave",
-   "Show me your hands.",
-   "让我看看你的小手。"
+   "Where are your hands?",
+   "你的小手在哪儿？"
   ],
   [
    "clap",
-   "Clap them twice.",
-   "拍两下。"
+   "Clap twice. One, two!",
+   "拍两下。一，二！"
   ],
   [
    "ears",
-   "Touch your ears.",
-   "摸摸耳朵。"
+   "Can you touch your ears?",
+   "摸得到自己的耳朵吗？"
   ],
   [
    "tap",
-   "Where are your toes?",
-   "你的脚趾在哪里？"
+   "How about your toes?",
+   "那脚趾头呢？"
   ],
   [
    "tap",
@@ -107,22 +107,22 @@ var lessons=[
   [
    "up",
    "Reach up high.",
-   "把手举高高。"
+   "小手往高处伸。"
   ],
   [
    "down",
-   "Now bend down.",
-   "现在弯下腰。"
+   "Bend down low.",
+   "弯下腰，低低的。"
   ],
   [
    "up",
-   "Stand up tall.",
-   "站直啦。"
+   "Stand up tall!",
+   "站直喽！"
   ],
   [
    "hug",
-   "One more hug!",
-   "再抱一下！"
+   "One more hug.",
+   "再抱抱自己。"
   ]
  ],
  [
@@ -134,28 +134,28 @@ var lessons=[
   ],
   [
    "close",
-   "Close your eyes.",
-   "闭上眼睛。"
+   "Bunny closes her eyes.",
+   "小兔闭上了眼睛。"
   ],
   [
    "dream",
-   "Sweet dreams, little one.",
-   "宝贝，做个好梦。"
+   "All quiet. Almost asleep.",
+   "静悄悄的。快睡着了。"
   ],
   [
    "star",
-   "Look at that star.",
-   "看看那颗星星。"
+   "One last peek. A star!",
+   "再瞄一眼。咦，一颗星星！"
   ],
   [
    "star",
-   "It's so bright.",
-   "它好亮呀。"
+   "It's blinking at you.",
+   "它在朝你眨眼呢。"
   ],
   [
    "cloud",
-   "A cloud floats by.",
-   "一朵云飘过。"
+   "A little cloud floats by.",
+   "一朵小云飘过。"
   ],
   [
    "moon",
@@ -164,28 +164,28 @@ var lessons=[
   ],
   [
    "star",
-   "Good night, star.",
-   "晚安，星星。"
+   "Good night, little star.",
+   "晚安，小星星。"
   ],
   [
    "down",
    "Snuggle down, Bunny.",
-   "小兔，钻进被窝吧。"
+   "小兔，往被窝里窝一窝。"
   ],
   [
    "close",
-   "Close your eyes again.",
-   "再闭上眼睛。"
+   "Close your eyes.",
+   "闭上眼睛。"
   ],
   [
    "sleep",
-   "Time to sleep.",
-   "该睡觉了。"
+   "Good night, little nose.",
+   "晚安，小鼻子。"
   ],
   [
    "dream",
-   "Sleep tight.",
-   "好好睡吧。"
+   "Sleep tight, right down to your toes.",
+   "从头到脚，睡个好觉。"
   ]
  ],
  [
@@ -202,53 +202,53 @@ var lessons=[
   ],
   [
    "shoe",
-   "There she is, in my shoe!",
-   "她在那儿，在我的鞋子里！"
+   "Wait. What's in my shoe?",
+   "等等，我的鞋里有什么？"
   ],
   [
    "peek",
-   "I see two little ears.",
-   "我看见两只小耳朵。"
+   "Two little ears...",
+   "两只小耳朵……"
   ],
   [
    "peek",
-   "Now I see a nose.",
-   "现在我看到一个鼻子。"
+   "And a tiny pink nose!",
+   "还有一个粉粉的小鼻子！"
   ],
   [
    "shoe",
-   "That's my favorite shoe!",
-   "那是我最喜欢的鞋子！"
+   "Kitty! That's my favorite shoe!",
+   "小猫！那可是我最喜欢的鞋！"
   ],
   [
    "out",
-   "Come on out, kitty.",
-   "出来吧，小猫。"
+   "Come on out.",
+   "快出来吧。"
   ],
   [
    "ball",
-   "Here's a little ball.",
-   "这里有个小球。"
+   "Want your little ball?",
+   "想要你的小球吗？"
   ],
   [
    "roll",
-   "Watch it roll.",
-   "看它滚起来了。"
+   "There it goes!",
+   "小球滚走啦！"
   ],
   [
    "chase",
-   "Run after it!",
-   "追上它！"
+   "Go get it, kitty!",
+   "小猫，快去追！"
   ],
   [
    "bed",
    "It rolled under the bed.",
-   "它滚到床底下了。"
+   "小球滚到床底下了。"
   ],
   [
    "hide",
-   "Now you're under there, too!",
-   "现在你也钻到下面去了！"
+   "Now you are under the bed!",
+   "这下你真跑到床底下啦！"
   ]
  ],
  [
@@ -275,43 +275,43 @@ var lessons=[
   ],
   [
    "basket",
-   "Let's pack the basket.",
-   "我们把篮子装好吧。"
+   "In the basket it goes!",
+   "把果汁装进篮子喽！"
   ],
   [
    "tree",
-   "There's a tree over there.",
-   "那边有棵树。"
+   "How about that tree over there?",
+   "那边那棵树怎么样？"
   ],
   [
    "tree",
    "Let's sit in the shade.",
-   "我们坐在树荫下吧。"
+   "咱们坐到树荫下吧。"
   ],
   [
    "apples",
-   "Would you like an apple?",
-   "你想吃个苹果吗？"
+   "Red apple or green apple?",
+   "要红苹果还是青苹果？"
   ],
   [
    "one",
-   "Yes, the red one, please.",
-   "好，请给我那个红的。"
+   "The red one, please.",
+   "请给我红的。"
   ],
   [
    "juice",
-   "Here's your juice.",
+   "And here's your juice.",
    "给你果汁。"
   ],
   [
    "one",
-   "This apple is so sweet!",
-   "这个苹果真甜！"
+   "Mmm. Can we come back tomorrow?",
+   "真好吃。明天还能来吗？"
   ],
   [
    "basket",
-   "Let's pack up and go home.",
-   "收拾好回家吧。"
+   "Sure! Your turn to carry the basket.",
+   "当然！这回轮到你提篮子啦。"
   ]
  ],
  [

@@ -140,3 +140,29 @@ for (const [g,q] of env.collections.entries()){
 }
 env.storySeconds=realTime;
 console.log('All three mixes verified for each age group');
+
+// The guide links to albums with translations for every spoken caption.
+const guide=fs.readFileSync('dist/guide.html','utf8');
+const player=fs.readFileSync('dist/player.js','utf8');
+const links=['hello','woods','dino','kitchen','bay','friends'];
+const translated=new Set();
+let cueCount=0;
+for(const link of links){
+ assert(guide.includes('index.html#'+link+'"'),link);
+ const n=player.match(new RegExp("'#"+link+"':(\\d+)"))[1];
+ for(const k of albums[n][1]){
+  assert(!translated.has(k)&&env.lineCaptions[k],k);
+  translated.add(k);
+  env.registerLesson=(id,rows,[marks])=>{
+   assert.equal(id,k);
+   assert.equal(marks.length,rows.length);
+   for(const [,en,zh] of rows.slice(1)){
+    assert(en.trim()&&/[一-鿿]/.test(zh),k);
+    cueCount++;
+   }
+  };
+  vm.runInNewContext(fs.readFileSync('dist/library/'+env.catalog[k][1]+'.js','utf8'),env)
+ }
+}
+assert.equal(translated.size,33);
+console.log(translated.size,'stories with',cueCount,'paired captions in the six new guide links');

@@ -16,6 +16,12 @@
 
 系统按句意合并同一角色的短句。字幕跟随语音事件，句内画面参考单词边界和时间估算。暂停、切课或打开练习会取消未完成朗读，恢复时重播当前句。定时与听力时长按读完的句子实际用时结算。运行 `python tools/library/speech_test.py /tmp/momo-bundles` 在 Chromium 中测试两个精简包，使用模拟语音事件。真机仍需验证引擎发声、音质与锁屏播放。
 
+## 第 26 版 · 重听故事里的线索
+
+播放历史只存在本机。本轮先选年龄组开场、家庭初始列表和连播可达的故事，再覆盖日常与睡前专辑。11 集短篇更新录音，另有 33 集设备朗读故事更新台本和 1138 条逐句中文。进入家庭指南可直达小兔学说话、晚安森林、恐龙小镇、魔法厨房、海洋研究所、青春友谊。
+
+重建时按下方音频说明配置 KOKORO 和 STORY_CACHE。先运行 `python -m tools.listen.openers` 从 dist/lessons.js 与 tools/library/series/club.py 生成 0–4、526–531 的家庭录音，同时同步练习版与时间轴。接着运行 `python tools/library/pack.py` 和 `python tools/library/checks.py`，最后运行 `node tools/library/family_test.js` 及 `python tools/listen/check_audio.py`。改过的录音与字幕需要另外试听复核。
+
 ## 第 25 版 · 家庭故事校对
 
 本轮更新 29 集。小动物的一天中有三集重写并重制美音，玛妮的一天七集更新朗读文本和章节提示。小熊的一天、森林幼儿园、太空探险队和人工智能校园共 19 集提供 715 条逐句中文。其余使用段落提示的新系列以「本段」标明。四张专辑可从指南直达，网址片段分别为 #morning、#forest、#space、#campus。

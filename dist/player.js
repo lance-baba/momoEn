@@ -563,7 +563,8 @@ var film={'#bunny':films[0],'#kitten':films[1],'#race':films[2],'#radio':films[3
  '#bear':10,'#pets':1,'#school':5,'#trip':7,'#science':2,'#sound':3,
  '#out':8,'#duck':9,'#farm':11,'#goodnight':12,'#post':13,'#cafe':14,
  '#beach':15,'#repair':16,'#map':17,'#kite':18,'#bridge':19,
- '#morning':30,'#forest':34,'#space':38,'#campus':42}[location.hash];
+ '#morning':30,'#forest':34,'#space':38,'#campus':42,
+ '#hello':31,'#woods':33,'#dino':35,'#kitchen':37,'#bay':41,'#friends':43}[location.hash];
 if(film!=null){
  if(history.replaceState)try{history.replaceState(null,'',location.href.split('#')[0])}catch(e){}
  state.off=false;pickAlbum(film)
