@@ -51,6 +51,37 @@ window.momoTheater=function(canvas){
   var key='ring'+r+'/'+t;
   return mesh(p,shapes[key]||(shapes[key]=new T.TorusGeometry(r,t,8,32)),c,x,y,z)
  }
+ // One character per spoken line. ^ and v are gaze targets, ? is a discovery,
+ // + a happy response. Blank beats leave direction to the individual shot.
+ var beats={
+  536:'v.vv?vv.^?.v?+v+',537:'v.v.+....^v.v..+',
+  538:'.v.??....?.v.++',539:'.vv^v...?..v..+',540:'.^.vv.vv..v^..+',541:'..?^^.^.v..+.?^',
+  542:'^^^.vv.vv+..?.+',543:'.+..v..?.+.?.++',544:'.v^..++?.^?...+',545:'....v^......+.+',
+  546:'v.vv.v.v..v?^v+',547:'...?..v?.+v?v.+',548:'..?...vv+.?^..+',549:'.vvvvvv+.v^^.v^',
+  556:'^.?......^?..^+..+',557:'.?...v..+.......^',558:'..v..v.+v...?.?..v',
+  559:'.......+..?.v..++',560:'....?.?.?..+^v..+',561:'...?.?.v?...?...',562:'......?+v^^....v',
+  563:'.vv........+?.+^',564:'..??.....?.v...v',565:'.....?.+.+.+..?.+',566:'^.^^.^^..^....^.^',567:'...+.......?v',
+  568:'v...+....?..^+?',569:'.v..?..+....?',570:'.+...v+.....+',571:'...^?+..+v....^',572:'v.....v.v.v+..v',573:'..+.v.+^..+..?',
+  574:'...?.?.....+',575:'..v.+^..+?.+',576:'.^?.v..v^...?.^',577:'.v?vv.?..v..+',578:'?..v?v..v?..+',579:'...?...?.++..+',
+  580:'^...+.?..?...',581:'v..?.+..?.+v+',582:'v..?.+?..v...+',583:'?.v.^...+.?v+',584:'.?v...++..++',585:'....??...+',
+  586:'....+.v?...+',587:'...??.++?',588:'.......v..+',589:'..?...+..?',590:'.?^.....v..+',
+  591:'.?.?.?..?.?',592:'....^v?.+.?.?',593:'?.?..?..+v?v',594:'?..?..?..+....+',595:'?......+.+...',596:'.?.?.?...?.?.+',
+  597:'...+.?....?+',598:'..vv..?',599:'..^^.?..vv^^',600:'.v.??...?',601:'v...++?',602:'...?.v..?',603:'^v...v.^',604:'^.^^+.^^.vv+',
+  605:'vv.vvvv?..?',606:'v..vv..?v',607:'v..vv.?..?',608:'vv.vvv.+?.+'
+ };
+ var gaze=0,wonder=0,joy=0;
+ function expression(id,n,t){
+  var mark=(beats[id]||'').charAt(n),weight=Math.min(1,t*5,(1-t)*5);
+  gaze=(mark==='^'?-1:mark==='v'?1:0)*weight;
+  wonder=mark==='?'?weight:0;joy=mark==='+'?weight:0
+ }
+ function eyesFollow(eye,side,x,y,z){
+  eye.position.y=y-.045*gaze+.024*wonder;
+  eye.position.z=z+.012*gaze-.012*wonder;
+  eye.position.x=side*(x-.016*wonder);
+  eye.scale.x=1+.18*wonder;
+  eye.scale.y*=1+.2*wonder-.44*joy
+ }
  function animal(p,kind,x,y,z,size){
   var body=group(p,x,y,z),cat=kind=='cat',dog=kind=='dog',bunny=kind=='bunny';
   var fur=cat?0xff9b42:dog?0xda915b:cream,coat=cat?0x287e83:dog?0x4785c3:0xff7657;
@@ -103,14 +134,17 @@ window.momoTheater=function(canvas){
    ball(head,0xe45321,0,-.194,.756,kind=='duck'?.264:.14,.069,.163)
   }else ball(head,dog?ink:0x7d3d35,0,-.105,.735,.087,.062,.045);
   if(cat)for(j=-1;j<=1;j++)ball(head,0xdf622e,j*.2,.56,.39,.057,.16,.09).rotation.z=j*.25;
+  var mouth=bird?null:ball(head,0x802f38,0,-.316,.661,.08,.022,.031);
   body.pose=function(q){
-   head.rotation.set(0,q.look||0,q.tilt||0);
+   if(mouth)mouth.scale.set(.08+.045*joy-.016*wonder,.022+.069*wonder+.036*joy,.031);
+   head.rotation.set(.31*gaze-.085*wonder,q.look||0,q.tilt||0);
    var touch=q.ears||0,hug=q.hug||0,clap=q.clap||0,walk=q.walk||0;
    tail.rotation.z=.29+.45*(q.wiggle||0);
    for(var j=0;j<2;j++){
     var s=j?1:-1;
     ears[j].rotation.z=-s*((bunny ? .15:.38)+.86*touch)+.29*(q.wiggle||0);
     eyes[j].scale.y=1-.88*(q.blink||0);
+    eyesFollow(eyes[j],s,.34,.035,.645);
     var up=(q.reach||0)+(j?q.wave||0:0);
     paws[j].position.set(s*(.55-.39*clap-.45*hug+.34*up+.39*touch),.62+.23*clap+.09*hug+1.02*up+1.42*touch,.39+.26*clap+.28*hug+.12*s*walk);
     paws[j].rotation.z=s*(.4+.95*clap+1.1*hug-.6*up);
@@ -161,12 +195,14 @@ window.momoTheater=function(canvas){
    var k=mia?1:-1,step=sin(u*14)*run,bob=sin(13*u);
    body.position.y=.03+.025*sin(u*6+k)+Math.abs(step)*.13+jump;
    body.rotation.y=Math.max(-.87,Math.min(.87,(focus-x)*.29))+.42*run;
-   head.rotation.x=.097+.05*sin(5*u+k)-.12*gesture;
+   head.rotation.x=.097+.29*gaze-.08*wonder+.05*sin(5*u+k)-.12*gesture;
    head.rotation.z=.09*sin(3*u+k)+.08*k*gesture;
-   mouth.scale.y=.05*(.57+talk*(1.25+.89*bob));
+   mouth.scale.x=.115+.05*joy-.042*wonder;
+   mouth.scale.y=.072*wonder+.05*(.57+talk*(1.25+.89*bob));
    for(var l=0;l<2;l++){
     var d=l*2-1;
     eyes[l].scale.y=1-.96*Math.pow(Math.max(0,cos(u*3.32+k)),160);
+    eyesFollow(eyes[l],d,.29,.015,.751);
     arms[l].rotation.x=-.36+d*step*.75;
     arms[l].rotation.z=d*(.27+gesture*(1.36-.6*d*k)+talk*(.25+.18*bob));
     feet[l].rotation.x=-d*step*.76;
@@ -180,8 +216,10 @@ window.momoTheater=function(canvas){
   camera.position.set(x,y+24*Math.sin(angle),z+24*Math.cos(angle));
   camera.lookAt(x,y,z);camera.updateProjectionMatrix()
  }
- var floor;
+ var floor,lastTop,lastBottom,lastFloor;
  function sky(top,bottom,ground){
+  if(lastTop===top&&lastBottom===bottom&&lastFloor===ground)return;
+  lastTop=top;lastBottom=bottom;lastFloor=ground;
   function css(c){return '#'+new T.Color(c).getHexString()}
   canvas.style.background='linear-gradient('+css(top)+','+css(bottom)+' 76%)';
   floor.material.color.set(ground)
@@ -200,6 +238,7 @@ window.momoTheater=function(canvas){
   scene.add(new T.HemisphereLight(0xfffaff,0xe7e4ff,.70));
   var light=new T.DirectionalLight(0xfff2df,.51);light.position.set(-4,7,5);scene.add(light);
   floor=box(scene,new T.MeshLambertMaterial(),0,-1,53,160,2,120);
+  lastTop=null;
   sky(0x69cddf,0xffedba,0xffd998);
   var h={T:T,root:root,group:group,mesh:mesh,shade:shade,ball:ball,box:box,tube:tube,ring:ring,animal:animal,kid:kid,
    sky:sky,view:view,ease:function(v){v=Math.min(1,Math.max(0,v));return v*v*(3-2*v)}};
@@ -218,6 +257,6 @@ window.momoTheater=function(canvas){
   if(active!==id)build(factory,id);
   var frame=n+':'+Math.round(t*1000);
   if(frame===last)return;
-  view(0,2.5,0,8,12);animate(n,t);renderer.render(scene,camera);last=frame
+  expression(id,n,t);view(0,2.5,0,8,12);animate(n,t);renderer.render(scene,camera);last=frame
  }}
 };

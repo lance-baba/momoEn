@@ -560,7 +560,9 @@ window.addEventListener('pagehide',function(){if(reading)pauseLesson();speech.st
 var exercise={'#blanket':[20,49],'#picnic':[38,0],'#coins':[53,0],'#platform':[72,0]}[location.hash];
 initFamily();autoLabel();window.theater.init();
 var film={'#bunny':films[0],'#kitten':films[1],'#race':films[2],'#radio':films[3],
- '#bear':10,'#pets':1,'#school':5,'#trip':7,'#science':2,'#sound':3}[location.hash];
+ '#bear':10,'#pets':1,'#school':5,'#trip':7,'#science':2,'#sound':3,
+ '#out':8,'#duck':9,'#farm':11,'#goodnight':12,'#post':13,'#cafe':14,
+ '#beach':15,'#repair':16,'#map':17,'#kite':18,'#bridge':19}[location.hash];
 if(film!=null){
  if(history.replaceState)try{history.replaceState(null,'',location.href.split('#')[0])}catch(e){}
  state.off=false;pickAlbum(film)

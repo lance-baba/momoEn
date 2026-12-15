@@ -11,6 +11,25 @@ with sync_playwright() as p:
         t.on('pageerror',lambda e: errors.append(str(e)))
         t.on('console',lambda m: errors.append(m.text) if '3D scene unavailable' in m.text else None)
         t.route('**/*',lambda r:r.fulfill(path=str(Path('dist')/(urlsplit(r.request.url).path[1:] or 'index.html'))))
+        # Exercise matrices on every cue and rasterize one frame per story.
+        three=Path('dist/theater/three.min.js').read_text()
+        t.route('**/three.min.js',lambda r:r.fulfill(content_type='application/javascript',body=three+"""
+;window.checked=0;window.rendered=new Set();
+const RealRenderer=THREE.WebGLRenderer;
+THREE.WebGLRenderer=function(options){
+    const renderer=new RealRenderer(options),draw=renderer.render.bind(renderer);
+    renderer.render=function(scene,camera){
+        if(window.raster){window.rendered.add(i);return draw(scene,camera)}
+        scene.updateMatrixWorld(true);
+        scene.traverseVisible(o=>{
+            if(!o.matrixWorld.elements.every(Number.isFinite))
+                throw Error('bad transform '+i+' '+window.beat)
+        });
+        window.checked++
+    };
+    return renderer
+};
+"""))
         t.goto('http://localhost:3000/#kitten')
         t.evaluate('pauseLesson()')
         return t
@@ -32,12 +51,23 @@ with sync_playwright() as p:
                 const start=cut()?cut()[0]:0;
                 const lines=lessons[i].slice(start+1,start+timeline().length);
                 for(let j=0;j<lines.length;j++){
-                    for(let x of [.03,.6,.97])storyFrame(i,lines[j][0],x,j)
+                    window.beat=j;
+                    window.raster=j===Math.floor(lines.length/2);
+                    storyFrame(i,lines[j][0],.6,j);
+                    window.raster=false;
+                    storyFrame(i,lines[j][0],.97,j);
+                    storyFrame(i,lines[j][0],.03,j);
+                    if(el('theater').hidden)throw Error('unexpected fallback '+i+' '+j);
+                }
+                for(let j=lines.length-1;j>=0;j--){
+                    storyFrame(i,lines[j][0],.4,j)
                 }
                 if(el('theater').hidden)throw Error('unexpected fallback '+i);
                 return lines.length
             }""")
-    assert len(seen)==33 and count==463,(seen,count)
+    assert len(seen)==100 and count==1422,(seen,count)
+    assert t.evaluate("rendered.size") == len(seen)
+    assert t.evaluate("checked")>=3*count
     t.set_viewport_size({'width':375,'height':740})
     t.wait_for_timeout(250)
     assert t.evaluate('el("theater").width===el("scene").width')
@@ -46,5 +76,5 @@ with sync_playwright() as p:
     t.evaluate('el("visual").click();el("theater").dispatchEvent(new Event("webglcontextlost"))')
     assert t.evaluate('el("theater").hidden && !state.off')
     assert not errors,errors
-    print('463 cues, 33 stories, 10 albums, resize, audio-only, legacy TV and lost-context fallback OK')
+    print('1422 cues, 100 stories, 21 albums, resize, audio-only, legacy TV and lost-context fallback OK')
     b.close()

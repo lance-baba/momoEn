@@ -3,7 +3,13 @@
  // Separate shot lists from the shared stage and prop constructors.
  var packs={bunny:[0,1,2],kitten:[3],park:[4,5],race:[526,527,528],radio:[529,530,531],
   school:[6,7,8],trip:[11,72,73,99],pets:[32,34,38,48],bear:[550,551,552,553,554,555],
-  science:[532,533],sound:[534,535]};
+  science:[532,533],sound:[534,535],
+  out:range(536,549),farm:range(556,567),post:range(568,579),beach:range(580,590),
+  map:range(591,596).concat(range(605,608)),kite:range(597,604)};
+ function range(start,end){
+  var ids=[];for(var i=start;i<=end;i++)ids.push(i);
+  return ids
+ }
  var layers={};
  Object.keys(packs).forEach(function(name){
   packs[name].forEach(function(id){layers[id]=name})

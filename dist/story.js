@@ -1057,8 +1057,8 @@ window.storyFrame=function(id,k,t,cue){
  if(!c||!bg||resize&&!fit())return;
  // Avoid repeated draws for still cards and repeated media clock ticks.
  if(reduced)t=.76;
- else if(id>=102&&/^(hide|big|low|frame|paper|bed|camera|box|shadow)$/.test(k.split(':')[4]))t=.76;
  if(window.theater&&window.theater.frame(id,cue,t))return;
+ if(id>=102&&/^(hide|big|low|frame|paper|bed|camera|box|shadow)$/.test(k.split(':')[4]))t=.76;
  var frame=id+'-'+cue+'-'+k+'-'+Math.round(t*1000);
  if(lastFrame==frame)return;
  var name=locationFor(id,k,cue);

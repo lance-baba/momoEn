@@ -19,7 +19,7 @@ albums.push(
 );
 var nextVolume={},previousVolume={};
 // Stable album IDs for the additional fully animated collections.
-var animationAlbums=[10,1,5,7,2,3];
+var animationAlbums=[10,1,5,7,2,3,8,9,11,12,13,14,15,16,17,18,19];
 function animationPriority(n){
  return animationAlbums.indexOf(n)>=0?0:films.indexOf(n)>=0?1:2
 }
