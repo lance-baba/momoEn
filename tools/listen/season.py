@@ -73,13 +73,15 @@ if __name__=='__main__':
 WPM=[95,110,130,140]
 RANK={'Pre-A1':0,'A1':2,'A2':3,'B1':4,'B2':5}
 
-def append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,version=15):
+def append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,version=15,*,line_captions):
  albums=[]
  folder=base if version==15 else base.with_name(f'season{version}')
  for p in sorted(folder.glob('*.txt')):
   g=int(p.stem[0])
   title,level,hero,scene,guide=p.read_text().splitlines()[0].split('|')
   hints=iter(p.with_suffix('.zh').read_text().splitlines())
+  translations=p.with_suffix('.captions')
+  lines=iter(translations.read_text().splitlines()) if translations.exists() else None
   ids=[]
   for n,(name,summary,rows,parts) in enumerate(episodes(p),1):
    k=len(catalog)
@@ -88,11 +90,16 @@ def append_season(root,catalog,lessons,banks,count,intro,sections,text_only,inde
    intro[k]=summary
    text_only[k]=True
    sections[k]=[(j,next(hints)) for j,_ in parts]
+   if lines is not None:line_captions[k]=1
    captions=dict(sections[k])
    lesson=[name]
    marks=[0]
    for j,(cue,en) in enumerate(rows):
-    if j in captions:zh=captions[j].strip()
+    if lines is not None:
+     source,_,zh=next(lines,'').strip().partition('|')
+     assert source==en,(key,j,'Recheck translation after English edit',source,en)
+     assert re.search('[一-鿿]',zh),(key,j,en)
+    elif j in captions:zh=captions[j].strip()
     assert zh and len(en)<360,(key,en)
     lesson.append([cue,en,zh])
     marks.append(round(marks[-1]+len(en.split())*60/WPM[g]+.25,3))
@@ -104,6 +111,7 @@ def append_season(root,catalog,lessons,banks,count,intro,sections,text_only,inde
    catalog.append([name,key,[marks[-1]],len(rows),g,min(2,max(0,RANK[level]-g)),0])
    (root/(key+'.js')).write_text('registerLesson('+str(k)+','+compact(lesson)+',['+compact(marks)+']);')
   assert next(hints,None) is None,p
+  assert lines is None or next(lines,None) is None,translations
   albums.append([title,ids,level+' · 设备朗读',guide,RANK[level]])
  if version==15:assert len(albums)==16
  return albums

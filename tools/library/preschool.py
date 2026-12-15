@@ -8,24 +8,24 @@ A|Little A hears a knock.|甲听到敲门声。
 A|Who's at the door so early?|这么早，谁在门口呀？
 B|It's B, carrying a big box.|原来是乙抱着一个大盒子。
 B|Can you help me open this box?|你能帮我打开这个盒子吗？
-AB|A pulls and B pushes.|甲拉，乙推。
+AB|A pulls on the lid. B gives it a push.|甲拉住盖子，乙帮忙推了一把。
 X|Out pops a X!|一个丙蹦出来了！
-AX|A looks at the X in surprise.|甲惊讶地看着丙。
-Y|Something else is still inside.|里面还有东西呢。
-BY|B reaches in and finds a Y.|乙伸手进去，找到一个丁。
-XY|Do you remember what came out first?|你记得最先出来的是什么吗？
-X|It was the X!|是丙！
-AB|A and B close the box together.|甲和乙一起合上盒子。
+AX|The X bounces right past B!|丙从乙身边蹦了过去！
+Y|Wait. Something rattles inside the box.|等等，盒子里还有东西在响。
+BY|B reaches in and pulls out a toy Y.|乙伸手掏出一列玩具火车。
+XY|The Y needs a passenger, says A.|甲说，小火车还缺个乘客呢。
+X|How about our bouncy X?|让这颗蹦蹦跳跳的球来坐，怎么样？
+AB|All aboard! Next stop, the big box!|上车喽！下一站，大盒子！
 
 树下捉迷藏
 AB|A and B play hide and seek.|甲和乙玩捉迷藏。
 A|A covers both eyes and counts to five.|甲蒙住双眼数到五。
 B|B runs off to hide.|乙跑去躲起来。
-X|Is that a X under the tree?|树下那个是丙吗？
-AX|A peeks behind the X.|甲往丙后面瞧了瞧。
-A|There's nobody back there!|后面没人呀！
-Y|A Y catches the light.|一个丁在阳光下闪了一下。
-AY|A takes a closer look at the Y.|甲凑近看看丁。
+X|Something red is sticking out from under the tree.|树下露出一小截红色的东西。
+AX|A looks behind the tree.|甲往树后看了看。
+A|It's just a red X!|原来只是一只红袜子！
+Y|Then a green Y starts to wiggle.|这时，一件绿色的外套动了起来。
+AY|A tiptoes over to the Y.|甲踮着脚走到外套旁边。
 B|A tiny giggle gives B away.|一声轻笑让乙露了馅。
 AB|Found you, B!|找到你了，乙！
 B|Now it's B's turn to count.|现在轮到乙来数数。
@@ -119,13 +119,13 @@ AB|They look back across the stream.|它们回头望向小溪对岸。
 A|A is almost asleep.|甲快睡着了。
 B|B is reading by the window.|乙在窗边看书。
 X|Something taps against the glass.|有什么东西在轻敲玻璃。
-AX|A dreams about a X.|甲梦见了丙。
-Y|Something rolls across the floor.|有东西从地板上滚过。
-AY|In the dream, a Y rolls past.|梦里，丁滚了过去。
-B|B hears the sound again.|乙又听到了那个声音。
-B|It's just the rain and a little ball.|原来只是雨声和一个小球。
+AX|A dreams of a X tapping on the window.|梦里，有把刷子在敲窗户。
+Y|Now there's a rumble across the floor.|接着，地板上传来一阵滚动声。
+AY|a round Y rolls by, ticking all the way.|一只圆钟滴答滴答地滚了过去。
+B|B looks down. It's a little red ball!|乙低头一看，原来是那个小红球。
+B|Tap, tap. Raindrops patter on the window.|嗒，嗒。雨点轻轻打在窗上。
 A|A opens one sleepy eye.|甲睡眼惺忪地睁开一只眼。
-AB|B tells A about the rain.|乙告诉甲外面下雨了。
+AB|It's just the rain, B whispers. You're safe.|乙轻声说，只是下雨啦，别怕。
 XY|Good night, X. Good night, Y.|晚安，丙。晚安，丁。
 A|A drifts back to sleep.|甲又睡着了。
 

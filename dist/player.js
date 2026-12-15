@@ -271,7 +271,7 @@ function syncStory(){
   var tag=i>=526&&role?(role==1?'米娅':'利奥'):role==1?'对话 A':role==2?'对话 B':role>=3?'复盘':i>=536?'旁白':stages[level(i)];
   el('title').textContent=lessons[i][0]+' · '+(sections[i]?(i>=642?'段落 '+partTitle(i,n).split(' ')[0]:partTitle(i,n)):tag)+' · '+(n+1)+'/'+(bank.length-1);
   el('fill').style.width=((n+1)/(bank.length-1)*100)+'%';
-  el('en').textContent=row[1];el('cn').textContent=(i>=642?'本段 · ':'')+row[2];
+  el('en').textContent=row[1];el('cn').textContent=(i>=642&&!lineCaptions[i]?'本段 · ':'')+row[2];
   el('en').className=row[1].length>82?'long extended':row[1].length>38?'long':''
  }
  if(!state.off&&!document.hidden&&window.storyFrame){
@@ -562,7 +562,8 @@ initFamily();autoLabel();window.theater.init();
 var film={'#bunny':films[0],'#kitten':films[1],'#race':films[2],'#radio':films[3],
  '#bear':10,'#pets':1,'#school':5,'#trip':7,'#science':2,'#sound':3,
  '#out':8,'#duck':9,'#farm':11,'#goodnight':12,'#post':13,'#cafe':14,
- '#beach':15,'#repair':16,'#map':17,'#kite':18,'#bridge':19}[location.hash];
+ '#beach':15,'#repair':16,'#map':17,'#kite':18,'#bridge':19,
+ '#morning':30,'#forest':34,'#space':38,'#campus':42}[location.hash];
 if(film!=null){
  if(history.replaceState)try{history.replaceState(null,'',location.href.split('#')[0])}catch(e){}
  state.off=false;pickAlbum(film)

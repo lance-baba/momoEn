@@ -171,7 +171,11 @@ function makeReadingSpan(rows,bank,start,role,parts){
  function complete(t){return /[.!?…]["”’')]*$/.test(t)}
  while(end<bank.length-1){
   var row=rows[end+1],next=row[0].split(':');
-  if(next[0]!='lab'||Number(next[5])!==role||next[1]!==parts[1]||row[2]!==rows[start+1][2])break;
+  if(next[0]!='lab'||Number(next[5])!==role||next[1]!==parts[1])break;
+  // A change of translation is not a change of narrator or paragraph.
+  if(lineCaptions[i]&&rows===lessons[i]){
+   if(sections[i].some(function(part){return part[0]===end}))break
+  }else if(row[2]!==rows[start+1][2])break;
   // A caption may end mid-sentence. Give its continuation extra room, but avoid
   // starting a new fragment after a full stop or running through a question.
   var closed=complete(text);

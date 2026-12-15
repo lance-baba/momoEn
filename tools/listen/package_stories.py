@@ -117,13 +117,14 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
   shelf.append([name,ids,genre,goal,rank])
  assert not records
  from season import append_season
- new=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact)
+ line_captions={}
+ new=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,line_captions=line_captions)
  assert len(catalog)==720
- new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,16)
+ new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,16,line_captions=line_captions)
  assert len(catalog)==870
- new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,17)
+ new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,17,line_captions=line_captions)
  assert len(catalog)==1114
- new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,21)
+ new+=append_season(root,catalog,lessons,banks,count,intro,sections,text_only,index,compact,21,line_captions=line_captions)
  episode_ids={row[1]:k for k,row in enumerate(catalog)}
  chain_keys=[
   ['v16-2e-01','v17-2d-01','v17-2e-01','v17-2f-01'],
@@ -177,4 +178,4 @@ def append_stories(root,catalog,groups,lessons,banks,tasks,count):
   line=min((p for p in pool if p[0]==k),key=by_length)
   other=min((p for p in pool if p[0]!=k and clip(*p)[3]!=clip(*line)[3]),key=by_length)
   tasks.append(['听故事里的 '+word,word,clip(*line),clip(*other)])
- (root.parent/'studio.js').write_text('var studio='+compact(studio)+',shelf='+compact(shelf[:len(SERIES)]+EXTRAS+shelf[len(SERIES):]+new)+',sections='+compact(sections)+',textOnly='+compact(text_only)+',storyIntros='+compact(intro)+',storyChains='+compact(story_chains)+';')
+ (root.parent/'studio.js').write_text('var studio='+compact(studio)+',shelf='+compact(shelf[:len(SERIES)]+EXTRAS+shelf[len(SERIES):]+new)+',sections='+compact(sections)+',textOnly='+compact(text_only)+',storyIntros='+compact(intro)+',storyChains='+compact(story_chains)+',lineCaptions='+compact(line_captions)+';')

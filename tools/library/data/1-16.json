@@ -17,28 +17,28 @@
  ],
  [
   "play:chick:brush:3",
-  "Chick dreams about a brush.",
-  "小鸡梦见了刷子。"
+  "Chick dreams of a brush tapping on the window.",
+  "梦里，有把刷子在敲窗户。"
  ],
  [
   "play:clock:4",
-  "Something rolls across the floor.",
-  "有东西从地板上滚过。"
+  "Now there's a rumble across the floor.",
+  "接着，地板上传来一阵滚动声。"
  ],
  [
   "play:chick:clock:0",
-  "In the dream, a clock rolls past.",
-  "梦里，钟滚了过去。"
+  "A round clock rolls by, ticking all the way.",
+  "一只圆钟滴答滴答地滚了过去。"
  ],
  [
   "play:bird:1",
-  "Bird hears the sound again.",
-  "小鸟又听到了那个声音。"
+  "Bird looks down. It's a little red ball!",
+  "小鸟低头一看，原来是那个小红球。"
  ],
  [
   "play:bird:2",
-  "It's just the rain and a little ball.",
-  "原来只是雨声和一个小球。"
+  "Tap, tap. Raindrops patter on the window.",
+  "嗒，嗒。雨点轻轻打在窗上。"
  ],
  [
   "play:chick:3",
@@ -47,8 +47,8 @@
  ],
  [
   "play:chick:bird:4",
-  "Bird tells Chick about the rain.",
-  "小鸟告诉小鸡外面下雨了。"
+  "It's just the rain, Bird whispers. You're safe.",
+  "小鸟轻声说，只是下雨啦，别怕。"
  ],
  [
   "play:brush:clock:0",

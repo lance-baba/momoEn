@@ -60,7 +60,7 @@ window.momoScene=function(h,id){
   return function(n,t){
    u=n+t;
    var open=go(1.43,2.19),enter=go(2,3),heave=pulse(4,5.1),close=go(11,11.86),
-    fly=go(5,5.96),find=go(8.16,8.84),answer=pulse(10,11),push=go(3.92,4.7)-go(5,5.55)+close;
+    fly=go(5,5.96),find=go(8.16,8.84),answer=pulse(10,11),board=go(10,11),ride=1.22*go(11,12),push=go(3.92,4.7)-go(5,5.55)+close;
    h.view(.52*(1-enter),1.85-.56*enter,0,7.5-1.37*enter,14+5*enter);
    door.rotation.y=1.53*open+.03*sin(31*u)*pulse(0,1);
    knock.position.set(.58,1.94,-2.05);pop(knock,pulse(.03,.93)*(1+.26*sin(25*u)));
@@ -74,11 +74,11 @@ window.momoScene=function(h,id){
    carton.rotation.z=.07*heave*sin(19*u);
    lid.rotation.x=-1.89*(go(4.28,5.07)-close);
    toy.visible=u>=5;ts.visible=u>=5;
-   toy.position.set(1.61*fly-1.03*answer,1.16-.99*fly+2.04*sin(pi*fly)+.39*pulse(5.96,6.39)+1.43*answer,.87+1.05*fly);
+   toy.position.set(1.61*fly-2.93*board+ride,1.16-.99*fly+2.04*sin(pi*fly)+.39*pulse(5.96,6.39)+1.35*answer+1.3*board,.87+1.05*fly+.05*board);
    toy.rotation.y=fly*9+answer*5;ts.position.x=toy.position.x;ts.position.z=toy.position.z;
    shock.position.set(-1.9,2.54,.1);pop(shock,pulse(6,7));
    train.visible=u>=8.16;rs.visible=u>=8.7;
-   train.position.set(-1.41*find,.48-.39*find+2.02*sin(pi*find),.8+1.17*find);
+   train.position.set(-.87*find+ride,.48-.39*find+2.02*sin(pi*find),.8+1.17*find);
    train.rotation.z=.22*sin(pi*find);rs.position.set(-1.41,.07,1.97)
   }
  }
@@ -126,8 +126,8 @@ window.momoScene=function(h,id){
     digits[j].position.set(count?x:1.31,2.71,.91);
     pop(digits[j],pulse(1+j*.2,1.23+j*.2)+pulse(10.13+j*.31,10.49+j*.31))
    }
-   sock.rotation.z=.54*peek;
-   coat.rotation.z=.085*giggle+.28*found;
+   sock.scale.setScalar(.6);sock.rotation.z=.54*peek;
+   coat.rotation.z=.085*sin(20*u)*pulse(6,7)+.085*giggle+.28*found;
    glow.position.set(2.2,2.6,.8);pop(glow,pulse(6,7));
    laugh.position.set(1.73,2.53,.9);pop(laugh,(1+.18*giggle)*pulse(8,9))
   }

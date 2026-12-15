@@ -17,28 +17,28 @@
  ],
  [
   "play:sock:3",
-  "Is that a sock under the tree?",
-  "树下那个是袜子吗？"
+  "Something red is sticking out from under the tree.",
+  "树下露出一小截红色的东西。"
  ],
  [
   "play:pig:sock:4",
-  "Pig peeks behind the sock.",
-  "小猪往袜子后面瞧了瞧。"
+  "Pig looks behind the tree.",
+  "小猪往树后看了看。"
  ],
  [
   "play:pig:0",
-  "There's nobody back there!",
-  "后面没人呀！"
+  "It's just a red sock!",
+  "原来只是一只红袜子！"
  ],
  [
   "play:coat:1",
-  "A coat catches the light.",
-  "一件外套在阳光下闪了一下。"
+  "Then a green coat starts to wiggle.",
+  "这时，一件绿色的外套动了起来。"
  ],
  [
   "play:pig:coat:2",
-  "Pig takes a closer look at the coat.",
-  "小猪凑近看看外套。"
+  "Pig tiptoes over to the coat.",
+  "小猪踮着脚走到外套旁边。"
  ],
  [
   "play:sheep:3",

@@ -22,8 +22,8 @@
  ],
  [
   "play:cat:dog:4",
-  "Cat pulls and Dog pushes.",
-  "小猫拉，小狗推。"
+  "Cat pulls on the lid. Dog gives it a push.",
+  "小猫拉住盖子，小狗帮忙推了一把。"
  ],
  [
   "play:ball:0",
@@ -32,32 +32,32 @@
  ],
  [
   "play:cat:ball:1",
-  "Cat looks at the ball in surprise.",
-  "小猫惊讶地看着球。"
+  "The ball bounces right past Dog!",
+  "球从小狗身边蹦了过去！"
  ],
  [
   "play:train:2",
-  "Something else is still inside.",
-  "里面还有东西呢。"
+  "Wait. Something rattles inside the box.",
+  "等等，盒子里还有东西在响。"
  ],
  [
   "play:dog:train:3",
-  "Dog reaches in and finds a train.",
-  "小狗伸手进去，找到一列小火车。"
+  "Dog reaches in and pulls out a toy train.",
+  "小狗伸手掏出一列玩具火车。"
  ],
  [
   "play:ball:train:4",
-  "Do you remember what came out first?",
-  "你记得最先出来的是什么吗？"
+  "The train needs a passenger, says Cat.",
+  "小猫说，小火车还缺个乘客呢。"
  ],
  [
   "play:ball:0",
-  "It was the ball!",
-  "是球！"
+  "How about our bouncy ball?",
+  "让这颗蹦蹦跳跳的球来坐，怎么样？"
  ],
  [
   "play:cat:dog:1",
-  "Cat and Dog close the box together.",
-  "小猫和小狗一起合上盒子。"
+  "All aboard! Next stop, the big box!",
+  "上车喽！下一站，大盒子！"
  ]
 ]

@@ -177,6 +177,12 @@ with sync_playwright() as api:
           return span(0).end===1 && span(1).text==='Did you see the little dog?”'
             && span(1).offsets[1]===12 && span(3).end===4
         }""")
+        js("timer(0);pickAlbum(30)")
+        wait("i===642 && current===0 && window.said")
+        assert js("readingSpan.end>1 && el('cn').textContent===lessons[i][1][2]")
+        js("said.onboundary({charIndex:readingSpan.offsets[1]})")
+        assert js("current===1 && el('cn').textContent===lessons[i][2][2]")
+        assert js("readingSpan.end<=sections[i][1][0]")
         assert not errors,errors
         print(edition,'OK')
         t.close()
